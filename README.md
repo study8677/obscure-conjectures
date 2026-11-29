@@ -35,6 +35,7 @@
 | 13 | [`signed-circulant-spectral-radius-disproof`](signed-circulant-spectral-radius-disproof/)<br>有符号循环图 $C_{8m}(1,2)$ 周期-8 谱半径全局最优猜想 | 谱图论 / 矩阵分析 | Vaibhav Suvagiya (Sep 2026), [arXiv:2607.17343v2](https://arxiv.org/abs/2607.17343) §12.3 Conj. 28 | **全 $m \ge 4$（乃至全 $m \ge 1$）证伪 (Disproved for All $m \ge 1$)** | 3,200+ 行纯 Lean 4（$10 \times 10$ KYP 秩-9 纯整系数平方和证明全 $m \ge 1$ 严格谱界 + $n=32$ 整数 Gram-残差证书，全 592 文件内声明仅标准公理，`-DwarningAsError=true` 零告警）+ Python 有理 $LDL^T$ | ✅ APPROVED |
 | 14 | [`quantum-trine-discrimination-bound`](quantum-trine-discrimination-bound/)<br>量子三态判别 Trine 上界猜想（全混合态 + 先验加权推广） | 量子信息 / 非交换优化 | Mihály Weiner (Sep 2026), [arXiv:2609.17920v1](https://arxiv.org/abs/2609.17920) Conj. 6.3 | **完整证明并推广 (Proved for All Mixed States + Weighted Bound)** | 5 模块纯 Lean 4（$\mathbb{Z}[\sqrt{3}][\mathbb{Z}_2*\mathbb{Z}_2*\mathbb{Z}_2]$ 4 次非交换 SOS 通用 POVM + 无分数 Bareiss $LDL^T$，全 556 声明仅标准公理，`-DwarningAsError=true` 零告警）+ 手写有限维/von Neumann 归约 + Python | ✅ APPROVED |
 | 15 | [`self-orthogonal-mds-conjectures`](self-orthogonal-mds-conjectures/)<br>欧几里得自正交 MDS 码两项猜想（Conj. 1 充要分类 + Conj. 2 扩展 GRS / 全奇素数 / $q=9$） | 编码理论 / 有限几何 | Shu Liu (Nov 2026), [arXiv:2611.30048v1](https://arxiv.org/abs/2611.30048) Conj. 1 & 2 | **Conj. 1 完整充要分类（$q \ge 16$ 证伪，$q=4,8$ 证明）+ Conj. 2 全扩展 GRS / 全奇素数 / $q=9$ 证明** | 2 份独立纯 Lean 4（$q=16,64$ 显式反例、正则超卵形障碍、平移超卵形无穷族代数、扩展 GRS 矩阵级主定理与 $\mathbb{F}_3/\mathbb{F}_7/\mathbb{F}_9$ 实例，全 713 声明仅标准公理，`-DwarningAsError=true` 零告警）+ Python | ✅ APPROVED |
+| 16 | [`oeis-a400778-mirror-curve-loops`](oeis-a400778-mirror-curve-loops/)<br>单环镜面曲线 / Kolam 计数 $T(m, n)$ 全部 6 条猜想 | 计数组合 / 代数图论 | Karan Sharma (Nov 9 / rev. Nov 23, 2026), [OEIS A400778](https://oeis.org/A400778) | **全部 6 条猜想完整证明并加强 (All 6 Proved & Strengthened)** | 14,837 行 10 模块纯 Lean 4（从几何定义经 BEST 定理 → 有向矩阵树 → Knuth Schur 补 → 平面图对偶 → 主行列式定理 → 6 条猜想，全 2,949 声明仅标准公理，`warningAsError=true` 零告警）+ Python 精确整数核验全 47 项 OEIS 内联数据 | ✅ APPROVED |
 
 ---
 
@@ -103,6 +104,10 @@ python3 quantum-trine-discrimination-bound/scripts/verify.py
 lean +leanprover/lean4:v4.36.0 -DwarningAsError=true self-orthogonal-mds-conjectures/lean/Conj1_Complete.lean
 lean +leanprover/lean4:v4.36.0 -DwarningAsError=true self-orthogonal-mds-conjectures/lean/Conj2_ExtendedGRS.lean
 python3 self-orthogonal-mds-conjectures/scripts/verify.py
+
+# 16. OEIS A400778 Single-Loop Mirror Curves / Kolam Designs (All 6 Conjectures, Karan Sharma)
+(cd oeis-a400778-mirror-curve-loops && lake build)
+python3 oeis-a400778-mirror-curve-loops/scripts/verify.py
 ```
 
 *持续更新中……新攻克并经 Lean 4 与 Codex 审阅通过的猜想将不断提交至本总仓库。*
