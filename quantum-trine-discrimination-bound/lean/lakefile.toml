@@ -1,0 +1,6 @@
+name = "TrineBound"
+defaultTargets = ["TrineBound"]
+
+[[lean_lib]]
+name = "TrineBound"
+moreLeanArgs = ["-DwarningAsError=true"]

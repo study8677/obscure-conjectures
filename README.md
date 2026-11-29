@@ -33,6 +33,7 @@
 | 11 | [`oeis-a309012-16th-power-inversions`](oeis-a309012-16th-power-inversions/)<br>16 次幂剩余逆序数奇偶同余猜想（全部 3 条同余） | 初等数论 / 代数数论 | 孙智伟 (Zhi-Wei Sun, Jul 2019), [OEIS A309012](https://oeis.org/A309012) | **证明 (Proved)** | 12,475 行 7 模块纯 Lean 4（零 Mathlib，全 2,144 声明仅标准公理，Paley 差集 + Eisenstein + Chebyshev 精确二进分半法，`-DwarningAsError=true` 零告警）+ Python 验证至 $p \le 2000$ | ✅ APPROVED |
 | 12 | [`hs-grothendieck-kcbs-bounds`](hs-grothendieck-kcbs-bounds/)<br>KCBS 五边形任意维秩一投影量子上下文性界猜想 | 量子基础 / 希尔伯特空间算子理论 | 吴盛俊 (Shengjun Wu, Nov 2026), [arXiv:2611.24604](https://arxiv.org/abs/2611.24604) Conj. 2（秩一情形） | **秩一情形完整证明 (Rank-One Case Proved + Sharp 3D Witness)** | 2,350+ 行纯 Lean 4（任意有限/无限维希尔伯特空间秩一投影 + 显式三维 KCBS 五边形紧性见证，全 790 声明仅标准公理，`-DwarningAsError=true` 零告警；高秩投影与 Eq. (20) 明确标为仍开放）+ Python | ✅ APPROVED |
 | 13 | [`signed-circulant-spectral-radius-disproof`](signed-circulant-spectral-radius-disproof/)<br>有符号循环图 $C_{8m}(1,2)$ 周期-8 谱半径全局最优猜想 | 谱图论 / 矩阵分析 | Vaibhav Suvagiya (Sep 2026), [arXiv:2607.17343v2](https://arxiv.org/abs/2607.17343) §12.3 Conj. 28 | **全 $m \ge 4$（乃至全 $m \ge 1$）证伪 (Disproved for All $m \ge 1$)** | 3,200+ 行纯 Lean 4（$10 \times 10$ KYP 秩-9 纯整系数平方和证明全 $m \ge 1$ 严格谱界 + $n=32$ 整数 Gram-残差证书，全 592 文件内声明仅标准公理，`-DwarningAsError=true` 零告警）+ Python 有理 $LDL^T$ | ✅ APPROVED |
+| 14 | [`quantum-trine-discrimination-bound`](quantum-trine-discrimination-bound/)<br>量子三态判别 Trine 上界猜想（全混合态 + 先验加权推广） | 量子信息 / 非交换优化 | Mihály Weiner (Sep 2026), [arXiv:2609.17920v1](https://arxiv.org/abs/2609.17920) Conj. 6.3 | **完整证明并推广 (Proved for All Mixed States + Weighted Bound)** | 5 模块纯 Lean 4（$\mathbb{Z}[\sqrt{3}][\mathbb{Z}_2*\mathbb{Z}_2*\mathbb{Z}_2]$ 4 次非交换 SOS 通用 POVM + 无分数 Bareiss $LDL^T$，全 556 声明仅标准公理，`-DwarningAsError=true` 零告警）+ 手写有限维/von Neumann 归约 + Python | ✅ APPROVED |
 
 ---
 
@@ -92,6 +93,10 @@ python3 hs-grothendieck-kcbs-bounds/scripts/verify_numerical.py
 # 13. Signed Circulant C_{8m}(1,2) Spectral Radius Disproof (Vaibhav Suvagiya, arXiv:2607.17343v2 Conj. 28)
 lean +leanprover/lean4:v4.36.0 -DwarningAsError=true signed-circulant-spectral-radius-disproof/lean/Disproof.lean
 python3 signed-circulant-spectral-radius-disproof/scripts/verify.py
+
+# 14. Quantum Trine State-Discrimination Bound (Mihály Weiner, arXiv:2609.17920v1 Conj. 6.3)
+(cd quantum-trine-discrimination-bound/lean && lake build)
+python3 quantum-trine-discrimination-bound/scripts/verify.py
 ```
 
 *持续更新中……新攻克并经 Lean 4 与 Codex 审阅通过的猜想将不断提交至本总仓库。*
