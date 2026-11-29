@@ -19,6 +19,7 @@
 | 3 | [`oeis-a278528-flavius-sieve-algorithm`](oeis-a278528-flavius-sieve-algorithm/)<br>Flavius 约瑟夫筛迭代算法猜想 | 数论算法 / 组合筛法 | Mikhail Kurkov (May 2025), [OEIS A278528](https://oeis.org/A278528) | **证明并强化 (Proved & Strengthened)** | 纯 Lean 4（直接对接字面筛定义 + 幸存者带符号排名）+ C++ $10^7$ 压测 | ✅ APPROVED |
 | 4 | [`icg-energy-maximisation-p2q3`](icg-energy-maximisation-p2q3/)<br>整循环图 $n=p^2q^3$ 图能量极大化猜想 | 谱图论 / 代数图论 | Diego G. Roldán (Apr 2026), [arXiv:2604.09491](https://arxiv.org/abs/2604.09491) Conj. 1.3 | **证明并强化 (Proved & Strengthened)** | 2,900+ 行纯 Lean 4（全相异素数 $p\ge 2, q\ge 3$ 唯一极大 + $q=2$ 精确双极大紧性）+ Python | ✅ APPROVED |
 | 5 | [`qubit-midpoint-entanglement-distribution`](qubit-midpoint-entanglement-distribution/)<br>单比特中点纠缠分发猜想（定性主猜想 + 定量 Negativity） | 量子信息 / 数学物理 | Masajada, Fellous-Asiani & Streltsov (*Phys. Rev. A* 113, 052414, 2026 / [arXiv:2506.06089](https://arxiv.org/abs/2506.06089)) Eq. (6) | **定性主猜想完整证明 + 定量 Negativity 严格证伪** | 纯 Lean 4（主定理 9 条代数核心 + 21 项纯整数复平方和对偶 SDP 证书 $\frac{1}{15} > \frac{1}{16}$）+ Python | ✅ APPROVED |
+| 6 | [`oeis-a132411-bala-qseries`](oeis-a132411-bala-qseries/)<br>Peter Bala 稀疏 $q$-级数恒等式猜想 | $q$-级数 / 分拆组合 | Peter Bala (May 2025), [OEIS A132411](https://oeis.org/A132411) | **证明 (Proved)** | 纯 Lean 4（无分母形式幂级数 + Euler/Jacobi/Gauss 同余，`-DwarningAsError=true` 零告警）+ Python | ✅ APPROVED |
 
 ---
 
@@ -46,6 +47,10 @@ python3 icg-energy-maximisation-p2q3/scripts/verify.py
 # 5. Midpoint Qubit Entanglement Distribution (Phys. Rev. A 113, 052414 / arXiv:2506.06089)
 lean qubit-midpoint-entanglement-distribution/lean/Verify.lean
 python3 qubit-midpoint-entanglement-distribution/scripts/verify_all.py
+
+# 6. OEIS A132411 (Peter Bala Sparse q-Series Identity)
+lean +leanprover/lean4:v4.36.0 -DwarningAsError=true oeis-a132411-bala-qseries/lean/Proof.lean
+python3 oeis-a132411-bala-qseries/scripts/verify.py
 ```
 
 *持续更新中……新攻克并经 Lean 4 与 Codex 审阅通过的猜想将不断提交至本总仓库。*
