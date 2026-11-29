@@ -30,6 +30,7 @@
 | 8 | [`distance-laplacian-brouwer-disproof`](distance-laplacian-brouwer-disproof/)<br>距离 Laplacian & 无符号 Laplacian 的 Brouwer 型猜想 | 谱图论 / 矩阵论 | Alhevaz 等 (2021) $D^Q$ 非路猜想；Zhou–Wang–Chai (2025) / Huang (Jun 2026, [arXiv:2606.06945](https://arxiv.org/abs/2606.06945)) $D^L$ 猜想 | **双料证伪 (Simultaneous Disproof)** | 3,084 行纯 Lean 4（Rayleigh 商 + Schur–Horn $\Omega(n^3)$ 双料反证，`-DwarningAsError=true` 零告警）+ Python 有理 Ky Fan 证书 | ✅ APPROVED |
 | 9 | [`augmented-sombor-turan-conjecture`](augmented-sombor-turan-conjecture/)<br>增广 Sombor 指数 $k$-部图 Turán 极大化猜想 | 极值图论 / 化学图论 | Xu–Das–Bera (Jul 2026), [arXiv:2606.26509](https://arxiv.org/abs/2606.26509) Conj. 4.1 | **证明并勘误 (Proved + 2 Formula Typos Corrected)** | 4,441 行纯 Lean 4（零微积分精确平方和平衡法 + 修正论文印刷公式 2 处笔误，`-DwarningAsError=true` 零告警）+ Python | ✅ APPROVED |
 | 10 | [`remoteness-minimizing-segment-trees`](remoteness-minimizing-segment-trees/)<br>给定段长序列树的 Remoteness 极小化猜想 | 极值图论 / 树距离参数 | Allie–Du Preez–Hefty–Mafunda (Nov 2026), [arXiv:2611.27685](https://arxiv.org/abs/2611.27685) Conj. 4.4 | **证伪 (Disproved)** | 5 模块纯 Lean 4（3 个 3-分支树反例 $n=125/211/580$，全 1,082 声明仅标准公理，`-DwarningAsError=true` 零告警）+ Python + 2-参数族不可行性定理 | ✅ APPROVED |
+| 11 | [`oeis-a309012-16th-power-inversions`](oeis-a309012-16th-power-inversions/)<br>16 次幂剩余逆序数奇偶同余猜想（全部 3 条同余） | 初等数论 / 代数数论 | 孙智伟 (Zhi-Wei Sun, Jul 2019), [OEIS A309012](https://oeis.org/A309012) | **证明 (Proved)** | 12,475 行 7 模块纯 Lean 4（零 Mathlib，全 2,144 声明仅标准公理，Paley 差集 + Eisenstein + Chebyshev 精确二进分半法，`-DwarningAsError=true` 零告警）+ Python 验证至 $p \le 2000$ | ✅ APPROVED |
 
 ---
 
@@ -77,6 +78,10 @@ python3 augmented-sombor-turan-conjecture/scripts/verify.py
 # 10. Remoteness-Minimizing Trees with Prescribed Segment Sequences (Allie et al., arXiv:2611.27685 Conj. 4.4)
 (cd remoteness-minimizing-segment-trees && lake build)
 python3 remoteness-minimizing-segment-trees/scripts/verify_disproof.py
+
+# 11. OEIS A309012 (Zhi-Wei Sun's Parity Conjecture for 16th-Power Residue Inversions)
+(cd oeis-a309012-16th-power-inversions && lake build)
+python3 oeis-a309012-16th-power-inversions/scripts/verify_a309012.py
 ```
 
 *持续更新中……新攻克并经 Lean 4 与 Codex 审阅通过的猜想将不断提交至本总仓库。*
