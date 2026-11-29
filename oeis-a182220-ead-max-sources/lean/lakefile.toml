@@ -1,0 +1,6 @@
+name = "oeis-a182220-ead-max-sources"
+version = "0.1.0"
+defaultTargets = ["OEISA182220"]
+
+[[lean_lib]]
+name = "OEISA182220"

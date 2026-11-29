@@ -1,0 +1,6 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "«oeis-a182220-ead-max-sources»",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

@@ -1,0 +1,46 @@
+# Obscure Conjectures Resolved (Lean 4 + Codex Verified Monorepo)
+
+本仓库持续收集、攻克并形式化验证数学、物理及交叉学科中**冷门、小众、确属开放状态**的小猜想（避开千禧年七大猜想等著名大问题）。
+
+每一个收录进本仓库的猜想均严格执行以下标准：
+1. **文献与开放性核验**：逐字核对原始文献（arXiv / 期刊 / OEIS），确认此前无已发表证明或反例。
+2. **完整证明或严格反证**：给出无跳步的数学证明或显式反例构造（含无穷反例族或精确边界刻画）。
+3. **机器形式化与独立计算验证**：在纯 **Lean 4**（零 `sorry`、零 `native_decide`、仅标准公理）中形式化核心定理，并配套 Python / C++ 独立复现脚本。
+4. **Codex CLI 独立对抗审阅**：每个猜想目录均经过 Codex CLI 严格对抗审查并获得 `VERDICT: APPROVED`（完整审阅记录留存于各子目录 `codex_review.md`）。
+
+---
+
+## 已攻克并入库猜想总览 / Resolved Conjectures Index
+
+| # | 目录 / 猜想名称 | 领域 | 原始来源 | 结论 | 机器验证 | Codex 审阅 |
+| :-: | :--- | :--- | :--- | :---: | :--- | :---: |
+| 1 | [`oeis-a393794-1089-fixed-points`](oeis-a393794-1089-fixed-points/)<br>1089 变换不动点唯一性猜想 | 初等数论 / 数字动力系统 | Remco Havenaar (Feb 2026), [OEIS A393794](https://oeis.org/A393794) | **证伪 (Disproved)** | 纯 Lean 4（全 $n \ge 5$ 无穷反例族 + 提升定理）+ C++ 穷举 $[0, 10^9-1]$ | ✅ APPROVED |
+| 2 | [`oeis-a182220-ead-max-sources`](oeis-a182220-ead-max-sources/)<br>外延无环有向图最大源点数猜想（全部 6 条开放猜想） | 组合数学 / 有向图论 | Karttunen (2013), Hurt (2014), Barry (2017), Ji (2021), Pol (2021), Krivilev (Aug 2026), [OEIS A182220](https://oeis.org/A182220) | **证明 (Proved)** | 纯 Lean 4（完整充要刻画 + 全部 6 条猜想含二叉树高度定理）+ Python | ✅ APPROVED |
+| 3 | [`oeis-a278528-flavius-sieve-algorithm`](oeis-a278528-flavius-sieve-algorithm/)<br>Flavius 约瑟夫筛迭代算法猜想 | 数论算法 / 组合筛法 | Mikhail Kurkov (May 2025), [OEIS A278528](https://oeis.org/A278528) | **证明并强化 (Proved & Strengthened)** | 纯 Lean 4（直接对接字面筛定义 + 幸存者带符号排名）+ C++ $10^7$ 压测 | ✅ APPROVED |
+| 4 | [`icg-energy-maximisation-p2q3`](icg-energy-maximisation-p2q3/)<br>整循环图 $n=p^2q^3$ 图能量极大化猜想 | 谱图论 / 代数图论 | Diego G. Roldán (Apr 2026), [arXiv:2604.09491](https://arxiv.org/abs/2604.09491) Conj. 1.3 | **证明并强化 (Proved & Strengthened)** | 2,900+ 行纯 Lean 4（全相异素数 $p\ge 2, q\ge 3$ 唯一极大 + $q=2$ 精确双极大紧性）+ Python | ✅ APPROVED |
+
+---
+
+## 快速复现 / Quick Verification
+
+所有 Lean 4 证明均基于独立纯 Lean 4 核心（测试版本 `v4.36.0`，**零 Mathlib 依赖**，秒级编译）：
+
+```bash
+# 1. OEIS A393794
+lean oeis-a393794-1089-fixed-points/lean/Disproof.lean
+python3 oeis-a393794-1089-fixed-points/scripts/verify.py
+
+# 2. OEIS A182220
+lean oeis-a182220-ead-max-sources/lean/OEISA182220.lean
+python3 oeis-a182220-ead-max-sources/scripts/verify_small.py
+
+# 3. OEIS A278528
+lean oeis-a278528-flavius-sieve-algorithm/lean/OEISA278528.lean
+g++ -O3 -std=c++17 oeis-a278528-flavius-sieve-algorithm/scripts/verify_sieve.cpp -o /tmp/verify_sieve && /tmp/verify_sieve
+
+# 4. ICG(p^2 q^3) Energy Maximisation (arXiv:2604.09491)
+lean icg-energy-maximisation-p2q3/lean/Proof.lean
+python3 icg-energy-maximisation-p2q3/scripts/verify.py
+```
+
+*持续更新中……新攻克并经 Lean 4 与 Codex 审阅通过的猜想将不断提交至本总仓库。*

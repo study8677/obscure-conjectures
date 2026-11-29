@@ -1,0 +1,10 @@
+# Scratch & build artifacts (never commit)
+.scratch_*/
+**/.lake/
+**/*.olean
+**/*.ilean
+**/__pycache__/
+*.pyc
+.DS_Store
+**/codex_review_round*.md
+**/scripts/exhaustive_search
