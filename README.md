@@ -21,6 +21,7 @@
 | 5 | [`qubit-midpoint-entanglement-distribution`](qubit-midpoint-entanglement-distribution/)<br>单比特中点纠缠分发猜想（定性主猜想 + 定量 Negativity） | 量子信息 / 数学物理 | Masajada, Fellous-Asiani & Streltsov (*Phys. Rev. A* 113, 052414, 2026 / [arXiv:2506.06089](https://arxiv.org/abs/2506.06089)) Eq. (6) | **定性主猜想完整证明 + 定量 Negativity 严格证伪** | 纯 Lean 4（主定理 9 条代数核心 + 21 项纯整数复平方和对偶 SDP 证书 $\frac{1}{15} > \frac{1}{16}$）+ Python | ✅ APPROVED |
 | 6 | [`oeis-a132411-bala-qseries`](oeis-a132411-bala-qseries/)<br>Peter Bala 稀疏 $q$-级数恒等式猜想 | $q$-级数 / 分拆组合 | Peter Bala (May 2025), [OEIS A132411](https://oeis.org/A132411) | **证明 (Proved)** | 纯 Lean 4（无分母形式幂级数 + Euler/Jacobi/Gauss 同余，`-DwarningAsError=true` 零告警）+ Python | ✅ APPROVED |
 | 7 | [`oeis-a033955-prime-remainder-sum`](oeis-a033955-prime-remainder-sum/)<br>素数余数和下界与唯一不动点猜想 | 初等数论 / 素数分布 | Alonso del Arte (Jul 2026), [OEIS A033955](https://oeis.org/A033955) | **证明 (Proved)** | 纯 Lean 4（纯自然数 Erdős 中心二项式法 + 14 段 4-素数梯子，`-DwarningAsError=true` 零告警）+ Python | ✅ APPROVED |
+| 8 | [`distance-laplacian-brouwer-disproof`](distance-laplacian-brouwer-disproof/)<br>距离 Laplacian & 无符号 Laplacian 的 Brouwer 型猜想 | 谱图论 / 矩阵论 | Alhevaz 等 (2021) $D^Q$ 非路猜想；Zhou–Wang–Chai (2025) / Huang (Jun 2026, [arXiv:2606.06945](https://arxiv.org/abs/2606.06945)) $D^L$ 猜想 | **双料证伪 (Simultaneous Disproof)** | 3,084 行纯 Lean 4（Rayleigh 商 + Schur–Horn $\Omega(n^3)$ 双料反证，`-DwarningAsError=true` 零告警）+ Python 有理 Ky Fan 证书 | ✅ APPROVED |
 
 ---
 
@@ -56,6 +57,10 @@ python3 oeis-a132411-bala-qseries/scripts/verify.py
 # 7. OEIS A033955 (Prime Remainder Sum Lower Bound & Unique Fixed Point)
 lean +leanprover/lean4:v4.36.0 -DwarningAsError=true oeis-a033955-prime-remainder-sum/lean/OEISA033955.lean
 python3 oeis-a033955-prime-remainder-sum/scripts/verify.py
+
+# 8. Distance Laplacian & Signless Laplacian Brouwer-Type Conjectures (Alhevaz 2021 & arXiv:2606.06945)
+lean +leanprover/lean4:v4.36.0 -DwarningAsError=true distance-laplacian-brouwer-disproof/lean/Disproof.lean
+python3 distance-laplacian-brouwer-disproof/scripts/verify_disproof.py
 ```
 
 *持续更新中……新攻克并经 Lean 4 与 Codex 审阅通过的猜想将不断提交至本总仓库。*
