@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "Obscure Conjectures Resolved: Formally Verified Proofs and Disproofs in Lean 4"
+message: "If you cite or build upon any proof, disproof, or formal verification artifact in this repository, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Fan"
+    given-names: "JingWen"
+    alias: "study8677"
+repository-code: "https://github.com/study8677/obscure-conjectures"
+url: "https://github.com/study8677/obscure-conjectures"
+abstract: >-
+  A curated monorepo of resolved open conjectures across quantum information,
+  spectral and extremal graph theory, combinatorics, q-series, and elementary
+  number theory. Each entry includes a literature verification, a self-contained
+  mathematical proof or counterexample construction, standalone zero-sorry Lean 4
+  formal verification, reproducible Python/C++ scripts, and an independent
+  adversarial peer-review log.
+keywords:
+  - formal-verification
+  - lean4
+  - mathematics
+  - quantum-information
+  - graph-theory
+  - number-theory
+  - combinatorics
+  - open-conjectures
+license: MIT
+date-released: "2026-11-29"

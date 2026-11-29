@@ -1,0 +1,22 @@
+{
+  "title": "Obscure Conjectures Resolved: Formally Verified Proofs and Disproofs in Lean 4",
+  "upload_type": "software",
+  "description": "<p>A curated monorepo of resolved open conjectures across quantum information, spectral and extremal graph theory, combinatorics, q-series, and elementary number theory. Highlights include the complete resolution of the Midpoint Qubit Entanglement Distribution Conjecture (<em>Phys. Rev. A</em> 113, 052414 / arXiv:2506.06089) together with a Lean-certified disproof of its quantitative negativity strengthening, formal proofs of ICG(p^2 q^3) energy maximisation (arXiv:2604.09491), simultaneous disproofs of Brouwer-type distance Laplacian and signless Laplacian conjectures (arXiv:2606.06945), and resolutions of multiple open OEIS conjectures (A393794, A182220, A278528, A132411, A033955).</p><p>Every conjecture directory provides a self-contained proof or disproof, standalone zero-sorry Lean 4 verification, reproducible computational checks, and an independent adversarial peer-review log.</p>",
+  "creators": [
+    {
+      "name": "Fan, JingWen"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "quantum information",
+    "entanglement distribution",
+    "spectral graph theory",
+    "number theory",
+    "combinatorics",
+    "open conjectures"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}
