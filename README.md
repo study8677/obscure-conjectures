@@ -1,6 +1,12 @@
 # Obscure Conjectures Resolved (Lean 4 + Codex Verified Monorepo)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24647793.svg)](https://doi.org/10.5281/zenodo.24647793)
+[![v1.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24647794.svg)](https://doi.org/10.5281/zenodo.24647794)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 本仓库持续收集、攻克并形式化验证数学、物理及交叉学科中**冷门、小众、确属开放状态**的小猜想（避开千禧年七大猜想等著名大问题）。
+- **Zenodo 永久归档（全部版本总 DOI）**：[`10.5281/zenodo.24647793`](https://doi.org/10.5281/zenodo.24647793)
+- **v1.0.0 里程碑版（10 个猜想）DOI**：[`10.5281/zenodo.24647794`](https://doi.org/10.5281/zenodo.24647794)（[Zenodo 页面](https://zenodo.org/records/24647794)）
 
 每一个收录进本仓库的猜想均严格执行以下标准：
 1. **文献与开放性核验**：逐字核对原始文献（arXiv / 期刊 / OEIS），确认此前无已发表证明或反例。
