@@ -1,0 +1,6 @@
+name = "augmented-sombor-turan-conjecture"
+version = "0.1.0"
+defaultTargets = ["Proof"]
+
+[[lean_lib]]
+name = "Proof"

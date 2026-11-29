@@ -1,0 +1,6 @@
+name = "remoteness"
+version = "0.1.0"
+defaultTargets = ["Remoteness"]
+
+[[lean_lib]]
+name = "Remoteness"

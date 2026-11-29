@@ -1,7 +1,7 @@
 {
-  "title": "Obscure Conjectures Resolved: Formally Verified Proofs and Disproofs in Lean 4",
+  "title": "Obscure Conjectures Resolved (v1.0.0): Ten Open Conjectures Formally Verified in Standalone Lean 4",
   "upload_type": "software",
-  "description": "<p>A curated monorepo of resolved open conjectures across quantum information, spectral and extremal graph theory, combinatorics, q-series, and elementary number theory. Highlights include the complete resolution of the Midpoint Qubit Entanglement Distribution Conjecture (<em>Phys. Rev. A</em> 113, 052414 / arXiv:2506.06089) together with a Lean-certified disproof of its quantitative negativity strengthening, formal proofs of ICG(p^2 q^3) energy maximisation (arXiv:2604.09491), simultaneous disproofs of Brouwer-type distance Laplacian and signless Laplacian conjectures (arXiv:2606.06945), and resolutions of multiple open OEIS conjectures (A393794, A182220, A278528, A132411, A033955).</p><p>Every conjecture directory provides a self-contained proof or disproof, standalone zero-sorry Lean 4 verification, reproducible computational checks, and an independent adversarial peer-review log.</p>",
+  "description": "<p>A curated monorepo of 10 resolved obscure open conjectures across quantum information, spectral and extremal graph theory, combinatorics, q-series, and elementary number theory.</p><p>Included resolutions (v1.0.0): (1) OEIS A393794 1089-trick fixed-point uniqueness (disproved); (2) OEIS A182220 all 6 open conjectures on EAD max sources (proved); (3) OEIS A278528 Flavius Josephus sieve iterative algorithm (proved &amp; strengthened); (4) ICG(p^2 q^3) graph energy maximisation, arXiv:2604.09491 Conj. 1.3 (proved &amp; strengthened); (5) Midpoint qubit entanglement distribution conjecture, <em>Phys. Rev. A</em> 113, 052414 / arXiv:2506.06089 Eq. (6) (qualitative main conjecture proved for all Kraus ranks 1-4; quantitative negativity inequality rigorously disproved); (6) OEIS A132411 Peter Bala sparse q-series identity (proved); (7) OEIS A033955 prime remainder sum lower bound &amp; unique fixed point (proved); (8) Brouwer-type distance Laplacian &amp; signless Laplacian conjectures, Alhevaz et al. (2021) &amp; arXiv:2606.06945 (simultaneously disproved); (9) Augmented Sombor index Turán conjecture for k-partite graphs, arXiv:2606.26509 Conj. 4.1 (proved with 2 printed formula typos corrected); (10) Remoteness-minimizing trees with prescribed segment sequences, arXiv:2611.27685 Conj. 4.4 (disproved with 3-branch counterexamples and an analytic impossibility theorem for the 2-parameter family).</p><p>Every conjecture directory provides a self-contained mathematical proof or disproof, standalone zero-sorry Lean 4 formal verification (standard axioms only, zero native_decide), reproducible Python/C++ scripts, and an independent Codex CLI adversarial peer-review log ending in VERDICT: APPROVED.</p>",
   "creators": [
     {
       "name": "Fan, JingWen"
@@ -13,6 +13,8 @@
     "quantum information",
     "entanglement distribution",
     "spectral graph theory",
+    "extremal graph theory",
+    "chemical graph theory",
     "number theory",
     "combinatorics",
     "open conjectures"
