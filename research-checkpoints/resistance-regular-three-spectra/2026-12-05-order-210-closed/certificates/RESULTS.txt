@@ -1,0 +1,6 @@
+Half-integral coordinates forced by attachments: >=14, norm >=7/2 >3
+Host 15: mixed triangles <=138, needs 141
+Host 14: a degree-one small neighbor is impossible, so all its small neighbors have degree 3
+Host partition 13,13,14,14,14: mixed triangles <=144, needs 153
+Host partition 12,14,14,14,14: connected base, integer support <=3, mixed triangles <=144, needs 153
+The five generalized-line hosts cannot be assembled.
