@@ -1,0 +1,9 @@
+0 28 244 252 70 ordinary impossible
+1 27 232 236 65 ordinary impossible
+2 26 220 221 52 ordinary impossible
+3 25 208 206 48 ordinary impossible
+4 24 196 192 36 ordinary impossible
+5 23 184 178 33 ordinary impossible
+6 22 172 165 22 ordinary impossible
+7 21 160 152 11 ordinary impossible
+Unique aggregate: s=28t, a root t. At most 28 of 56 paired eligible roots can be chosen, not 56.
