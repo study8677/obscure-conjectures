@@ -1,0 +1,8 @@
+survivor 108 15 16 integer (2, 12, 18) (3, 39, 65) 24
+survivor 108 15 16 integer (2, 12, 18) (4, 23, 80) 104
+survivor 108 21 22 integer (2, 18, 24) (3, 23, 81) 96
+survivor 108 31 34 integer (3, 27, 36) (1, 31, 75) 64
+survivor 108 40 43 integer (3, 36, 45) (1, 19, 87) 94
+survivor 108 41 43 integer (4, 36, 45) (1, 20, 86) 83
+survivor 110 25 28 integer (2, 22, 30) (1, 54, 54) 20
+survivor 110 28 31 integer (2, 25, 33) (1, 54, 54) 18
