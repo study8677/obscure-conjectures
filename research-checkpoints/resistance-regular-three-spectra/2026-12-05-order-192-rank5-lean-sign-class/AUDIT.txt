@@ -1,0 +1,13 @@
+'RankFiveSignClass.lowerTimesLengthLeSum' depends on axioms: [propext, Quot.sound]
+'RankFiveSignClass.neighborDegreeProduct' depends on axioms: [propext, Quot.sound]
+'RankFiveSignClass.highClassProductFloor' depends on axioms: [propext, Quot.sound]
+'RankFiveSignClass.highClassSupport' depends on axioms: [propext, Quot.sound]
+'RankFiveSignClass.lowCountRounded' depends on axioms: [propext, Quot.sound]
+'RankFiveSignClass.narrowDegreeEndpoints' depends on axioms: [propext, Quot.sound]
+'RankFiveSignClass.sumMapAdd' depends on axioms: [propext]
+'RankFiveSignClass.sumIndicatorCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFiveSignClass.distinctEndpointDegreeSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFiveSignClass.explicitBipartiteEndpointBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recursively audited 46 local declarations.
+55 degree pairs, 10 endpoint cases, 36934 rounded inequalities.
+1,000 finite endpoint-count fixtures.
