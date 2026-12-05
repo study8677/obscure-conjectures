@@ -1,0 +1,5 @@
+13 ordinary candidate weights [(1, 16), (2, 15), (3, 14), (4, 13)]
+15 ordinary candidate weights [(1, 14), (2, 13), (3, 12), (4, 11)]
+17 ordinary candidate weights [(1, 12), (2, 11), (3, 10), (4, 9), (5, 8)]
+5 8 maximum mask total 143 required 151
+4 9 identical large projections required 5 at most one
