@@ -1,0 +1,3 @@
+ordinary types [(4, 2, 12), (6, 1, 11)]
+(2,12): at most 10 mixed triangles, needs at least 15
+(1,11): equality forces disjoint low neighbor sets, codegree contribution at most 6 rather than 10
