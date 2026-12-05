@@ -1,0 +1,1 @@
+{"extreme_class_min":28,"max_size_under_short_threshold":37,"possible_base_degrees":[2,14],"forced_class_edges":28,"outside_edges_to_value_one":224,"max_neighbors_per_value_one":8,"second_moment_lower":224,"dual_norm_squared_threshold":"14/15"}
