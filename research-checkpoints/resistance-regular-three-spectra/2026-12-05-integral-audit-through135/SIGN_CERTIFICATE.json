@@ -1,0 +1,103 @@
+{
+  "allowed_adjacency_differences": {
+    "-5": [
+      -1
+    ],
+    "5": [
+      1
+    ]
+  },
+  "low_high_counts": [
+    60,
+    68
+  ],
+  "opposite_edge_Ax_difference_required": 380,
+  "opposite_edge_Ax_difference_upper": "338",
+  "opposite_edge_common_neighbors": "9",
+  "opposite_edge_projection_product": "99/392",
+  "order": 128,
+  "same_sign_cases": [
+    {
+      "h": 34,
+      "l": 30,
+      "local_types": [
+        [
+          26,
+          20,
+          0
+        ],
+        [
+          29,
+          16,
+          1
+        ],
+        [
+          32,
+          12,
+          2
+        ]
+      ],
+      "minimum_common_neighbors": 28
+    },
+    {
+      "h": 37,
+      "l": 25,
+      "local_types": [
+        [
+          26,
+          20,
+          0
+        ],
+        [
+          29,
+          16,
+          1
+        ],
+        [
+          32,
+          12,
+          2
+        ],
+        [
+          35,
+          8,
+          3
+        ]
+      ],
+      "minimum_common_neighbors": 29
+    },
+    {
+      "h": 40,
+      "l": 20,
+      "local_types": [
+        [
+          26,
+          20,
+          0
+        ],
+        [
+          29,
+          16,
+          1
+        ],
+        [
+          32,
+          12,
+          2
+        ],
+        [
+          35,
+          8,
+          3
+        ],
+        [
+          38,
+          4,
+          4
+        ]
+      ],
+      "minimum_common_neighbors": 29
+    }
+  ],
+  "x_norm_squared": "2240"
+}
