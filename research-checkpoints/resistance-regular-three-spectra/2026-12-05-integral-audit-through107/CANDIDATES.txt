@@ -1,0 +1,3 @@
+survivor 105 24 26 integer (3, 20, 28) (2, 19, 83) 95
+survivor 105 27 28 integer (5, 21, 30) (1, 27, 76) 17
+survivor 105 38 40 integer (2, 35, 42) (1, 44, 59) 15
