@@ -1,0 +1,9 @@
+certificates.jsonl.zst: OK
+'RankFiveCertificate.weightedRows' depends on axioms: [propext, Quot.sound]
+'RankFiveCertificate.weightedContradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFiveCertificate.mixedCertificateContradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFiveCertificate.compactLowerContradiction' depends on axioms: [propext, Quot.sound]
+Recursively audited 21 local declarations.
+Recursively audited 5 local declarations.
+'RankFiveRealFixture.noScaledIntegerSolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recursively audited 8 local declarations.
