@@ -1,0 +1,5 @@
+Recursively audited 14 local declarations.
+      1 BOTTOM_CAPACITY
+    205 NONSQUARE
+     14 NO_SIGN_NEIGHBORS
+      6 ZERO_COMMON_SEPARATOR
