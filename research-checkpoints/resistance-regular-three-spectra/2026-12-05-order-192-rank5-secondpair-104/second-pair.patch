@@ -1,0 +1,18 @@
+--- gram_frames.cpp
++++ gram_frames.cpp
+@@ -156,6 +156,7 @@
+  if(argc<2)return 1;string label=argv[1];C c=get(label);int r=c.r;
+  int min_cut=argc>2?atoi(argv[2]):0,max_cut=argc>3?atoi(argv[3]):r;
+  int min_first=argc>4?atoi(argv[4]):-100,max_first=argc>5?atoi(argv[5]):100;
++ int min_second=argc>6?atoi(argv[6]):-100,max_second=argc>7?atoi(argv[7]):100;
+  I U=1;for(int i=0;i<r;i++)U*=c.h;
+  vector<bool> sf(U+1,false);
+  for(I x=1;x<=U;x++){
+@@ -191,6 +192,7 @@
+     auto [i,j]=E[k];I a=c.L[t[i]][t[j]],b=root(q[t[i]]*q[t[j]]-1);
+     if(!i&&j>1&&t[j]==t[j-1])a=max(a,G[i][j-1]);
+     if(!k){a=max(a,(I)min_first);b=min(b,(I)max_first);}
++    if(k==1){a=max(a,(I)min_second);b=min(b,(I)max_second);}
+     for(I x=solve(a);x<=b;x+=c.mod){
+      G[i][j]=G[j][i]=x;
+      if(i==j-1&&j<r-1&&det(G,j+1)<=0)continue;
