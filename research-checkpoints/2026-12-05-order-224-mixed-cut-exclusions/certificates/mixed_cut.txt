@@ -1,0 +1,40 @@
+row (224, 33, 34, (4, 28, 36), (5, 34, 184), 204)
+cut_upper 655; some high k <= 3; edge_cap 26; nonedge_cap 22; mixed_cap 22; T0 407; mixed_deficit 3
+  k=0: all 18 ordinary modes impossible {'high_triangle': 11, 'weight': 7}
+  k=1: impossible triangle parity
+  k=2: all 17 ordinary modes impossible {'high_triangle': 11, 'small_side_deficit': 1, 'weight': 5}
+  k=3: impossible triangle parity
+EXCLUDED
+row (224, 37, 38, (8, 28, 40), (4, 27, 192), 180)
+cut_upper 1414; some high k <= 7; edge_cap 26; nonedge_cap 18; mixed_cap 20; T0 442; mixed_deficit 5
+  k=0: all 20 ordinary modes impossible {'high_triangle': 9, 'weight': 11}
+  k=1: impossible triangle parity
+  k=2: all 19 ordinary modes impossible {'high_triangle': 10, 'weight': 9}
+  k=3: impossible triangle parity
+  k=4: all 18 ordinary modes impossible {'high_triangle': 9, 'small_side_deficit': 2, 'weight': 7}
+  k=5: impossible triangle parity
+  k=6: all 17 ordinary modes impossible {'high_triangle': 9, 'small_side_deficit': 3, 'weight': 5}
+  k=7: impossible triangle parity
+EXCLUDED
+row (224, 39, 40, (6, 32, 42), (4, 31, 188), 176)
+cut_upper 1584; some high k <= 9; edge_cap 30; nonedge_cap 24; mixed_cap 25; T0 546; mixed_deficit 4
+  k=0: all 21 ordinary modes impossible {'high_triangle': 12, 'weight': 9}
+  k=1: impossible triangle parity
+  k=2: all 20 ordinary modes impossible {'high_triangle': 13, 'weight': 7}
+  k=3: impossible triangle parity
+  k=4: all 19 ordinary modes impossible {'high_triangle': 12, 'small_side_deficit': 2, 'weight': 5}
+  k=5: impossible triangle parity
+  k=6: all 18 ordinary modes impossible {'high_triangle': 11, 'mixed_triangle': 2, 'small_side_deficit': 2, 'weight': 3}
+  k=7: impossible triangle parity
+  k=8: all 17 ordinary modes impossible {'high_triangle': 10, 'mixed_triangle': 4, 'small_side_deficit': 2, 'weight': 1}
+  k=9: impossible triangle parity
+EXCLUDED
+row (224, 25, 26, (4, 20, 28), (6, 43, 174), 156)
+cut_upper 1326 edge_cap 18 nonedge_cap 14 mixed_cap 14 T0 211 k_upper_even 14
+ k 0 remaining ordinary pairs []
+ k 2 remaining ordinary pairs []
+ k 4 remaining ordinary pairs []
+ k 6 remaining ordinary pairs []
+ k 8 remaining ordinary pairs [(3, 17), (4, 16)]
+good_lower 117 forced_big_hosts 7 outside_lower 37 cut_lower 1396 > cut_upper 1326
+EXCLUDED
