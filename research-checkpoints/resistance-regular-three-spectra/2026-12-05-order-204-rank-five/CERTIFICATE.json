@@ -1,0 +1,22 @@
+{
+  "allowed_high_cross": [
+    10,
+    12,
+    14
+  ],
+  "available_low_neighbors": 20,
+  "best_mixed_edges": 12,
+  "cubic_diagonal": 11800,
+  "disjoint_neighbors_per_high": 6,
+  "high": 14,
+  "low": 190,
+  "max_cross_edges": 196,
+  "max_multi_high_low": 3,
+  "min_high_profile": 7,
+  "norms": [
+    7,
+    10
+  ],
+  "required_low_neighbors": 42,
+  "slack": 2
+}
