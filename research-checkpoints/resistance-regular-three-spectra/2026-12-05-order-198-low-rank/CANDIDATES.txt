@@ -1,0 +1,16 @@
+survivor 198 15 16 integer (3, 11, 18) (6, 54, 137) 108
+survivor 198 19 20 integer (3, 15, 22) (7, 37, 153) 180
+survivor 198 28 31 integer (3, 24, 33) (4, 29, 164) 192
+survivor 198 36 43 integer (2, 33, 45) (1, 98, 98) 74
+survivor 198 37 42 integer (3, 33, 44) (1, 91, 105) 60
+survivor 198 37 42 integer (3, 33, 44) (2, 50, 145) 142
+survivor 198 38 41 integer (3, 33, 44) (1, 67, 129) 122
+survivor 198 40 42 integer (6, 33, 44) (2, 44, 151) 94
+survivor 198 50 52 integer (5, 44, 54) (2, 43, 152) 105
+survivor 198 51 52 integer (6, 44, 54) (2, 43, 152) 14
+survivor 198 57 64 integer (2, 54, 66) (1, 98, 98) 68
+survivor 198 61 64 integer (6, 54, 66) (1, 54, 142) 72
+survivor 198 63 64 integer (14, 48, 66) (1, 21, 175) 98
+survivor 198 73 75 integer (6, 66, 77) (1, 52, 144) 36
+survivor 198 73 76 integer (6, 66, 78) (1, 43, 153) 108
+survivor 198 79 80 integer (12, 66, 82) (1, 21, 175) 106
