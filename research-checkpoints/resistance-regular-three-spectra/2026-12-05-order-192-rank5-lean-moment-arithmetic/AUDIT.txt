@@ -1,0 +1,15 @@
+'RankFiveMoment.ternaryPopulations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFiveMoment.unitNeedsExtremum' depends on axioms: [propext, Quot.sound]
+'RankFiveMoment.unitPopulations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFiveMoment.oppositeExtremeBound' depends on axioms: [propext, Quot.sound]
+'RankFiveMoment.extremeClassLower' depends on axioms: [propext, Quot.sound]
+'RankFiveMoment.unitOppositeContradiction' depends on axioms: [propext, Quot.sound]
+'RankFiveMoment.integralWithinOne' depends on axioms: [propext, Quot.sound]
+'RankFiveMoment.colorInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFiveMoment.refineColorInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFiveMoment.complementaryCapacity' depends on axioms: [propext, Quot.sound]
+'RankFiveMoment.classSize' depends on axioms: [propext, Quot.sound]
+'RankFiveMoment.highRequiresNineteen' depends on axioms: [propext, Quot.sound]
+'RankFiveMoment.signClassLinearBound' depends on axioms: [propext, Quot.sound]
+Recursively audited 26 local declarations.
+97 ternary patterns; 25 unit patterns; 1,000 capacity fixtures (560 feasible).
