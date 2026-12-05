@@ -1,0 +1,2 @@
+Recursively audited 20 local declarations.
+10989 exhaustive integer interval fixtures; 2048 exact rational projection identities
