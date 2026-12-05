@@ -1,0 +1,6 @@
+[0,"P",[1,1]]
+[1,"OPEN",null]
+[2,"OPEN",null]
+[3,"OPEN",null]
+[4,"P",[1,-1]]
+{"cases":{"P":2,"OPEN":3},"rows":5}
