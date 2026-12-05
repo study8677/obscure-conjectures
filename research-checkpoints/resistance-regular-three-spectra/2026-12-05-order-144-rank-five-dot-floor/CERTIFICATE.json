@@ -1,0 +1,65 @@
+{
+  "degree_norm_checks": [
+    {
+      "budget": 18,
+      "cost_for_5_neighbors_product_minus3": 60,
+      "cost_for_5_neighbors_product_minus5": 70,
+      "squared_norm": 9
+    },
+    {
+      "budget": 26,
+      "cost_for_5_neighbors_product_minus3": 80,
+      "cost_for_5_neighbors_product_minus5": 90,
+      "squared_norm": 13
+    }
+  ],
+  "min_same_profile_neighbors": [
+    [
+      1,
+      4
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      7,
+      10
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      11,
+      14
+    ],
+    [
+      13,
+      16
+    ],
+    [
+      15,
+      18
+    ]
+  ],
+  "new_pair_minimum": -3,
+  "old_pair_minima": [
+    -3,
+    -5,
+    -7
+  ],
+  "omitted_first_pairings": {
+    "one_low": [
+      -5
+    ],
+    "zero_low": [
+      -7,
+      -5
+    ]
+  }
+}
