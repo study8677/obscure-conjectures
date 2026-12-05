@@ -1,0 +1,19 @@
+E6 (0, 0, 0, 0, 0, 1) 2 slice 20 maxdeg 9
+E6 (0, 0, 0, 0, 0, 2) 8 slice 0 maxdeg 0
+E6 (0, 0, 0, 0, 1, 0) 4/3 slice 16 maxdeg 10
+ E6 low projections: [(('4/3', 8), 10), (('4/3', 16), 1)]
+E6 (0, 0, 0, 0, 1, 1) 16/3 slice 15 maxdeg 6
+E6 (0, 0, 0, 0, 2, 0) 16/3 slice 0 maxdeg 0
+E6 (0, 0, 0, 1, 0, 0) 10/3 slice 20 maxdeg 7
+E6 (0, 0, 0, 1, 1, 0) 8 slice 11 maxdeg 6
+E6 (0, 0, 1, 0, 0, 0) 6 slice 18 maxdeg 5
+E6 (0, 1, 0, 0, 0, 0) 10/3 slice 20 maxdeg 7
+E6 (0, 1, 0, 0, 1, 0) 22/3 slice 16 maxdeg 5
+E6 (1, 0, 0, 0, 0, 0) 4/3 slice 16 maxdeg 10
+ E6 low projections: [(('4/3', 8), 10), (('4/3', 16), 1)]
+E6 (1, 0, 0, 0, 0, 1) 16/3 slice 15 maxdeg 6
+E6 (1, 0, 0, 0, 1, 0) 4 slice 16 maxdeg 6
+E6 (1, 0, 0, 1, 0, 0) 22/3 slice 16 maxdeg 5
+E6 (1, 1, 0, 0, 0, 0) 8 slice 11 maxdeg 6
+E6 (2, 0, 0, 0, 0, 0) 16/3 slice 0 maxdeg 0
+E8 (0, 0, 0, 0, 0, 0, 1, 0) 28 paired slice roots; nonzero short dual vectors are roots
