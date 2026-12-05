@@ -1,0 +1,22 @@
+1 13 13 14 80 84 not excluded by this test
+1 15 15 12 60 70 not excluded by this test
+1 17 17 10 32 48 not excluded by this test
+1 19 19 8 -4 18 prior-local-mode
+2 12 24 14 102 106 not excluded by this test
+2 14 28 12 86 96 not excluded by this test
+2 16 32 10 62 78 not excluded by this test
+2 18 36 8 30 52 prior-local-mode
+3 11 33 14 120 124 not excluded by this test
+3 13 39 12 108 118 not excluded by this test
+3 15 45 10 88 104 not excluded by this test
+3 17 51 8 60 82 component-budget
+4 10 40 14 134 138 not excluded by this test
+4 12 48 12 126 136 component-budget
+4 14 56 10 110 126 component-budget
+5 9 45 14 144 126 triangle
+5 11 55 12 140 132 triangle,component-budget
+6 8 48 14 150 126 triangle,component-budget
+6 10 60 12 150 120 triangle
+7 7 49 14 152 112 triangle,component-budget
+whole-high cases: [(6, 10, True)]
+component shapes not excluded by this test: [(1, 13), (1, 15), (1, 17), (2, 12), (2, 14), (2, 16), (3, 11), (3, 13), (3, 15), (4, 10)]
