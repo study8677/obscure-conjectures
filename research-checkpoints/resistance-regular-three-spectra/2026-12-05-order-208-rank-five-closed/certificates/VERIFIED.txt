@@ -1,0 +1,9 @@
+19 lower 215/2 tested 73 kept 0
+
+20 lower 106 tested 155 kept 0
+
+degree 24, k=5: 1 20 mixed triangle cap 20 required 29
+degree 24, k=5: 2 19 mixed triangle cap 25 required 47
+degree 24, k=5: 3 18 mixed triangle cap 45 required 63
+degree 30, k=10: e>=133; E8 screen excludes this.
+degree 30 spectrum excluded: 1632 > 19584/13
