@@ -1,0 +1,35 @@
+{
+  "exceptional_slices": [
+    {
+      "component_size_bound": 28,
+      "dominant_inner_products": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "largest_slice_degree": 27,
+      "norm_squared": "2",
+      "slice_size": 56,
+      "type": "E8"
+    }
+  ],
+  "k4_weight_pairs": [
+    [
+      6,
+      20,
+      181
+    ],
+    [
+      7,
+      19,
+      168
+    ]
+  ],
+  "maximum_k2_or_k4": 84,
+  "minimum_k6_or_more": 40
+}
