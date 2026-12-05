@@ -1,0 +1,5 @@
+8 maximals 23936; max size 21; nonempty 12-core 0
+12-core 1533355554ccd5 size 27
+12-core 2acccaaaab332a size 27
+6 maximals 19766; max size 27; nonempty 12-core 2
+4 maximals 915052; max size 22; nonempty 12-core 0

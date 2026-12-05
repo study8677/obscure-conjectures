@@ -1,0 +1,4 @@
+1 maximals 6127; max size 15; nonempty 12-core 0
+12-core 7ffffff size 27
+2 maximals 1; max size 27; nonempty 12-core 1
+3 maximals 65536; max size 16; nonempty 12-core 0
