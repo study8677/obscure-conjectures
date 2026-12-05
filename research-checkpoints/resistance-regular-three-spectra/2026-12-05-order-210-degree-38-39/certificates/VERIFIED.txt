@@ -1,0 +1,3 @@
+Low and high quadratic slack ledgers: (Fraction(1444, 1), [-7, -6, -5, -4, 16, 17, 18, 19]) (Fraction(1520, 1), [-7, -6, -5, -4, 17, 18, 19, 20])
+Intercluster edges have degree at most 1; cut Rayleigh bound 189/190 < 1
+Degree-38/39 spectrum excluded.
