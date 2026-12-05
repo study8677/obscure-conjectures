@@ -1,0 +1,25 @@
+231 18 20 3 14 22 retain
+231 48 54 3 44 56 retain
+231 68 74 462 4620 nonsquare
+231 72 73 4620 5313 nonsquare
+232 35 38 5 29 40 retain
+232 47 56 696 4872 nonsquare
+232 49 56 2 46 58 retain
+232 70 81 3248 8352 nonsquare
+234 111 112 9204 10608 nonsquare
+234 30 33 468 1872 signed codegree contradiction 30 146
+234 30 34 3 26 36 retain
+234 36 37 9 26 39 retain
+234 46 49 585 4797 nonsquare
+234 49 50 9 39 52 retain
+234 51 59 1287 5031 nonsquare
+234 55 59 2457 4329 nonsquare
+234 57 59 3042 3978 nonsquare
+234 59 63 2925 4797 nonsquare
+234 59 67 2223 5967 nonsquare
+234 70 75 1950 5460 nonsquare
+234 73 75 2652 5460 nonsquare
+234 73 76 3744 7956 nonsquare
+234 85 88 4680 8892 nonsquare
+234 88 93 7137 9477 nonsquare
+Orders 233 and 235 excluded; remaining spectra: [(231, 2), (232, 2), (234, 3)]

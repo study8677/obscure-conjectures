@@ -1,0 +1,29 @@
+order 231 necessary-spectra survivors 4
+order 232 necessary-spectra survivors 4
+order 233 necessary-spectra survivors 0
+order 234 necessary-spectra survivors 16
+order 235 necessary-spectra survivors 0
+survivor 231 18 20 integer (3, 14, 22) (2, 97, 131) 44
+survivor 231 48 54 integer (3, 44, 56) (2, 54, 174) 173
+survivor 231 68 74 integer (3, 63, 77) (1, 43, 186) 221
+survivor 231 72 73 integer (3, 66, 77) (1, 90, 139) 14
+survivor 232 35 38 integer (5, 29, 40) (4, 28, 199) 224
+survivor 232 47 56 integer (2, 44, 58) (1, 115, 115) 92
+survivor 232 49 56 integer (2, 46, 58) (2, 56, 173) 178
+survivor 232 70 81 quadratic (2, 150, 5568) (1, 115, 115) 92
+survivor 234 111 112 integer (6, 104, 114) (1, 25, 207) 230
+survivor 234 30 33 integer (2, 26, 36) (1, 116, 116) 58
+survivor 234 30 34 integer (3, 26, 36) (4, 38, 191) 214
+survivor 234 36 37 integer (9, 26, 39) (2, 41, 190) 70
+survivor 234 46 49 integer (6, 39, 51) (1, 77, 155) 50
+survivor 234 49 50 integer (9, 39, 52) (2, 42, 189) 18
+survivor 234 51 59 quadratic (2, 109, 2925) (1, 116, 116) 89
+survivor 234 55 59 quadratic (2, 113, 3159) (1, 116, 116) 60
+survivor 234 57 59 integer (2, 52, 63) (1, 116, 116) 2
+survivor 234 59 63 quadratic (2, 121, 3627) (1, 116, 116) 58
+survivor 234 59 67 quadratic (2, 125, 3861) (1, 116, 116) 87
+survivor 234 70 75 integer (3, 65, 78) (1, 63, 169) 180
+survivor 234 73 75 integer (6, 65, 78) (1, 58, 174) 133
+survivor 234 73 76 integer (6, 66, 78) (1, 77, 155) 32
+survivor 234 85 88 integer (6, 78, 90) (1, 64, 168) 76
+survivor 234 88 93 quadratic (2, 180, 8073) (1, 116, 116) 58
