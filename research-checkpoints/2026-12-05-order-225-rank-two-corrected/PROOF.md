@@ -1,0 +1,7 @@
+# Corrected degree pairs and exact certificates
+
+For the [three-positive-root existence question](https://arxiv.org/html/2611.21670v1#S8), the three rank-two candidates here have degree pairs 39/42, 40/42 and 42/43, roots (2,35,45), (3,35,45) and (10,31,45), and respective high populations 173, 148 and 84. In each row the first root has multiplicity two. Use the true degrees in the projector formulas: the unscaled entry for a pair of degrees d,e is the codegree minus (d+e−b−c) times its adjacency indicator, minus bc/225. The per-vertex diagonal is d²+d−(b+c)d+bc−bc/225. In particular 39/42 is not 39/40, and 40/42 is not 40/41.
+
+Scale by 1, 1 or 5 in the respective row. This gives class squared norms (8,14), (8,14), (14,64), and frame constants S=1419, 1344, 3675. Cauchy–Binet bounds the sum of determinants of all two-element Gram minors exactly by S² (with equality), hence some maximum-volume basis has integer determinant at least ceil(S²/C(225,2)). The thresholds are 80, 72 and 536. Replacing either basis vector bounds the corresponding candidate type coordinate by one in absolute value. The [determinant prime condition and code enumeration](../2026-12-05-order-225-first-rank-four/PROOF.md) apply verbatim with rank two.
+
+The resulting census has 6, 12 and 2 bases. For each basis the integer verifier excludes the allowed columns by pair compatibility or by the exact moment certificates. Every row has a supplied certificate; the replay checks the complete coverage and leaf arithmetic. The original implementation is no longer needed for these results.

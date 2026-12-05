@@ -1,0 +1,1 @@
+r2-40-42 min determinant 72 bases 12
