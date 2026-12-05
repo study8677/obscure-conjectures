@@ -1,0 +1,39 @@
+order 210 necessary-spectra survivors 24
+order 211 necessary-spectra survivors 0
+order 212 necessary-spectra survivors 6
+order 213 necessary-spectra survivors 1
+order 214 necessary-spectra survivors 1
+order 215 necessary-spectra survivors 1
+survivor 210 23 28 integer (1, 21, 30) (3, 97, 109) 96
+survivor 210 25 27 integer (2, 21, 30) (1, 104, 104) 28
+survivor 210 26 28 integer (4, 21, 30) (3, 62, 144) 87
+survivor 210 27 28 integer (5, 21, 30) (4, 48, 157) 68
+survivor 210 27 29 quadratic (2, 55, 735) (1, 104, 104) 26
+survivor 210 33 40 integer (2, 30, 42) (1, 104, 104) 80
+survivor 210 33 40 integer (2, 30, 42) (2, 54, 153) 160
+survivor 210 38 39 integer (1, 35, 42) (3, 69, 137) 192
+survivor 210 44 46 integer (8, 35, 48) (2, 34, 173) 135
+survivor 210 44 47 integer (3, 40, 49) (2, 89, 118) 36
+survivor 210 45 46 integer (9, 35, 48) (2, 34, 173) 62
+survivor 210 45 53 integer (2, 42, 55) (1, 104, 104) 80
+survivor 210 49 53 integer (2, 45, 56) (1, 104, 104) 54
+survivor 210 51 53 quadratic (2, 103, 2625) (1, 104, 104) 2
+survivor 210 51 54 integer (5, 45, 56) (1, 83, 125) 10
+survivor 210 53 57 integer (2, 49, 60) (1, 104, 104) 52
+survivor 210 53 61 integer (2, 50, 63) (1, 104, 104) 78
+survivor 210 57 58 integer (14, 42, 60) (1, 24, 184) 92
+survivor 210 57 61 integer (6, 50, 63) (2, 19, 188) 209
+survivor 210 57 66 quadratic (2, 122, 3675) (1, 104, 104) 80
+survivor 210 60 61 integer (14, 45, 63) (1, 24, 184) 86
+survivor 210 69 79 quadratic (2, 147, 5355) (1, 104, 104) 80
+survivor 210 81 82 integer (10, 70, 84) (1, 32, 176) 24
+survivor 210 91 93 integer (6, 84, 95) (1, 34, 174) 141
+survivor 212 31 36 quadratic (2, 66, 1060) (1, 105, 105) 72
+survivor 212 36 43 quadratic (2, 78, 1484) (1, 105, 105) 80
+survivor 212 43 46 quadratic (2, 88, 1908) (1, 105, 105) 42
+survivor 212 61 64 quadratic (2, 124, 3816) (1, 105, 105) 30
+survivor 212 64 71 quadratic (2, 134, 4452) (1, 105, 105) 72
+survivor 212 71 76 quadratic (2, 146, 5300) (1, 105, 105) 56
+survivor 213 66 67 integer (3, 60, 71) (1, 70, 141) 156
+survivor 214 63 68 quadratic (4, 128, 4066) (1, 106, 106) 18
+survivor 215 46 48 integer (2, 43, 50) (3, 42, 169) 186
