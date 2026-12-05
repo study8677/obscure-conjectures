@@ -1,3 +1,5 @@
+> **Correction:** The earlier rank-six permutation initializer could omit all-high bases. Use the [corrected replay](../2026-12-05-order-198-rank-six-canonical/) for current scope and counts. The separate mathematical restrictions remain unchanged.
+
 # Another rank-six basis partition closed at order 198
 
 The no-low first-product-2 partition is completely
