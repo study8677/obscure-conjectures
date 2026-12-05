@@ -1,0 +1,10 @@
+survivor 196 24 26 integer (2, 21, 28) (4, 78, 113) 53
+survivor 196 31 32 integer (1, 28, 35) (3, 91, 101) 10
+survivor 196 31 33 integer (2, 28, 35) (4, 39, 152) 172
+survivor 196 36 37 integer (7, 28, 39) (2, 43, 150) 12
+survivor 196 45 54 integer (2, 42, 56) (1, 69, 125) 120
+survivor 196 52 53 integer (1, 49, 56) (2, 62, 131) 184
+survivor 196 60 61 integer (3, 56, 63) (2, 35, 158) 160
+survivor 196 65 68 integer (8, 56, 70) (1, 34, 160) 124
+survivor 196 71 72 integer (14, 56, 74) (1, 19, 175) 112
+survivor 196 72 75 integer (7, 64, 77) (1, 35, 159) 126
