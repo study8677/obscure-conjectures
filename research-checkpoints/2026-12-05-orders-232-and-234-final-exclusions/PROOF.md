@@ -1,0 +1,9 @@
+# Exact mixed-cut exclusions at orders 232 and 234
+
+After the [rank-two exclusions](../2026-12-05-orders-231-234-rank-two/PROOF.md), one row remains at each order. At 232 it has degrees 35/38, roots 5,29,40 of multiplicities 4,28,199, and 224 highs. At 234 it has degrees 30/34, roots 3,26,36 of multiplicities 4,38,191, and 214 highs.
+
+Use the [earlier high–low cut argument](../2026-12-05-order-228-closed-and-230-cut/PROOF.md). The cut has at most cH(n−H)/n edges for highest positive Laplacian eigenvalue c, so some high has k≤1 at 232 or k≤3 at 234. Its exact triangle count follows from the diagonal cubic Laplacian identity, with the mixed-degree correction −(h−d)k/2. Odd half-integer triangle counts are impossible.
+
+The Gram matrix cI−L has norm-two highs. In E6, E7, or E8, norm-two roots with product one with a mark split into opposite pairs under r↦mark−r; each pair has mutual product −1, so at most one member can occur as an induced high neighbor. The respective root counts at product one are 20, 32 and 56, hence there are at most 28 high neighbors in any exceptional component. The marked high has h−k≥31 here. Attachments would have an opposite pair sharing these h−k high neighbors, more than the high nonedge codegree cap.
+
+An ordinary high with base weights A≤B has A+B=h−k+2. Each host has weight at most two plus the larger of the edge and nonedge codegree caps because two members share all the other highs in that host. Its high-only triangles are bounded by C(A−1,2)+C(B−1,2)+(A−1), and triangles using lows are at most k times the mixed-edge codegree cap. For both rows, the exact ledger regenerates the projector codegree caps and shows that every weight pair either exceeds the host constraint or cannot supply the exact triangle count. Thus neither final row is realizable.

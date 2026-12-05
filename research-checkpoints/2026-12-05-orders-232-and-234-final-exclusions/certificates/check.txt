@@ -1,0 +1,10 @@
+order 232 degrees 35 38 cut 308 kmax 1 edge, nonedge, mixed caps 27 20 9
+0 triangle parity
+1 ordinary modes excluded {'host size': 9, 'triangle bound': 10}
+EXCLUDED 232
+order 234 degrees 30 34 cut 658 kmax 3 edge, nonedge, mixed caps 24 18 11
+0 ordinary modes excluded {'host size': 9, 'triangle bound': 9}
+1 ordinary modes excluded {'host size': 8, 'triangle bound': 9}
+2 ordinary modes excluded {'host size': 7, 'triangle bound': 10}
+3 ordinary modes excluded {'host size': 6, 'triangle bound': 10}
+EXCLUDED 234
