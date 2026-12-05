@@ -1,0 +1,7 @@
+216 (40, 46) (3, 36, 48) 165 2 mmin/host/threshold 43 36 23 gap 226 bound 108 host counts [] closes True
+216 (43, 46) (6, 36, 48) 140 2 mmin/host/threshold 40 36 21 gap 193 bound 108 host counts [] closes True
+216 (43, 46) (6, 36, 48) 210 3 mmin/host/threshold 40 36 21 gap 193 bound 144 host counts [] closes True
+216 (55, 58) (6, 48, 60) 172 2 mmin/host/threshold 46 48 24 gap 341 bound 144 host counts [] closes True
+216 (57, 60) (2, 54, 62) 86 2 mmin/host/threshold 44 54 23 gap 599/2 bound 162 host counts [] closes True
+220 (47, 53) (2, 44, 55) 151 2 mmin/host/threshold 47 44 25 gap 358 bound 132 host counts [] closes True
+220 (50, 53) (5, 44, 55) 128 2 mmin/host/threshold 41 44 22 gap 553/2 bound 132 host counts [3] closes False
