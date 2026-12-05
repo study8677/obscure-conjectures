@@ -1,0 +1,16 @@
+'RankFiveSignEigenvectors.sumLeCountOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFiveSignEigenvectors.sumLeLengthAddCountTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFiveSignEigenvectors.countMinusTwoDeficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFiveSignEigenvectors.capOppositeAtPlateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFiveSignEigenvectors.countValuesAsFilter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFiveSignEigenvectors.positiveClassBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFiveSignEigenvectors.filterAllRetained' depends on axioms: [propext]
+'RankFiveSignEigenvectors.positiveExtremeClassBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFiveSignEigenvectors.allOppositeNeighborsAtMostTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFiveSignEigenvectors.negatedLabelSum' depends on axioms: [propext, Quot.sound]
+'RankFiveSignEigenvectors.inconsistentOppositeExtreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFiveSignEigenvectors.forcedAdjOfNegFour' depends on axioms: [propext, Quot.sound]
+'RankFiveSignEigenvectors.inconsistentOppositeFromGramRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recursively audited 32 local declarations.
+80,730 label-count tuples, 15 plateau cases, 30 extreme-neighbor cases.
+3 negative-four row-formula fixtures.
