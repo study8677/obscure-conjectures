@@ -1,0 +1,3 @@
+112_17_18_3 2 exact basis exclusions
+112_19_20_3 12 exact basis exclusions
+112_11_12_4 97 exact basis exclusions
