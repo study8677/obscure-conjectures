@@ -1,0 +1,25 @@
+row (230, 20, 21, (4, 15, 23), (5, 64, 160), 60)
+cut_upper 1020; some high k <= 10; edge_cap 13; nonedge_cap 9; mixed_cap 9; T0 243/2; mixed_deficit 3
+  k=0: impossible triangle parity
+  k=1: ordinary tests {'high_triangle': 4, 'small_side_deficit': 1, 'weight': 6}
+  k=2: impossible triangle parity
+  k=3: ordinary tests {'high_triangle': 4, 'small_side_deficit': 2, 'weight': 4}
+  k=4: impossible triangle parity
+  k=5: ordinary tests {'high_triangle': 4, 'mixed_triangle': 1, 'open': 1, 'small_side_deficit': 1, 'weight': 2}
+  k=6: impossible triangle parity
+  k=7: ordinary tests {'high_triangle': 3, 'mixed_triangle': 1, 'open': 4}
+  k=8: impossible triangle parity
+  k=9: ordinary tests {'open': 6, 'small_side_deficit': 1}
+  k=10: impossible triangle parity
+First ordinary modes: [(5, 4, 14), (7, 2, 14), (7, 3, 13), (7, 4, 12), (7, 5, 11), (9, 1, 13), (9, 2, 12), (9, 4, 10), (9, 5, 9), (9, 6, 8), (9, 7, 7)]
+Bipartite norm test 5 4 14 116 119
+Bipartite norm test 7 2 14 119 118
+Bipartite norm test 7 3 13 117 118
+Bipartite norm test 7 4 12 116 118
+Bipartite norm test 7 5 11 114 118
+Bipartite norm test 9 1 13 118 117
+Bipartite norm test 9 2 12 116 117
+Bipartite norm test 9 4 10 115 117
+Bipartite norm test 9 5 9 115 117
+Bipartite norm test 9 6 8 112 117
+Refined ordinary modes: [(7, 2, 14), (9, 1, 13), (9, 7, 7)]
