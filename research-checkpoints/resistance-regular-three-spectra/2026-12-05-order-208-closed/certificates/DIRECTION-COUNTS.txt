@@ -1,0 +1,3 @@
+6 total 362039 possible 0
+7 total 465415 possible 3
+8 total 248000 possible 16

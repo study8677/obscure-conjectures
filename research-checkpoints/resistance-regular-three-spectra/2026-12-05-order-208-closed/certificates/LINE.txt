@@ -1,0 +1,4 @@
+11 deficit slack 5 possible base-edge weights [(1, 14)]
+13 deficit slack 1 possible base-edge weights [(1, 12)]
+K14 impossible: 78 41 7 large masks star overlap 8 disjoint omissions 21 > 14
+Every generalized-line high component would be K12.
