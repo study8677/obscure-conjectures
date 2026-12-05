@@ -1,0 +1,14 @@
+no-cross edge 4 10 mixed lower 134 upper 132
+no-cross edge 6 12 mixed lower 142 upper 138
+no-cross edge 3 11 mixed lower 120 upper 118
+no-cross edge 5 11 mixed lower 140 upper 138
+no-cross edge 5 13 mixed lower 128 upper 124
+general edge 8 10 high-triangle contradiction
+general edge 9 9 high-triangle contradiction
+general edge 8 12 high-triangle contradiction
+even mixed counts [(2, 10, 5, 60)]
+odd mixed counts and remainders [(1, 0, 9, 36, 24), (0, 1, 11, 44, 16), (1, 0, 11, 43, 17), (2, 0, 10, 44, 16), (3, 0, 9, 45, 15)]
+outside heavy-light component sizes allowed by previous screens: 13,16,17
+K17 projection pairs [(1, 1), (2, 0), (16, 0), (17, 1)] mixed upper 25 lower 32
+CP16 cross-zero frame identity contradicts 20 at every other high
+EXCLUDED

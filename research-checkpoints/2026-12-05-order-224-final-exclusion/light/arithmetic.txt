@@ -1,0 +1,15 @@
+(7, 7) mixed-degree 14 minimum c per incidence 10
+(6, 8) mixed-degree 14 minimum c per incidence 10
+(8, 8) mixed-degree 12 minimum c per incidence 12
+odd bipartite 7 highs 49 outside 11
+odd bipartite 8 highs 56 outside 4
+odd half-integral 10 2 21 182
+odd half-integral 10 3 14 84
+odd half-integral 12 3 21 168
+odd half-integral 12 4 14 84
+odd half-integral 12 5 7 14
+b=8: a sole half-selector cannot cover the cut
+even bipartite selected star sizes 7 6 forced edges at least 30
+even bipartite selected star sizes 8 5 forced edges at least 30
+even bipartite selected star sizes 8 6 forced edges at least 36
+even half-integral degree cases 69 strict cut gap at least 16
