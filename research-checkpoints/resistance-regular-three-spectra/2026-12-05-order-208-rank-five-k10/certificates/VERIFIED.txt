@@ -1,0 +1,61 @@
+E6/E7 can supply at most 16 high neighbors, fewer than 20.
+6 1 25 pure large cap 0 triangle cap 27 required 63
+6 2 24 pure large cap 2 triangle cap 60 required 86
+6 2 24 pairs=1 large cap 0 triangle cap 33 required 87
+6 2 24 pairs=2 large cap 0 triangle cap 33 required 88
+6 2 24 pairs=3 large cap 0 triangle cap 33 required 89
+6 2 24 pairs=4 large cap 0 triangle cap 33 required 90
+6 2 24 pairs=5 large cap 0 triangle cap 33 required 91
+6 2 24 pairs=6 large cap 0 triangle cap 33 required 92
+6 2 24 pairs=7 large cap 0 triangle cap 33 required 93
+6 2 24 pairs=8 large cap 0 triangle cap 33 required 94
+6 2 24 pairs=9 large cap 0 triangle cap 33 required 95
+6 2 24 pairs=10 large cap 0 triangle cap 33 required 96
+6 2 24 pairs=11 large cap 0 triangle cap 33 required 97
+6 3 23 pure large cap 3 triangle cap 78 required 107
+6 4 22 pure large cap 4 triangle cap 95 required 126
+8 1 23 pure large cap 3 triangle cap 83 required 107
+8 2 22 pure large cap 4 triangle cap 102 required 128
+8 2 22 pairs=1 large cap 2 triangle cap 75 required 129
+8 2 22 pairs=2 large cap 2 triangle cap 75 required 130
+8 2 22 pairs=3 large cap 2 triangle cap 75 required 131
+8 2 22 pairs=4 large cap 2 triangle cap 75 required 132
+8 2 22 pairs=5 large cap 2 triangle cap 75 required 133
+8 2 22 pairs=6 large cap 2 triangle cap 75 required 134
+8 2 22 pairs=7 large cap 2 triangle cap 75 required 135
+8 2 22 pairs=8 large cap 2 triangle cap 75 required 136
+8 2 22 pairs=9 large cap 2 triangle cap 75 required 137
+8 2 22 pairs=10 large cap 2 triangle cap 75 required 138
+8 3 21 pure large cap 5 triangle cap 120 required 147
+8 4 20 pure large cap 6 triangle cap 137 required 164
+8 4 20 pairs=1 large cap 4 triangle cap 110 required 165
+8 4 20 pairs=2 large cap 4 triangle cap 110 required 166
+8 4 20 pairs=3 large cap 4 triangle cap 110 required 167
+8 4 20 pairs=4 large cap 4 triangle cap 110 required 168
+10 1 21 pure large cap 5 triangle cap 125 required 147
+10 2 20 pure large cap 6 triangle cap 144 required 166
+10 2 20 pairs=1 large cap 4 triangle cap 117 required 167
+10 2 20 pairs=2 large cap 4 triangle cap 117 required 168
+10 2 20 pairs=3 large cap 4 triangle cap 117 required 169
+10 2 20 pairs=4 large cap 4 triangle cap 117 required 170
+10 2 20 pairs=5 large cap 4 triangle cap 117 required 171
+10 2 20 pairs=6 large cap 4 triangle cap 117 required 172
+10 2 20 pairs=7 large cap 4 triangle cap 117 required 173
+10 2 20 pairs=8 large cap 4 triangle cap 117 required 174
+10 2 20 pairs=9 large cap 4 triangle cap 117 required 175
+10 3 19 pure large cap 7 triangle cap 162 required 183
+10 4 18 pure large cap 9 triangle cap 194 required 198
+10 4 18 pairs=1 large cap 6 triangle cap 152 required 199
+10 4 18 pairs=2 large cap 6 triangle cap 152 required 200
+10 4 18 pairs=3 large cap 6 triangle cap 152 required 201
+10 4 18 pairs=4 large cap 6 triangle cap 152 required 202
+10 4 18 pairs=5 large cap 6 triangle cap 152 required 203
+10 4 18 pairs=6 large cap 6 triangle cap 152 required 204
+10 4 18 pairs=7 large cap 6 triangle cap 152 required 205
+10 4 18 pairs=8 large cap 6 triangle cap 152 required 206
+6 attachment rejected by high nonedge cap
+8 attachment has too few common lows
+10 pure attachment 0 mixed triangle cap 145 required 157
+10 pure attachment 1 mixed triangle cap 147 required 157
+10 pure attachment 2 mixed triangle cap 150 required 157
+For degree 30 the mixed-neighbor floor is 10, and equality requires an exceptional E8 component.
