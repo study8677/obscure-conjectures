@@ -1,0 +1,18 @@
+15 17 0 904 constant high sign cannot balance
+25 29 0 1808 constant high sign cannot balance
+29 33 226 2034 constant high sign cannot balance
+41 43 1469 2373 nonsquare cross product
+49 57 1130 4746 nonsquare cross product
+50 65 0 6780 constant high sign cannot balance
+53 57 2260 4068 nonsquare cross product
+55 57 2825 3729 nonsquare cross product
+57 61 2712 4520 nonsquare cross product
+57 65 2034 5650 positive-low cut capacity 1 [(1, 1)]
+57 71 1017 7345 nonsquare cross product
+57 73 678 7910 nonsquare cross product
+65 71 3390 6102 nonsquare cross product
+77 85 4859 8475 nonsquare cross product
+81 85 6102 7910 nonsquare cross product
+85 89 6780 8588 nonsquare cross product
+85 93 6215 9831 nonsquare cross product
+Order 226: all 17 necessary spectra excluded.

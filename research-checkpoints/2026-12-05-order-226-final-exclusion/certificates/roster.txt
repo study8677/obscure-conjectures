@@ -1,0 +1,18 @@
+order 226 necessary-spectra survivors 17
+survivor 226 15 17 quadratic (2, 31, 226) (1, 112, 112) 42
+survivor 226 25 29 quadratic (2, 53, 678) (1, 112, 112) 72
+survivor 226 29 33 quadratic (2, 61, 904) (1, 112, 112) 70
+survivor 226 41 43 quadratic (2, 83, 1695) (1, 112, 112) 16
+survivor 226 49 57 quadratic (2, 105, 2712) (1, 112, 112) 86
+survivor 226 50 65 quadratic (2, 114, 3164) (1, 112, 112) 98
+survivor 226 53 57 quadratic (2, 109, 2938) (1, 112, 112) 58
+survivor 226 55 57 quadratic (2, 111, 3051) (1, 112, 112) 2
+survivor 226 57 61 quadratic (2, 117, 3390) (1, 112, 112) 56
+survivor 226 57 65 quadratic (2, 121, 3616) (1, 112, 112) 84
+survivor 226 57 71 quadratic (2, 127, 3955) (1, 112, 112) 96
+survivor 226 57 73 quadratic (2, 129, 4068) (1, 112, 112) 98
+survivor 226 65 71 quadratic (2, 135, 4520) (1, 112, 112) 72
+survivor 226 77 85 quadratic (2, 161, 6441) (1, 112, 112) 79
+survivor 226 81 85 quadratic (2, 165, 6780) (1, 112, 112) 44
+survivor 226 85 89 quadratic (2, 173, 7458) (1, 112, 112) 42
+survivor 226 85 93 quadratic (2, 177, 7797) (1, 112, 112) 77
