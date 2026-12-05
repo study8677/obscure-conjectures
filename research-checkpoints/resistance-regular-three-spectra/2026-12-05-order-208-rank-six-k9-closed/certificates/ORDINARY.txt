@@ -1,0 +1,12 @@
+1 16 0 80 93
+2 15 0 105 107
+2 15 1 mixed budgets reject 108
+2 15 2 mixed budgets reject 109
+2 15 3 mixed budgets reject 110
+2 15 4 mixed budgets reject 111
+2 15 5 18 23 low-edge test
+2 15 6 18 22 low-edge test
+2 15 7 15 21 low-edge test
+3 14 0 115 119
+4 13 0 123 129
+4 13 1 mixed budgets reject 130
