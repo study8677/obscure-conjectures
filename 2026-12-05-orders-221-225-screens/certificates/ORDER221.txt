@@ -1,0 +1,26 @@
+row (221, 28, 32, (1, 26, 34), (4, 64, 152), 162)
+0 32 376 False [] False False
+1 31 357 False [] False False
+2 30 338 False [] False False
+3 29 319 False [] False False
+4 28 300 False [] False False
+5 27 281 False [] False False
+row (221, 30, 32, (3, 26, 34), (4, 64, 152), 107)
+0 32 360 False [] False False
+1 31 341 False [] False False
+2 30 322 False [] False False
+3 29 303 False [] False False
+4 28 284 False [] False False
+5 27 265 False [] False False
+6 26 246 False [(2, 26)] False False
+7 25 227 False [(2, 25)] False False
+8 24 208 False [(2, 24)] False False
+9 23 189 False [] False False
+10 22 170 False [] False False
+11 21 151 False [(1, 22)] False True
+12 20 132 True [(1, 21)] False True
+ordinary pure host contradiction 2 26 6 32
+ordinary pure host contradiction 2 25 7 24
+ordinary pure host contradiction 2 24 8 16
+remaining host populations [(3, 2)]
+distinct strong-low populations need 124 but only 114 lows exist
