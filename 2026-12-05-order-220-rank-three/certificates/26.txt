@@ -1,0 +1,56 @@
+lattice-compatible basis 59 [(9, -3, -3), (-3, 9, 3), (-3, 3, 9)]
+maximal support (0, 7, 11, 24, 25, 26) integer lattice False
+maximal support (1, 12, 20, 24, 25, 26) integer lattice False
+maximal support (1, 15, 20, 24, 25, 26) integer lattice False
+maximal support (2, 6, 11, 24, 25, 26) integer lattice False
+maximal support (3, 10, 21, 24, 25, 26) integer lattice False
+maximal support (3, 17, 21, 24, 25, 26) integer lattice False
+maximal support (6, 11, 15, 24, 25, 26) integer lattice False
+maximal support (7, 11, 17, 24, 25, 26) integer lattice False
+maximal support (8, 15, 16, 18, 24, 25, 26) integer lattice False
+maximal support (9, 16, 17, 18, 24, 25, 26) integer lattice False
+maximal support (10, 13, 15, 21, 24, 25, 26) integer lattice False
+maximal support (12, 14, 17, 20, 24, 25, 26) integer lattice False
+maximal support (4, 5, 11, 19, 24, 25, 26) integer lattice False
+maximal support (10, 19, 21, 22, 24, 25, 26) integer lattice False
+maximal support (12, 19, 20, 23, 24, 25, 26) integer lattice False
+maximal support (16, 18, 19, 24, 25, 26) integer lattice False
+lattice-compatible basis 155 [(9, 3, 3), (3, 9, 3), (3, 3, 9)]
+maximal support (0, 1, 19, 33, 34, 35) integer lattice False
+maximal support (0, 19, 26, 33, 34, 35) integer lattice False
+maximal support (1, 19, 30, 33, 34, 35) integer lattice False
+maximal support (2, 6, 26, 33, 34, 35) integer lattice False
+maximal support (2, 19, 26, 33, 34, 35) integer lattice False
+maximal support (4, 8, 30, 33, 34, 35) integer lattice False
+maximal support (4, 19, 30, 33, 34, 35) integer lattice False
+maximal support (5, 9, 14, 28, 33, 34, 35) integer lattice False
+maximal support (5, 18, 28, 33, 34, 35) integer lattice False
+maximal support (6, 26, 30, 33, 34, 35) integer lattice False
+maximal support (8, 26, 30, 33, 34, 35) integer lattice False
+maximal support (9, 25, 28, 33, 34, 35) integer lattice False
+maximal support (10, 11, 23, 24, 33, 34, 35) integer lattice False
+maximal support (10, 13, 24, 33, 34, 35) integer lattice False
+maximal support (11, 15, 24, 33, 34, 35) integer lattice False
+maximal support (3, 7, 12, 29, 33, 34, 35) integer lattice False
+maximal support (12, 13, 15, 21, 33, 34, 35) integer lattice False
+maximal support (12, 16, 18, 25, 33, 34, 35) integer lattice False
+maximal support (12, 19, 26, 33, 34, 35) integer lattice False
+maximal support (13, 14, 15, 22, 33, 34, 35) integer lattice False
+maximal support (14, 17, 20, 27, 33, 34, 35) integer lattice False
+maximal support (14, 19, 30, 33, 34, 35) integer lattice False
+maximal support (3, 20, 29, 33, 34, 35) integer lattice False
+maximal support (20, 23, 27, 31, 33, 34, 35) integer lattice False
+maximal support (20, 27, 29, 33, 34, 35) integer lattice False
+maximal support (23, 26, 30, 33, 34, 35) integer lattice False
+maximal support (18, 23, 25, 32, 33, 34, 35) integer lattice False
+maximal support (13, 15, 24, 33, 34, 35) integer lattice False
+maximal support (7, 27, 29, 33, 34, 35) integer lattice False
+maximal support (18, 25, 28, 33, 34, 35) integer lattice False
+maximal support (19, 26, 30, 33, 34, 35) integer lattice False
+lattice-compatible basis 1485 [(7, -1, 1), (-1, 7, 1), (1, 1, 7)]
+maximal support (0, 3, 4, 13, 14, 15) integer lattice False
+maximal support (0, 4, 5, 6, 13, 14, 15) integer lattice False
+maximal support (1, 8, 9, 10, 13, 14, 15) integer lattice False
+maximal support (2, 7, 11, 12, 13, 14, 15) integer lattice False
+bases 1516 lattice failures 1513 maximal supports checked 51 survivors 0
+basis census sha256 51295baf8d2a86ab6f81d63a8a5dfac8a017cd724d22843402e35a3ce32a4785

@@ -1,0 +1,2 @@
+bases 991 lattice failures 991 maximal supports checked 0 survivors 0
+basis census sha256 e643d36bf80085aac850b6c1648645f8aee06f5a3bd99b1b79dd2f534e39156c
