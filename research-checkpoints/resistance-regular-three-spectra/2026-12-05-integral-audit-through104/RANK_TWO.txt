@@ -1,0 +1,9 @@
+(88, 18, 20, (1, 16, 22), (2, 31, 54), 51) RETAIN
+(88, 19, 20, (2, 16, 22), (2, 31, 54), 16) (2, (6, 8, 280), [(-6, ('SQUARE_CLASS', 12, 3)), (-5, ('SQUARE_CLASS', 23, 23)), (-4, ('CONGRUENCE', 1, 0, 1680)), (-3, ('SQUARE_CLASS', 39, 39)), (-2, ('SQUARE_CLASS', 44, 11)), (-1, ('SQUARE_CLASS', 47, 47)), (0, ('SQUARE_CLASS', 48, 3)), (1, ('SQUARE_CLASS', 47, 47)), (2, ('SQUARE_CLASS', 44, 11)), (3, ('SQUARE_CLASS', 39, 39)), (4, ('CONGRUENCE', 1, 0, 1680)), (5, ('SQUARE_CLASS', 23, 23)), (6, ('SQUARE_CLASS', 12, 3))])
+(92, 19, 21, (2, 16, 23), (2, 21, 68), 78) (2, (3, 7, 294), [(-4, ('SQUARE_CLASS', 5, 5)), (-3, ('BOUNDS', 1, 0, 882)), (-2, ('SQUARE_CLASS', 17, 17)), (-1, ('SQUARE_CLASS', 20, 5)), (0, ('BOUNDS', 1, 0, 882)), (1, ('SQUARE_CLASS', 20, 5)), (2, ('SQUARE_CLASS', 17, 17)), (3, ('BOUNDS', 1, 0, 882)), (4, ('SQUARE_CLASS', 5, 5))])
+(92, 25, 26, (1, 23, 28), (2, 22, 67), 84) (1, (12, 13, 594), [(-12, ('BOUNDS', 1, 0, 7128)), (-11, ('SQUARE_CLASS', 35, 35)), (-10, ('SQUARE_CLASS', 56, 7)), (-9, ('BOUNDS', 0, 1, 7722)), (-8, ('SQUARE_CLASS', 92, 23)), (-7, ('SQUARE_CLASS', 107, 107)), (-6, ('SQUARE_CLASS', 120, 5)), (-5, ('SQUARE_CLASS', 131, 131)), (-4, ('SQUARE_CLASS', 140, 35)), (-3, ('BOUNDS', 0, 1, 7722)), (-2, ('SQUARE_CLASS', 152, 19)), (-1, ('SQUARE_CLASS', 155, 155)), (0, ('SQUARE_CLASS', 156, 13)), (1, ('SQUARE_CLASS', 155, 155)), (2, ('SQUARE_CLASS', 152, 19)), (3, ('BOUNDS', 0, 1, 7722)), (4, ('SQUARE_CLASS', 140, 35)), (5, ('SQUARE_CLASS', 131, 131)), (6, ('SQUARE_CLASS', 120, 5)), (7, ('SQUARE_CLASS', 107, 107)), (8, ('SQUARE_CLASS', 92, 23)), (9, ('BOUNDS', 0, 1, 7722)), (10, ('SQUARE_CLASS', 56, 7)), (11, ('SQUARE_CLASS', 35, 35)), (12, ('BOUNDS', 1, 0, 7128))])
+(96, 20, 22, (3, 16, 24), (2, 17, 76), 91) RETAIN
+(96, 21, 22, (4, 16, 24), (2, 19, 74), 72) RETAIN
+(98, 17, 19, (2, 14, 21), (2, 29, 66), 65) RETAIN
+(98, 18, 19, (3, 14, 21), (2, 29, 66), 34) RETAIN
+(99, 15, 16, (3, 11, 18), (3, 21, 74), 87) RETAIN
