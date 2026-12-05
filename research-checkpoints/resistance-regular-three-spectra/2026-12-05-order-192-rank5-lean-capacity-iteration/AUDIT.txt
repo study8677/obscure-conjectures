@@ -1,0 +1,4 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Recursively audited 15 local declarations.
+41472 exhaustive two-coordinate triples; 17047 preservation checks
+9 empty-pattern cases; 8000 additional multi-round checks
