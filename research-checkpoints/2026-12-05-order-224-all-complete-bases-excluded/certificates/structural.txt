@@ -1,0 +1,9 @@
+(2, 12) rmax 2 Rmax 4 small_s 4 large_s [10, 11, 12] mixed_lower 102 mixed_upper 93
+(2, 14) rmax 1 Rmax 1 small_s 4 large_s [12] mixed_lower 86 mixed_upper 65
+(2, 16) rmax 1 Rmax 1 small_s 3 large_s [] mixed_lower 62 mixed_upper 42
+(3, 11) rmax 2 Rmax 5 small_s 4 large_s [] mixed_lower 120 mixed_upper 97
+(3, 13) rmax 1 Rmax 1 small_s 4 large_s [] mixed_lower 108 mixed_upper 67
+(3, 15) rmax 1 Rmax 1 small_s 3 large_s [] mixed_lower 88 mixed_upper 50
+(4, 10) rmax 2 Rmax 14 small_s 4 large_s [] mixed_lower 134 mixed_upper 129
+K15 mixed lower 60 large-incidence excess required 360 forced r=12; possible r [0, 4, 12] therefore isolated
+remaining all-complete decomposition: [(2, 2)]
