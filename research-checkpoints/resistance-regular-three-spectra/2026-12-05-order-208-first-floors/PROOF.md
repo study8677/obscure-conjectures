@@ -60,7 +60,7 @@ weight at least two contains two ordinary incidences with
 at least weight minus two common highs; hence b₀ cannot
 exceed the high-edge cap plus two. At an ordinary mark the
 high triangle count is at most
-(inom{a_0-1}{2}+inom{b_0-1}{2}-A+r), where A counts
+(C(a_0-1,2)+C(b_0-1,2)-A+r), where A counts
 opposite attachment pairs at the larger endpoint, and r
 counts shared base neighbors. Dropping attachment deletions
 at the smaller endpoint can only increase the bound.
@@ -79,7 +79,7 @@ norm (r_0-r_0^2/(b_0+1)le3), and r₀≤C+1 by the
 mixed-edge codegree cap. In every remaining shape except
 (4,24), this forces r₀≤3. Thus each low meets at most
 (2+(a_0-1)) high neighbors of the mark. Counting all
-(inom{k}{2}) potential low edges as well still gives
+(C(k,2)) potential low edges as well still gives
 fewer than T−e additional triangles.
 
 For the (4,24) shape with k=4, e=256 and T=340, the

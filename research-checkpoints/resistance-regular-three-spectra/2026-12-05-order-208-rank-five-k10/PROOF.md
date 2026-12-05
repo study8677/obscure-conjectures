@@ -23,7 +23,7 @@ k low masks' sizes within the high neighborhood and l counts
 edges among these lows. Separate the k lows into t large and
 k−t small. If each small meets at most a+1 high neighbors of the
 mark, the required mixed count is at most
-(21t+(a+1)(k-t)+inom{k-t}{2}).
+(21t+(a+1)(k-t)+C(k-t,2)).
 Indeed summing each large low's own mixed-edge codegree cap
 counts every edge involving a large low at least once, as well
 as its whole high mask. The remaining small-low edges are

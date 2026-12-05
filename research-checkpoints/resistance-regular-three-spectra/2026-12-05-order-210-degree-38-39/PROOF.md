@@ -75,9 +75,7 @@ and its complement both have at least twenty vertices,
 because there are at least two high groups and each contains
 a full high profile. There are at most eighteen cut edges.
 The Laplacian Rayleigh quotient on the cut vector gives
-[
-lambda_2le rac{210,|partial S|}{s(210-s)}
-le rac{210cdot18}{20cdot190}<1.
-]
+**λ₂ ≤ 210 · |∂S| / [s(210−s)] ≤ (210 · 18)/(20 · 190) < 1.**
+
 This contradicts the candidate's smallest positive eigenvalue
 one for the connected graph.

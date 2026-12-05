@@ -36,12 +36,12 @@ the latter lows large. Each large low contributes at least
 ten to c, so their count t is at most seven. The combination
 of the mixed cap for large lows and at most three high
 neighbors for each small low bounds the mixed triangle count
-by (15t+3(11-t)+inom{11-t}{2}). It is below 119 if t≤6,
+by (15t+3(11-t)+C(11-t,2)). It is below 119 if t≤6,
 so there are seven large and four small lows.
 
 The induced low degrees of the large ones are at most five.
 It follows that the number l of induced low edges is at most
-(7cdot5+inom42=41). Since c+l=119 and c≤78, both bounds
+(7·5+C(4,2)=41). Since c+l=119 and c≤78, both bounds
 are tight. In particular large lows have no edges to one
 another, and every large low has exactly ten high neighbors
 in the marked neighborhood (eleven in the full K14).

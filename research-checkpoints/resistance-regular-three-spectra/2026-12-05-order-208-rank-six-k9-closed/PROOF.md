@@ -23,7 +23,7 @@ triangles; the e≥68 requirement gives only (1,16), (2,15),
 (3,14), (4,13). The small host cannot have attachments; the
 larger host can have them only for odd weight at least 13
 and at most 18. If it has A opposite pairs, the high triangle
-count is (inom{a-1}{2}+inom{b-1}{2}-A).
+count is (C(a-1,2)+C(b-1,2)-A).
 
 For a pure star the low projection and large/small split
 are as in the earlier checkpoint. Each of its b−1 ordinary
@@ -57,7 +57,7 @@ of each of the A attachment pairs. Consequently it has local
 high mask size at least (2A+1+max(0,14-2A-1)). Its local
 mixed codegree cap gives it at most one low neighbor
 (and zero when A=7). The nine marked lows then induce at most
-(inom62+3=18) edges, below the required 28−A≥21.
+(C(6,2)+3=18) edges, below the required 28−A≥21.
 This excludes the remaining ordinary cases.
 
 ## Exceptional E7
