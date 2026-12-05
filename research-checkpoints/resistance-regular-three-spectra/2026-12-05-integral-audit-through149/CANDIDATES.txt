@@ -1,0 +1,15 @@
+survivor 147 16 19 integer (1, 14, 21) (3, 66, 77) 64
+survivor 147 17 18 integer (1, 14, 21) (2, 64, 80) 79
+survivor 147 18 19 integer (3, 14, 21) (3, 52, 91) 2
+survivor 147 18 19 integer (3, 14, 21) (4, 40, 102) 68
+survivor 147 18 19 integer (3, 14, 21) (5, 28, 113) 134
+survivor 147 23 26 integer (1, 21, 28) (3, 47, 96) 99
+survivor 147 25 26 integer (3, 21, 28) (3, 47, 96) 9
+survivor 147 36 37 integer (7, 28, 39) (2, 22, 122) 96
+survivor 147 38 40 integer (2, 35, 42) (2, 46, 98) 72
+survivor 147 53 54 integer (7, 45, 56) (1, 29, 116) 17
+survivor 147 59 60 integer (1, 56, 63) (1, 62, 83) 29
+survivor 147 67 68 integer (3, 63, 70) (1, 27, 118) 115
+survivor 148 33 35 integer (4, 28, 37) (2, 35, 110) 87
+survivor 148 34 35 integer (5, 28, 37) (2, 35, 110) 28
+survivor 148 40 42 integer (2, 37, 44) (2, 36, 109) 106
