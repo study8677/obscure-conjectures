@@ -1,0 +1,20 @@
+order 199 necessary-spectra survivors 0
+order 200 necessary-spectra survivors 15
+order 201 necessary-spectra survivors 0
+order 202 necessary-spectra survivors 0
+order 203 necessary-spectra survivors 0
+survivor 200 21 22 integer (5, 15, 24) (4, 44, 151) 104
+survivor 200 27 28 integer (6, 20, 30) (2, 51, 146) 12
+survivor 200 27 28 integer (6, 20, 30) (3, 43, 153) 68
+survivor 200 27 28 integer (6, 20, 30) (4, 35, 160) 124
+survivor 200 27 28 integer (6, 20, 30) (5, 27, 167) 180
+survivor 200 34 37 integer (2, 30, 40) (1, 99, 99) 44
+survivor 200 35 36 integer (2, 30, 40) (1, 79, 119) 132
+survivor 200 36 37 integer (4, 30, 40) (2, 52, 145) 168
+survivor 200 36 38 integer (5, 30, 40) (2, 58, 139) 55
+survivor 200 46 48 integer (5, 40, 50) (2, 51, 146) 75
+survivor 200 57 58 integer (6, 50, 60) (2, 34, 163) 92
+survivor 200 64 67 integer (2, 60, 70) (1, 99, 99) 24
+survivor 200 65 66 integer (2, 60, 70) (1, 79, 119) 72
+survivor 200 76 77 integer (4, 70, 80) (1, 59, 139) 54
+survivor 200 87 88 integer (6, 80, 90) (1, 39, 159) 36
