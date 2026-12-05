@@ -1,0 +1,27 @@
+{
+  "allowed_differences": {
+    "-1": [
+      -1
+    ],
+    "1": [
+      1
+    ]
+  },
+  "counts": [
+    18,
+    126
+  ],
+  "opposite_edge_incidence": [
+    126,
+    116
+  ],
+  "projection_bound": "97/294",
+  "projector_diagonal": [
+    "0",
+    "18"
+  ],
+  "same_sign_nonedge_common_neighbors": [
+    43,
+    "38"
+  ]
+}
