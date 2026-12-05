@@ -1,0 +1,13 @@
+E8: all 240 marked roots have 28 opposite pairs and tight projected frame bound 6
+24 1 high_triangles_min 187 exceptional_max 178 ordinary []
+24 3 high_triangles_min 156 exceptional_max 152 ordinary [(3, 20, 0, 172), (4, 19, 0, 156)]
+30 0 high_triangles_min 342 exceptional_max -1 ordinary []
+30 2 high_triangles_min 299 exceptional_max 252 ordinary [(4, 26, 0, 303)]
+30 4 high_triangles_min 256 exceptional_max 221 ordinary [(2, 26, 0, 300), (3, 25, 0, 277), (4, 24, 0, 256)]
+24 3 3 20 [1, 2, 3] mask cap
+24 3 4 19 [1, 2, 3] mask cap
+30 2 4 26 [1, 2, 3] mask cap
+30 4 2 26 [1, 2, 3] mask cap
+30 4 3 25 [1, 2, 3] mask cap
+30 4 4 24 [1, 2, 3, 22] projection 16/25 residual 9/25
+Verified lower bounds: 5 and 6 low neighbors per high vertex respectively.
