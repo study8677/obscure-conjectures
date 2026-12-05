@@ -1,0 +1,3 @@
+(39, 42) [8, 14] 1419 Counter({'basis': 54, 'moment': 51, 'clique': 6})
+(40, 42) [8, 14] 1344 Counter({'basis': 57, 'moment': 50, 'clique': 24})
+(42, 43) [14, 64] 3675 Counter({'basis': 42, 'moment': 42})

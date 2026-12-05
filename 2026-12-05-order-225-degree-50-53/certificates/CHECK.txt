@@ -1,0 +1,8 @@
+high host weight range 41 45 T0 2175/2
+ordinary 1 41 13 gap 10
+ordinary 2 42 11 gap 20
+ordinary 1 43 11 gap 29
+ordinary 2 44 9 gap 39
+ordinary 1 45 9 gap 48
+attached 42 13 gap 30
+attached 44 11 gap 50
