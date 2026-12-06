@@ -1,0 +1,63 @@
+order 236 necessary-spectra survivors 6
+order 237 necessary-spectra survivors 0
+order 238 necessary-spectra survivors 2
+order 239 necessary-spectra survivors 0
+order 240 necessary-spectra survivors 50
+survivor 236 100 105 quadratic (2, 204, 10384) (1, 117, 117) 54
+survivor 236 37 40 quadratic (2, 76, 1416) (1, 117, 117) 54
+survivor 236 40 43 quadratic (2, 82, 1652) (1, 117, 117) 52
+survivor 236 55 57 integer (6, 48, 59) (2, 57, 176) 76
+survivor 236 76 79 quadratic (2, 154, 5900) (1, 117, 117) 28
+survivor 236 79 82 quadratic (2, 160, 6372) (1, 117, 117) 26
+survivor 238 46 47 integer (11, 34, 49) (2, 33, 202) 94
+survivor 238 74 75 integer (5, 68, 77) (2, 33, 202) 196
+survivor 240 101 102 integer (3, 96, 105) (1, 79, 159) 42
+survivor 240 104 105 integer (2, 100, 108) (1, 89, 149) 34
+survivor 240 105 106 integer (14, 90, 108) (1, 19, 219) 176
+survivor 240 17 18 integer (4, 12, 20) (2, 83, 154) 4
+survivor 240 17 18 integer (4, 12, 20) (3, 77, 159) 36
+survivor 240 17 18 integer (4, 12, 20) (4, 71, 164) 68
+survivor 240 17 18 integer (4, 12, 20) (5, 65, 169) 100
+survivor 240 17 18 integer (4, 12, 20) (6, 59, 174) 132
+survivor 240 17 18 integer (4, 12, 20) (7, 53, 179) 164
+survivor 240 17 18 integer (4, 12, 20) (8, 47, 184) 196
+survivor 240 17 18 integer (4, 12, 20) (9, 41, 189) 228
+survivor 240 27 28 integer (2, 24, 30) (6, 79, 154) 48
+survivor 240 27 28 integer (6, 20, 30) (3, 59, 177) 28
+survivor 240 27 28 integer (6, 20, 30) (4, 51, 184) 84
+survivor 240 27 28 integer (6, 20, 30) (5, 43, 191) 140
+survivor 240 27 28 integer (6, 20, 30) (6, 35, 198) 196
+survivor 240 33 34 integer (2, 30, 36) (5, 79, 155) 40
+survivor 240 35 38 integer (4, 30, 40) (2, 92, 145) 56
+survivor 240 35 38 integer (4, 30, 40) (3, 65, 171) 134
+survivor 240 35 38 integer (4, 30, 40) (4, 38, 197) 212
+survivor 240 36 37 integer (4, 30, 40) (2, 80, 157) 48
+survivor 240 37 38 integer (6, 30, 40) (4, 44, 191) 104
+survivor 240 41 42 integer (10, 30, 44) (2, 38, 199) 76
+survivor 240 43 46 integer (2, 40, 48) (3, 99, 137) 74
+survivor 240 44 45 integer (2, 40, 48) (3, 69, 167) 222
+survivor 240 44 50 integer (3, 40, 52) (2, 69, 168) 157
+survivor 240 48 49 integer (6, 40, 52) (2, 49, 188) 228
+survivor 240 50 53 integer (1, 48, 55) (3, 47, 189) 218
+survivor 240 53 54 integer (12, 40, 56) (2, 29, 208) 112
+survivor 240 54 57 integer (2, 50, 60) (2, 58, 179) 228
+survivor 240 55 56 integer (4, 48, 60) (1, 79, 159) 136
+survivor 240 56 57 integer (4, 50, 60) (2, 67, 170) 118
+survivor 240 57 58 integer (12, 44, 60) (2, 28, 209) 116
+survivor 240 59 62 integer (3, 55, 64) (2, 94, 143) 56
+survivor 240 64 69 integer (2, 60, 72) (1, 119, 119) 70
+survivor 240 64 71 integer (2, 60, 74) (1, 59, 179) 204
+survivor 240 65 68 integer (4, 60, 70) (2, 50, 187) 166
+survivor 240 67 68 integer (4, 60, 72) (1, 79, 159) 112
+survivor 240 67 68 integer (6, 60, 70) (2, 51, 186) 12
+survivor 240 69 70 integer (8, 60, 72) (2, 34, 203) 112
+survivor 240 70 72 integer (8, 60, 75) (1, 44, 194) 199
+survivor 240 72 73 integer (10, 60, 76) (1, 38, 200) 210
+survivor 240 73 74 integer (12, 60, 76) (2, 19, 218) 212
+survivor 240 86 87 integer (8, 76, 90) (1, 44, 194) 172
+survivor 240 87 88 integer (18, 68, 90) (1, 19, 219) 140
+survivor 240 87 90 integer (5, 80, 93) (1, 47, 191) 216
+survivor 240 95 98 integer (10, 84, 100) (1, 29, 209) 182
+survivor 240 95 98 integer (4, 90, 100) (1, 89, 149) 38
+survivor 240 96 98 integer (8, 87, 100) (1, 44, 194) 98
+survivor 240 97 98 integer (12, 84, 100) (1, 29, 209) 68
