@@ -1,0 +1,10 @@
+small shape 0, 321 low profiles; exact RHS -560
+small shape 1, 284 low profiles; exact RHS -2086
+small shape 2, 156 low profiles; exact RHS -9796
+small shape 3, 350 low profiles; exact RHS -6452
+small shape 4, 220 low profiles; exact RHS -9460
+small shape 5, 518 low profiles; exact RHS -2550
+small shape 6, 516 low profiles; exact RHS -2890
+positive-q cases with the stated caps have no ordinary k20 edge; exceptional cap-17 result supplies none either
+7hub-1leaf: 516 low profiles; exact RHS -7188
+3-9-small: 604 low profiles; exact RHS -415462
