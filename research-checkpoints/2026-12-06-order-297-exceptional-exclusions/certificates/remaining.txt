@@ -1,0 +1,2 @@
+152 total available if all patterns distinct 90 required 120
+153 total available if all patterns distinct 90 required 120
