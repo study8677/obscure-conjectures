@@ -1,0 +1,7 @@
+# Order 256: degree 37/38 and 172 highs
+
+The roots are 4,32,40, with multiplicities 5,47,203. The [mixed-cut and triangle rules](../2026-12-06-order-243-seventeen-cut-exclusions/PROOF.md) give a high with even k≤12 low neighbors. Its high degree is at least 26, excluding E6/E7; E8 is excluded by the integral-center argument. High edge/nonedge caps are 30/26, the mixed cap is 26, and the sum of mixed deficits is at most 84−3k.
+
+At an attachment host of weight J, opposite tips share J−2 high neighbors. Either that exceeds the nonedge cap, or since 38>26 a low must be adjacent to one tip but not the other. By the [opposite-tip projection norm bound](../2026-12-06-order-245-final-exclusion/PROOF.md), such a low uses squared norm at least 1/2+(J−2)/8, exceeding 3 when J>22. Hence the marked high cannot be attached and every host of weight beyond 22 is pure. Triangle parity also makes odd-weight hosts pure.
+
+The ordinary cut ledger narrows the possibilities to a subset of the seven modes exhausted by the second ledger, all with the larger host of weight at least 24. The [exact two-host enumeration](../2026-12-06-order-252-rank-seven-exclusion/PROOF.md) then applies with low norm three, forced purity at the larger host, and the present codegree and triangle bounds. Summing both host capacities over the mixed incidences and bounding the induced low edges using the sorted per-vertex caps excludes every possibility.
