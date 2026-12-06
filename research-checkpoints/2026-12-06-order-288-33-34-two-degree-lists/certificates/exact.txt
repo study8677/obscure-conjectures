@@ -1,0 +1,9 @@
+14 plus two 15s, connected even : residual dimension 0 ; sum norm 24138/11 ; profiles 0
+14 plus two 15s, disconnected even : residual dimension 1 ; sum norm 28530/13 ; profiles 0
+13 and 15, connected even : residual dimension 1 ; sum norm 15327/7 ; profiles 0
+13 and 15, disconnected even : residual dimension 2 ; sum norm 15327/7 ; profiles 104
+  square classes 58 ; pass means 0 ; maximal cliques 0 ; additional leaf rejections 0 ; no survivors
+Four 15s, eight triples and connected odd : residual dimension 0 ; sum norm 2160 ; profiles 0
+Four 15s, eight triples and disconnected odd : residual dimension 1 ; sum norm 4347/2 ; profiles 0
+Four 15s, nine triples and connected odd : residual dimension 2 ; sum norm 50112/23 ; profiles 31
+  square classes 14 ; pass means 7 ; maximal cliques 17 ; additional leaf rejections 2 ; no survivors
