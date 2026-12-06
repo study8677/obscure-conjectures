@@ -1,0 +1,1 @@
+247 high mixed degree: at least 16 and at most 6

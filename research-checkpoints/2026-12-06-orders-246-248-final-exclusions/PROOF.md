@@ -1,0 +1,9 @@
+# Final exclusions at orders 246–248
+
+The [arithmetic roster and exact rank-one check](../2026-12-06-orders-246-250-screens/PROOF.md) leave two, one, and one rows at orders 246, 247, and 248 respectively.
+
+**246.** Apply the [marked-high mixed-cut method](../2026-12-06-order-243-seventeen-cut-exclusions/PROOF.md) to roots (6,30,41) at degrees 37/39 with 198 highs, and roots (3,41,48) at degrees 45/46 with 230 highs. In both rows the largest root equals the high degree plus two. The marked high has at most 8 and 3 low neighbors respectively. Its induced high degree is at least 31 and 43, so there is no E6/E7 case; E8 is impossible by the same integral-center obstruction. Attachment is impossible because it exceeds the respective high nonedge codegree cap, 21 or 36. For all the ordinary host modes, the exact ledger excludes each by weights, triangle budget, or low-neighbor projector deficit at the mark.
+
+**247.** At degrees 21/24, roots 1,19,26 and nine highs, the least-root Gram squared norms are 9 and 12. For a mixed adjacent pair with w common neighbors the product is w−2. The Gram inequality gives w≤12, so each low neighbor contributes at least 2 to the high vertex's least-root drop budget 12. Other high contributions are nonnegative by Cauchy–Schwarz. Thus a high has at most 6 low neighbors, despite needing at least 16.
+
+**248.** At degrees 66/67, roots 2,62,70 and fifty highs, the rank-two first-root frame in integral scale has squared norms 65 and 69 and frame constant 8160. The high frame trace is 3450<8160, so the maximum all-low basis has determinant at least ceil(8160(8160−3450)/C(198,2))=1971 by Cauchy–Binet. Enumeration with the [necessary congruence and determinant conditions](../2026-12-05-order-225-rank-two-corrected/PROOF.md) finds no possible basis. In particular the exact enumerator needs no LP witnesses for this row.
