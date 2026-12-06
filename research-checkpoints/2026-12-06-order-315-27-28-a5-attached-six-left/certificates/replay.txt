@@ -1,0 +1,14 @@
+axes 10: distances [3, 4, 5, 6]; half-low count at most 16
+axes 11: distances [4, 6]; half-low count at most 16
+host 12; opposite pairs 2; axes 11: excluded
+host 12; opposite pairs 3; axes 10: excluded
+host 12; opposite pairs 4; axes 9: open
+host 12; opposite pairs 5; axes 8: open
+host 12; opposite pairs 6; axes 7: open
+host 14; opposite pairs 4; axes 11: excluded
+host 14; opposite pairs 5; axes 10: excluded
+host 14; opposite pairs 6; axes 9: open
+host 14; opposite pairs 7; axes 8: open
+host 16; opposite pairs 6; axes 11: excluded
+host 16; opposite pairs 7; axes 10: excluded
+host 16; opposite pairs 8; axes 9: open
