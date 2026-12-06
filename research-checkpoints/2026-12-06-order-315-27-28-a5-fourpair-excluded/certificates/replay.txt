@@ -1,0 +1,2 @@
+upper 22; required 16; row deficit 6
+parity group-size pairs [(3, 4), (4, 3)]; a size-three row would have deficit four, contradiction
