@@ -1,0 +1,6 @@
+8 () 16 first failing marked edge [(0, 268)]
+10 (10,) 30 first failing marked edge [(0, 259)]
+10 (7, 3) 32 first failing marked edge [(0, 259)]
+10 (6, 4) 30 first failing marked edge [(0, 259)]
+10 (5, 5) 30 first failing marked edge [(0, 267)]
+10 (4, 3, 3) 34 first failing marked edge [(0, 252)]

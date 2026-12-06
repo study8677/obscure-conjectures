@@ -1,0 +1,21 @@
+initial ordinary [(8, 1, 21), (8, 2, 20), (10, 1, 19), (10, 2, 18), (12, 1, 17), (12, 2, 16), (14, 1, 15), (16, 1, 13), (16, 7, 7)]
+initial attachments [(22, 11, 0), (20, 9, 2), (20, 10, 0), (18, 7, 4), (18, 8, 2), (18, 9, 0), (16, 5, 6), (16, 6, 4), (16, 7, 2), (16, 8, 0), (14, 3, 8), (14, 4, 6), (14, 5, 4), (14, 6, 2), (14, 7, 0)]
+pure star 21 mixed contribution lower/upper 126 60
+pure connector host 20 mixed contribution lower/upper 102 76
+attached connector host 20 excluded for t in [9]
+pure star 19 mixed contribution lower/upper 144 90
+pure connector host 18 mixed contribution lower/upper 120 102
+attached connector host 18 excluded for t in [7, 8]
+pure star 17 mixed contribution lower/upper 154 112
+pure connector host 16 mixed contribution lower/upper 130 120
+attached connector host 16 excluded for t in [5, 6, 7]
+pure star 15 mixed contribution lower/upper 132 126
+pure star 13 mixed contribution lower/upper 126 132
+cocktail 22 0 weighted low-edge lower/upper 594 56
+cocktail 20 1 weighted low-edge lower/upper 860 394
+cocktail 20 2 weighted low-edge lower/upper 680 380
+cocktail 18 3 weighted low-edge lower/upper 954 714
+cocktail 18 4 weighted low-edge lower/upper 810 684
+cocktail 16 6 weighted low-edge lower/upper 960 944
+cocktail 14 8 weighted low-edge lower/upper 1106 1120
+No partition of 48 into surviving ordinary component sizes [13, 14]

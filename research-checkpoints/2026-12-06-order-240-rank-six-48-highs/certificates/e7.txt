@@ -1,0 +1,7 @@
+21 360 13 exact separator -1200
+21 720 13 exact separator -50
+24 45 7 exact separator -18
+27 1 1 exact separator -247
+22 40 11 exact separator -66
+22 1 11 exact separator -83525
+23 10 9 exact separator -531
