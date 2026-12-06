@@ -1,0 +1,9 @@
+m 115 R 213085/2856 positive variance gap 1474233750
+m 116 R 51965/714 positive variance gap 1146626250
+m 117 R 67545/952 positive variance gap 819018750
+m 118 R 98705/1428 positive variance gap 764417500
+m 119 R 1615/24 positive variance gap 709816250
+m 120 R 7790/119 positive variance gap 655215000
+m 121 R 181735/2856 positive variance gap 873620000
+m 122 R 88255/1428 positive variance gap 1092025000
+rank-one row excluded
