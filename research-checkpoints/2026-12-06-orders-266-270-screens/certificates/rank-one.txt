@@ -1,0 +1,77 @@
+survivor 266 100 105 quadratic (2, 204, 10374) (1, 132, 132) 66 : nonsquare mixed product 9310*11970
+survivor 266 103 111 quadratic (2, 213, 11305) (1, 132, 132) 90 : nonsquare mixed product 9443*13699
+survivor 266 111 115 quadratic (2, 225, 12635) (1, 132, 132) 44 : nonsquare mixed product 11837*13965
+survivor 266 23 25 integer (2, 19, 28) (1, 132, 132) 44 : nonsquare mixed product 266*1330
+survivor 266 34 37 quadratic (2, 70, 1197) (1, 132, 132) 66 : nonsquare mixed product 665*2261
+survivor 266 40 45 quadratic (2, 84, 1729) (1, 132, 132) 90 : nonsquare mixed product 665*3325
+survivor 266 43 45 integer (2, 38, 49) (1, 132, 132) 24 : nonsquare mixed product 1596*2660
+survivor 266 45 49 quadratic (2, 93, 2128) (1, 132, 132) 77 : nonsquare mixed product 1330*3458
+survivor 266 45 55 integer (2, 42, 57) (1, 132, 132) 110 : constant high sign cannot balance the lows
+survivor 266 45 55 integer (2, 42, 57) (2, 55, 208) 220 : retain
+survivor 266 46 47 integer (7, 38, 49) (4, 37, 224) 174 : retain
+survivor 266 55 67 quadratic (2, 121, 3591) (1, 132, 132) 112 : nonsquare mixed product 665*7049
+survivor 266 59 67 quadratic (2, 125, 3857) (1, 132, 132) 101 : nonsquare mixed product 1995*6251
+survivor 266 61 67 integer (2, 57, 70) (1, 132, 132) 90 : nonsquare mixed product 2660*5852
+survivor 266 63 67 quadratic (2, 129, 4123) (1, 132, 132) 68 : nonsquare mixed product 3325*5453
+survivor 266 65 67 quadratic (2, 131, 4256) (1, 132, 132) 2 : nonsquare mixed product 3990*5054
+survivor 266 67 71 quadratic (2, 137, 4655) (1, 132, 132) 66 : nonsquare mixed product 3857*5985
+survivor 266 67 73 integer (2, 63, 76) (1, 132, 132) 88 : nonsquare mixed product 3458*6650
+survivor 266 67 75 quadratic (2, 141, 4921) (1, 132, 132) 99 : nonsquare mixed product 3059*7315
+survivor 266 67 79 quadratic (2, 145, 5187) (1, 132, 132) 110 : nonsquare mixed product 2261*8645
+survivor 266 82 89 quadratic (2, 170, 7182) (1, 132, 132) 90 : nonsquare mixed product 5586*9310
+survivor 266 85 100 quadratic (2, 184, 8379) (1, 132, 132) 112 : nonsquare mixed product 4655*12635
+survivor 266 85 89 quadratic (2, 173, 7448) (1, 132, 132) 57 : nonsquare mixed product 6650*8778
+survivor 266 89 100 quadratic (2, 188, 8778) (1, 132, 132) 104 : nonsquare mixed product 6118*11970
+survivor 266 89 103 quadratic (2, 191, 9044) (1, 132, 132) 110 : nonsquare mixed product 5586*13034
+survivor 266 97 100 quadratic (2, 196, 9576) (1, 132, 132) 24 : nonsquare mixed product 9044*10640
+survivor 268 58 71 quadratic (2, 128, 4020) (1, 133, 133) 114 : nonsquare mixed product 804*7772
+survivor 268 62 64 integer (4, 56, 67) (2, 65, 200) 216 : retain
+survivor 268 71 73 integer (2, 67, 76) (2, 66, 199) 261 : retain
+survivor 268 77 92 quadratic (2, 168, 6968) (1, 133, 133) 114 : nonsquare mixed product 3216*11256
+survivor 270 100 102 integer (8, 90, 105) (1, 44, 224) 244 : nonsquare mixed product 4050*8370
+survivor 270 100 103 integer (6, 93, 105) (1, 84, 184) 46 : nonsquare mixed product 7785*12645
+survivor 270 100 103 integer (9, 90, 105) (1, 49, 219) 138 : nonsquare mixed product 4050*11340
+survivor 270 101 102 integer (9, 90, 105) (1, 45, 223) 204 : nonsquare mixed product 5940*8370
+survivor 270 111 112 integer (20, 90, 114) (1, 17, 251) 194 : nonsquare mixed product 2700*8100
+survivor 270 112 115 integer (6, 105, 117) (1, 59, 209) 138 : nonsquare mixed product 8505*13365
+survivor 270 12 13 integer (2, 9, 15) (13, 62, 194) 254 : retain
+survivor 270 12 13 integer (2, 9, 15) (9, 101, 159) 72 : retain
+survivor 270 22 25 integer (1, 20, 27) (6, 129, 134) 88 : retain
+survivor 270 23 25 integer (2, 20, 27) (7, 74, 188) 180 : retain
+survivor 270 24 25 integer (5, 18, 27) (4, 77, 188) 2 : retain
+survivor 270 30 33 integer (2, 27, 35) (5, 80, 184) 170 : retain
+survivor 270 33 34 integer (2, 30, 36) (6, 69, 194) 156 : retain
+survivor 270 38 43 integer (1, 36, 45) (4, 41, 224) 260 : retain
+survivor 270 39 42 integer (1, 36, 45) (3, 97, 169) 190 : retain
+survivor 270 39 43 integer (2, 36, 45) (3, 142, 124) 42 : retain
+survivor 270 40 43 integer (3, 36, 45) (3, 117, 149) 42 : retain
+survivor 270 40 43 integer (3, 36, 45) (4, 61, 204) 196 : retain
+survivor 270 41 42 integer (3, 36, 45) (3, 97, 169) 36 : retain
+survivor 270 42 43 integer (5, 36, 45) (4, 65, 200) 20 : retain
+survivor 270 42 43 integer (5, 36, 45) (5, 33, 231) 268 : retain
+survivor 270 42 43 integer (6, 35, 45) (5, 31, 233) 260 : retain
+survivor 270 42 43 integer (9, 32, 45) (5, 25, 239) 260 : retain
+survivor 270 47 58 integer (1, 45, 60) (2, 74, 193) 202 : retain
+survivor 270 49 52 integer (3, 45, 54) (3, 89, 177) 114 : retain
+survivor 270 50 51 integer (3, 45, 54) (3, 69, 197) 252 : retain
+survivor 270 50 52 integer (4, 45, 54) (3, 84, 182) 60 : retain
+survivor 270 50 52 integer (9, 40, 54) (2, 49, 218) 125 : retain
+survivor 270 51 52 integer (10, 40, 54) (4, 23, 242) 258 : retain
+survivor 270 52 58 integer (3, 48, 60) (2, 93, 174) 145 : retain
+survivor 270 55 58 integer (3, 51, 60) (3, 57, 209) 202 : retain
+survivor 270 56 57 integer (6, 48, 60) (2, 63, 204) 156 : retain
+survivor 270 56 57 integer (9, 45, 60) (1, 55, 213) 144 : nonsquare mixed product 540*2970
+survivor 270 56 58 integer (9, 46, 60) (2, 48, 219) 123 : retain
+survivor 270 61 62 integer (15, 45, 64) (2, 26, 241) 154 : retain
+survivor 270 64 70 integer (3, 60, 72) (2, 64, 203) 197 : retain
+survivor 270 70 72 integer (9, 60, 74) (2, 39, 228) 165 : retain
+survivor 270 70 73 integer (9, 60, 75) (2, 33, 234) 216 : retain
+survivor 270 76 78 integer (3, 72, 80) (2, 98, 169) 31 : retain
+survivor 270 79 88 integer (3, 75, 90) (1, 107, 161) 132 : nonsquare mixed product 2700*9990
+survivor 270 80 87 integer (3, 75, 90) (1, 59, 209) 234 : nonsquare mixed product 1350*7020
+survivor 270 83 87 integer (6, 75, 90) (1, 56, 212) 219 : nonsquare mixed product 540*7020
+survivor 270 85 88 integer (9, 75, 90) (1, 59, 209) 98 : nonsquare mixed product 2700*9990
+survivor 270 86 87 integer (9, 75, 90) (1, 55, 213) 84 : nonsquare mixed product 4590*7020
+survivor 270 97 100 integer (6, 90, 102) (1, 89, 179) 28 : nonsquare mixed product 7560*12420
+survivor 270 97 103 integer (6, 90, 105) (1, 56, 212) 186 : nonsquare mixed product 1620*11340
+Residual counts: [(266, 2), (267, 0), (268, 2), (269, 0), (270, 32)]
