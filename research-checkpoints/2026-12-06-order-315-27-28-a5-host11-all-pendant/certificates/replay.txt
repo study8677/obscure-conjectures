@@ -1,0 +1,4 @@
+weight-three ports 1; 139 allowed columns; separator target -256
+weight-three ports 2; 173 allowed columns; separator target -502
+weight-three ports 3; 194 allowed columns; separator target -168
+the eleven-high host has only pendant ports
