@@ -1,0 +1,7 @@
+row (319, 41, 42, (11, 29, 44), (6, 28, 284), 295)
+cut_upper 976; some high k <= 3; edge_cap 27; nonedge_cap 16; mixed_cap 17; T0 501; mixed_deficit 9
+  k=0: all 22 ordinary modes impossible {'high_triangle': 8, 'weight': 14}
+  k=1: impossible triangle parity
+  k=2: all 21 ordinary modes impossible {'high_triangle': 9, 'weight': 12}
+  k=3: impossible triangle parity
+EXCLUDED
