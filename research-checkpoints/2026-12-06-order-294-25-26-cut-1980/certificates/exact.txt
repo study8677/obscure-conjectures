@@ -1,0 +1,12 @@
+low histogram 0, 11-cliques 6, 9-cliques 0: 17 profiles, exact RHS -22240
+low histogram 0, 11-cliques 7, 9-cliques 0: 17 profiles, exact RHS -57704
+low histogram 0, 11-cliques 8, 9-cliques 0: 17 profiles, exact RHS -93168
+low histogram 0, 11-cliques 9, 9-cliques 0: 17 profiles, exact RHS -128632
+low histogram 0, 11-cliques 9, 9-cliques 1: 38 profiles, exact RHS -153418
+low histogram 1, 11-cliques 6, 9-cliques 0: 22 profiles, exact RHS -7544
+low histogram 1, 11-cliques 7, 9-cliques 0: 22 profiles, exact RHS -35478
+low histogram 1, 11-cliques 8, 9-cliques 0: 22 profiles, exact RHS -66432
+low histogram 1, 11-cliques 9, 9-cliques 0: 22 profiles, exact RHS -97386
+low histogram 1, 11-cliques 9, 9-cliques 1: 51 profiles, exact RHS -120066
+profiles 0 and 8 share the same low histograms, and the same exceptional population and total incidences after removing cliques
+all three cut-1982 histograms excluded; mixed cut at most 1980
