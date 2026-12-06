@@ -1,0 +1,7 @@
+# Individual high-component sums at mixed cut 1952
+
+The [transport replay](../2026-12-06-order-294-25-26-cut-1952-transport/PROOF.md) leaves 594 exact residual histograms. All have high types (a_{14}=a_{18}=61), so the [grouped projection layout proof](../2026-12-06-order-294-25-26-cut-1952-projection/PROOF.md) gives one K13, one K9, two ten-vertex all-mixed-degree-18 exceptional components, four weight-twelve hosts and four weight-eight hosts. Each host family can split as ((2,2)) or be connected ((4)), for four layouts. Each low mixed degree lies between 3 and 17 and is odd.
+
+Use the same exact mask-norm tables, but allocate each low's neighbors to the individual components instead of aggregating equal types. Component sizes (m_i) and Gram row sums (lambda_i) determine component incidence totals (m_i(28-lambda_i)). As the individual high components are orthogonal, the norm costs still add. The frame inequalities apply to signed combinations of these individual component sums as before. The stored forms use test directions with at most four nonzero coefficients; the exact verifier constructs all such rows and checks the multiplier signs and nonnegativity on every profile column.
+
+The four layouts are ruled out on 472, 516, 472 and 516 of the 594 histograms, respectively. Checking the intersection of the four exclusion sets leaves 122 unchanged rows. This is a necessary-condition screen, not a feasibility claim for any residual row.
