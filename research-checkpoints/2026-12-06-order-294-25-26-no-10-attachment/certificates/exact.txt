@@ -1,0 +1,4 @@
+attachment shape 1: 18 highs, 617 low profiles, exact separating RHS -1674
+attachment shape 2: 18 highs, 562 low profiles, exact separating RHS -3690
+attachment shape 3: 18 highs, 533 low profiles, exact separating RHS -11572
+attachment shape 4: 18 highs, 520 low profiles, exact separating RHS -11550
