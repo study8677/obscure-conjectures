@@ -1,0 +1,4 @@
+unique high: all 72 neighbor products equal 201
+centered residual diagonal 95/24 distinct residual pairing -25/24
+the Gram is positive definite for one, two or three distinct residuals
+order-325 degree-71/72 spectrum excluded
