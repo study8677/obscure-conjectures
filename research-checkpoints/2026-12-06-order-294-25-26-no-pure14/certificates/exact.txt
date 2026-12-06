@@ -1,0 +1,2 @@
+initial mixed frame sum 132 < 133; every high needs seven massive lows
+pair capacity 7; at most seven massive lows total; final mixed sum 124 < 133
