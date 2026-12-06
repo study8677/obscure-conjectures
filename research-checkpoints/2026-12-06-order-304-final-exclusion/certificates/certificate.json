@@ -1,0 +1,14 @@
+{
+  "exact_exclusions": 526,
+  "ordinary_marked_modes_by_mixed_degree": {
+    "1": 59,
+    "3": 63,
+    "5": 66,
+    "7": 68,
+    "9": 69,
+    "11": 68,
+    "13": 67,
+    "15": 66
+  },
+  "remaining_ordinary_marked_modes": 0
+}
