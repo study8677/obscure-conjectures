@@ -1,0 +1,3 @@
+global mixed degrees [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23] minimum high induced degree 13
+attached weight must be odd; a fully paired component would have even weight
+ordinary base degrees across an edge have opposite parity
