@@ -1,0 +1,5 @@
+Weight-seven component must be the 14-high K₂,₇ line graph.
+Exactly 19 neighboring lows required; other pairing squares sum to 4 but absolute sum must reach 226.
+No weight-seven host survives.
+Weight-four host: frame mass at least 1712 above 1584
+No weight-four host survives either.
