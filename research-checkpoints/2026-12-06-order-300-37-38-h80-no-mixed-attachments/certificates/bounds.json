@@ -1,0 +1,308 @@
+{
+  "major_multisets": {
+    "five_major_hosts": [
+      {
+        "degree_three_port_capable_odd_hosts": 4,
+        "even_hosts": 1,
+        "major_weights": [
+          13,
+          16,
+          17,
+          17,
+          17
+        ]
+      },
+      {
+        "degree_three_port_capable_odd_hosts": 3,
+        "even_hosts": 1,
+        "major_weights": [
+          14,
+          15,
+          17,
+          17,
+          17
+        ]
+      },
+      {
+        "degree_three_port_capable_odd_hosts": 2,
+        "even_hosts": 3,
+        "major_weights": [
+          14,
+          16,
+          16,
+          17,
+          17
+        ]
+      },
+      {
+        "degree_three_port_capable_odd_hosts": 2,
+        "even_hosts": 1,
+        "major_weights": [
+          15,
+          15,
+          16,
+          17,
+          17
+        ]
+      },
+      {
+        "degree_three_port_capable_odd_hosts": 1,
+        "even_hosts": 3,
+        "major_weights": [
+          15,
+          16,
+          16,
+          16,
+          17
+        ]
+      },
+      {
+        "degree_three_port_capable_odd_hosts": 0,
+        "even_hosts": 5,
+        "major_weights": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ]
+      }
+    ],
+    "six_major_hosts": [
+      {
+        "degree_three_port_capable_odd_hosts": 1,
+        "even_hosts": 4,
+        "major_weights": [
+          12,
+          12,
+          12,
+          12,
+          15,
+          17
+        ]
+      },
+      {
+        "degree_three_port_capable_odd_hosts": 0,
+        "even_hosts": 6,
+        "major_weights": [
+          12,
+          12,
+          12,
+          12,
+          16,
+          16
+        ]
+      },
+      {
+        "degree_three_port_capable_odd_hosts": 2,
+        "even_hosts": 4,
+        "major_weights": [
+          12,
+          12,
+          12,
+          13,
+          14,
+          17
+        ]
+      },
+      {
+        "degree_three_port_capable_odd_hosts": 1,
+        "even_hosts": 4,
+        "major_weights": [
+          12,
+          12,
+          12,
+          13,
+          15,
+          16
+        ]
+      },
+      {
+        "degree_three_port_capable_odd_hosts": 0,
+        "even_hosts": 6,
+        "major_weights": [
+          12,
+          12,
+          12,
+          14,
+          14,
+          16
+        ]
+      },
+      {
+        "degree_three_port_capable_odd_hosts": 0,
+        "even_hosts": 4,
+        "major_weights": [
+          12,
+          12,
+          12,
+          14,
+          15,
+          15
+        ]
+      },
+      {
+        "degree_three_port_capable_odd_hosts": 4,
+        "even_hosts": 2,
+        "major_weights": [
+          12,
+          12,
+          13,
+          13,
+          13,
+          17
+        ]
+      },
+      {
+        "degree_three_port_capable_odd_hosts": 2,
+        "even_hosts": 4,
+        "major_weights": [
+          12,
+          12,
+          13,
+          13,
+          14,
+          16
+        ]
+      },
+      {
+        "degree_three_port_capable_odd_hosts": 2,
+        "even_hosts": 2,
+        "major_weights": [
+          12,
+          12,
+          13,
+          13,
+          15,
+          15
+        ]
+      },
+      {
+        "degree_three_port_capable_odd_hosts": 1,
+        "even_hosts": 4,
+        "major_weights": [
+          12,
+          12,
+          13,
+          14,
+          14,
+          15
+        ]
+      },
+      {
+        "degree_three_port_capable_odd_hosts": 0,
+        "even_hosts": 6,
+        "major_weights": [
+          12,
+          12,
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      {
+        "degree_three_port_capable_odd_hosts": 2,
+        "even_hosts": 4,
+        "major_weights": [
+          12,
+          13,
+          13,
+          14,
+          14,
+          14
+        ]
+      },
+      {
+        "degree_three_port_capable_odd_hosts": 5,
+        "even_hosts": 0,
+        "major_weights": [
+          13,
+          13,
+          13,
+          13,
+          13,
+          15
+        ]
+      },
+      {
+        "degree_three_port_capable_odd_hosts": 4,
+        "even_hosts": 2,
+        "major_weights": [
+          13,
+          13,
+          13,
+          13,
+          14,
+          14
+        ]
+      }
+    ]
+  },
+  "ordinary_modes": [
+    [
+      3,
+      17,
+      0,
+      0,
+      0,
+      20
+    ],
+    [
+      1,
+      17,
+      0,
+      0,
+      0,
+      22
+    ],
+    [
+      2,
+      16,
+      0,
+      0,
+      0,
+      22
+    ],
+    [
+      1,
+      15,
+      0,
+      0,
+      0,
+      24
+    ],
+    [
+      2,
+      14,
+      0,
+      0,
+      0,
+      24
+    ],
+    [
+      3,
+      13,
+      0,
+      0,
+      0,
+      24
+    ],
+    [
+      1,
+      13,
+      0,
+      0,
+      0,
+      26
+    ],
+    [
+      2,
+      12,
+      0,
+      0,
+      0,
+      26
+    ]
+  ]
+}
