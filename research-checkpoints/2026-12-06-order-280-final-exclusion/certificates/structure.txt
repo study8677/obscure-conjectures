@@ -1,0 +1,1 @@
+only K11 and line graphs of 6-regular bases remain as ordinary types; attached components have size 12
