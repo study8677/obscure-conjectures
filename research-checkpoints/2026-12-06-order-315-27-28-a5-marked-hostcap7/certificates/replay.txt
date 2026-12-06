@@ -1,0 +1,1 @@
+closed nine-axis base excluded; marked host weight at most seven; 15 modes remain
