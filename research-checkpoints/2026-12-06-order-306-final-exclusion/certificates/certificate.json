@@ -1,0 +1,114 @@
+{
+  "intermediate_ordinary_modes": [
+    [
+      2,
+      34,
+      0,
+      15
+    ],
+    [
+      2,
+      34,
+      1,
+      15
+    ],
+    [
+      1,
+      34,
+      0,
+      16
+    ],
+    [
+      2,
+      33,
+      0,
+      16
+    ],
+    [
+      2,
+      33,
+      1,
+      16
+    ],
+    [
+      1,
+      33,
+      0,
+      17
+    ],
+    [
+      2,
+      32,
+      0,
+      17
+    ],
+    [
+      2,
+      32,
+      1,
+      17
+    ],
+    [
+      1,
+      32,
+      0,
+      18
+    ],
+    [
+      2,
+      31,
+      0,
+      18
+    ],
+    [
+      2,
+      31,
+      1,
+      18
+    ],
+    [
+      1,
+      31,
+      0,
+      19
+    ],
+    [
+      1,
+      30,
+      0,
+      20
+    ],
+    [
+      1,
+      29,
+      0,
+      21
+    ],
+    [
+      1,
+      28,
+      0,
+      22
+    ]
+  ],
+  "large_clique_heavy_checks": {
+    "32": {
+      "max_heavy_lows": 6,
+      "required_excess_lower_bound": 232
+    },
+    "33": {
+      "max_heavy_lows": 4,
+      "required_excess_lower_bound": 208
+    },
+    "34": {
+      "max_heavy_lows": 3,
+      "required_excess_lower_bound": 182
+    }
+  },
+  "pure_local_mode_screen_counts": {
+    "deficit": 412,
+    "slots": 43,
+    "triangle": 4245
+  },
+  "remaining_order_306_rows": 0
+}
