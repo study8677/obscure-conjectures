@@ -1,0 +1,15 @@
+# Weight-ten hosts cannot meet a weight-two port
+
+Use the [weight-ten cap and roster](../2026-12-06-order-315-27-28-a5-hostcap10/PROOF.md). Suppose a high \(x\) in its ten-high host has other port weight two. Then it has mixed degree 18 and exactly one high neighbor \(y\) outside the host. Let \(D_x=\sum_{i\ne x\ {\rm in\ host}}(12-P_{xi})\). The mixed \(P\)-sum is at most \(18\cdot9\), the clique contribution is \(9\cdot12-D_x\), and the total is 276. Thus \(P_{xy}\ge6+D_x\). Cauchy gives \(P_{xy}\le12\), so \(D_x\le6\). Among the nine other clique highs, each whose \(P\)-vector differs from \(x\)'s contributes at least one to \(D_x\), so the cohort of clique highs with \(x\)'s exact \(P\)-vector has size \(H\ge4\). Indeed \(P_{xy}\ge16-H\).
+
+Use \(W=9E_{21}=Q-P/16-(2/21)J_{\rm all}\) as in the preceding projection certificate. On this cohort its Gram is \(I+(13/84)J\), and the outside high has \(W\)-diagonal \(97/84\). It hits either one or two cohort highs: it is adjacent to \(x\), and in the unattached ordinary base graph an outside edge can meet only two edges of the host. Put \(r=1\) or 2 and \(s=P_{xy}\). Its \(W\)-pairing vector to the cohort is the incidence vector minus \((s/16+2/21)\mathbf1\). Thus
+\[
+ r-\frac{r^2}{H}+\frac{(r-H(s/16+2/21))^2}{H(1+13H/84)}\le\frac{97}{84}.
+\]
+The replay checks every \(4\le H\le10\), \(r\in\{1,2\}\), and integer \(-2\le s\le12\). No \(s\ge16-H\) passes. This contradicts the necessary high neighbor.
+
+The two weight-ten/weight-two modes are removed from the marked roster, leaving 38. This does not yet exclude the other weight-ten modes or the full spectral row.
+
+The same table gives a cohort bound for the remaining ports. If a cohort has \(H\ge5\), no outside high adjacent to one of its members can hit two members; on a single hit, the table gives \(P\)-pairing at most seven. For other-port weight \(A\in\{4,6,8\}\), the \(A-1\) outside highs would then contribute at most \(7(A-1)\). But even with no clique deficit, the required contribution is \(276-108-9(20-A)=9A-12\), which is strictly larger. Thus every cohort has size at most four.
+
+For a weight-four port with no common external labels, each of its outside highs hits just one member of the entire host clique. At cohort size four their pairings are at most eight, for total at most 24. The clique has six other \(P\)-vectors distinct from the cohort vector, contributing at least six to its deficit; so the necessary outside contribution is at least 30. Such a port has cohort size at most three. Moreover any two weight-four, zero-common-label ports have equal \(P\)-vectors: their clique-plus-mixed deficit budgets are at most nine each, and if their \(P\)-pairing is \(12-\delta\) with \(\delta>0\), every one of their \(11-\delta\) common lows costs at least one total mixed deficit. This would give \(D_x+D_y-\delta\le7\), whereas the pair and their other eight clique peers give \(D_x+D_y-\delta\ge9\). In particular there are at most three weight-four, zero-common-label ports at the host.

@@ -1,0 +1,8 @@
+4 12 8 10
+5 11 7 None
+6 10 6 None
+7 9 5 None
+8 8 4 None
+9 7 4 None
+10 6 4 None
+a weight-ten host has no weight-two ports; 38 marked modes remain
