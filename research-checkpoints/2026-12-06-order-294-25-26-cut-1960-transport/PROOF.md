@@ -1,0 +1,3 @@
+# Transport exclusions at mixed cut 1960
+
+Start with the [projection-screen residual ledger](../2026-12-06-order-294-25-26-cut-1960-projection/PROOF.md). The [transport inequality system](../2026-12-06-order-294-25-26-cut-1968-transport/PROOF.md) applies at the same spectrum and vertex populations, setting the cut to 1960. The replay checks each sparse integer vector: nonnegative multipliers on inequality rows, nonnegative coefficients in all nonnegative variables, and strictly negative right-hand side. No new structural rule is applied during this replay, and a histogram with no stored vector remains open. The residual ledger records q=0,5,19 only.
