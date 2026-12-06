@@ -1,0 +1,9 @@
+bases=42; exact exclusions=42; residual=0; branch nodes=42
+bases=1; exact exclusions=1; residual=0; branch nodes=1
+bases=0; exact exclusions=0; residual=0; branch nodes=0
+bases=824; exact exclusions=824; residual=0; branch nodes=824
+bases=0; exact exclusions=0; residual=0; branch nodes=0
+bases=6; exact exclusions=6; residual=0; branch nodes=20
+bases=0; exact exclusions=0; residual=0; branch nodes=0
+bases=0; exact exclusions=0; residual=0; branch nodes=0
+bases=0; exact exclusions=0; residual=0; branch nodes=0
