@@ -1,0 +1,8 @@
+5/9 t=3: all half counts excluded by weighted distance
+7/7 t=3: all half counts excluded by weighted distance
+5/9 t=4: all half counts excluded by one-negative cap
+7/7 t=4: all half counts excluded by one-negative cap
+7/7 t=6: only 14 half lows possible, but thirteen one-negative masks exceed capacity twelve
+4/10 t=3: saturated neighbors fix the shared signs; all half counts excluded
+mixed degree fourteen: arithmetic/no profile/dual 0 0 44
+three ordinary residual modes [(14, 1, 13, 0, 0, 0), (14, 2, 12, 0, 0, 0), (14, 3, 11, 0, 0, 0)]
