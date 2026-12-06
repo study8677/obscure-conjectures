@@ -1,0 +1,60 @@
+chunk 3-0
+324-46-47-r4 min determinant 2944425 bases 16193
+16193 bases; 7872 remain; mod certificate counts 5:3705 7:4217 11:361 13:22 17:3 19:2 23:3 29:3 31:1 37:2 43:2
+7872 bases; 7550 remain; mod certificate counts 2:292 5:22 7:6 11:1 13:1
+1856 bases excluded by directional moments, 5694 remain
+chunk 3-1
+324-46-47-r4 min determinant 2944425 bases 30036
+30036 bases; 16208 remain; mod certificate counts 5:5894 7:6933 11:902 13:70 17:7 19:4 23:8 29:2 31:1 37:1 41:4 43:1 47:1
+16208 bases; 15768 remain; mod certificate counts 2:402 5:32 7:5 11:1
+1463 bases excluded by directional moments, 14305 remain
+chunk 3-2
+324-46-47-r4 min determinant 2944425 bases 16016
+16016 bases; 8157 remain; mod certificate counts 5:3567 7:3792 11:452 13:39 17:3 19:2 23:1 29:2 43:1
+8157 bases; 7899 remain; mod certificate counts 2:230 5:22 7:5 11:1
+1387 bases excluded by directional moments, 6512 remain
+chunk 3-3
+324-46-47-r4 min determinant 2944425 bases 6988
+6988 bases; 3142 remain; mod certificate counts 5:1356 7:2210 11:265 13:14 47:1
+3142 bases; 3052 remain; mod certificate counts 2:87 5:3
+677 bases excluded by directional moments, 2375 remain
+chunk 3-4
+324-46-47-r4 min determinant 2944425 bases 1085
+1085 bases; 450 remain; mod certificate counts 5:230 7:349 11:53 13:3
+450 bases; 435 remain; mod certificate counts 2:13 5:2
+136 bases excluded by directional moments, 299 remain
+chunk 3-5
+324-46-47-r4 min determinant 2944425 bases 2
+2 bases; 0 remain; mod certificate counts 5:2
+0 bases; 0 remain; mod certificate counts
+0 bases excluded by directional moments, 0 remain
+chunk 4-0
+324-46-47-r4 min determinant 2944425 bases 3538
+3538 bases; 388 remain; mod certificate counts 5:1603 7:1435 11:93 13:13 17:1 19:1 23:1 29:3
+388 bases; 376 remain; mod certificate counts 2:12
+253 bases excluded by directional moments, 123 remain
+chunk 4-1
+324-46-47-r4 min determinant 2944425 bases 4586
+4586 bases; 1154 remain; mod certificate counts 5:1557 7:1691 11:172 13:10 17:1 43:1
+1154 bases; 1120 remain; mod certificate counts 2:27 5:7
+470 bases excluded by directional moments, 650 remain
+chunk 4-2
+324-46-47-r4 min determinant 2944425 bases 1069
+1069 bases; 223 remain; mod certificate counts 5:439 7:369 11:35 13:2 17:1
+223 bases; 211 remain; mod certificate counts 2:10 5:2
+95 bases excluded by directional moments, 116 remain
+chunk 4-3
+324-46-47-r4 min determinant 2944425 bases 238
+238 bases; 23 remain; mod certificate counts 5:77 7:126 11:12
+23 bases; 23 remain; mod certificate counts
+17 bases excluded by directional moments, 6 remain
+chunk 4-4
+324-46-47-r4 min determinant 2944425 bases 6
+6 bases; 1 remain; mod certificate counts 5:3 7:1 11:1
+1 bases; 1 remain; mod certificate counts
+1 bases excluded by directional moments, 0 remain
+chunk 4-5
+324-46-47-r4 min determinant 2944425 bases 0
+0 bases; 0 remain; mod certificate counts
+0 bases; 0 remain; mod certificate counts
+0 bases excluded by directional moments, 0 remain

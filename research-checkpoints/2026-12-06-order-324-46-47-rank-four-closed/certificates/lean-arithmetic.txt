@@ -1,0 +1,12 @@
+'RankFour46Arithmetic.gramDiag' does not depend on any axioms
+'RankFour46Arithmetic.middleDiag' does not depend on any axioms
+'RankFour46Arithmetic.choose3' does not depend on any axioms
+'RankFour46Arithmetic.choose4' does not depend on any axioms
+'RankFour46Arithmetic.scale' does not depend on any axioms
+'RankFour46Arithmetic.diagonals' does not depend on any axioms
+'RankFour46Arithmetic.trace_low' does not depend on any axioms
+'RankFour46Arithmetic.determinant_floor' does not depend on any axioms
+'RankFour46Arithmetic.determinant_cap' does not depend on any axioms
+'RankFour46Arithmetic.low_entry' depends on axioms: [propext, Quot.sound]
+'RankFour46Arithmetic.mixed_entry' depends on axioms: [propext, Quot.sound]
+'RankFour46Arithmetic.high_entry' depends on axioms: [propext, Quot.sound]
