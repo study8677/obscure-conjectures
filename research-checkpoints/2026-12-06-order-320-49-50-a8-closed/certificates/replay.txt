@@ -1,0 +1,6 @@
+(15, 23, 23, 23): weighted required at least 3721/5 > 708
+(17, 21, 23, 23): weighted required at least 78289/105 > 708
+(19, 19, 23, 23): weighted required at least 14921/20 > 708
+(19, 21, 21, 23): weighted required at least 89563/120 > 708
+(21, 21, 21, 21): weighted required at least 2240/3 > 708
+order 320, degree 49/50, roots 8,40,52: spectrum excluded
