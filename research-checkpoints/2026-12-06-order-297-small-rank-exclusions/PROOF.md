@@ -1,0 +1,3 @@
+# Exact Gram checks at order 297
+
+The [marked-high checks](../2026-12-06-orders-297-300-marked-high-exclusions/PROOF.md) leave six candidate spectra. Five have rank two or three at the least positive Laplacian eigenvalue. Apply the [maximum-volume Gram and moment method](../2026-12-06-order-245-five-exclusions/PROOF.md) to all five, across the possible numbers of low and high basis vertices. Their exact basis counts are 417, 440, 5, 9, and 843. Replay verifies an exact contradiction for each of the 1,714 bases. The remaining row has degrees 15/16, roots 3/11/18 with multiplicities 9/87/200, and 129 high vertices. It is not covered here.
