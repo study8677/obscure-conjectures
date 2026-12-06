@@ -1,0 +1,7 @@
+(7, 7, 9, 9, 9, 9): patterns=232; groups=[7, 9]; K=[392, 936]; T=[3556, 10152]; u=(0, 88); v=(0, 9); gap=9000
+(7, 9, 11, 11, 11, 11): patterns=364; groups=[7, 9, 11]; K=[196, 234, 1056]; T=[1778, 2538, 13288]; u=(0, 0, 130); v=(0, 0, 11); gap=8888
+(9, 9, 9, 11, 11, 11): patterns=360; groups=[9, 11]; K=[702, 792]; T=[7614, 9966]; u=(2816, 36); v=(297, 0); gap=256014
+exact: no degree-37/38 pure-five component can have six larger hosts
+full roster counts for m=5,6,7,8: [3, 3, 2, 2]
+m=5: prior complete-bipartite exclusions; m=7,8: exact projected norm and triangle obstruction
+no pure degree-five high component in this spectrum
