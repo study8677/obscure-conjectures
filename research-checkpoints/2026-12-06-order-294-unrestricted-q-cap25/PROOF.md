@@ -1,0 +1,24 @@
+# High-component restrictions at all possible low mixed degrees
+
+We use the fixed order-294 spectrum of the [cap-23 inventory](../2026-12-06-order-294-unrestricted-q-cap23/PROOF.md). High vertices have total degree 26, low vertices degree 25. Let (q) count the mixed-degree-20 highs. Since the largest possible low mixed degree is 25, the argument below extends the structural inventory to the full degree range, at arbitrary (q) and any mixed cut.
+
+## Ordinary components
+
+The small-base incidence censuses in the cap-23 proof depend only on the high-base weights, not on the low cap. Re-running their local integer separators at cap 25 leaves only the same pure weight-four K5 and octahedral graphs, and excludes all 21 small core cases, including the third isolated six-hub case.
+
+In large components the 4–4 parity estimate, 2–6 fixed-footprint pair estimate, and large 6–6 support estimate are unchanged. For a large 3–5 mark, the [cap-23 charge argument](../2026-12-06-order-294-25-26-cut-1962-final/PROOF.md) had disallowed the selection of the marked degree-three host and three degree-seven hosts on one side on grounds of cap 23. At cap 25, its footprint is 24. The four equal signed labels have centered squared norm (4-16/d\ge4-16/13>5/2) on a large base with (d\ge13) axes. They leave less than (1/2) of low norm, whereas any outside high neighbor would require at least (1/2) by Cauchy–Schwarz. There is no spare label for a cancellation inside the base, so the 24 highs would be the entire mixed degree, contradicting odd parity. The fixed triple at the other end and the even footprints of 16 and 20 use the prior charge bounds unchanged.
+
+Consequently no nonleaf ordinary (q) modes outside the pure weight-four bases remain. For 5–7, 3–9, 3–11, 4–8, 6–6, and 2–10/12, use the [cap-25 ordinary proof](../2026-12-06-order-294-25-26-cut-1956-q0h25/PROOF.md). These bounds count local labels, not (q): at a large marked four-port the canceled triple has even footprint and no outside norm; at a marked three-port the triple is fixed once and one-leaf cancellation again leaves even parity with four equal signed labels. At a large 3–7 mark the latter parity estimate also handles a leaf cancellation when (q>0). The uncanceled 21-footprint can repeat at most once and four hosts would require 28 highs. The two small 3–7 cases have cap-25 certificates in the cap-25 ordinary proof. Thus ordinary (q) contributions are still seven-leaf stars or the same pure weight-four bases. Ordinary mixed-degree-14 and -16 highs still come from 13-cliques, paired-port twelve-host bases, and 11-cliques alone.
+
+## Exceptional components
+
+Use the same signed-root enumeration and isomorphism reduction as at cap 23, here for the full range of component (q_c). A genuine exceptional component has at most 28 highs, and its average high internal degree is at most (19/2) by the earlier exceptional component bound. Thus (4g_c\le(3/2)\,28+2\,28), where (g_c) counts its mixed-degree-14 highs; the script uses the weaker bound (g_c\le24). It allows every mixed-degree-18 and -20 count permitted by the size bound. The enumeration checks all choices of neighbors of a vertex of maximum degree, then all eligible mutually compatible roots orthogonal to it, retaining the connected possibilities of the allowed degree types.
+
+For each high adjacency matrix, enumerate all feasible binary high masks by projection to a Gram basis. Discard masks above the low cap or above norm three, and even masks above norm (5/2), which would need another high neighbor to make the full low mixed degree odd. The same integer inequalities as in the cap-23 certificate then apply. Of 116 isomorphism representatives, 104 are excluded by exact integer forms. The retained profiles (entries count mixed degrees 16, 18, 14, 20) are:
+[
+ (0,10,0,0),\ (0,0,0,7),\ (0,0,0,8),\
+ (0,3,0,9),\ (0,0,0,10),\ (0,0,0,12).
+]
+The pure ten-k20 instance is isomorphic to the line graph of K5, as the verifier checks directly. The second is a K7 (already in the ordinary inventory); the third is the eight-high crown, ruled out independently by the [crown exclusion](../2026-12-06-order-294-25-26-no-8-10-crowns/PROOF.md). These identifications follow because a 6-regular graph on seven vertices is K7 and a 6-regular graph on eight vertices is the complement of a perfect matching.
+
+Therefore the same possible positive contributions to (q) are 7, 9, 10 and 12, of ranks at least 7, 6, 5 and 6. Only the exceptional nine-high class consumes three mixed-degree-18 highs. The remaining mixed-degree-18 highs form K9 cliques, ordinary weight-eight host bases, or the exceptional ten-high class, of rank at least six. The (g=13u+12w), (w\ne1), and (11\mid a_{16}) count rules now hold throughout the fixed spectrum; they do not by themselves exclude an order.
