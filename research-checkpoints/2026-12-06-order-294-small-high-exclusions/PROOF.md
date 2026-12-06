@@ -1,0 +1,7 @@
+# Mixed degree bounds on both classes
+
+The [order-294 spectral screen](../2026-12-06-orders-291-295-screens/PROOF.md) has three residual rows with high populations 30, 2 and 6 for degree pairs 16/19, 23/26 and 24/26. Use the [projector and triangle identities](../2026-12-06-order-243-seventeen-cut-exclusions/PROOF.md), applied to both degree classes, without assuming anything about the high-induced root system.
+
+For a mark of degree x, let A be its diagonal in the rescaled least-positive-eigenvalue projector, and let a be that eigenvalue. The eigenequation is aA equal to the sum, over its neighbors, of A minus the corresponding projector entry. Every same-class summand is nonnegative by the Gram inequality. Write z=bc/n for the larger roots b,c. For a mixed edge the projector entry is its codegree minus (d+h−b−c+z); that codegree is at most W by the mixed projector Gram inequality, as in the exact checker. If δ=A+d+h−b−c+z−W is positive, a mark has at most floor(aA/δ) neighbors in the other class. Independently, its mixed degree k is at least degree x minus the number of other vertices of its own class. The Laplacian cubic identity also makes the local triangle count T₀−(x−y)k/2 integral, where y is the other degree and T₀ is its no-mixed-edge value, computed by the script.
+
+For 23/26 and 24/26, no mixed degree remains possible at a high. For 16/19, every low has at least one high neighbor and every high has at most four low neighbors, so the same cut would have to contain at least 264 edges and at most 120. This excludes all three spectra.
