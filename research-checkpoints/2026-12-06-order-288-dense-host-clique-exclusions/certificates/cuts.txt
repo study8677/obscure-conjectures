@@ -1,0 +1,5 @@
+22 3 23 dense count at least 11 clique size at most 7 EXCLUDED
+22 4 22 restricted dense profiles cannot meet one-low triangle budget EXCLUDED
+24 2 22 dense 14 two-low upper 167 required 184 EXCLUDED
+24 2 22 dense 15 two-low upper 166 required 168 EXCLUDED
+All three large-host modes excluded.
