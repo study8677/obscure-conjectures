@@ -1,0 +1,2 @@
+minimum required: 84 upper bounds: 66 and 78
+weight 12 needs at least four leaves (attachment-free base, at least 17 axes)
