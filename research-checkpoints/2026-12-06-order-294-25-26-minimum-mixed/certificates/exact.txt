@@ -1,0 +1,9 @@
+k 0 arithmetic/no profiles/dual/attachment 800 0 0 0
+k 2 arithmetic/no profiles/dual/attachment 617 0 0 0
+k 4 arithmetic/no profiles/dual/attachment 567 0 0 0
+k 6 arithmetic/no profiles/dual/attachment 360 0 8 0
+k 8 arithmetic/no profiles/dual/attachment 275 0 40 3
+attachment exclusion 7 1 local axes 12 extra at most 0
+attachment exclusion 8 0 local axes 11 extra at most 1
+attachment exclusion 8 1 local axes 11 extra at most 1
+Every high has even mixed degree at least ten.
