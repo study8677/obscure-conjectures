@@ -1,0 +1,114 @@
+24 2 {'minimum_middles': 9, 'signature-excluded': 2}
+24 3 {'minimum_middles': 8, 'signature-excluded': 4}
+24 4 {'minimum_middles': 7, 'non-PSD': 3, 'signature-excluded': 8}
+24 5 {'minimum_middles': 6, 'non-PSD': 19, 'signature-excluded': 15}
+24 6 {'minimum_middles': 5, 'non-PSD': 123, 'codegree': 11, 'signature-excluded': 22}
+24 7 {'minimum_middles': 4, 'non-PSD': 827, 'codegree': 206, 'signature-excluded': 11}
+24 8 {'minimum_middles': 3, 'non-PSD': 82324, 'codegree': 51308}
+{
+  "2": {
+    "minimum_middles": 9,
+    "signature-excluded": 2
+  },
+  "3": {
+    "minimum_middles": 8,
+    "signature-excluded": 4
+  },
+  "4": {
+    "minimum_middles": 7,
+    "non-PSD": 3,
+    "signature-excluded": 8
+  },
+  "5": {
+    "minimum_middles": 6,
+    "non-PSD": 19,
+    "signature-excluded": 15
+  },
+  "6": {
+    "codegree": 11,
+    "minimum_middles": 5,
+    "non-PSD": 123,
+    "signature-excluded": 22
+  },
+  "7": {
+    "codegree": 206,
+    "minimum_middles": 4,
+    "non-PSD": 827,
+    "signature-excluded": 11
+  },
+  "8": {
+    "codegree": 51308,
+    "minimum_middles": 3,
+    "non-PSD": 82324
+  }
+}
+25 2 {'minimum_middles': 7, 'signature-excluded': 2}
+25 3 {'minimum_middles': 6, 'signature-excluded': 4}
+25 4 {'minimum_middles': 5, 'non-PSD': 3, 'signature-excluded': 8}
+25 5 {'minimum_middles': 4, 'non-PSD': 19, 'codegree': 4, 'signature-excluded': 11}
+25 6 {'minimum_middles': 3, 'non-PSD': 102, 'codegree': 48, 'signature-excluded': 6}
+25 7 {'minimum_middles': 2, 'non-PSD': 477, 'codegree': 567}
+{
+  "2": {
+    "minimum_middles": 7,
+    "signature-excluded": 2
+  },
+  "3": {
+    "minimum_middles": 6,
+    "signature-excluded": 4
+  },
+  "4": {
+    "minimum_middles": 5,
+    "non-PSD": 3,
+    "signature-excluded": 8
+  },
+  "5": {
+    "codegree": 4,
+    "minimum_middles": 4,
+    "non-PSD": 19,
+    "signature-excluded": 11
+  },
+  "6": {
+    "codegree": 48,
+    "minimum_middles": 3,
+    "non-PSD": 102,
+    "signature-excluded": 6
+  },
+  "7": {
+    "codegree": 567,
+    "minimum_middles": 2,
+    "non-PSD": 477
+  }
+}
+26 2 {'minimum_middles': 7, 'signature-excluded': 2}
+26 3 {'minimum_middles': 6, 'signature-excluded': 4}
+26 4 {'minimum_middles': 5, 'non-PSD': 3, 'signature-excluded': 6, 'codegree': 2}
+26 5 {'minimum_middles': 4, 'non-PSD': 15, 'codegree': 14, 'signature-excluded': 5}
+26 6 {'minimum_middles': 3, 'non-PSD': 51, 'codegree': 105}
+{
+  "2": {
+    "minimum_middles": 7,
+    "signature-excluded": 2
+  },
+  "3": {
+    "minimum_middles": 6,
+    "signature-excluded": 4
+  },
+  "4": {
+    "codegree": 2,
+    "minimum_middles": 5,
+    "non-PSD": 3,
+    "signature-excluded": 6
+  },
+  "5": {
+    "codegree": 14,
+    "minimum_middles": 4,
+    "non-PSD": 15,
+    "signature-excluded": 5
+  },
+  "6": {
+    "codegree": 105,
+    "minimum_middles": 3,
+    "non-PSD": 51
+  }
+}
