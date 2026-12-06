@@ -1,0 +1,3 @@
+# Exact arithmetic screens at orders 251–255
+
+Apply the [necessary conditions and exact rank-one checks](../2026-12-06-orders-246-250-screens/PROOF.md) to the [three-positive-eigenvalue existence question](https://arxiv.org/html/2611.21670v1#S8). The root-first and degree-first enumerations independently give identical complete counts 0,39,0,20,3 at orders 251 through 255. Hence 251 and 253 are excluded even before the additional rank-one test, which excludes all twenty initial rows at order 254. The exact residual counts are 0,18,0,0,3. Together with the [final exclusion at 250](../2026-12-06-order-250-final-exclusion/PROOF.md), the consecutive lower bound becomes 252 vertices. That is not an existence result at 252 or larger orders.
