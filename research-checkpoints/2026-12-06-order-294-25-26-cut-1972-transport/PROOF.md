@@ -1,0 +1,5 @@
+# Exact transport screen at cut 1972
+
+The [first structural filter](../2026-12-06-order-294-25-26-cut-1972-first/PROOF.md) and the [added cap-17 filter](../2026-12-06-order-294-25-26-cut-1972-cap17/PROOF.md) leave 103,151 cases of the original 1,192,905 weighted-edge histograms. Reuse the [exact convex transport inequalities](../2026-12-06-order-294-25-26-cut-1976-transport/PROOF.md) evaluated at cut 1972. Each exact certificate is a sparse integer separating form, with signs and right-side negativity checked, and the checker reconstructs each potential coefficient from the original histograms. It uses no floating-point library.
+
+The compressed certificate stream is serialized by increasing histogram row number, with positive row and multiplier-index differences and zigzag-coded signed coefficients. The included decoder recovers the exact original integers; compression and encoding are not part of any mathematical inference. The replay accounts for 1,089,754 structural exclusions and 101,469 exact certificates, leaving 1,682 necessary histograms. These do not constitute graphs or close the cut.
