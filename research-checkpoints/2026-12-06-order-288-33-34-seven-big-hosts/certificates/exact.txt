@@ -1,0 +1,6 @@
+K4,8 aggregate gain: 576 required; 384 at most.
+(4,8) other bases: 210 required; 195 at most.
+(4,10) other bases: 226 required; 223 at most.
+(4,12): 234 required; 232 at most.
+No degree-four small hosts remain; no weight-eight hosts remain.
+Seven big hosts; degree lists: [(12, 16, 16, 16, 16, 16, 16), (13, 15, 16, 16, 16, 16, 16), (14, 14, 16, 16, 16, 16, 16), (14, 15, 15, 16, 16, 16, 16), (15, 15, 15, 15, 16, 16, 16)]
