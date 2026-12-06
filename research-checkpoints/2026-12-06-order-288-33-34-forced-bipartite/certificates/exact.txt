@@ -1,0 +1,7 @@
+Small modes: [((5, 7), [0, 4]), ((6, 6), [0, 4, 5]), ((7, 7), [6])]
+(5,7) bipartite, at least 24 hosts: minimum 216; upper bound 192.
+(6,6) bipartite, at least 14 hosts: minimum 218; upper bound 192.
+(6,6) nonbipartite, at least 13 hosts: minimum 208; upper bound 168.
+K8 minus matching: minimum 210; upper bound 176.
+Two K6 joined by matching: minimum 208; upper bound 186.
+Together with the four complete-base exclusions, all three small-host modes fail.
