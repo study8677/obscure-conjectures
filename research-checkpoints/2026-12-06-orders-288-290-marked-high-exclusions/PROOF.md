@@ -1,0 +1,3 @@
+# Thirty-eight marked-high exclusions
+
+Use the exact [spectral and rank-one screens](../2026-12-06-orders-286-290-screens/PROOF.md), the [marked-high cut proof](../2026-12-06-order-243-seventeen-cut-exclusions/PROOF.md), and the later localized triangle bounds. The checker tests all residual integer spectra for which the largest root is two above the larger degree and there are more than 36 high vertices. It excludes 34 of 48 tested rows at order 288, 3 of 4 at 289, and the only tested row at 290. Including rows outside the scope of this method, 26 candidates remain at 288, one at 289, and two at 290. This does not change the consecutive bound.
