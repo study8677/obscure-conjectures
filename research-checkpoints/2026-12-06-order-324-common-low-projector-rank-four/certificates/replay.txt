@@ -1,0 +1,4 @@
+four high classes: 18 exact longitudinal count patterns
+rank four degree 33/34: [('box', 3), ('lattice', 772)]
+rank three degree 67/70: [('box', 1361), ('neighbor', 24)]
+two further order-324 spectra excluded
