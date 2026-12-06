@@ -1,0 +1,2 @@
+degree histograms 585, exact minimal spectral contradiction 61824/31
+C=1988 impossible; even cut at most 1986.
