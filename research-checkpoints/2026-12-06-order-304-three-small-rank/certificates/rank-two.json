@@ -1,0 +1,34 @@
+{
+  "81/84": {
+    "bases": [
+      [
+        -23,
+        4232
+      ],
+      [
+        23,
+        4232
+      ]
+    ],
+    "minimum_determinant": 996,
+    "opposite_type_code_count": 0
+  },
+  "84/86": {
+    "bases": [
+      [
+        -22,
+        1452
+      ],
+      [
+        0,
+        1936
+      ],
+      [
+        22,
+        1452
+      ]
+    ],
+    "minimum_determinant": 458,
+    "opposite_type_code_count": 0
+  }
+}
