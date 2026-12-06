@@ -1,0 +1,43 @@
+{
+  "available_positive_directions": 5,
+  "excluded_local_mixed_degrees": {
+    "0": {
+      "high_triangle": 17,
+      "weight": 8
+    },
+    "10": {
+      "high_triangle": 15,
+      "mixed_triangle": 2,
+      "small_side_deficit": 3
+    },
+    "12": {
+      "high_triangle": 14,
+      "mixed_triangle": 1,
+      "small_side_deficit": 4
+    },
+    "2": {
+      "high_triangle": 18,
+      "weight": 6
+    },
+    "4": {
+      "high_triangle": 18,
+      "small_side_deficit": 1,
+      "weight": 4
+    },
+    "6": {
+      "high_triangle": 17,
+      "small_side_deficit": 3,
+      "weight": 2
+    },
+    "8": {
+      "high_triangle": 16,
+      "mixed_triangle": 2,
+      "small_side_deficit": 3
+    }
+  },
+  "large_hosts_needed": 6,
+  "remaining_mixed_degrees": [
+    14,
+    16
+  ]
+}
