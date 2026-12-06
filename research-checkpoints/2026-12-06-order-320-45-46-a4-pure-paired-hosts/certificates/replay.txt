@@ -1,0 +1,2 @@
+each attached component is a single fully paired host (weight 12, 14, or 16)
+at weight 12: one P-vector, 24 integral and 24 half-integral adjacent lows
