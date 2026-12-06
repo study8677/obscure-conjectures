@@ -1,0 +1,4 @@
+bases=900; exact exclusions=900; residual=0; branch nodes=900
+bases=338; exact exclusions=338; residual=0; branch nodes=338
+bases=4; exact exclusions=3; residual=1; branch nodes=3
+bases=0; no opposite-norm code

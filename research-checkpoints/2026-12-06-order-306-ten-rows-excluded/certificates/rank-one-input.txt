@@ -1,0 +1,12 @@
+survivor 306 24 25 integer (6, 17, 27) (5, 67, 233) 116 : retain
+survivor 306 41 43 integer (6, 34, 45) (3, 84, 218) 69 : retain
+survivor 306 44 49 integer (4, 39, 51) (1, 152, 152) 44 : retain
+survivor 306 45 49 integer (2, 42, 51) (4, 81, 220) 215 : retain
+survivor 306 46 49 integer (3, 42, 51) (4, 81, 220) 186 : retain
+survivor 306 47 49 integer (4, 42, 51) (4, 81, 220) 128 : retain
+survivor 306 47 49 integer (6, 40, 51) (3, 82, 220) 68 : retain
+survivor 306 48 49 integer (9, 38, 51) (5, 29, 271) 280 : retain
+survivor 306 56 57 integer (3, 51, 60) (3, 101, 201) 84 : retain
+survivor 306 61 64 integer (9, 51, 66) (3, 33, 269) 266 : retain
+survivor 306 62 63 integer (9, 51, 66) (2, 50, 253) 294 : retain
+survivor 306 73 75 integer (3, 68, 78) (2, 118, 185) 61 : retain
