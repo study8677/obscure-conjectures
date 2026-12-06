@@ -1,0 +1,5 @@
+# Removing the global degree-eighteen cap from the q≤9 exceptional census
+
+The [cut-1974 argument](../2026-12-06-order-294-25-26-cut-1974-final/PROOF.md) used b≤11 for the residual q=9 case, where b is the number of mixed-degree-eighteen highs and q is the mixed-degree-twenty count. This extension instead permits an exceptional component to have any number of degree-eighteen highs up to its already proved size bound 28. It applies at h≤15 and q≤9 regardless of b or the mixed cut.
+
+The same average-degree inequality gives (g_c\le15) within each exceptional component; use the existing finite E7 reduction and regenerate the low-projection columns with at most fifteen selected highs. The unrestricted-in-b census has 107 graph representatives. Integer duals eliminate 103. Of the remaining four, the rank-seven K7 and the rank-five graph are ordinary. The other two profiles, in mixed degrees (16,18,14,20), are (0,10,0,0) and (0,3,0,9). Neither includes degree fourteen or sixteen. If a genuine exceptional component supplies any degree-twenty high, it must supply all nine. This is only a restriction on possible profiles.
