@@ -1,0 +1,4 @@
+weight-13 mark: allowed masks [1, 2, 3, 4, 10, 11, 12, 13]
+r=4,10,11,12 cannot both select outside edges; at most one r=13 can do so
+mixed P sum at least 137+M and at most 132+M; no degree-three port
+every high has even mixed degree at least fourteen
