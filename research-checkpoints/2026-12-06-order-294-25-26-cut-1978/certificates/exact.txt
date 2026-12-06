@@ -1,0 +1,11 @@
+Counter({(9, 3, 4): 315, (8, 3, 4): 105, (9, 3, 3): 15, (8, 2, 4): 3, (8, 2, 3): 1})
+Counter({(9, 3, 2, 4): 45})
+small shape 0: 246 profiles, exact RHS -624
+small shape 1: 225 profiles, exact RHS -2806
+small shape 2: 140 profiles, exact RHS -9332
+small shape 3: 304 profiles, exact RHS -5919
+small shape 4: 184 profiles, exact RHS -9460
+small shape 5: 382 profiles, exact RHS -3712
+small shape 6: 380 profiles, exact RHS -4062
+no exceptional-component packing completes the last histogram
+cut 1980 impossible; mixed cut at most 1978
