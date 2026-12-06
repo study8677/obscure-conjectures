@@ -1,0 +1,14 @@
+50 24 6024 no local mode
+50 25 5774 no local mode
+50 remaining modes: 38 maxima: 7 23
+58 24 11040 10416
+58 25 11226 10550
+58 26 11336 11128
+58 27 11562 11070
+58 28 11716 11592
+58 29 11524 11310
+58 30 11478 11760
+58 31 11052 no local mode
+58 32 10776 no local mode
+58 33 10332 no local mode
+58 remaining modes: 46 maxima: 6 29
