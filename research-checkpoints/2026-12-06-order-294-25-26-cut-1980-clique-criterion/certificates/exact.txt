@@ -1,0 +1,12 @@
+k14 count 0: any even or odd biregular k18 component uses too much exceptional surplus
+k14 count 1: any even or odd biregular k18 component uses too much exceptional surplus
+k14 count 2: any even or odd biregular k18 component uses too much exceptional surplus
+k14 count 3: any even or odd biregular k18 component uses too much exceptional surplus
+k14 count 4: any even or odd biregular k18 component uses too much exceptional surplus
+k14 count 5: any even or odd biregular k18 component uses too much exceptional surplus
+k14 count 6: any even or odd biregular k18 component uses too much exceptional surplus
+k14 count 7: any even or odd biregular k18 component uses too much exceptional surplus
+k14 count 8: any even or odd biregular k18 component uses too much exceptional surplus
+k14 count 9: any even or odd biregular k18 component uses too much exceptional surplus
+k14 count 10: any even or odd biregular k18 component uses too much exceptional surplus
+k14 count 11: any even or odd biregular k18 component uses too much exceptional surplus
