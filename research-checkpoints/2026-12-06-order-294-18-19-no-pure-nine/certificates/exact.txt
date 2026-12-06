@@ -1,0 +1,3 @@
+Large component containing a pure 9-host: triangle upper 36, required 48.
+K2,9: patterns 504 exact dual RHS -3953764
+No weight-9 host survives in an attachment-free component.
