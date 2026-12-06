@@ -1,0 +1,3 @@
+(0, 0, 0) (-1, -1, -1) 3017 orbit representatives checked
+(0, 0, 0) (-1, 1, 1) 8985 orbit representatives checked
+all 562 Gram bases excluded: [('box', 421), ('lattice', 44), ('neighbor', 93), ('support bases', 2), ('two', 2)]
