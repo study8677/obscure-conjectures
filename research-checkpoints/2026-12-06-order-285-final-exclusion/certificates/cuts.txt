@@ -1,0 +1,24 @@
+row (285, 44, 46, (5, 38, 48), (4, 56, 224), 180)
+cut_upper 3183; some high k <= 17; edge_cap 36; nonedge_cap 30; mixed_cap 28; T0 769; mixed_deficit 6
+  k=0: all 24 ordinary modes impossible {'high_triangle': 15, 'weight': 9}
+  k=1: all 23 ordinary modes impossible {'high_triangle': 15, 'weight': 8}
+  k=2: all 23 ordinary modes impossible {'high_triangle': 16, 'weight': 7}
+  k=3: all 22 ordinary modes impossible {'high_triangle': 15, 'small_side_deficit': 1, 'weight': 6}
+  k=4: all 22 ordinary modes impossible {'high_triangle': 16, 'small_side_deficit': 1, 'weight': 5}
+  k=5: all 21 ordinary modes impossible {'high_triangle': 15, 'small_side_deficit': 2, 'weight': 4}
+  k=6: all 21 ordinary modes impossible {'high_triangle': 15, 'mixed_triangle': 1, 'small_side_deficit': 2, 'weight': 3}
+  k=7: all 20 ordinary modes impossible {'high_triangle': 14, 'mixed_triangle': 1, 'small_side_deficit': 3, 'weight': 2}
+  k=8: all 20 ordinary modes impossible {'high_triangle': 14, 'mixed_triangle': 2, 'small_side_deficit': 3, 'weight': 1}
+  k=9: all 19 ordinary modes impossible {'high_triangle': 13, 'mixed_triangle': 3, 'small_side_deficit': 3}
+  k=10: all 19 ordinary modes impossible {'high_triangle': 13, 'mixed_triangle': 3, 'small_side_deficit': 3}
+  k=11: all 18 ordinary modes impossible {'high_triangle': 12, 'mixed_triangle': 3, 'small_side_deficit': 3}
+  k=12: all 18 ordinary modes impossible {'high_triangle': 12, 'mixed_triangle': 3, 'small_side_deficit': 3}
+  k=13: all 17 ordinary modes impossible {'high_triangle': 11, 'mixed_triangle': 2, 'small_side_deficit': 4}
+  k=14: all 17 ordinary modes impossible {'high_triangle': 11, 'mixed_triangle': 2, 'small_side_deficit': 4}
+  k=15: all 16 ordinary modes impossible {'high_triangle': 10, 'mixed_triangle': 2, 'small_side_deficit': 4}
+  attached host ruled out by pair multiplicities 16 32
+  k=16: all 16 ordinary modes impossible {'high_triangle': 10, 'mixed_triangle': 2, 'small_side_deficit': 4}
+  attached host ruled out by pair multiplicities 17 31
+  k=17: all 15 ordinary modes impossible {'high_triangle': 9, 'mixed_triangle': 1, 'small_side_deficit': 5}
+EXCLUDED
+Closed [(285, 44, 46, (5, 38, 48), (4, 56, 224), 180)]
