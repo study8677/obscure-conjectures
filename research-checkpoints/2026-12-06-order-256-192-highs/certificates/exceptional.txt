@@ -1,0 +1,3 @@
+22 nonempty masks 11 strict separator -96
+23 nonempty masks 9 strict separator -3588
+27 nonempty masks 1 strict separator -4752

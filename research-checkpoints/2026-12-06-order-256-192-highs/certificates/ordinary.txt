@@ -1,0 +1,11 @@
+row (256, 21, 22, (4, 16, 24), (8, 49, 198), 192)
+cut_upper 1152; some high k <= 6; edge_cap 14; nonedge_cap 10; mixed_cap 10; T0 137; mixed_deficit 3
+  k=0: all 12 ordinary modes impossible {'high_triangle': 5, 'weight': 7}
+  k=1: impossible triangle parity
+  k=2: all 11 ordinary modes impossible {'high_triangle': 5, 'small_side_deficit': 1, 'weight': 5}
+  k=3: impossible triangle parity
+  k=4: all 10 ordinary modes impossible {'high_triangle': 5, 'mixed_triangle': 1, 'small_side_deficit': 1, 'weight': 3}
+  k=5: impossible triangle parity
+exceptional case sent to E7 census 6 16
+  k=6: all 9 ordinary modes impossible {'high_triangle': 4, 'mixed_triangle': 1, 'two-host refinement': 3, 'weight': 1}
+Local modes for refinement [(6, 3, 15), (6, 4, 14), (6, 5, 13)]
