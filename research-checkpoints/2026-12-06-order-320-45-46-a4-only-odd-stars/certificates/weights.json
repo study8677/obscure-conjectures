@@ -1,0 +1,234 @@
+{
+  "(16, 16, 28)": [
+    [
+      5113,
+      0,
+      -633,
+      676,
+      1261,
+      -676
+    ],
+    [
+      [
+        "pair contrast 0",
+        1176
+      ],
+      [
+        "cross small contrast (0, 2)",
+        7602
+      ],
+      [
+        "cross small contrast (1, 2)",
+        588
+      ],
+      [
+        "triangle (0, 0)",
+        45
+      ],
+      [
+        "triangle (0, 1)",
+        588
+      ]
+    ]
+  ],
+  "(16, 18, 26)": [
+    [
+      2379,
+      0,
+      454,
+      93,
+      186,
+      -79
+    ],
+    [
+      [
+        "pair contrast 0",
+        2993
+      ],
+      [
+        "cross small contrast (0, 1)",
+        5066
+      ],
+      [
+        "cross small contrast (1, 2)",
+        1497
+      ],
+      [
+        "double support cap (0, 2)",
+        96
+      ],
+      [
+        "double support cap (1, 2)",
+        60
+      ],
+      [
+        "triangle (0, 0)",
+        249
+      ],
+      [
+        "triangle (0, 1)",
+        38
+      ]
+    ]
+  ],
+  "(16, 20, 24)": [
+    [
+      2159,
+      -1550,
+      0,
+      930,
+      664,
+      -664
+    ],
+    [
+      [
+        "pair contrast 0",
+        664
+      ],
+      [
+        "pair contrast 1",
+        5980
+      ],
+      [
+        "cross small contrast (0, 1)",
+        2658
+      ],
+      [
+        "double support cap (0, 2)",
+        598
+      ],
+      [
+        "triangle (0, 0)",
+        33
+      ],
+      [
+        "triangle (1, 0)",
+        66
+      ]
+    ]
+  ],
+  "(16, 22, 22)": [
+    [
+      12140,
+      0,
+      4891,
+      0,
+      0,
+      0
+    ],
+    [
+      [
+        "pair contrast 0",
+        53799
+      ],
+      [
+        "pair contrast 1",
+        4891
+      ],
+      [
+        "cross small contrast (0, 1)",
+        33537
+      ],
+      [
+        "double support cap (0, 1)",
+        6638
+      ],
+      [
+        "triangle (0, 0)",
+        1048
+      ],
+      [
+        "triangle (1, 0)",
+        87
+      ]
+    ]
+  ],
+  "(18, 18, 24)": [
+    [
+      0,
+      51720,
+      79698,
+      -10737,
+      -1437,
+      10737
+    ],
+    [
+      [
+        "pair contrast 0",
+        58979
+      ],
+      [
+        "pair contrast 1",
+        618828
+      ],
+      [
+        "pair contrast 2",
+        29943
+      ],
+      [
+        "cross small contrast (0, 1)",
+        152439
+      ],
+      [
+        "cross small contrast (0, 2)",
+        78941
+      ],
+      [
+        "double support cap (0, 2)",
+        53535
+      ],
+      [
+        "triangle (0, 1)",
+        2420
+      ],
+      [
+        "triangle (1, 0)",
+        4688
+      ],
+      [
+        "triangle (2, 1)",
+        227
+      ]
+    ]
+  ],
+  "(18, 20, 22)": [
+    [
+      165866,
+      -43155,
+      0,
+      40228,
+      33523,
+      -33523
+    ],
+    [
+      [
+        "pair contrast 0",
+        525368
+      ],
+      [
+        "pair contrast 1",
+        27019
+      ],
+      [
+        "cross small contrast (0, 1)",
+        372261
+      ],
+      [
+        "double support cap (0, 1)",
+        65296
+      ],
+      [
+        "triangle (0, 0)",
+        9382
+      ],
+      [
+        "triangle (0, 1)",
+        375
+      ],
+      [
+        "triangle (1, 0)",
+        300
+      ]
+    ]
+  ]
+}

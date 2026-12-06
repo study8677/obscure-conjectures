@@ -1,0 +1,12 @@
+(16, 16, 28) masks 33 exact margin 9574
+(16, 18, 26) masks 34 exact margin 6286
+(16, 20, 24) masks 34 exact margin 3810
+(16, 22, 22) masks 34 exact margin 72240
+(18, 18, 24) masks 34 exact margin 158272
+(18, 20, 22) masks 34 exact margin 179714
+whole pure-two case: six of seven larger-degree rosters excluded
+whole roster for a separate argument: (20,20,20)
+other branches before the K2,18 argument: four odd stars; or K2,18 with stars of size 11 and 13
+equal whole roster: opposite grouped high pairings and mixed deficit exclude it
+K2,18: heavy-mask pair bound and disjoint good-port incidences exclude it
+remaining degree-45/46 high components: exactly four odd stars
