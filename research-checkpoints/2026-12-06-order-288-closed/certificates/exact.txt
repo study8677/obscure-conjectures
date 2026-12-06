@@ -1,0 +1,16 @@
+M 6 N 14 upper 192 required 194
+M 7 N 13 upper 193 required 194
+M 8 N 12 upper 192 required 194
+M 9 N 11 upper 183 required 194
+M 10 N 10 upper 174 required 194
+M 11 N 9 upper 165 required 194
+M 12 N 8 upper 156 required 194
+M 13 N 7 upper 147 required 194
+M 14 N 6 upper 138 required 194
+M 15 N 5 upper 129 required 194
+M 16 N 4 upper 120 required 194
+M 17 N 3 upper 111 required 194
+M 18 N 2 upper 102 required 194
+M 19 N 1 upper 93 required 194
+M 20 N 0 upper 84 required 194
+The two-weight-14 list is impossible.
