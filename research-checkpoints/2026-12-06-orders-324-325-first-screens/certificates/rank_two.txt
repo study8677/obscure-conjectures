@@ -1,0 +1,30 @@
+(324, 38, 52, 1, 36, 54, 2, 73, 248, 265) closed bases 18 unexcluded bases 9
+(324, 40, 46, 3, 36, 48, 2, 146, 175, 117) closed bases 9 unexcluded bases 6
+(324, 43, 46, 6, 36, 48, 2, 101, 220, 92) closed bases 9 unexcluded bases 6
+(324, 44, 45, 6, 36, 48, 2, 92, 229, 60) closed bases 18 unexcluded bases 0
+(324, 49, 52, 6, 42, 54, 2, 106, 215, 66) closed bases 21 unexcluded bases 5
+(324, 57, 70, 2, 54, 72, 2, 56, 265, 280) closed bases 38 unexcluded bases 13
+(324, 61, 64, 6, 54, 66, 2, 107, 214, 50) closed bases 39 unexcluded bases 0
+(324, 64, 70, 3, 60, 72, 2, 148, 173, 101) closed bases 42 unexcluded bases 0
+(324, 67, 70, 6, 60, 72, 2, 103, 218, 60) closed bases 45 unexcluded bases 0
+(324, 69, 70, 18, 50, 72, 2, 28, 293, 176) closed bases 8 unexcluded bases 0
+(324, 70, 73, 9, 60, 75, 2, 59, 262, 176) closed bases 29 unexcluded bases 0
+(324, 76, 82, 3, 72, 84, 2, 113, 208, 165) closed bases 54 unexcluded bases 0
+(324, 79, 82, 6, 72, 84, 2, 86, 235, 116) closed bases 57 unexcluded bases 0
+(324, 80, 81, 6, 72, 84, 2, 77, 244, 132) closed bases 56 unexcluded bases 0
+(324, 85, 88, 12, 72, 90, 2, 33, 288, 260) closed bases 64 unexcluded bases 6
+(324, 85, 88, 6, 78, 90, 2, 73, 248, 162) closed bases 63 unexcluded bases 0
+(324, 86, 87, 6, 78, 90, 2, 64, 257, 270) closed bases 62 unexcluded bases 0
+(324, 88, 90, 6, 81, 92, 2, 80, 241, 76) closed bases 71 unexcluded bases 0
+(324, 91, 92, 18, 72, 94, 2, 23, 298, 220) closed bases 41 unexcluded bases 0
+(324, 91, 94, 9, 81, 96, 2, 38, 283, 260) closed bases 55 unexcluded bases 0
+(324, 97, 100, 6, 90, 102, 2, 38, 283, 290) closed bases 76 unexcluded bases 0
+(325, 46, 50, 5, 40, 52, 2, 115, 207, 106) closed bases 18 unexcluded bases 0
+(325, 59, 62, 5, 52, 65, 2, 82, 240, 233) closed bases 24 unexcluded bases 0
+(325, 60, 62, 5, 53, 65, 2, 102, 220, 108) closed bases 31 unexcluded bases 3
+(325, 72, 74, 5, 65, 77, 2, 90, 232, 162) closed bases 46 unexcluded bases 0
+(325, 72, 75, 5, 65, 78, 2, 70, 252, 272) closed bases 38 unexcluded bases 3
+(325, 87, 88, 5, 80, 91, 2, 76, 246, 201) closed bases 66 unexcluded bases 0
+324 rank-two spectra fully excluded 15 verified bases 875 unexcluded bases 45
+325 rank-two spectra fully excluded 4 verified bases 223 unexcluded bases 6
+remaining spectral rows: 324 has 42, 325 has 6
