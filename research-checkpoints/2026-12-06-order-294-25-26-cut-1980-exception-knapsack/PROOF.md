@@ -1,0 +1,9 @@
+# Exceptional census and component counts for a class of cut-1980 histograms
+
+Assume the hypotheses of the [1980-edge ordinary clique criterion](../2026-12-06-order-294-25-26-cut-1980-clique-criterion/PROOF.md). Write g for the number of highs with mixed degree fourteen, and let t,s count the isolated ordinary 11-cliques and 9-cliques. The high counts for mixed degrees 16,18,14 are (108−2g,14+g,g). Necessarily s≤1, and by the exceptional mixed average minimum 16.5,
+`108−2g−11t ≤ 3(14+g−9s)−5g`.
+Thus (t,s) lies in {(6,0),(7,0),(8,0),(9,0),(9,1)}.
+
+Every exceptional high component has all its induced degrees in {8,10,12}, since here mixed degrees are 18,16,14. It embeds in the E7 root system, E8 having already been [excluded](../2026-12-06-order-294-25-26-exceptional-cut/PROOF.md). Reuse the exact marked-star search from that proof, now for maximum induced degree 8,10,12 and with minimum degree eight in its extension. The local orbit computation and binary low projection screening apply without change. Remaining roots paired dot zero with the mark can extend each surviving star; enumerate their compatible subsets. Impose connectivity, the indicated degree final values, and mean induced degree at most 9.5 (the already proved exceptional mixed average lower bound). No component with more than 25 degree-eight or 11 degree-twelve highs can occur under the global hypotheses. Each enumeration bound is necessary, and duplicate rooted copies only enlarge the count.
+
+The verifier collects the ten resulting count tuples (numbers of k=16,18,14). It then forms all componentwise sums of those tuples within each global histogram's capacities. For each g=0,…,11 and each allowed pair (t,s), the exceptional remainder (108−2g−11t,14+g−9s,g) is missing from the allowed sums. This contradiction excludes every histogram satisfying the hypotheses, but does not exclude the other cases at cut 1980.
