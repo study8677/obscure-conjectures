@@ -1,0 +1,8 @@
+survivor 308 18 19 integer (2, 14, 22) (3, 118, 186) 206 : retain
+survivor 308 19 20 integer (4, 14, 22) (11, 55, 241) 264 : retain
+survivor 308 41 42 integer (7, 33, 44) (6, 34, 267) 284 : retain
+survivor 308 70 75 integer (5, 64, 77) (2, 75, 230) 192 : retain
+survivor 308 81 82 integer (14, 66, 84) (2, 32, 273) 124 : retain
+survivor 308 82 86 integer (4, 77, 88) (2, 76, 229) 189 : retain
+survivor 308 84 85 integer (5, 77, 88) (2, 62, 243) 296 : retain
+survivor 308 96 97 integer (11, 84, 99) (2, 27, 278) 244 : retain

@@ -1,0 +1,27 @@
+{
+  "gram_basis_index": 5,
+  "high_population": 206,
+  "opposite_cube_class_vectors": [
+    [
+      -1,
+      -1,
+      1
+    ],
+    [
+      -1,
+      1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "required_class_size": "103/2"
+}
