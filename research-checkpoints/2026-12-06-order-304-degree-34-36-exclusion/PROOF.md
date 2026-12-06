@@ -1,0 +1,5 @@
+# A component-size contradiction at order 304
+
+The row has degrees 34/36, roots 1/32/38 with multiplicities 6/127/170, and 97 high vertices. The [marked-high projector equations](../2026-12-06-order-243-seventeen-cut-exclusions/PROOF.md) give k≤12 for every high by the global deficit, so high-induced degrees are at least 24. Types E6/E7 cannot have such a degree; the integral-center E8 bound excludes that type since there are 97 highs.
+
+Apply the [joint dense-neighbor triangle checks](../2026-12-06-order-288-degree-44-46-root-3/PROOF.md) at every high. The exact ledger leaves only an ordinary mark on host weights (1,26) at k=11, or an attached mark of host weight 26 with 11 opposite pairs at k=12. In either case the high is on a weight-26 host. All its high neighbors remain there: attached vertices have no outside high neighbor, and each ordinary vertex on that host has a weight-one partner, yielding no additional high neighbor. Thus every high component has exactly 26 vertices. Since 97 is not a multiple of 26, the spectrum is impossible.
