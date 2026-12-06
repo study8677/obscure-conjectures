@@ -1,0 +1,6 @@
+8 190
+9 228
+10 250
+11 256
+12 246
+no E6, E8, or nonbipartite ordinary base
