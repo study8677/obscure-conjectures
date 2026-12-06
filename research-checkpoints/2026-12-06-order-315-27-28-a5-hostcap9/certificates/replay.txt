@@ -1,0 +1,13 @@
+0 negative present 16
+0 1 or 6 15
+0 2 or 5 35
+0 3 or 4 40
+1 negative present 21
+1 1 or 6 20
+1 2 or 5 38
+1 3 or 4 39
+2 negative present 26
+2 1 or 6 25
+2 2 or 5 41
+2 3 or 4 38
+host weight 10 excluded; 34 marked modes remain
