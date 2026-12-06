@@ -1,0 +1,3 @@
+exact matrix expansions and walk bound: 1024 labeled five-vertex graphs
+three degree pairs: adjacent common-neighbor minima 2,3,4; P entries >=-2 adjacent, >=-4 nonadjacent
+canonical first-entry -6 and -5: impossible
