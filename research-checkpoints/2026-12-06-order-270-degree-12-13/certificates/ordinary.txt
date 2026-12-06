@@ -1,0 +1,2 @@
+remaining mode 4 2 9 triangle cap 38 target 39
+ordinary mark impossible in all modes
