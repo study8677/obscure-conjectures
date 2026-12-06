@@ -1,0 +1,15 @@
+# Directional moments and the last rank-four bases
+
+Start with the [restricted-basis enumeration and two modular screens](../2026-12-06-order-324-rank-four-modular-bases/PROOF.md). After those filters the stated 31/34 and 32/33 spectra had respectively 23,953 and 23,779 candidate bases.
+
+Fix a direction given by a nonzero combination of basis vectors with coefficients in \(\{-1,0,1\}\), testing one of each sign pair. If the direction is \(f\), the sum of its products against all graph vectors is zero, and the sum of squared products is \(D\lVert f\rVert^2\). Subtract the contributions of the four compulsory anchors. This leaves required sum \(B\) and squared sum \(Q\) over \(n_L'\) lows and \(n_H'\) highs. The allowed products for each class come from the exact basis type lists, together with the anchor products since additional vertices could duplicate an anchor type.
+
+Let the two product ranges be \([l,u]\) and \([p,q]\), and \(x\) be the unanchored low product sum. Then
+\[
+x\in[n_L'l,n_L'u]\cap[B-n_H'q,B-n_H'p].
+\]
+On this interval, the chord of \(z^2\) over \([l,u]\) bounds the low squared sum by \((l+u)x-n_L'lu\), with the corresponding high bound \((p+q)(B-x)-n_H'pq\). Thus the upper bound is affine and maximized at one endpoint. To lower-bound the squared sum, use the lower convex envelope of the finitely many points \((z,z^2)\) within each allowed product list. For successive allowed products \(a<b\), the linear segment is \((a+b)z-ab\). Applied to the class mean and multiplied by its population, all breakpoint values require only integer arithmetic. The sum of the two class bounds is piecewise linear in \(x\); check the interval endpoints and all class breakpoints lying in it. If the interval is empty or the required \(Q\) lies outside the resulting bounds, the basis is impossible. These checks remove 23,636 and 20,442 bases respectively.
+
+For the residual bases, return to the full frame counts, first and second moments. A type represented by a nonzero vector \(f_t\) of square \(A_t\) has population at most \(\lfloor D/A_t\rfloor\), because projecting the frame identity onto \(f_t\) gives \(x_t A_t^2\le DA_t\). The basis anchors are compulsory, and the same class-size and codegree bounds apply. The independent exact verifier checks signed box certificates or neighborhood certificates with one or two actual basis anchors. The one-anchor conditions are the [rank-three neighborhood equations](../2026-12-06-order-324-three-rank-three-neighborhoods/PROOF.md), here in four product coordinates; the two-anchor cases are the [joint neighborhood equations](../2026-12-06-orders-324-325-three-rank-three-spectra/PROOF.md), also in four coordinates. Both possible edges between those anchors are tried if they meet the codegree interval.
+
+The replay regenerates the basis lists, exactly repeats all integer screens, and checks every surviving base against its integer certificate. The hash in the ledger only fixes the order of the generated survivor list for indexing weights; it does not replace any of the arithmetic or certificate checks. This excludes the specified two spectra, not all of order 324.
