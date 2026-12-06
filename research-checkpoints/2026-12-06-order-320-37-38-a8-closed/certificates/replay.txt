@@ -1,0 +1,11 @@
+host 15 budget 129 cap 84
+host 16 budget 124 cap 78
+host 17 budget 117 cap 70
+host 18 budget 108 cap 60
+host 19 budget 97 cap 48
+host 20 budget 84 cap 34
+host 21 budget 69 cap 18
+host 22 budget 52 cap 19
+host 23 budget 33 cap 20
+balanced frame trace: 1215/2 > 480
+Excluded: order 320, degrees 37/38, roots 8/28/40.
