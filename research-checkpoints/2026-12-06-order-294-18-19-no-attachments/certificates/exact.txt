@@ -1,0 +1,10 @@
+Full attached host center 11: [(1, (9,), (0,), ()), (2, (7,), (0,), ()), (2, (7,), (1,), ()), (3, (5,), (2,), ()), (4, (3,), (3,), ()), (5, (1,), (4,), ())]
+Full attached host center 9 when no 11 remains: [(1, (7,), (0,), ()), (1, (7,), (1,), ()), (2, (5,), (2,), ()), (3, (3,), (3,), ()), (4, (1,), (4,), ())]
+Two-center component 1 7 0 profiles 324 dual RHS -41304
+Two-center component 1 7 1 profiles 578 dual RHS -66079
+Two-center component 1 9 0 profiles 1062 dual RHS -48472
+Two-center component 2 5 2 profiles 540 dual RHS -117816
+Two-center component 2 7 0 profiles 544 dual RHS -151430
+Two-center component 3 3 3 profiles 522 dual RHS -143472
+Two-center component 4 1 4 profiles 516 dual RHS -142460
+No component with attached roots survives.
