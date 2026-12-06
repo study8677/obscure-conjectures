@@ -1,0 +1,2 @@
+4/20 at mixed degree 24: upper 513 required 516 EXCLUDED
+11/11 at mixed degree 26: upper 420 required 450 EXCLUDED
