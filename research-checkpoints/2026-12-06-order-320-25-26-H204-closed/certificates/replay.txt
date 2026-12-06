@@ -1,0 +1,2 @@
+center-one axes <= 11; at most 15 highs per axis
+204-high spectrum excluded; 108-high spectrum needs 8..11 axes
