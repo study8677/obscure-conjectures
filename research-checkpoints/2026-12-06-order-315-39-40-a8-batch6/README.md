@@ -1,0 +1,2 @@
+# Order 315, degrees 39/40, least root 8: 4,079 more bases excluded
+Run **bash replay.sh** with Python 3, a C++17 compiler and standard Unix tools. It checks positions 7,681 through 11,776 of the ordered modular survivors and lists the 17 without a certificate in this batch. An optional absolute path to a previously regenerated stream skips C++ enumeration after a full hash check. See [proof and scope](PROOF.md).
