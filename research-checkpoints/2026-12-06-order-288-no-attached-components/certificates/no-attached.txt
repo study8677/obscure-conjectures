@@ -1,0 +1,30 @@
+(33, 34, 4, 108) global kmax 24 attached-only component caps 8
+possible (host size, mixed degree, full incidences) [(12, 24, [12]), (14, 22, [9, 10]), (16, 20, [6, 7, 8]), (18, 18, [4, 5, 6]), (20, 16, [2, 3, 4]), (22, 14, [0])]
+(41, 42, 4, 124) global kmax 32 attached-only component caps 6
+possible (host size, mixed degree, full incidences) [(12, 32, [20]), (14, 30, [17, 18]), (16, 28, [14, 15, 16]), (18, 26, [12, 13, 14]), (20, 24, [10, 11, 12])]
+(45, 46, 6, 48) global kmax 35 attached-only component caps 6
+possible (host size, mixed degree, full incidences) [(14, 34, [17, 18]), (16, 32, [14, 15, 16]), (18, 30, [12, 13, 14]), (20, 28, [9, 10, 11, 12])]
+(45, 46, 8, 128) global kmax 32 attached-only component caps 6
+possible (host size, mixed degree, full incidences) [(16, 32, [12]), (18, 30, [9, 10]), (20, 28, [6, 7, 8])]
+Balanced-code caps [(9, 22), (10, 16), (11, 12)]
+(33, 34, 4, 108) 12 12 EXCLUDED by full-incidence density 173 156
+(33, 34, 4, 108) 14 9 EXCLUDED by full-incidence density 148 141
+(33, 34, 4, 108) 14 10 EXCLUDED by full-incidence density 142 131
+(33, 34, 4, 108) 16 7 EXCLUDED by full-incidence density 122 120
+(33, 34, 4, 108) 16 8 EXCLUDED by full-incidence density 115 110
+(33, 34, 4, 108) 18 5 EXCLUDED by balance
+(33, 34, 4, 108) 18 6 EXCLUDED by balance
+(33, 34, 4, 108) 20 3 EXCLUDED by balance
+(33, 34, 4, 108) 20 4 EXCLUDED by balance
+(41, 42, 4, 124) 12 20 EXCLUDED by full-incidence density 349 296
+(41, 42, 4, 124) 14 17 EXCLUDED by full-incidence density 308 265
+(41, 42, 4, 124) 14 18 EXCLUDED by full-incidence density 302 255
+(41, 42, 4, 124) 16 15 EXCLUDED by full-incidence density 266 228
+(41, 42, 4, 124) 16 16 EXCLUDED by full-incidence density 259 218
+(41, 42, 4, 124) 18 13 EXCLUDED by balance
+(41, 42, 4, 124) 18 14 EXCLUDED by balance
+(41, 42, 4, 124) 20 11 EXCLUDED by balance
+(41, 42, 4, 124) 20 12 EXCLUDED by balance
+(45, 46, 6, 48) 14 17 EXCLUDED by full-incidence density 374 340
+(45, 46, 6, 48) 14 18 EXCLUDED by full-incidence density 368 327
+All attached components excluded in the four remaining spectra.
