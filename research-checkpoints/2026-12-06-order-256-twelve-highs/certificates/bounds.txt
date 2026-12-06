@@ -1,0 +1,2 @@
+mixed degree bounds 11 11
+required triangles at k=11: 263/2
