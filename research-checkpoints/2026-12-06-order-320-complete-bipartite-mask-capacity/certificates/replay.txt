@@ -1,0 +1,9 @@
+row 37/38, roots 4,32,40: 0 component exclusions
+row 45/46, roots 4,40,48: 2 component exclusions
+  K3,9: mixed incidence 972; required=8586; upper=8154; unfillable incidence=0
+  K3,11: mixed incidence 1122; required=11682; upper=11418; unfillable incidence=0
+row 49/50, roots 8,40,52: 0 component exclusions
+row 57/58, roots 4,52,60: 3 component exclusions
+  K3,10: mixed incidence 1410; required=14160; upper=12870; unfillable incidence=0
+  K3,12: mixed incidence 1620; required=19008; upper=17964; unfillable incidence=0
+  K3,14: mixed incidence 1806; required=24192; upper=23646; unfillable incidence=0
