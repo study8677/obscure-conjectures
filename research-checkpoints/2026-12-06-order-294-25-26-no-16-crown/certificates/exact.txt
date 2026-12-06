@@ -1,0 +1,2 @@
+all-select lows 0: trace(A²) <= 276, exact lower bound 305532/845
+all-select lows 1: trace(A²) <= 270, exact lower bound 12893648/42471
