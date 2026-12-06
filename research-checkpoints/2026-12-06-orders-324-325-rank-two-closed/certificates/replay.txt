@@ -1,0 +1,7 @@
+(324, 40, 46, 3, 36, 48, 2, 146, 175, 117) old bases 9 new edge states 10 integrality 0
+(324, 43, 46, 6, 36, 48, 2, 101, 220, 92) old bases 9 new edge states 10 integrality 0
+(324, 49, 52, 6, 42, 54, 2, 106, 215, 66) old bases 21 new edge states 9 integrality 0
+(324, 85, 88, 12, 72, 90, 2, 33, 288, 260) old bases 64 new edge states 7 integrality 1
+(325, 60, 62, 5, 53, 65, 2, 102, 220, 108) old bases 31 new edge states 6 integrality 0
+(325, 72, 75, 5, 65, 78, 2, 70, 252, 272) old bases 38 new edge states 6 integrality 0
+all six remaining rank-two spectra excluded (four at 324, two at 325)
