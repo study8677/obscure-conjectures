@@ -1,0 +1,25 @@
+nonwhole (9,11)-only roster counts for m=3,4,5,6: [1, 2, 2, 2]
+analytic: all-nine m=5,6,8 and five-host mixed excluded
+(1, ((0, 0, 1), (0, 1, 0), (1, 0, 0))): exact masks=1704; margin=10000
+(2, ((0, 0, 2), (0, 2, 0), (2, 0, 0))): exact masks=1704; margin=9950
+(2, ((0, 0, 2), (1, 1, 0), (1, 1, 0))): exact masks=1704; margin=10000
+(2, ((0, 1, 1), (1, 0, 1), (1, 1, 0))): exact masks=1704; margin=10000
+(3, ((0, 0, 3), (0, 3, 0), (3, 0, 0))): exact masks=1704; margin=10000
+(3, ((0, 0, 3), (1, 2, 0), (2, 1, 0))): exact masks=1704; margin=9728
+(3, ((0, 1, 2), (1, 1, 1), (2, 1, 0))): exact masks=1704; margin=10000
+(3, ((0, 1, 2), (1, 2, 0), (2, 0, 1))): exact masks=1704; margin=10000
+(3, ((1, 1, 1), (1, 1, 1), (1, 1, 1))): exact masks=1704; margin=10000
+(4, ((0, 0, 4), (0, 4, 0), (4, 0, 0))): exact masks=1704; margin=10000
+(4, ((0, 0, 4), (1, 3, 0), (3, 1, 0))): exact masks=1704; margin=10000
+(4, ((0, 0, 4), (2, 2, 0), (2, 2, 0))): exact masks=1704; margin=10000
+(4, ((0, 1, 3), (1, 2, 1), (3, 1, 0))): exact masks=1704; margin=9950
+(4, ((0, 1, 3), (1, 3, 0), (3, 0, 1))): exact masks=1704; margin=10000
+(4, ((0, 1, 3), (2, 1, 1), (2, 2, 0))): exact masks=1704; margin=10000
+(4, ((0, 2, 2), (2, 0, 2), (2, 2, 0))): exact masks=1704; margin=10000
+(4, ((0, 2, 2), (2, 1, 1), (2, 1, 1))): exact masks=1704; margin=10000
+(4, ((1, 1, 2), (1, 2, 1), (2, 1, 1))): exact masks=1704; margin=10000
+all 18 six-host mixed bases excluded; 30672 masks; minimum margin 9728
+whole mixed: only one connected roster survives local nine-host incidence; its eleven-host triangles contradict 104 < 258
+no pure degree-three component can contain a nine-host
+whole pure-three without nine: six-host rosters contain an eleven-host and are impossible
+only four larger hosts remain for a whole pure-three component
