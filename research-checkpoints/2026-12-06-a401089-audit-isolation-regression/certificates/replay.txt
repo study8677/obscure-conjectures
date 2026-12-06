@@ -1,0 +1,3 @@
+build + audit ordinary declaration PASS
+exact build cannot borrow the audit's import PASS
+instrumented audit rejects a local axiom PASS
