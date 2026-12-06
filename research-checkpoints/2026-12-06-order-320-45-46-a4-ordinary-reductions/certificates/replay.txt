@@ -1,0 +1,2 @@
+allowed attached (weight, pairs, local axes): [(12, 4, 9), (12, 5, 8), (12, 6, 7), (14, 6, 9), (14, 7, 8), (16, 8, 9)]
+nonbipartite simple bases: only K8 or 9..12 axes remain
