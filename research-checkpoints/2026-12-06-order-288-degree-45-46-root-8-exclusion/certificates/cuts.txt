@@ -1,0 +1,5 @@
+(26, 1, 21) aggregate states rejected 70 minimum positive common-neighbor gap 540
+(26, 2, 20) aggregate states rejected 4806 minimum positive common-neighbor gap 280
+(26, 3, 19) aggregate states rejected 7346 minimum positive common-neighbor gap 237
+Every mode with k<=26 has been excluded, contradicting the cut.
+EXCLUDED
