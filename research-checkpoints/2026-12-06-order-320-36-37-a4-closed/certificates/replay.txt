@@ -1,0 +1,14 @@
+eb8e634583ff3473937a982aa2c6a742a17b0d00c828714379c516e551d7f82e  raw
+bf4f5e5b72463e294b3dda81ad0e1700c6c146c3869421bac7c41848762a94fa  ret
+320-36-37-a4-H276 min determinant 508486 bases 11577
+mod11 5
+mod13 1
+mod17 2
+mod3 324
+mod5 221
+mod7 77
+retain 1826
+ring512 871
+ring81 15
+scalar 8235
+bases=1826; exact exclusions=1826; residual=0; branch nodes=1826
