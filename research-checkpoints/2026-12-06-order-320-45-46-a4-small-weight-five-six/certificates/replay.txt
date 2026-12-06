@@ -1,0 +1,2 @@
+no weight-six host; weight-five hosts adjacent to weight seven require at least two weight elevens
+no component with all smaller hosts of weight five
