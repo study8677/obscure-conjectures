@@ -1,0 +1,4 @@
+p=1, ports=8, other attachment pairs=0, total axes=11
+p=2, ports=6, other attachment pairs=1, total axes=11
+p=3, ports=4, other attachment pairs=2, total axes=11
+p=4, ports=2, other attachment pairs=3, total axes=11
