@@ -1,0 +1,4 @@
+41/42 small-host family impossible: 3128 mixed edges required, cap 3106
+41/42 remaining weight-18 host count at least 4
+45/46 root 6: a K8 base would leave 20 highs; one or two large hosts cannot supply them.
+Both rows now require bipartite bases; neither spectrum is excluded.
