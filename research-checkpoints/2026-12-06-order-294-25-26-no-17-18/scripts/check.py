@@ -5,8 +5,11 @@ assert H==2*p and n==4*(19-(H-4))
 assert H-2-2==H-4
 single=d*14-42
 dots=F(H*single,p)
-trace=2*dots-(H-9)*n
-assert trace==212
+mixed_edge_offset,mixed_nonedge_offset=4,2
+common=8
+constant=2*common-mixed_edge_offset-mixed_nonedge_offset
+trace=2*dots-constant*n
+assert trace==192
 bound=trace/n
 assert bound>2
 square=bound**2+4*p+(bound+2*p)**2/(n-p-1)
