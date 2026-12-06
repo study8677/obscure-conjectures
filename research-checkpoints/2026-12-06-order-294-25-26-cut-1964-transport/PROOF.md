@@ -1,0 +1,3 @@
+# Transport exclusions at mixed cut 1964
+
+Start with the [structural-first census](../2026-12-06-order-294-25-26-cut-1964-first/PROOF.md). The [transport inequality system](../2026-12-06-order-294-25-26-cut-1968-transport/PROOF.md) applies at the same spectrum and vertex populations, setting the cut to 1964. For each stored sparse integer vector the replay checks nonnegative multipliers on inequality rows, nonnegative coefficients in all nonnegative variables, and a strictly negative right-hand side. Hence each vector certifies impossibility for its exact input histogram. No additional structural rule is applied during this replay. A histogram with no stored vector is retained, without any assertion that it is realizable.
