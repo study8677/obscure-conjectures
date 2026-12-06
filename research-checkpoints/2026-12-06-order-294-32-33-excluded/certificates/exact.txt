@@ -1,0 +1,5 @@
+Every high has at least 16 high neighbors; attachments share more than the codegree cap 15.
+Preliminary ordinary: [(7, 11), (8, 10), (8, 12), (9, 9), (9, 11), (10, 10)]
+Ordinary modes: 0.
+E6 excluded; E7 16-regular component sizes after dual norm integrality: [27]
+Total highs 124 not divisible by 27; spectrum excluded.
