@@ -1,0 +1,20 @@
+{
+  "modular_weights": [
+    0,
+    128,
+    8,
+    232,
+    0,
+    247,
+    244,
+    248,
+    253,
+    240,
+    0
+  ],
+  "modulus": 256,
+  "rank_one_low_capacity": 606,
+  "rank_one_needed_incidence": 618,
+  "rank_three_basis_index": 515,
+  "target_residue": 128
+}

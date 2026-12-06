@@ -1,0 +1,178 @@
+// Exact rational Gram basis and admissible code enumeration. All arithmetic integral.
+#include <bits/stdc++.h>
+using namespace std;using I=long long;
+using V=array<I,6>;using M=array<V,6>;
+I det(M g,int n){
+ if(n==0)return 1;
+ I prev=1;
+ for(int j=0;j+1<n;j++){
+  if(g[j][j]==0){
+   int k=j+1;while(k<n&&!g[k][j])k++;if(k==n)return 0;
+   swap(g[j],g[k]);for(int a=0;a<n;a++)g[j][a]=-g[j][a];
+  }
+  I p=g[j][j];
+  for(int a=j+1;a<n;a++)for(int b=j+1;b<n;b++)
+   g[a][b]=(g[a][b]*p-g[a][j]*g[j][b])/prev;
+  prev=p;
+ }
+ return g[n-1][n-1];
+}
+I adj(const M&G,int n,int i,int j){
+ M A{};for(int a=0,x=0;a<n;a++)if(a!=j){for(int b=0,y=0;b<n;b++)if(b!=i)A[x][y++]=G[a][b];x++;}
+ return ((i+j)%2?-1:1)*det(A,n-1);
+}
+I cs(int n,int r){I a=1;for(int k=1;k<=r;k++)a=a*(n-k+1)/k;return a;}
+I root(I x){I a=sqrtl(x);while((a+1)*(a+1)<=x)a++;while(a*a>x)a--;return a;}
+struct C {int r,S,low,high,l,h,mod,off,e,f;int L[2][2];int basis;};
+C get(string v){
+ if(v=="315-101-102-a15")return {1,6210,6,309,5,20,1,28,101,102,{{-41, -42}, {-42, -43}},1};
+ if(v=="315-38-42-a1")return {3,1496,138,177,12,16,1,5,38,42,{{-5, -5}, {-5, -9}},-1};
+ if(v=="315-40-42-a3")return {3,1344,168,147,10,16,1,5,40,42,{{-5, -7}, {-7, -9}},-1};
+ if(v=="315-55-56-a3")return {2,7866,212,103,47,56,3,28,55,56,{{-31, -34}, {-34, -37}},0};
+ if(v=="315-60-61-a14")return {2,1519,233,82,6,20,1,9,60,61,{{-21, -22}, {-22, -23}},1};
+ if(v=="315-66-67-a1")return {3,4278,81,234,40,41,1,14,66,67,{{-14, -14}, {-14, -15}},1};
+ if(v=="315-67-68-a12")return {3,2436,126,189,16,28,1,12,67,68,{{-22, -23}, {-23, -24}},1};
+ if(v=="315-67-68-a6")return {3,10368,302,13,98,116,3,40,67,68,{{-52, -55}, {-55, -58}},0};
+ if(v=="315-70-72-a5")return {2,4060,133,182,20,30,1,15,70,72,{{-17, -19}, {-19, -21}},1};
+ if(v=="315-71-72-a6")return {2,3933,264,51,24,30,1,15,71,72,{{-19, -20}, {-20, -21}},0};
+ if(v=="315-72-73-a15")return {2,7380,211,104,32,77,3,40,72,73,{{-79, -82}, {-82, -85}},1};
+ if(v=="315-80-82-a9")return {2,13725,180,135,64,118,3,56,80,82,{{-74, -80}, {-80, -86}},1};
+ if(v=="315-93-96-a2")return {2,8448,124,191,50,56,1,28,93,96,{{-28, -29}, {-29, -32}},1};
+ if(v=="315-94-96-a3")return {2,8265,185,130,50,56,1,28,94,96,{{-28, -30}, {-30, -32}},0};
+ throw runtime_error(v);
+}
+int main(int argc,char**argv){
+ if(argc<2)return 1;string label=argv[1];C c=get(label);int r=c.r;
+ int min_cut=argc>2?atoi(argv[2]):0,max_cut=argc>3?atoi(argv[3]):r;
+ int min_first=argc>4?atoi(argv[4]):-100,max_first=argc>5?atoi(argv[5]):100;
+ int min_second=argc>6?atoi(argv[6]):-100,max_second=argc>7?atoi(argv[7]):100;
+ int min_third=argc>8?atoi(argv[8]):-100,max_third=argc>9?atoi(argv[9]):100;
+ I U=1;for(int i=0;i<r;i++)U*=c.h;
+ vector<bool> sf(U+1,false);
+ for(I x=1;x<=U;x++){
+  I y=x,g=gcd(y,(I)c.S);
+  while(g>1){y/=g;g=gcd(y,(I)c.S);}
+  I k=root(y);sf[x]=k*k==y;
+ }
+ I top=1,base=c.S;
+ for(int i=1;i<r;i++)top*=c.S;
+ if(c.basis==0)base-=c.high*c.h;
+ if(c.basis==1)base-=c.low*c.l;
+ I bins=cs(c.low+c.high,r);
+ if(c.basis==0)bins=cs(c.low,r);
+ if(c.basis==1)bins=cs(c.high,r);
+ if(c.basis==2){base=c.high*c.h-(r-2)*c.S;bins=2*(cs(c.high,r)+c.low*cs(c.high,r-1));}
+ if(c.basis==3){base=c.low*c.l-(r-2)*c.S;bins=2*(cs(c.low,r)+c.high*cs(c.low,r-1));}
+ I minD=(top*base+bins-1)/bins;
+ int q[2]={c.l,c.h};
+ auto mod=[&](I x){int a=x%c.mod;return a>=0?a:a+c.mod;};
+ auto solve=[&](I x){return x+mod(-c.off-x);};
+ vector<pair<int,int>> E;for(int j=1;j<r;j++)E.push_back({0,j});
+ for(int j=2;j<r;j++)for(int i=1;i<j;i++)E.push_back({i,j});
+ I found=0;
+ for(int cut=min_cut;cut<=max_cut;cut++){
+  if((c.basis==1&&cut)||(c.basis==0&&cut!=r)||(c.basis==2&&cut>1)||(c.basis==3&&cut<r-1))continue;
+  V t{};M G{};
+  for(int j=0;j<r;j++){t[j]=j>=cut;G[j][j]=q[t[j]];}
+  vector<V> ps;V p{};iota(p.begin(),p.end(),0);
+  do{bool ok=true;for(int j=0;j<r;j++)ok=ok&&t[p[j]]==t[j];if(ok)ps.push_back(p);}
+  while(next_permutation(p.begin(),p.begin()+r));
+  if(ps.empty())throw runtime_error("incomplete basis permutations");
+  function<void(int)> visit=[&](int k){
+   if(k<(int)E.size()){
+    auto [i,j]=E[k];I a=c.L[t[i]][t[j]],b=root(q[t[i]]*q[t[j]]-1);
+    if(!i&&j>1&&t[j]==t[j-1])a=max(a,G[i][j-1]);
+    if(!k){a=max(a,(I)min_first);b=min(b,(I)max_first);}
+    if(k==1){a=max(a,(I)min_second);b=min(b,(I)max_second);}
+    if(k==2){a=max(a,(I)min_third);b=min(b,(I)max_third);}
+    if(k && (cut==0||cut==r)) a=max(a,G[0][1]);
+    for(I x=solve(a);x<=b;x+=c.mod){
+     G[i][j]=G[j][i]=x;
+     if(i==j-1&&j<r-1&&det(G,j+1)<=0)continue;
+     visit(k+1);
+    }
+    return;
+   }
+   I D=det(G,r);
+   if(D<minD||D>U||!sf[D])return;
+   for(auto p:ps)for(auto [i,j]:E){
+    if(G[p[i]][p[j]]<G[i][j])return;
+    if(G[p[i]][p[j]]>G[i][j])break;
+   }
+   M A{};for(int i=0;i<r;i++)for(int j=i;j<r;j++)A[i][j]=A[j][i]=adj(G,r,i,j);
+   const bool fastRank5 = true;
+   array<M,6> partA{}; V partD{}; array<V,2> bounds{};
+   for(int a=0;a<2;a++)for(int k=0;k<r;k++)bounds[a][k]=root((I)q[a]*q[t[k]]);
+   if(fastRank5){
+    for(int k=0;k<r-1;k++){
+     partD[k]=det(G,k+1);
+     if(partD[k]<=0)throw runtime_error("non-positive prefix minor");
+     for(int i=0;i<=k;i++)for(int j=i;j<=k;j++)
+      partA[k][i][j]=partA[k][j][i]=adj(G,k+1,i,j);
+    }
+   }
+   V w{};vector<V> pool[2];
+   for(int a=0;a<2;a++){
+    auto accept=[&](I x){
+     int k=r-1;
+     if(x<c.L[a][t[k]]||x*x>(I)q[a]*q[t[k]]||mod(x+c.off)|| (a==t[k]&&x==q[a]))return;
+     w[k]=x;
+     for(int i=0;i<r;i++){
+      bool bounded=(c.basis==-1)||(c.basis==a)||(c.basis==2&&(a||!cut||!t[i]))||(c.basis==3&&(!a||cut==r||t[i]));
+      if(bounded){I u=0;for(int j=0;j<r;j++)u+=A[i][j]*w[j];if(abs(u)>D)return;}
+     }
+     pool[a].push_back(w);
+    };
+    auto div_floor=[](I a0,I b0){I q0=a0/b0;return q0-(a0%b0<0);};
+    auto div_ceil=[](I a0,I b0){I q0=a0/b0;return q0+(a0%b0>0);};
+    auto code=[&](auto&& self,int k)->void {
+     if(k<0||k>=r||k>=6)throw runtime_error("prefix coordinate out of range");
+     const auto &F=(k==r-1?A:partA[k]);
+     I aa=F[k][k],bb=0,cc=-q[a]*(k==r-1?D:partD[k]);
+     for(int i=0;i<k;i++){bb+=F[i][k]*w[i];for(int j=0;j<k;j++)cc+=F[i][j]*w[i]*w[j];}
+     I disc=bb*bb-aa*cc;if(disc<0)return;
+     I s=root(disc);
+     if(k==r-1){
+      if(s*s!=disc)return;
+      if((-bb+s)%aa==0)accept((-bb+s)/aa);
+      if(s&&(-bb-s)%aa==0)accept((-bb-s)/aa);
+      return;
+     }
+     I lo=max((I)c.L[a][t[k]],div_ceil(-s-bb,aa));
+     I hi=min(bounds[a][k],div_floor(s-bb,aa));
+     for(I x=solve(lo);x<=hi;x+=c.mod){
+      if(a==t[k]&&x==q[a])continue;
+      w[k]=x;self(self,k+1);
+     }
+    };
+    if(fastRank5){code(code,0);}else{
+    function<void(int)> code=[&](int k){
+     if(k==r-1){
+      I aa=A[k][k],bb=0,cc=-q[a]*D;
+      for(int i=0;i<k;i++){bb+=A[i][k]*w[i];for(int j=0;j<k;j++)cc+=A[i][j]*w[i]*w[j];}
+      I disc=bb*bb-aa*cc;if(disc<0)return;
+      I s=root(disc);if(s*s!=disc)return;
+      if((-bb+s)%aa==0)accept((-bb+s)/aa);
+      if(s&&(-bb-s)%aa==0)accept((-bb-s)/aa);
+      return;
+     }
+     I z=root((I)q[a]*q[t[k]]);
+     for(I x=solve(c.L[a][t[k]]);x<=z;x+=c.mod){
+      if(a==t[k]&&x==q[a])continue;
+      w[k]=x;code(k+1);
+     }
+    };
+    code(0);
+    }
+    if(pool[a].empty()&&((!a&&!cut)||(a&&cut==r)))return;
+   }
+   ++found;
+   for(int i=0;i<r;i++)for(int j=0;j<r;j++)cout<<G[i][j]<<' ';
+   cout<<D<<' '<<cut<<' '<<pool[0].size()<<' '<<pool[1].size()<<' ';
+   for(auto& P:pool)for(auto v:P)for(int j=0;j<r;j++)cout<<v[j]<<' ';
+   cout<<'\n';
+  };
+  visit(0);
+ }
+ cerr<<label<<" min determinant "<<minD<<" bases "<<found<<'\n';
+}
