@@ -1,0 +1,5 @@
+# Exact degree-histogram reduction at cut 1976
+
+Regenerate the [compiled lattice and moment screen](../2026-12-06-order-294-25-26-cut-1976-first-screen/PROOF.md), which yields 152,818 histograms out of 15,787,891. The [structural filter](../2026-12-06-order-294-25-26-cut-1976-sparse-histograms/PROOF.md) excludes 69,775 of these. Apply the exact [simultaneous group-constraint verifier](../2026-12-06-order-294-25-26-cut-1982/PROOF.md) to the rest. The checker reconstructs the same constraint rows, combining the sparse dual weights by group before forming edge coefficients. For an unordered edge column, it sums each endpoint's degree coefficient into the other endpoint's class, the weighted third-moment coefficient, the capacity coefficient, and both endpoint contributions to the convex norm supports. Internal edges contribute twice. It verifies each variable coefficient nonnegative and the combined right-hand side strictly negative, with unrestricted multipliers only on equalities.
+
+These tests exclude another 82,521 histograms and print the 522 still possible as necessary candidates only. None is asserted realizable, and the cut bound remains 1976.
