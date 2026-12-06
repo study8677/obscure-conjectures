@@ -1,0 +1,4 @@
+connected high subgraph: mixed degrees [22, 24, 26, 28, 30, 32, 34] and possible even E8 center norms [2, 4]
+norm-2 slice 56 roots in 28 opposite-compatibility pairs
+norm-4 incompatibility graph: 64 vertices, degree 7, odd cycle [0, 126, 3, 120, 15, 96, 63, 0]
+independent set size at most 31

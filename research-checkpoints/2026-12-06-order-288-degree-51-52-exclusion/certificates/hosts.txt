@@ -1,0 +1,30 @@
+row (288, 51, 52, (2, 48, 54), (4, 95, 188), 32)
+cut_upper 1536; some high k <= 35; edge_cap 46; nonedge_cap 44; mixed_cap 43; T0 1161; mixed_deficit 2
+  k=21: impossible triangle parity
+retained ordinary 22 1 31
+retained ordinary 22 2 30
+  k=22: assessed 16 ordinary modes {'retained': 2, 'small_side_deficit': 14}
+  k=23: impossible triangle parity
+retained ordinary 24 1 29
+retained ordinary 24 2 28
+  k=24: assessed 15 ordinary modes {'retained': 2, 'small_side_deficit': 13}
+  k=25: impossible triangle parity
+retained ordinary 26 1 27
+  k=26: assessed 14 ordinary modes {'retained': 1, 'small_side_deficit': 13}
+  k=27: impossible triangle parity
+retained ordinary 28 1 25
+  k=28: assessed 13 ordinary modes {'retained': 1, 'small_side_deficit': 12}
+  k=29: impossible triangle parity
+retained ordinary 30 1 23
+  k=30: assessed 12 ordinary modes {'retained': 1, 'small_side_deficit': 11}
+  k=31: impossible triangle parity
+retained ordinary 32 1 21
+  k=32: assessed 11 ordinary modes {'retained': 1, 'small_side_deficit': 10}
+  k=33: impossible triangle parity
+retained attachment 34 20 9
+retained ordinary 34 1 19
+  k=34: assessed 10 ordinary modes {'retained': 1, 'small_side_deficit': 9}
+  k=35: impossible triangle parity
+Attached host forces ordinary weight 20, which has no ordinary mode.
+Every high belongs to a unique large host; exact size list [19, 21, 23, 25, 27, 28, 29, 30, 31] cannot sum to 32
+EXCLUDED
