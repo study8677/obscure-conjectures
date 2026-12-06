@@ -1,0 +1,4 @@
+(324, 44, 45, 6, 36, 48, 3, 71, 249, 270) [('box', 349), ('lattice', 1), ('neighbor', 41), ('two_anchor', 4)] all bases excluded
+(324, 51, 52, 12, 38, 54, 3, 42, 278, 120) [('box', 667), ('lattice', 37), ('neighbor', 25), ('two_anchor', 2)] all bases excluded
+(325, 60, 62, 3, 55, 65, 3, 75, 246, 312) [('box', 795)] all bases excluded
+three rank-three spectra excluded at orders 324 and 325
