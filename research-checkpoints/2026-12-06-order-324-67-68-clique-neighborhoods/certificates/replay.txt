@@ -1,0 +1,2 @@
+degree 67/68: [('box', 1015), ('clique_neighbors', 1), ('lattice', 63), ('neighbor', 12)]
+all bases excluded, including 45 supports of the final basis
