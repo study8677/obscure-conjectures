@@ -1,0 +1,3 @@
+attached component: <=12 axes; exactly one attached host
+a second center-one axis needs >=15 axes; a degree-one ordinary port contradicts odd mixed degree
+both order-320 degree-25/26 spectra excluded
