@@ -1,0 +1,5 @@
+# Packing and transport exclusions at mixed cut 1956
+
+Begin with the [projection-screen ledger](../2026-12-06-order-294-25-26-cut-1956-projection/PROOF.md). The [uniform component inventory](../2026-12-06-order-294-unrestricted-q-cap23/PROOF.md) applies to all q at h≤23. With b=2+g−2q, a16=120+q−2g and g+q≤115, the nonnegativity of b gives q≤39. The same [integer rank-packing rules](../2026-12-06-order-294-25-26-cut-1962-first/PROOF.md) for disjoint ordinary and exceptional components leave only (q,g)=(0,60),(22,60),(24,72),(26,73) at rank at most 85 in that scope. The exact filter removes all h≤23 rows outside those cases and does not apply a packing restriction to h=25 rows.
+
+On the remaining 300 rows, apply the [transport inequalities](../2026-12-06-order-294-25-26-cut-1968-transport/PROOF.md) at C=1956. The integer replay verifies every sparse form: nonnegative multipliers on inequality rows, nonnegative column coefficients, and a strictly negative combined right-hand side. It retains the uncovered rows without asserting that they are realizable. This stage does not settle cut 1956.
