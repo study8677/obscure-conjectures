@@ -1,0 +1,7 @@
+# Excluding order 312
+
+The [exact spectral and rank-one screens](../2026-12-06-orders-311-315-rank-one/PROOF.md) leave fifteen order-312 rows. Eight are excluded by the same [marked high neighbor cut screen](../2026-12-06-orders-297-300-marked-high-exclusions/PROOF.md), using \(c-h=2\), the cut upper bound, and exact projector and common-neighbor constraints. The regenerated marked log is in [screen.json](certificates/screen.json).
+
+The other seven rows are checked by the [integral tight-frame enumeration](../2026-12-06-order-304-three-small-rank/PROOF.md) and the [exact moment witness replay](../2026-12-06-orders-296-299-exclusions/PROOF.md). For each row, the code uses a maximum basis of a degree class if that class's frame trace exceeds \((r-1)S\), and a maximum unrestricted basis otherwise. It applies the determinant and squareclass bounds, then enumerates the integer norm codes. The degree 48/49 row with least root 6, the 70/75 row, and the 74/75 row have no permissible opposite-norm code. The remaining four rows give respectively 4, 29, 141 and 2 bases, each closed by the supplied exact certificates (185 verified branch nodes total). The [replay log](certificates/replay.txt) lists the outcomes for every row.
+
+Thus order 312 is impossible. Orders 313 and 314 were already excluded separately, so the consecutive lower bound is now 315. The overall §8 existence question remains open.

@@ -1,0 +1,15 @@
+survivor 312 30 33 integer (2, 26, 36) (2, 142, 167) 116 : retain
+survivor 312 31 34 integer (4, 26, 36) (6, 51, 254) 274 : retain
+survivor 312 36 37 integer (8, 27, 39) (7, 32, 272) 296 : retain
+survivor 312 42 46 integer (2, 39, 48) (4, 116, 191) 149 : retain
+survivor 312 44 50 integer (3, 40, 52) (2, 141, 168) 109 : retain
+survivor 312 46 49 integer (2, 42, 52) (3, 101, 207) 220 : retain
+survivor 312 48 49 integer (4, 42, 52) (3, 101, 207) 42 : retain
+survivor 312 48 49 integer (6, 40, 52) (2, 89, 220) 36 : retain
+survivor 312 56 62 integer (3, 52, 64) (2, 142, 167) 101 : retain
+survivor 312 70 75 integer (2, 66, 78) (2, 63, 246) 302 : retain
+survivor 312 71 76 integer (6, 64, 78) (2, 63, 246) 216 : retain
+survivor 312 73 74 integer (2, 68, 78) (2, 115, 194) 180 : retain
+survivor 312 74 75 integer (6, 66, 78) (2, 76, 233) 114 : retain
+survivor 312 75 76 integer (12, 62, 78) (3, 23, 285) 292 : retain
+survivor 312 80 86 integer (1, 78, 88) (2, 194, 115) 49 : retain
