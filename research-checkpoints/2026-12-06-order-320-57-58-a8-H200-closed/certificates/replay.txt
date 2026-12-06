@@ -1,0 +1,2 @@
+required projected center cost >= 40/7; full squared norm = 16/3
+degree 57/58 with roots 8,48,60 and 200 highs excluded
