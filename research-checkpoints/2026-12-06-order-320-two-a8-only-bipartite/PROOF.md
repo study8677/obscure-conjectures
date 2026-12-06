@@ -1,0 +1,36 @@
+# Two least-root-eight rows at order 320: only bipartite simple bases remain
+
+Consider the two rows of order 320 with degrees and roots respectively \(49/50;(8,40,52)\) and \(57/58;(8,48,60)\), with 84 and 200 highs. Write \(Q=cI-L\) and \(P=(L-bI)(L-cI)-(bc/320)J\). High/low \(Q\)-diagonals are 2/3, and the high/low \(P\)-diagonals are respectively \(47/2,31/2\) and \(29,21\). The high nonedge caps are 30 and 38, the mixed edge caps are 32 and 40, and each mixed neighbor costs a high at least five units of \(P\)-deficit. The paired trace identities are \(2T=1712-k\) and \(2T=2436-k\); together with the deficit budgets \(8(47/2),8(29)\), these give even mixed degrees \(k\le36,46\). Thus the induced high degree is even and at least 14 and 12, respectively.
+
+## No exceptional components
+
+E6 has at most ten compatible neighbors, and E8 is excluded by the familiar [integer-center argument](../2026-12-06-order-320-37-38-a4-no-e6-e8-nonbipartite/PROOF.md) since both high counts exceed 36. For E7, a center in its root lattice is excluded in exactly the same way: its projected norm square \(s\) is strictly below \(320/c\) because an outside high exists, and its integer pairings would have sum \(cs\) but squared sum at most \((c-8)s+8s^2/(320/c)<cs\). Thus its center lies in the nontrivial dual coset. The [center census](../2026-12-06-order-320-two-a4-e7-minuscule-centers/PROOF.md) applies without any other parameter changes: it established that over the entire relaxed bound \(s\le8\), for even induced high degrees between ten and sixteen, only the minimal center square \(3/2\) is possible. The [short-dual capacity replay](../2026-12-06-order-320-two-a4-no-e7/PROOF.md) rejects every selected high subset at that center by the individual mixed-degree bound alone whenever the full high degree is 46. The required mixed degrees are even larger at full degrees 50 and 58, while the same compatible low projection types and capacities apply. Hence no E7 exists.
+
+## No ordinary attachments
+
+For a host of weight \(J\) with opposite pairs, each opposite high has mixed degree \(c-J\) and the pair has \(J-2\) common high neighbors. The high nonedge caps give at most \(32-J\) or \(40-J\) common lows. Hence at least 40 half-lows meet just one high of any opposite pair. With \(p\) pairs the \(j=J+1-p\) local axes and residual-center direction use squared norm \(j/4+\delta\) for a half-low, where \(\delta=13/268\) or \(3/52\), respectively. In both rows \(J\) is even and at least 16 or 14, respectively, so \(j\ge8\); the norm bound gives \(j\le11\). At \(j=10,11\) the sign words have the distance sets \(\{3,4,5,6\}\) and \(\{4,6\}\), respectively, and the [Krawtchouk cap](../2026-12-06-order-320-45-46-a4-ordinary-reductions/PROOF.md) is sixteen, inconsistent with 40. Therefore \(j\le9\) and \(J\le16\).
+
+In the first row this forces \(J=16,p=8\), a pure paired host. In the second row \(J=14,16\) and \(p\ge6\). The [connected half-integral support argument](../2026-12-06-order-320-25-26-closed/PROOF.md) gives at most twelve total axes and alternating center entries zero and one in a component containing an attachment. Two attached hosts would exceed twelve axes (at least twelve pendants and two hosts). There is no additional center-one axis without a pair: its edge to a nonmixed center-zero axis has neither endpoint carrying pairs, and their weight sum is at least \(60-46=14\), already beyond the entire axis budget even before counting the six pendants. Thus the only center-one axis is the attached host. A single edge from it to a nonmixed center-zero axis would give that other endpoint degree one, making the mixed count \(60-J-1\) odd, impossible. Hence the second row also has only pure paired hosts, of weight 14 or 16.
+
+For a pure paired host, its balanced sign words on \(p=7,8\) axes obey exactly the distance and residual rules in the [Walsh obstruction](../2026-12-06-order-320-37-38-a4-no-attachments/PROOF.md). Indeed the allowable distances are \(1,\ldots,6\) or \(2,\ldots,6\), respectively; distance six forces identical residuals by Cauchy. For \(p=7\), distances one and five force respectively adjacency and nonadjacency, so a word incident to a distance-six pair has no distance-one neighbor. The Walsh bound therefore gives size at most 40, and the sharpened argument in that proof excludes 38 and 40. For \(p=8\) the sharpened Walsh upper bound is \(384/11\). Neither permits 40 words. This excludes every ordinary attachment.
+
+## No nonbipartite simple bases
+
+For a connected nonbipartite base on \(t\) axes, its span is all those coordinates and the projected center is the half-ones vector. Let \(m\) be its number of highs. Their projected sum and square each contribute \(2m\); all other highs project to zero. The total coordinate sum for all vertices is \((c/2)t\). The trace of the frame on the base span equals \(dt+\lambda\operatorname{tr}_U R\), where \(d=109/8,57/4\) and \(\lambda=32,40\), respectively; \(R\) is the rank-four least-root spectral projector in the Gram space. Indeed the baseline is 12 and the top-center contribution per axis is \((c-12)/(4(320/c))\). For \(t\ge12\), each projected square is at least its coordinate sum: integer coordinates satisfy this termwise; half-integral nonintegers are impossible for \(t>12\), and at \(t=12\) use norm three and center product one, hence sum two. But \((c/2)t>dt+4\lambda\) for \(t\ge12\) in either row, contradiction.
+
+To deal with the remaining \(t\), use the [zero-projection energy count](../2026-12-06-order-320-37-38-a4-no-e6-e8-nonbipartite/PROOF.md). Write \(H\) for the total high count, \(q_h,q_l\) for the high/low \(P\)-diagonals, and \(s_v,q_v^*\) for an active low's projected coordinate sum and square. Lows projecting to zero number
+\[
+(320-H)-((c/2)t-2m)+\sum_{\rm active}(s_v-1).
+\]
+Their \(P\)-energy together with the outside highs cannot exceed \(\lambda c\,\operatorname{tr}_{U^\perp}R\). Subtracting this budget from the required energy gives
+\[
+q_hH+q_l(320-H)-4\lambda c+
+  (2q_l-q_h)m+
+  \bigl(c(c/2-d)-q_lc/2\bigr)t+
+  \sum_{\rm active}\bigl(cq_v^*-(c-q_l)s_v-q_l\bigr) .
+\]
+This must be nonpositive. The constants, coefficients of \(m\), and coefficients of \(t\) are respectively \((-1024,15/2,481/2)\) and \((-1280,13,315)\).
+
+In the first row \(t\ge9\) by the endpoint sum \(52-k\ge16\); in the second \(t\ge8\) by \(60-k\ge14\). Integral active lows have entries zero or \(\pm1\); their summand is nonnegative, since with \(u\) positives and \(v\) negatives it is \(q_l(u-1)+(2c-q_l)v\) and \(u+v\ge1\). All half entries have magnitude \(1/2\). With \(r\) negative signs their summand is \(ct/4-(c-q_l)(t/2-r)-q_l\). There are at most \(\binom tr\) half-lows of each sign count \(r\) for negative summands: for \(t\ge9\) the local square already exceeds two so words cannot repeat; at \(t=8\), only \(r=0,1\) give negative summands, and those have nonzero residual-center pairing, again preventing repeated projections. Summing the negative terms with these multiplicity bounds, and even dropping the positive \(m\)-term, gives a strictly positive difference at each of the remaining \(t\)'s, as checked exactly. Hence no such base exists.
+
+Both spectra now have only attachment-free bipartite simple line bases as possible high components. Neither full spectrum is yet excluded.

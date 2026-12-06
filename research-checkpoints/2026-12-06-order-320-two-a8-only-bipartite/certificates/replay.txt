@@ -1,0 +1,8 @@
+52 9 1683/2
+52 10 998
+52 11 4521/4
+60 8 1039
+60 9 1291
+60 10 1534
+60 11 1768
+both rows: only attachment-free bipartite simple line bases remain
