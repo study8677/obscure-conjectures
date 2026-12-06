@@ -1,0 +1,1 @@
+1958 rank-85 q14/g61 layout: (0, 2, 2, (2, 2), (2,), 85) ; K11 mask sizes ruled out: [3, 6, 9]
