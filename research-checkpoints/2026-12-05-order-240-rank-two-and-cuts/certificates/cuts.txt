@@ -1,0 +1,39 @@
+row (240, 27, 28, (6, 20, 30), (6, 35, 198), 196)
+cut_upper 1078; some high k <= 5; edge_cap 18; nonedge_cap 12; mixed_cap 13; T0 447/2; mixed_deficit 4
+  k=0: impossible triangle parity
+  k=1: all 14 ordinary modes impossible {'high_triangle': 6, 'weight': 8}
+  k=2: impossible triangle parity
+  k=3: all 13 ordinary modes impossible {'high_triangle': 6, 'small_side_deficit': 1, 'weight': 6}
+  k=4: impossible triangle parity
+  k=5: all 12 ordinary modes impossible {'high_triangle': 5, 'mixed_triangle': 1, 'small_side_deficit': 2, 'weight': 4}
+EXCLUDED
+row (240, 35, 38, (4, 30, 40), (3, 65, 171), 134)
+cut_upper 2367; some high k <= 8; edge_cap 28; nonedge_cap 22; mixed_cap 17; T0 498; mixed_deficit 8
+  k=0: all 20 ordinary modes impossible {'high_triangle': 11, 'weight': 9}
+  k=1: impossible triangle parity
+  k=2: all 19 ordinary modes impossible {'high_triangle': 12, 'weight': 7}
+  k=3: impossible triangle parity
+  k=4: all 18 ordinary modes impossible {'high_triangle': 13, 'weight': 5}
+  k=5: impossible triangle parity
+  k=6: all 17 ordinary modes impossible {'high_triangle': 12, 'small_side_deficit': 2, 'weight': 3}
+  k=7: impossible triangle parity
+  k=8: all 16 ordinary modes impossible {'high_triangle': 12, 'small_side_deficit': 3, 'weight': 1}
+EXCLUDED
+row (240, 35, 38, (4, 30, 40), (4, 38, 197), 212)
+cut_upper 989; some high k <= 4; edge_cap 28; nonedge_cap 22; mixed_cap 17; T0 498; mixed_deficit 8
+  k=0: all 20 ordinary modes impossible {'high_triangle': 11, 'weight': 9}
+  k=1: impossible triangle parity
+  k=2: all 19 ordinary modes impossible {'high_triangle': 12, 'weight': 7}
+  k=3: impossible triangle parity
+  k=4: all 18 ordinary modes impossible {'high_triangle': 13, 'weight': 5}
+EXCLUDED
+row (240, 50, 53, (1, 48, 55), (3, 47, 189), 218)
+cut_upper 1099; some high k <= 5; edge_cap 46; nonedge_cap 43; mixed_cap 41; T0 1203; mixed_deficit 2
+  k=0: all 27 ordinary modes impossible {'high_triangle': 21, 'weight': 6}
+  k=1: impossible triangle parity
+  k=2: all 26 ordinary modes impossible {'high_triangle': 22, 'weight': 4}
+  k=3: impossible triangle parity
+  k=4: all 25 ordinary modes impossible {'high_triangle': 21, 'small_side_deficit': 2, 'weight': 2}
+  k=5: impossible triangle parity
+EXCLUDED
+Closed [(240, 27, 28, (6, 20, 30), (6, 35, 198), 196), (240, 35, 38, (4, 30, 40), (3, 65, 171), 134), (240, 35, 38, (4, 30, 40), (4, 38, 197), 212), (240, 50, 53, (1, 48, 55), (3, 47, 189), 218)]
