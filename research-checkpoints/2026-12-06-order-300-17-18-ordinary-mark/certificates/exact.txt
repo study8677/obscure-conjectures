@@ -1,0 +1,3 @@
+ordinary roster [(1, 14, 0, 0, 0, 5), (1, 12, 0, 0, 0, 7)]
+K14 lower bound 28798/9 K12 lower bound 14664/5 cap 2926
+A low-mixed-degree mark cannot belong to an ordinary component.

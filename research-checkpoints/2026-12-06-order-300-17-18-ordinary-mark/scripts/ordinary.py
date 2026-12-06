@@ -1,0 +1,41 @@
+from math import comb
+def masks(A,B,p,q,c):
+ s=A-1;t=B-1;n=s+t
+ Z=[[],[]];links=[]
+ for par,m in ((p,s),(q,t)):
+  side=[]
+  for i in range(par):side.extend([(i,1),(i,-1)])
+  for j in range(m-2*par):side.append((par+j,0))
+  Z[len(links)]=side
+  links.append(0)
+ R=[[0]*n for i in range(n)]
+ for d,part in ((0,Z[0]),(s,Z[1])):
+  for i,(u,a) in enumerate(part):
+   for j,(v,b) in enumerate(part):
+    if i!=j and (u!=v or a*b>=0):R[d+i][d+j]=1
+ for i in range(c):R[2*p+i][s+2*q+i]=R[s+2*q+i][2*p+i]=1
+ return R
+def go():
+ from collections import Counter
+ retain=[];C=Counter()
+ for k in (1,3,5,7):
+  T=(223-k)//2
+  for A in range(1,(20-k)//2+1):
+   B=20-k-A
+   if B>15:continue
+   for p in range((A-1)//2+1 if A%2 and A<=14 else 1):
+    for q in range((B-1)//2+1 if B%2 and B<=14 else 1):
+     for c in range(min(A-1-2*p,B-1-2*q)+1):
+      D=A+B-2;R=masks(A,B,p,q,c);th=sum(map(sum,R))//2
+      if not th<=T<=th+11*k:C['triangle']+=1;continue
+      if sum(max(0,13-k-sum(r))for r in R)+k>11:C['deficit']+=1;continue
+      for r in range(max(0,223-12*k-2*th),min(11*k,k*D,T-th)+1):
+       e=T-th-r;v,w=divmod(r,D)
+       if 0<=e<=comb(k,2) and (D-w)*comb(v,2)+w*comb(v+1,2)<=10*comb(k,2)-e:
+        retain.append((A,B,p,q,c,k));break
+      else:C['wedge']+=1
+ return retain,C
+if __name__=='__main__':
+ R,C=go()
+ print(len(R),C)
+ for r in R:print(*r)
