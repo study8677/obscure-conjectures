@@ -1,0 +1,8 @@
+(33, 34, 4, 108) global kmax 24 attached-only component caps 8
+possible (host size, mixed degree, full incidences) [(12, 24, [12]), (14, 22, [9, 10]), (16, 20, [6, 7, 8]), (18, 18, [4, 5, 6]), (20, 16, [2, 3, 4]), (22, 14, [0])]
+(41, 42, 4, 124) global kmax 32 attached-only component caps 6
+possible (host size, mixed degree, full incidences) [(12, 32, [20]), (14, 30, [17, 18]), (16, 28, [14, 15, 16]), (18, 26, [12, 13, 14]), (20, 24, [10, 11, 12])]
+(45, 46, 6, 48) global kmax 35 attached-only component caps 6
+possible (host size, mixed degree, full incidences) [(14, 34, [17, 18]), (16, 32, [14, 15, 16]), (18, 30, [12, 13, 14]), (20, 28, [9, 10, 11, 12])]
+(45, 46, 8, 128) global kmax 32 attached-only component caps 6
+possible (host size, mixed degree, full incidences) [(16, 32, [12]), (18, 30, [9, 10]), (20, 28, [6, 7, 8])]
