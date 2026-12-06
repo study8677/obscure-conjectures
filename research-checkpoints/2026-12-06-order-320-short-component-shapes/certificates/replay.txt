@@ -1,0 +1,4 @@
+37/38: odd size at most 26 must be a star; no even size at most 29; blocked K2 (10, 12, 14)
+45/46: odd size at most 26 must be a star; no even size at most 29; blocked K2 (10, 12, 14)
+49/50: odd size at most 37 must be a star; no even size at most 35; blocked K2 (14, 16)
+57/58: any size at most 29 must be an even star; blocked K2 (11, 13)
