@@ -1,0 +1,5 @@
+12 every even M through 36 excluded by projector moments
+14 every even M through 36 excluded by projector moments
+16 every even M through 36 excluded by projector moments
+balanced sign words contradict M>=38 at weights 14 and 16
+no attached ordinary component
