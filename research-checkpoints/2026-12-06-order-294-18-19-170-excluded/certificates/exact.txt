@@ -1,0 +1,39 @@
+Attached-host mode 6 4 11 1 patterns 67 exact RHS -400
+Attached-host mode 6 4 11 2 patterns 46 exact RHS -800
+Attached-host mode 6 4 11 3 patterns 1045 exact RHS -102
+Attached-host mode 6 4 11 4 patterns 528 exact RHS -100
+Attached-host mode 6 4 11 5 patterns 263 exact RHS -96
+Attached-host mode 6 6 9 1 patterns 88 exact RHS -320
+Attached-host mode 6 6 9 2 patterns 58 exact RHS -440
+Attached-host mode 6 6 9 3 patterns 1052 exact RHS -214
+Attached-host mode 6 6 9 4 patterns 534 exact RHS -236
+Attached-host mode 8 4 9 1 patterns 1087 exact RHS -50
+Attached-host mode 8 4 9 2 patterns 551 exact RHS -120
+Attached-host mode 8 4 9 3 patterns 277 exact RHS -120
+Attached-host mode 8 4 9 4 patterns 139 exact RHS -120
+E7 max 15 omit 0 star witnesses 132 no full components
+E7 max 15 omit 1 star witnesses 132 no full components
+E7 max 15 omit 2 star witnesses 132 no full components
+E7 max 15 omit 3 star witnesses 132 no full components
+E7 max 15 omit 4 star witnesses 132 no full components
+E7 max 15 omit 5 star witnesses 132 no full components
+E7 max 15 omit 6 star witnesses 132 no full components
+E7 max 15 omit 7 star witnesses 132 no full components
+E7 max 15 omit 8 star witnesses 132 no full components
+E7 max 15 omit 9 star witnesses 132 no full components
+E7 max 15 omit 10 star witnesses 132 no full components
+E7 max 15 omit 11 star witnesses 132 no full components
+E7 max 15 omit 12 star witnesses 132 no full components
+E7 max 15 omit 13 star witnesses 132 no full components
+E7 max 15 omit 14 star witnesses 132 no full components
+E7 max 15 omit 15 star witnesses 132 no full components
+E7 max 13 orbit 7 component (size,mixed degree sum) []
+E7 max 13 orbit 21 component (size,mixed degree sum) [((16, 162), 6)]
+E7 max 11 orbit 31 component (size,mixed degree sum) []
+E7 max 11 orbit 87 component (size,mixed degree sum) []
+E7 max 11 orbit 279 component (size,mixed degree sum) []
+E7 max 11 orbit 283 component (size,mixed degree sum) []
+E7 max 11 orbit 362 component (size,mixed degree sum) []
+Pure ordinary k=6 or 8 modes: none.
+Mixed cut lower bound 1530 above upper bound 10540/7
+Order 294, degree 18/19, 170 highs excluded.
