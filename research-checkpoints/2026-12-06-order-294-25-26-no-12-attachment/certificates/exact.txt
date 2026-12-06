@@ -1,0 +1,5 @@
+attachment pairs 2, ports 8, extra axes 1, even high count
+attachment pairs 3, ports 6, extra axes 2, even high count
+attachment pairs 4, ports 4, extra axes 3, even high count
+attachment pairs 5, ports 2, extra axes 4, even high count
+partially attached weight twelve excluded
