@@ -1,0 +1,3 @@
+bases=2; exact exclusions=2; residual=0; branch nodes=2
+bases=3301; exact exclusions=3301; residual=0; branch nodes=3301
+bases=11; exact exclusions=11; residual=0; branch nodes=11

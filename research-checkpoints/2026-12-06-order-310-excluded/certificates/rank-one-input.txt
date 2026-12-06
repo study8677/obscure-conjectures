@@ -1,0 +1,7 @@
+survivor 310 33 38 integer (1, 31, 40) (4, 216, 89) 6 : retain
+survivor 310 57 59 integer (5, 50, 62) (2, 91, 216) 141 : retain
+survivor 310 57 60 integer (6, 50, 62) (3, 59, 247) 204 : retain
+survivor 310 59 60 integer (10, 48, 62) (4, 27, 278) 282 : retain
+survivor 310 65 68 integer (2, 62, 70) (3, 92, 214) 180 : retain
+survivor 310 65 73 integer (2, 62, 75) (2, 123, 184) 160 : retain
+survivor 310 69 72 integer (5, 62, 75) (2, 61, 246) 284 : retain
