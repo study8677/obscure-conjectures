@@ -1,0 +1,4 @@
+Lean 4.36.0, warnings as errors
+'RankFiveSimplex.squared_bound' depends on axioms: [propext, Quot.sound]
+'RankFiveSimplex.no_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+audited 109 local constants
