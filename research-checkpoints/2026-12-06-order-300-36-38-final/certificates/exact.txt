@@ -1,0 +1,2 @@
+All mixed degrees 0 through 15 tested; ordinary shapes: [(15, 1, 24, 253, 138)]
+110 highs are not a multiple of 24.
