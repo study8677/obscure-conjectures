@@ -1,0 +1,13 @@
+mod13 274
+mod19 32
+mod2 923
+mod23 52
+mod3 15466
+mod5 4878
+mod7 1828
+retain 37500
+ring125 15
+ring49 16
+ring512 23321
+ring81 133
+scalar 3536
