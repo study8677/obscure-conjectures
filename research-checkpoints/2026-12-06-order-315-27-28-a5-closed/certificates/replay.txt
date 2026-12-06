@@ -1,0 +1,3 @@
+all 119 highs must come from 7-regular bases, on 34 axes
+16 times frame-projection trace at least 139, exceeds 112
+order-315 degree-27/28 spectral row excluded
