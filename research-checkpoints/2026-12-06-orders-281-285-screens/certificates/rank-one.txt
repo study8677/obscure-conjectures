@@ -1,0 +1,42 @@
+survivor 282 101 106 quadratic (2, 206, 10575) (1, 140, 140) 72 : nonsquare mixed product 9447*12267
+survivor 282 106 113 quadratic (2, 218, 11844) (1, 140, 140) 90 : nonsquare mixed product 10152*14100
+survivor 282 127 131 quadratic (2, 257, 16497) (1, 140, 140) 42 : nonsquare mixed product 15651*17907
+survivor 282 29 31 quadratic (2, 59, 846) (1, 140, 140) 42 : nonsquare mixed product 564*1692
+survivor 282 33 36 quadratic (2, 68, 1128) (1, 140, 140) 72 : retain
+survivor 282 36 41 quadratic (2, 76, 1410) (1, 140, 140) 98 : nonsquare mixed product 282*3102
+survivor 282 41 43 integer (2, 36, 47) (1, 140, 140) 30 : nonsquare mixed product 1410*2538
+survivor 282 43 51 quadratic (2, 93, 2115) (1, 140, 140) 112 : nonsquare mixed product 141*4653
+survivor 282 51 57 integer (2, 47, 60) (1, 140, 140) 100 : nonsquare mixed product 1410*4794
+survivor 282 57 61 quadratic (2, 117, 3384) (1, 140, 140) 77 : nonsquare mixed product 2538*4794
+survivor 282 57 66 quadratic (2, 122, 3666) (1, 140, 140) 112 : nonsquare mixed product 1410*6486
+survivor 282 57 71 quadratic (2, 127, 3948) (1, 140, 140) 122 : nonsquare mixed product 282*8178
+survivor 282 61 71 quadratic (2, 131, 4230) (1, 140, 140) 114 : nonsquare mixed product 1692*7332
+survivor 282 63 71 quadratic (2, 133, 4371) (1, 140, 140) 107 : nonsquare mixed product 2397*6909
+survivor 282 67 71 quadratic (2, 137, 4653) (1, 140, 140) 72 : nonsquare mixed product 3807*6063
+survivor 282 69 71 quadratic (2, 139, 4794) (1, 140, 140) 2 : nonsquare mixed product 4512*5640
+survivor 282 71 75 quadratic (2, 145, 5217) (1, 140, 140) 70 : nonsquare mixed product 4371*6627
+survivor 282 71 79 quadratic (2, 149, 5499) (1, 140, 140) 105 : nonsquare mixed product 3525*8037
+survivor 282 71 81 quadratic (2, 151, 5640) (1, 140, 140) 112 : nonsquare mixed product 3102*8742
+survivor 282 71 85 quadratic (2, 155, 5922) (1, 140, 140) 120 : nonsquare mixed product 2256*10152
+survivor 282 71 91 quadratic (2, 161, 6345) (1, 140, 140) 126 : nonsquare mixed product 987*12267
+survivor 282 78 81 quadratic (2, 158, 6204) (1, 140, 140) 42 : nonsquare mixed product 5640*7332
+survivor 282 81 85 quadratic (2, 165, 6768) (1, 140, 140) 65 : nonsquare mixed product 5922*8178
+survivor 282 85 96 quadratic (2, 180, 8037) (1, 140, 140) 112 : nonsquare mixed product 5217*11421
+survivor 282 91 99 quadratic (2, 189, 8883) (1, 140, 140) 100 : retain
+survivor 282 99 111 quadratic (2, 209, 10857) (1, 140, 140) 112 : nonsquare mixed product 7755*14523
+survivor 284 43 48 quadratic (2, 90, 1988) (1, 141, 141) 96 : nonsquare mixed product 852*3692
+survivor 284 64 68 integer (2, 60, 71) (2, 69, 212) 255 : retain
+survivor 284 88 95 quadratic (2, 182, 8236) (1, 141, 141) 96 : nonsquare mixed product 6532*10508
+survivor 285 111 112 integer (15, 95, 114) (1, 31, 252) 53 : nonsquare mixed product 7125*11400
+survivor 285 27 28 integer (7, 19, 30) (4, 56, 224) 117 : retain
+survivor 285 42 48 integer (3, 38, 50) (2, 113, 169) 130 : retain
+survivor 285 44 46 integer (5, 38, 48) (4, 56, 224) 180 : retain
+survivor 285 49 54 integer (2, 45, 57) (2, 74, 208) 245 : retain
+survivor 285 52 54 integer (5, 45, 57) (2, 74, 208) 188 : retain
+survivor 285 53 54 integer (6, 45, 57) (2, 74, 208) 93 : retain
+survivor 285 54 55 integer (5, 48, 57) (4, 34, 246) 284 : retain
+survivor 285 72 73 integer (10, 60, 76) (1, 56, 227) 102 : retain
+survivor 285 72 74 integer (6, 65, 76) (2, 74, 208) 55 : retain
+survivor 285 83 88 integer (6, 76, 90) (1, 94, 189) 101 : constant high sign cannot balance the lows
+survivor 285 86 92 integer (3, 81, 95) (1, 94, 189) 177 : nonsquare mixed product 3990*9120
+Residual counts: [(281, 0), (282, 2), (283, 0), (284, 1), (285, 9)]
