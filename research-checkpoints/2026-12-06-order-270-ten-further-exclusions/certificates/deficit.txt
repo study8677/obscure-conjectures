@@ -1,0 +1,1 @@
+degree-24/25: at least 24 and at most 15 mixed neighbors at each high
