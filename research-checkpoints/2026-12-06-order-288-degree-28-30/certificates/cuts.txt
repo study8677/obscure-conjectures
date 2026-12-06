@@ -1,0 +1,16 @@
+row (288, 28, 30, (3, 24, 32), (6, 78, 203), 161)
+cut_upper 2271; some high k <= 11; edge_cap 22; nonedge_cap 18; mixed_cap 16; T0 307; mixed_deficit 4
+  k=0: all 16 ordinary modes impossible {'high_triangle': 9, 'weight': 7}
+  k=1: all 15 ordinary modes impossible {'high_triangle': 9, 'weight': 6}
+  k=2: all 15 ordinary modes impossible {'high_triangle': 10, 'weight': 5}
+  k=3: all 14 ordinary modes impossible {'high_triangle': 9, 'small_side_deficit': 1, 'weight': 4}
+  k=4: all 14 ordinary modes impossible {'high_triangle': 9, 'small_side_deficit': 2, 'weight': 3}
+  k=5: all 13 ordinary modes impossible {'high_triangle': 9, 'small_side_deficit': 2, 'weight': 2}
+  k=6: all 13 ordinary modes impossible {'high_triangle': 9, 'mixed_triangle': 1, 'small_side_deficit': 2, 'weight': 1}
+  k=7: all 12 ordinary modes impossible {'high_triangle': 8, 'mixed_triangle': 2, 'small_side_deficit': 2}
+  k=8: all 12 ordinary modes impossible {'high_triangle': 8, 'mixed_triangle': 2, 'small_side_deficit': 2}
+  k=9: all 11 ordinary modes impossible {'high_triangle': 7, 'mixed_triangle': 1, 'small_side_deficit': 3}
+  k=10: all 11 ordinary modes impossible {'high_triangle': 7, 'mixed_triangle': 1, 'small_side_deficit': 3}
+  k=11: all 10 ordinary modes impossible {'high_triangle': 6, 'mixed_triangle': 1, 'small_side_deficit': 3}
+EXCLUDED
+Closed [(288, 28, 30, (3, 24, 32), (6, 78, 203), 161)]
