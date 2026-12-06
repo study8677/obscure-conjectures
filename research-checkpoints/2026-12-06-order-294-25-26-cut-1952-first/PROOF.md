@@ -1,0 +1,5 @@
+# First exact screen at mixed cut 1952
+
+After [cut 1954](../2026-12-06-order-294-25-26-cut-1954-final/PROOF.md) was excluded, the relevant count identities become (a_{18}=g-2q), (a_{16}=122+q-2g), (g+q\le129); here (q=a_{20}), (g=a_{14}). Hence (3q\le129). The [uniform component packing](../2026-12-06-order-294-unrestricted-q-cap25/PROOF.md) holds for every low histogram. With the known rank bound 85, the exact packing script restricts ((q,g)) to ((0,61),(9,60),(20,60),(22,72),(24,73),(26,74),(35,73),(37,74)).
+
+The [existing integer moment, lattice, and edge tests](../2026-12-06-order-294-25-26-cut-1956-first/PROOF.md) count 29,765,677,689 moment pairs. The rank test removes 29,760,090,526, leaving 5,587,163 to process. Exactly 59,718 survive the remaining tests: 40,177 with ((q,g)=(0,61)), 19,442 with ((9,60)), and 99 with ((20,60)). Every retained row has maximum low mixed degree at most 21. The Python replay independently checks the integer statistics of every stored survivor. This does not establish feasibility of any survivor, nor rule out this cut.
