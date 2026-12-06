@@ -1,0 +1,29 @@
+# Excluding pure host weight 23
+
+Continue the [weight-24 clique proof](../2026-12-06-order-300-42-43-host-cap-23/PROOF.md) for the order-300 degree-42/43 spectrum with 124 highs. At weight 23 the low projection is onto a clique of 23 highs, with projected squared norm \(r-r^2/24\) for a mask of size \(r\). A heavy low (more than three hits) must have 21, 22 or 23 hits; call these minimal, middle and full respectively. Scale residual Gram entries by 24. Their squared norms are 9, 28 and 49. Low edges and nonedges have codegree caps 27 and 24. It suffices to show some clique high meets at most ten heavy lows.
+
+## Minimal lows
+
+Two distinct minimal lows have overlap at least 19; at overlap 19 their projected pairing is \(15/24\), greater than residual pairing magnitude \(9/24\). They must be adjacent, and overlap greater than 19 gives full pairing above one. Their residual dot is therefore 9 in the scaled units, so all minimal residuals coincide. A middle has overlap at least 20 with a minimal low. The residual norm bounds force adjacency, overlap exactly 20 and residual pairing 6.
+
+A full low has overlap 21 with a minimal low. If nonadjacent to it, its scaled residual dot is \(-21\), attaining Cauchy equality; its residual is \(-7/3\) times the common minimal residual. This can hold for at most one full low, since its projected mask and residual would both coincide, giving pairing three for repeats. In its presence no middle can occur: it would pair with this full low by \((22-14)/24\), neither zero nor one. No full adjacent to a minimal low can occur either: its residual dot with the minimal residual is 3, giving full pairing \((23-7)/24\) to the nonadjacent full low, also impossible. There are at most ten minimal lows by the edge codegree cap on a minimal pair (19 common highs plus the other minimal lows). Thus with this special nonadjacent full there are at most eleven heavies and, if eleven, some high misses a minimal one.
+
+If there is no such full and at least two minimal lows, all heavy lows are adjacent to both, so the same cap gives at most ten heavies. It remains only to consider at most one minimal low, where it is adjacent to every heavy low. Denote its presence by \(a=0,1\).
+
+## Bounds before finite graph enumeration
+
+For two distinct middle lows, scaled residual dot is at most four. A nonedge has residual dot \(-20\) and its masks omit different hosts. For a middle and a full low a nonedge has residual dot \(-22\). Distinct full lows have residual dot \(1\) if adjacent and \(-23\) otherwise. These values follow by subtracting the projected dot \(o-rs/24\) from the full \(Q\)-pairing zero or one. For example a middle pair with the same omitted host can only be adjacent and then has residual dot \(-20\).
+
+By Cauchy on the mean of a set of nonneighbors as in the weight-24 proof, a middle misses at most two middles and at most two fulls, while a full misses at most four middles and at most four fulls. The replay checks the first failing mean size in each bound. A middle cannot miss both members of a full nonedge: its required residual projection would have norm squared \(2\cdot22^2/(49-23)>28\). At most one middle can miss both members of an adjacent full pair: two such middles would have the same projection of squared norm \(2\cdot22^2/(49+1)\), making their mutual residual dot exceed four.
+
+There are at most eight middles. If they form a clique, two share at least 21 highs and the other middles. If there is a nonedge, with \(m\) middles its endpoints have at least \(m-4\) common middle neighbors, and only three common lows in total are allowed, so \(m\le7\).
+
+There are at most six fulls. In a full clique this follows from the edge cap and 23 common highs. Otherwise write \(B\) for the graph of nonedges on the \(f\) fulls, with maximum degree four. Every edge \(ij\) of \(B\) must satisfy \(d_i+d_j\ge f-1\), since the pair has at most one common low (already 23 common highs). If \(f\ge10\) this is impossible. If \(7\le f\le9\), each edge has \(1/d_i+1/d_j\le3/4\). Summing over edges gives average degree at least \(8/3\) on the nonisolated vertices. But the full residual Gram is \(48I+J-24A_B\). Evaluating it on the indicator of these vertices permits average degree at most \(2+9/24<8/3\), contradiction.
+
+## Finite exclusion of eleven heavies
+
+If there are at least eleven heavies in this last scenario, select eleven, including the minimal low when present. All bounds just derived remain necessary for an induced subset. Thus the replay checks each \(f+m+a=11\) with \(f\le6,m\le8,a\in\{0,1\}\). It enumerates the full adjacency graph (sorted complement degrees permit relabeling), respecting full common-neighbor bounds and the residual subset inequalities. Each middle's missed fulls are a set of size at most two; if it has size two, the two fulls are adjacent and at most one middle can have that set. The program enumerates the multiset of missed sets, applying the full-pair codegree caps and full-to-middle missing-degree caps. Finally it enumerates middle adjacency rows consistent with their missing-degree caps, checking every mixed pair and middle pair codegree upper bound. In these checks the high common-neighbor counts are bounded below by 23 for full/full, 22 for mixed, and 21 for middle/middle, so relaxing the exact omitted-host overlap is safe. The possible minimal low is a common neighbor of every pair in this search. No graph survives in any count row.
+
+## Mixed pairing gap
+
+Some high therefore meets at most ten heavy lows. The same [host pairing-gap inequality](../2026-12-06-order-300-42-43-host-cap-24/PROOF.md) gives a positive gap of one at the smallest parity-allowed port weight, increasing for larger ports. This excludes weight 23 and leaves the ten marked modes in the certificate, not a full exclusion of the spectrum.
