@@ -1,0 +1,4 @@
+weight 13: required 92; upper 50 (at least 17 axes), 72 (K2,13)
+weight 12, at most one leaf: 11 5 90 132
+weight 12, at most one leaf: 13 3 82 112
+weight 12, at most one leaf: 15 1 66 84
