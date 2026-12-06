@@ -1,0 +1,2 @@
+92 allowed features, minimum separator pairing 0
+target at t=4: -210; increment: -262; at most three weight-three ports
