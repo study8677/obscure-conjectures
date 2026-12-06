@@ -1,0 +1,11 @@
+one class: every low hit mask has size >=11, contradicting pair coactivation average 12*27/34
+(3, 10) low type count 23 exact margin 24800
+(4, 9) low type count 47 exact margin 24000
+(5, 8) low type count 84 exact margin 18800
+(6, 7) low type count 102 exact margin 12348
+(3, 3, 7) low type count 20 exact margin 31000
+(3, 4, 6) low type count 50 exact margin 31600
+(3, 5, 5) low type count 71 exact margin 30528
+(4, 4, 5) low type count 110 exact margin 29760
+(3, 3, 3, 4) low type count 30 exact margin 39832
+all ten class partitions excluded; no 13-star in degree-45/46
