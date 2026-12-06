@@ -1,0 +1,7 @@
+Basic component dual certificates: 253
+Equality-enhanced case: 1 rhs -3985
+Covariance case: 0 rhs -1246140236
+Covariance case: 16 rhs -621142707
+Covariance case: 17 rhs -168000000
+257 small components excluded; large-component bound 64 < 68.
+No pure ordinary (4,7) mark survives in the degree-18/19 row.
