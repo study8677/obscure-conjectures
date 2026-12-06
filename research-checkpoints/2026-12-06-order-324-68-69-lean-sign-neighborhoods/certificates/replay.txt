@@ -1,0 +1,4 @@
+Lean 4.36.0, warnings as errors
+'SignNeighborhoods.overlap_aux' depends on axioms: [propext, Quot.sound]
+'SignNeighborhoods.no_sign_configuration_of_degrees' depends on axioms: [propext, Quot.sound]
+audited 16 local constants
