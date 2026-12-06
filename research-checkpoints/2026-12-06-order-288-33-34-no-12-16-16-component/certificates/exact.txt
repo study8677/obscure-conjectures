@@ -1,0 +1,4 @@
+Component high vertices: 44
+Nonzero low support patterns: 1919
+Exact dual right-side pairing: -6282
+This component is impossible.
