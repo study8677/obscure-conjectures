@@ -1,0 +1,8 @@
+21 360 fails local triangle bound (0, 76, 77)
+21 720 fails local triangle bound (0, 76, 77)
+24 45 already fails high codegree (8, 3, 7)
+27 1 already fails high codegree (5, 4, 8)
+22 40 already fails high codegree (9, 6, 7)
+22 1 already fails high codegree (10, 3, 7)
+23 10 already fails high codegree (11, 9, 7)
+E8 norm 12: slice of 48 roots is connected and 12-regular
