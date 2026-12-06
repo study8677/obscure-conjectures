@@ -1,0 +1,7 @@
+weight 14 attachment pairs 1: ports 12, extra axes <= -2
+weight 14 attachment pairs 2: ports 10, extra axes <= -1
+weight 14 attachment pairs 3: ports 8, extra axes <= 0
+weight 14 attachment pairs 4: ports 6, extra axes <= 1
+weight 14 attachment pairs 5: ports 4, extra axes <= 2
+weight 14 attachment pairs 6: ports 2, extra axes <= 3
+weight 15: selections 1,2,3,13,14,15; 3 and 13 cannot select outside highs

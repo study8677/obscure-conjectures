@@ -1,0 +1,13 @@
+# Pure or fully attached at weight 14, and parity restrictions at weight 15
+
+Use the [minimum mixed degree twelve](../2026-12-06-order-294-25-26-minimum-mixed-12/PROOF.md) and the [twelve-axis attachment bound](../2026-12-06-order-294-25-26-attached-axes/PROOF.md).
+
+## Weight 14
+
+Every ordinary port of this weight-14 host has weight two: the opposite weight A must make 14−A even and at least twelve. Each degree-two port has a second ordinary edge to a host of even weight D≥6 (its mixed degree 26−D is at most 20). That host cannot itself be another original port by D≥6. The two highs at this degree-two port share no high neighbors: their only possible ordinary base triangle would join hosts of weights 14 and D, where the mixed degree would be below twelve. Their common low count is at most twelve from the first high. Thus the second high spends at least 19−12=7 deficit at that high edge, and at least 2(26−D) at its mixed edges. The total deficit budget 42 forces D≥10, using even parity.
+
+With p attachment pairs and at least one ordinary port, the weight-14 host uses 1+p+(14−2p)=15−p axes. If p>0 the entire component has at most twelve axes, so 3≤p≤6. There are 14−2p original ports, and at most p−3 extra axes. When p=3 no extra axis can supply the second edges. For each other p, a new host can receive at most 14−2p edges from original ports and two contributions per other extra axis (an attachment pair, or one ordinary edge). It cannot receive an edge from the original center, since it would then already be a port, or use axes occupied by the original attachment pairs. Its weight is at most (14−2p)+2(p−4)=6, below the required ten. Thus the host is either pure or fully attached. A pure weight-14 host occupies 15 axes and so its whole component has no attachments. Beyond its degree-two ports the next weights are 10, 12 or 14 by the already established exclusion of all larger even weights with ordinary edges.
+
+## Weight 15
+
+The weight-15 star is an isolated high clique by the minimum-degree checkpoint. A low meeting r of its high vertices has squared projection r−r²/16, and for r=4 or 12 this is three, leaving no projection outside the high component. Its total number of high neighbors would then be r even, violating the [low mixed-degree parity](../2026-12-06-order-294-25-26-cut-1988/PROOF.md). Therefore only r=1,2,3,13,14,15 are possible when it meets the clique. For r=3 or 13 the leftover squared norm is 9/16. Selecting two highs outside this clique would require projection norm squared at least 2/3, the value for pairings (1,1) on two norm-two roots with dot at most one. One outside high is also excluded by parity since r is odd. Thus in these two cases the total number of high neighbors is exactly r.
