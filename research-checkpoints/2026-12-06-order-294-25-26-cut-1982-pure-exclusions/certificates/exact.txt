@@ -1,0 +1,7 @@
+3 9 mixed coactivation bound 104 < 122
+4 8 mixed coactivation bound 98 < 132
+5 7 mixed coactivation bound 90 < 138
+only the 11-leaf stars can be homogeneous at mixed degree sixteen
+weight 5–7 also excluded in the two mixed-16/18 maximal-cut profiles
+first two cut-1982 histograms have no even ordinary components
+ordinary components in the first two maximal-cut profiles: isolated 9- or 11-cliques only
