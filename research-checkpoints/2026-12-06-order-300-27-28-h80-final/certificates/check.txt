@@ -1,0 +1,7 @@
+K19 partitions: 490 minimum certified squared sum: 71744/21 frame budget: 3360
+host 16 port 2 one-low triangle lower bound 66 upper bound 36
+host 16 port 4 one-low triangle lower bound 88 upper bound 50
+host 17 port 1 one-low triangle lower bound 36 upper bound 24
+host 18 port 2 one-low triangle lower bound 32 upper bound 30
+host 18 port 4 one-low triangle lower bound 54 upper bound 40
+Five hosts of degree at most 15 cannot supply 80 highs.
