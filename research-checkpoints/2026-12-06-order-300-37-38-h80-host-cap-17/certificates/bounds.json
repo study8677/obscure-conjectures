@@ -1,0 +1,11 @@
+{
+  "all_paired_full_masks_max": 4,
+  "all_paired_full_masks_min": 2,
+  "full_mask_max_when_seven_or_eight_pairs_and_half_present": 5,
+  "half_binary_code_max": 16,
+  "pure_component_mean_test": [
+    "805/1444",
+    "225/361"
+  ],
+  "pure_max_components": 2
+}
