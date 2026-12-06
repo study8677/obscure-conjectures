@@ -1,0 +1,11 @@
+row (280, 17, 18, (2, 14, 20), (11, 69, 199), 208)
+cut_upper 1069; some high k <= 5; edge_cap 12; nonedge_cap 10; mixed_cap 9; T0 99; mixed_deficit 2
+  k=0: all 10 ordinary modes impossible {'high_triangle': 5, 'weight': 5}
+  k=1: impossible triangle parity
+exceptional case uses root ledger 2 16
+  k=2: all 9 ordinary modes impossible {'high_triangle': 5, 'small_side_deficit': 1, 'weight': 3}
+  k=3: impossible triangle parity
+exceptional case uses root ledger 4 14
+  k=4: all 8 ordinary modes impossible {'high_triangle': 4, 'mixed_triangle': 1, 'small_side_deficit': 2, 'weight': 1}
+  k=5: impossible triangle parity
+EXCLUDED
