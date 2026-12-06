@@ -1,0 +1,97 @@
+odd 0 0 0 35 charge 0
+odd 0 0 0 70 charge 0
+odd 0 0 0 105 charge 0
+odd 0 27 0 0 charge 0
+odd 0 36 0 0 charge 0
+odd 0 45 0 0 charge 0
+odd 0 54 0 0 charge 0
+odd 0 63 0 0 charge 0
+odd 0 72 0 0 charge 0
+odd 0 81 0 0 charge 0
+odd 0 90 0 0 charge 0
+odd 0 99 0 0 charge 0
+odd 0 0 3 60 charge 1/55
+odd 0 0 3 95 charge 19/1020
+odd 0 0 6 50 charge 1/30
+odd 0 0 6 85 charge 17/480
+odd 0 0 9 40 charge 2/45
+odd 0 0 9 75 charge 1/20
+odd 0 0 12 30 charge 1/20
+odd 0 0 12 65 charge 13/210
+odd 0 0 12 100 charge 1/15
+odd 0 0 15 20 charge 1/21
+odd 0 0 15 55 charge 11/156
+odd 0 0 15 90 charge 3/38
+odd 1 26 7 0 charge 1/30
+odd 1 35 7 0 charge 1/30
+odd 1 44 7 0 charge 1/30
+odd 1 53 7 0 charge 1/30
+odd 1 62 7 0 charge 1/30
+odd 1 71 7 0 charge 1/30
+odd 1 80 7 0 charge 1/30
+odd 1 89 7 0 charge 1/30
+odd 1 98 7 0 charge 1/30
+odd 1 107 7 0 charge 1/30
+odd 3 24 0 0 charge 2/35
+odd 3 33 0 0 charge 11/180
+odd 3 42 0 0 charge 7/110
+odd 3 51 0 0 charge 17/260
+odd 3 60 0 0 charge 1/15
+odd 3 69 0 0 charge 23/340
+odd 3 78 0 0 charge 13/190
+odd 3 87 0 0 charge 29/420
+odd 3 96 0 0 charge 8/115
+odd 3 105 0 0 charge 7/100
+odd 9 0 0 0 charge 0
+even 0 0 32 charge 0
+even 0 0 40 charge 0
+even 0 0 48 charge 0
+even 0 0 56 charge 0
+even 0 0 64 charge 0
+even 0 0 72 charge 0
+even 0 0 80 charge 0
+even 0 0 88 charge 0
+even 0 0 96 charge 0
+even 0 0 104 charge 0
+even 0 4 28 charge 7/195
+even 0 4 36 charge 3/80
+even 0 4 44 charge 11/285
+even 0 4 52 charge 13/330
+even 0 4 60 charge 1/25
+even 0 4 68 charge 17/420
+even 0 4 76 charge 19/465
+even 0 4 84 charge 7/170
+even 0 4 92 charge 23/555
+even 0 4 100 charge 1/24
+even 0 8 24 charge 2/35
+even 0 8 32 charge 16/255
+even 0 8 40 charge 1/15
+even 0 8 48 charge 8/115
+even 0 8 56 charge 14/195
+even 0 8 64 charge 32/435
+even 0 8 72 charge 3/40
+even 0 8 80 charge 8/105
+even 0 8 88 charge 22/285
+even 0 8 96 charge 16/205
+even 0 8 104 charge 13/165
+even 0 12 20 charge 1/15
+even 0 12 28 charge 7/90
+even 20 0 0 charge 0
+even 20 8 0 charge 1/255
+even 30 0 0 charge 0
+even 30 8 0 charge 1/230
+even 40 0 0 charge 0
+even 40 8 0 charge 2/435
+even 50 0 0 charge 0
+even 50 8 0 charge 1/210
+even 60 0 0 charge 0
+even 60 8 0 charge 1/205
+even 70 0 0 charge 0
+even 70 8 0 charge 7/1410
+even 80 0 0 charge 0
+even 80 8 0 charge 4/795
+even 90 0 0 charge 0
+even 90 8 0 charge 3/590
+even 100 0 0 charge 0
+even 100 8 0 charge 1/195
+counts by parity and mixed-18 edges [(('even', 0), 19), (('even', 4), 10), (('even', 8), 20), (('even', 12), 2), (('odd', 0), 12), (('odd', 3), 12), (('odd', 6), 2), (('odd', 8), 10), (('odd', 9), 3), (('odd', 12), 3), (('odd', 15), 3)]
