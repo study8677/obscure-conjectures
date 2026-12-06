@@ -1,0 +1,5 @@
+Residual-lift host count at least 18
+Common triple-small activation at least 5
+Common big-host activation at most 13
+One-low triangle count: at most 210 but at least 212
+The four-weight-15 list is impossible.
