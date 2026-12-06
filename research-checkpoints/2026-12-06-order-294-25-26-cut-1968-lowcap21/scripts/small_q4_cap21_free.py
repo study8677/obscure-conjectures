@@ -52,7 +52,7 @@ def system(R):
  n=len(R);d=len(R[0]);A=[[int(dot(x,y)==1)for y in R]for x in R]
  K=[26-sum(r)for r in A]
  H=[[(dot(a,b)==1) for b in R]for a in R]
- hist=[(h,2 if h==17 else 19 if h==15 else 172)for h in range(1,22,2)]
+ hist=[(h,172)for h in range(1,22,2)]
  def choices():
   for u in product((-1,1),repeat=d):yield u
   for k in range(1,4):
@@ -98,18 +98,3 @@ def system(R):
   rows.extend([row,[-v for v in row]])
   b.extend([700*len(f)+2*w*w-28*h,28*h-196*len(f)-14*w*w])
  return rows,b,E,len(U),n
-if __name__=='__main__':
- from scipy.optimize import linprog
- import numpy as np
- for k,(desc,R) in enumerate(input()):
-  A,b,E,M,n=system(R);C=np.asarray(A,dtype=np.int64);w=C[:n].sum(axis=0)
-  f=linprog(b,A_ub=-C.T,b_ub=[0]*M,bounds=[(-1,1)]*E+[(0,1)]*(len(b)-E))
-  print(k,desc,M,f.success,f.fun,flush=True)
-  if f.success and f.fun<-1.e-6:
-   for rate in (100,1000,10000,100000,1000000):
-    y=np.rint(f.x*rate).astype(np.int64);y[E:]=np.maximum(0,y[E:])
-    y[:n]+=int(max(0,np.max((-y@C+w-1)//w,initial=0)))
-    if np.min(y@C,initial=0)>=0 and y@b<0:
-     print(json.dumps([k,[[j,int(v)]for j,v in enumerate(y)if v]],separators=(',',':')),flush=True)
-     break
-   else:raise ValueError(k)
