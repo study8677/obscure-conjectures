@@ -1,0 +1,21 @@
+# First screening at mixed cut 1972
+
+The [closure of cut 1974](../2026-12-06-order-294-25-26-cut-1974-final/PROOF.md) gives the current upper bound of 1972. At this cut the exact lattice/weighted-edge screen has 90,797,602 parity/moment rows, 1,239,918 rows surviving the lattice test, and 1,192,905 also surviving the weighted-edge interval test. The replay uses the same C++ integer implementation and checks the final ledger digest.
+
+Write q,g,b for counts of highs at mixed degrees twenty, fourteen and eighteen. At this cut (g+q\le61) by the same parity moment bound, and the count of mixed-degree-sixteen highs is (112+q-2g).
+
+## A local strengthening for ordinary seven-hubs
+
+Once 3–5, 5–7, 3–9 and 3–11 are excluded, a component with a 3–7 mark has only weight-seven hubs, degree-three ports, and possibly degree-one ports attached to a seven-hub. In a base of at least thirteen axes, its core signs are proper. A wrong three-port would force three neighboring negative seven-host labels, selecting eighteen highs, with four equal labels costing more than 5/2 in squared norm; thus no odd total can be obtained by an outside selection. A wrong seven-hub needs too many labels. At a 3–7 mark let n_u and n_v count the lows selecting the three-port and the seven-hub respectively, with n_u+n_v=18; n_v counts only lows not canceling the marked edge. A low selecting v cannot choose two other hubs since three seven-hubs select at least 21−1=20 under four-label sparsity (at most one wrong leaf). Write z≤n_v for extra coactivations from these lows at the other two edges at u. The sum of the two high deficits there is at least 36−2n_u−z and the budget is six, so n_u≥12. A low choosing u contributes at most five coactivations (two at u and at most three other supported ports at v). Hence R≤5n_u+6n_v+z≤102; but the eight high neighbors, with 1+15 edges among them, require (R\ge19·8-2(1+15)-6=114).
+
+In a small such base, with B≥3 seven-hubs, A three-ports, and l leaves, we have 3A+l=7B and the axis count is (10B+2l)/3. Below thirteen axes only (B,l)=(3,0),(3,3) are possible. The first is K₇,₃; the second consists of six three-ports meeting all three hubs and a leaf at each hub. The [prior pure K₇,₃ form](../2026-12-06-order-294-25-26-cut-1974-first/PROOF.md) at h≤17 and the [prior three-leaf form](../2026-12-06-order-294-25-26-cut-1974-q1-q4/PROOF.md) at h≤17 with at most nineteen lows of h≥15 exclude both bases. We include exact replays of both. Thus in these scopes every ordinary degree-twenty leaf must be part of an isolated pure seven-leaf star.
+
+## Cases covered by the structural filter
+
+* For q=0 use either the [usual low-cap outlier scope](../2026-12-06-order-294-25-26-cut-1976-no-k20/PROOF.md) or the [enlarged one-h=19 outlier scope](../2026-12-06-order-294-25-26-cut-1974-q0-cap19/PROOF.md). Only the local restrictions are used, which do not depend on the mixed cut or g. They imply (g=13u+12w) with (w\ne1) and (11\mid112-2g), impossible under (g\le61).
+* For 1≤q≤4 and h≤17, o₁₇≤2, o₁₅+3o₁₇≤19, all nonleaf degree-twenty types are excluded by the [previous local proof](../2026-12-06-order-294-25-26-cut-1974-q1-q4/PROOF.md), independent of the cut. Those inequalities and the odd restrictions above leave only pure seven-leaf stars, requiring at least seven such highs.
+* For 5≤q≤8 and h≤15 with o₁₅≤19, the [general ordinary and exceptional restrictions](../2026-12-06-order-294-25-26-cut-1974-q5-q8/PROOF.md) also leave only seven-leaf stars, so q=7. The ordinary types then imply (g=13u+12w\), (w\ne1), and (11\mid119-2g), impossible under (g+7\le61).
+
+* For q=9 and h≤15 with o₁₅≤19, the [unrestricted exceptional census](../2026-12-06-order-294-25-26-exception-q9-full/PROOF.md) admits no exceptional k=14 or k=16; either an exceptional component supplies all nine k=20 highs, or they are all ordinary. In the latter case the same nonleaf exclusions extend to nine, and the pure-leaf condition already makes nine impossible. In either case (g=13u+12w), (w\ne1), and (11\mid121-2g) by the ordinary degree-14/16 restrictions. Now (b=g-8\ge0) and (g+9\le61). The replay finds no solution to this packing condition.
+
+Only the histograms matching these scopes are removed; the cut remains open.
