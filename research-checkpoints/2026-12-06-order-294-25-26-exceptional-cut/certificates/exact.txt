@@ -1,0 +1,54 @@
+16 0 profiles 12 stars 23956 left 0
+Maximum high-degree star impossible: 16 0 1 23956
+14 3 profiles 16 stars 16384 left 0
+Maximum high-degree star impossible: 14 3 120 16384
+12 15 profiles 20 stars 4096 left 36
+12 23 profiles 20 stars 4096 left 28
+12 85 profiles 20 stars 4096 left 12
+12 86 profiles 20 stars 4096 left 32
+m 12 candidates Counter({10: 42, 5: 28, 6: 24, 4: 8, 11: 6}) components avg above 9.5 Counter({(18, 188): 352, (19, 208): 224, (17, 172): 160, (17, 164): 100, (21, 252): 42, (16, 160): 8, (20, 232): 8, (15, 144): 4})
+10 63 profiles 24 stars 1024 left 50
+10 95 profiles 24 stars 1024 left 40
+10 287 profiles 24 stars 1024 left 40
+10 343 profiles 24 stars 1024 left 48
+10 363 profiles 24 stars 1024 left 54
+10 822 profiles 24 stars 1024 left 92
+10 867 profiles 24 stars 1024 left 40
+10 3843 profiles 12 stars 1024 left 12
+m 10 candidates Counter({6: 172, 10: 76, 7: 76, 5: 24, 11: 16, 9: 8, 12: 4}) components avg above 9.5 Counter({(17, 164): 154, (18, 180): 50, (16, 160): 12})
+0 19 17 dual RHS -1010
+1 18 19 dual RHS -88
+2 18 19 dual RHS -870
+3 19 17 dual RHS -970
+4 19 17 dual RHS -84
+5 15 27 dual RHS -149
+6 17 21 dual RHS -290
+7 19 17 dual RHS -176
+8 18 19 dual RHS -361
+9 16 24 dual RHS -50
+10 17 21 dual RHS -190
+11 17 22 dual RHS -58
+12 17 21 dual RHS -91
+13 17 21 dual RHS -500
+14 18 19 dual RHS -333
+15 17 21 dual RHS -460
+16 18 19 dual RHS -650
+17 17 21 dual RHS -450
+18 17 21 dual RHS -614
+19 21 13 dual RHS -2114
+20 17 21 dual RHS -1174
+21 17 21 dual RHS -989
+22 18 20 dual RHS -20
+23 17 21 dual RHS -500
+24 17 21 dual RHS -274
+25 21 13 dual RHS -806
+26 17 21 dual RHS -208
+27 20 15 dual RHS -1950
+28 18 19 dual RHS -1958
+29 18 19 dual RHS -16
+30 17 21 dual RHS -278
+31 18 19 dual RHS -614
+32 18 19 dual RHS -14
+33 17 21 dual RHS -606
+34 16 11 dual RHS -500
+All exceptional components have average mixed degree at least 33/2.
