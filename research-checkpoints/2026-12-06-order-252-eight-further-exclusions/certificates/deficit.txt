@@ -1,0 +1,2 @@
+252 25 26 3 high count 4 mixed codegree cap 16 mixed degree min 23 max 20
+252 25 26 6 high count 4 mixed codegree cap 11 mixed degree min 23 max 12
