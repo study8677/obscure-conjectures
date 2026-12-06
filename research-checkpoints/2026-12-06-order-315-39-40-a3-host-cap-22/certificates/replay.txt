@@ -1,0 +1,15 @@
+Host excess, mask norms, and population comparisons verified.
+graph 2 []
+graph 2 [(0, 1)]
+2 {'minimum_middles': 9, 'graphs': 2, 'signature-excluded': 2}
+graph 3 []
+graph 3 [(0, 1)]
+graph 3 [(0, 1), (0, 2)]
+graph 3 [(0, 1), (0, 2), (1, 2)]
+3 {'minimum_middles': 8, 'graphs': 4, 'signature-excluded': 4}
+4 {'minimum_middles': 7, 'graphs': 11, 'non-PSD': 3, 'signature-excluded': 8}
+5 {'minimum_middles': 6, 'graphs': 34, 'non-PSD': 19, 'signature-excluded': 15}
+6 {'minimum_middles': 5, 'graphs': 156, 'non-PSD': 126, 'signature-excluded': 30}
+7 {'minimum_middles': 4, 'graphs': 1044, 'non-PSD': 965, 'codegree': 34, 'signature-excluded': 45}
+8 {'minimum_middles': 3, 'graphs': 182, 'non-PSD': 156, 'signature-excluded': 26}
+9 {'minimum_middles': 2, 'graphs': 0}
