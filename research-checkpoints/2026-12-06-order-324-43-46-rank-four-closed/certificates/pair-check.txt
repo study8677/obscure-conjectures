@@ -1,0 +1,2 @@
+750 exact adjacency-state comparisons passed (173 allowed).
+68657 of 147439 bases have an impossible anchor pair.
