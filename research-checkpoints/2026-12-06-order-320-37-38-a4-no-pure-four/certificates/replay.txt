@@ -1,0 +1,5 @@
+nonwhole: three residual rosters, including two all-eight and one all-ten
+all-eight nonwhole ratio caps 53/6 and 17/2 are below 62/7; order-12 complement impossible
+whole: at most 2 large ones and 3 small ones for every low; min large degree >=12
+whole all-twelve: at most ten low neighbors on any large star, but needs 24
+no pure degree-four high component in the degree-37/38 row
