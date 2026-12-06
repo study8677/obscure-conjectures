@@ -1,0 +1,10 @@
+E7 component: induced max 9 size 12 low-neighbor count 20 exceeds 17
+E7 component: induced max 7 size 12 low-neighbor count 20 exceeds 17
+E7 component: induced max 13 size 16 same-type frame contradiction
+E7 component: induced max 13 size 16 same-type frame contradiction
+E7 component: induced max 13 size 16 same-type frame contradiction
+E7 component: induced max 13 size 16 same-type frame contradiction
+E7 component: induced max 13 size 16 same-type frame contradiction
+E7 component: induced max 13 size 16 same-type frame contradiction
+Only eight-high stars; 13 disjoint low groups each need at least 22, but only 190 lows.
+Order 294, degree 18/19, 104 highs excluded.
