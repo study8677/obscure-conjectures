@@ -1,0 +1,6 @@
+survivor 289 64 66 integer (12, 51, 68) (1, 50, 237) 91 : constant high sign cannot balance the lows
+survivor 289 64 66 integer (12, 51, 68) (2, 36, 250) 182 : retain
+survivor 289 64 66 integer (12, 51, 68) (3, 22, 263) 273 : retain
+survivor 289 65 66 integer (13, 51, 68) (2, 36, 250) 77 : retain
+survivor 289 69 70 integer (17, 51, 72) (2, 24, 262) 181 : retain
+survivor 289 81 82 integer (11, 68, 85) (1, 50, 237) 147 : nonsquare mixed product 2601*5780
