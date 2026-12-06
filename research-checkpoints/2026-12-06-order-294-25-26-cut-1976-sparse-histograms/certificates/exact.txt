@@ -1,0 +1,8 @@
+zero k20, k14 count 0: k16 count 110 violates the clique divisibility/rank budget
+zero k20, k14 count 13: k16 count 84 violates the clique divisibility/rank budget
+zero k20, k14 count 24: k16 count 62 violates the clique divisibility/rank budget
+zero k20, k14 count 26: k16 count 58 violates the clique divisibility/rank budget
+positive k20, count 1: only possible leaf shapes [(1, 4)], independently excluded
+positive k20, count 2: only possible leaf shapes [(1, 4)], independently excluded
+positive k20, count 3: only possible leaf shapes [], independently excluded
+positive k20, count 4: only possible leaf shapes [], independently excluded
