@@ -1,0 +1,5 @@
+Pure large-host modes before global bounds: [(6, 1, 14, [(0, 0)]), (6, 2, 13, [(0, 18)]), (8, 1, 12, [(0, 22)])]
+Degree 14: no coactivation; low edge upper 15 needed 21
+Degree 13: summed upper 819/2 needed 429
+Degree 12: summed upper 510 needed 516
+Ordinary base hosts have degree at most 11.
