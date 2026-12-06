@@ -1,0 +1,7 @@
+# Weighted test directions at mixed cut 1952
+
+The [full signed screen](../2026-12-06-order-294-25-26-cut-1952-full-frame/PROOF.md) leaves 84 candidate histograms, each with the same four possible high layouts and exact profile tables. Signed directions only use coefficients (0,1,-1); the operator inequalities already proved hold for every integer coefficient vector (c), not just these signs.
+
+For a direction (c), write (a=\sum_i m_i\lambda_ic_i^2), (b=\sum_i m_i\lambda_i^2c_i^2), and (u=\sum_i m_ic_i). The coefficient for a low profile (r) in the positive inequality is (294(c\cdot r)^2) and the upper right-hand side is (294(25a-b)+84u^2). The negative inequality has opposite coefficients and right-hand side (294(b-7a)-588u^2). These follow from testing the full frame on the weighted sum of the individual high component sums, and subtracting the high contribution. Their validity is independent of how the direction was found.
+
+The exact replay builds the initial signed constraints, then reconstructs the additional weighted rows listed for each certificate. It checks the equality and inequality multiplier rules, nonnegative coefficients of every nonnegative profile variable, and strictly negative combined right-hand sides. For the four layouts separately, the counts certified impossible are 65, 72, 73, and 79. Their intersection removes 49 rows. The 35 remaining rows are not claimed feasible.
