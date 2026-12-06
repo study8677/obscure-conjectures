@@ -1,0 +1,3 @@
+K6 determinant 127; five-host and low determinant 103
+four-host, two-low determinants: 4,87,0; 87 impossible
+twin contrast energy 5 below Q frame eigenvalue 8
