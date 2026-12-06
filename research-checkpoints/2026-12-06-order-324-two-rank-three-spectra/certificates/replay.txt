@@ -1,0 +1,3 @@
+(324, 31, 32, 1, 27, 36, 3, 149, 171, 138) [('box', 363)] all bases excluded
+(324, 49, 52, 6, 42, 54, 3, 78, 242, 162) [('box', 489), ('cliques', 3), ('lattice', 21)] all bases excluded
+two rank-three spectra excluded at order 324
