@@ -1,0 +1,11 @@
+# Verification scope for the A401089 candidate
+
+The [OEIS source snapshot](https://raw.githubusercontent.com/oeis/oeisdata/main/seq/A401/A401089.seq) identifies this as the regular-pentagon counting problem on the finite sides and diagonal segments of a regular 5n-gon. The entry at revision 32 states four formula branches as conjectural. The bundled Lean sources are the byte-pinned mathematical candidate only. For orientation, SourceFormula.lean matches the four residue formulas and PentagonCardinality.lean states the cardinality claim for the formal vertex-set model. The source audit and finite tests below are not an independent verdict that the formal model matches the original geometry.
+
+The clean build starts from an empty work directory, verifies the Lean version and source hashes, compiles the original file bytes in dependency order, and rejects warnings and forbidden proof tokens. It cannot borrow imports from the audit instrument. The build manifest pins each compiled artifact to its unchanged source and dependencies. Neither compiled artifacts nor mutable build state are distributed here.
+
+The first recursive audit loads all compiled project modules, identifies the owner of each imported declaration, and traverses its axiom dependencies. A separate audit re-elaborates every original source with the exact checked compiled dependencies and appends the per-module axiom check. That second method includes local declarations that need not appear in the compiled import view. Both reject custom axioms and any dependency outside propext, Classical.choice and Quot.sound. In this run only SelfNegativeScale differed in declaration count: 32 owned imported declarations versus 36 source-local declarations. The source audit includes all four additional declarations.
+
+The separate finite Python certificate records exact reduced and whole counts, bijection-code and orbit checks, and the direct geometric enumerator on n=1 through 12. These tests are useful checks on edge cases, not a proof of the unbounded claim.
+
+Independent Codex CLI review is still pending. The cloud CLI did not start a review, so there is no reviewer verdict. This checkpoint does not release the conjecture as solved or modify the repository's main branch.

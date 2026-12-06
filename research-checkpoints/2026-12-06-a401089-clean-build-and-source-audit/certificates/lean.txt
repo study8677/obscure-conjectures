@@ -1,0 +1,2 @@
+PASS_COMPILED: 65 modules, 4454 declarations, 18 private names
+PASS_SOURCE: 65 modules, 4458 local declarations
