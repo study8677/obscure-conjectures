@@ -1,0 +1,5 @@
+Lean 4.36.0, warnings as errors
+'MismatchArithmetic.positive_excess_table' does not depend on any axioms
+'MismatchArithmetic.zero_excess_table' does not depend on any axioms
+'MismatchArithmetic.zero_excess_budget_impossible' depends on axioms: [propext, Quot.sound]
+audited 10 local constants
