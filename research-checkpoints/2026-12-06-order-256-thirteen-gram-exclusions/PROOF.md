@@ -1,0 +1,3 @@
+# Thirteen exact Gram exclusions at order 256
+
+The [arithmetic and rank-one screen](../2026-12-06-orders-256-260-screens/PROOF.md) leaves 42 rows, of which [nineteen](../2026-12-06-order-256-nineteen-cuts/PROOF.md) fail an exact mixed-cut test. This checkpoint excludes the separately listed thirteen rank-two/rank-three cases by the [maximum Gram determinant method](../2026-12-06-order-245-five-exclusions/PROOF.md): pure class bases are selected if and only if the complementary frame trace is below the frame constant; otherwise the unrestricted method is used. The individual counts and exact witnesses are recorded in the ledger. Ten other rows are not covered by this checkpoint, including the degree-41/42 rank-three row with 52 highs.
