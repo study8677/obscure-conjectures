@@ -1,0 +1,3 @@
+# Five exact marked-high exclusions at orders 261 and 264
+
+The [arithmetic and rank-one screen](../2026-12-06-orders-261-265-screens/PROOF.md) leaves three rows at order 261 and seven at 264. This checkpoint checks two order-261 and three order-264 spectra, each listed in the exact ledger. The [marked-high method](../2026-12-06-order-243-seventeen-cut-exclusions/PROOF.md) applies since the largest root is two above the high degree and each high population exceeds 36. Parity, induced high degree and triangle budgets exclude exceptional marks, while the shared-high cap excludes attachments. Each remaining ordinary host mode fails one of the exact ledger inequalities. The remaining rows at these orders are not covered.
