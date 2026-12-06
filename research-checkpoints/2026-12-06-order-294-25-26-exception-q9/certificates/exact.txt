@@ -1,0 +1,11 @@
+m 12 candidates Counter({10: 42, 5: 28, 6: 24, 4: 8, 11: 6}) components avg above 9.5 Counter({(10, 2, 2, 2): 16})
+m 10 candidates Counter({6: 172, 10: 76, 7: 76, 5: 24, 11: 16, 9: 8, 12: 4}) components avg above 9.5 Counter({(10, 0, 0, 4): 20, (6, 0, 0, 7): 20, (3, 2, 0, 7): 4})
+m 8 candidates Counter({9: 86, 8: 80, 10: 76, 12: 38, 11: 20, 7: 16, 13: 16, 14: 4, 19: 2}) components avg above 9.5 Counter()
+m 6 candidates Counter({12: 58, 11: 42, 14: 32, 9: 30, 15: 26, 13: 20, 10: 12, 16: 8, 17: 4, 20: 2, 19: 2}) components avg above 9.5 Counter({(0, 0, 0, 7): 2, (0, 0, 0, 8): 2})
+root graph 0: 22 columns, exact RHS -6442
+root graph 1: 27 columns, exact RHS -180
+root graph 2: 25 columns, exact RHS -20224
+root graph 3: 30 columns, exact RHS -14482
+root graph 4: 27 columns, exact RHS -15182
+remaining: [(5, (0, 0, 0, 7), 7), (6, (0, 0, 0, 8), 5)]
+seven-high complete graph and rank-five graph may be accounted for as ordinary; no genuine exceptional component remains
