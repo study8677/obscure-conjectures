@@ -1,0 +1,35 @@
+row (276, 33, 34, (9, 23, 36), (3, 45, 227), 126)
+cut_upper 2465; some high k <= 9; edge_cap 21; nonedge_cap 12; mixed_cap 11; T0 633/2; mixed_deficit 9
+  k=0: impossible triangle parity
+  k=1: all 17 ordinary modes impossible {'high_triangle': 6, 'weight': 11}
+  k=2: impossible triangle parity
+  k=3: all 16 ordinary modes impossible {'high_triangle': 7, 'weight': 9}
+  k=4: impossible triangle parity
+  k=5: all 15 ordinary modes impossible {'high_triangle': 7, 'small_side_deficit': 1, 'weight': 7}
+  k=6: impossible triangle parity
+  k=7: all 14 ordinary modes impossible {'high_triangle': 8, 'small_side_deficit': 1, 'weight': 5}
+  k=8: impossible triangle parity
+  k=9: all 13 ordinary modes impossible {'high_triangle': 8, 'small_side_deficit': 2, 'weight': 3}
+EXCLUDED
+row (276, 41, 44, (4, 36, 46), (3, 89, 183), 106)
+cut_upper 3003; some high k <= 11; edge_cap 34; nonedge_cap 28; mixed_cap 23; T0 704; mixed_deficit 8
+  k=0: all 23 ordinary modes impossible {'high_triangle': 14, 'weight': 9}
+  k=1: impossible triangle parity
+  k=2: all 22 ordinary modes impossible {'high_triangle': 15, 'weight': 7}
+  k=3: impossible triangle parity
+  k=4: all 21 ordinary modes impossible {'high_triangle': 15, 'small_side_deficit': 1, 'weight': 5}
+  k=5: impossible triangle parity
+  k=6: all 20 ordinary modes impossible {'high_triangle': 15, 'small_side_deficit': 2, 'weight': 3}
+  k=7: impossible triangle parity
+  k=8: all 19 ordinary modes impossible {'high_triangle': 15, 'small_side_deficit': 3, 'weight': 1}
+  k=9: impossible triangle parity
+  k=10: all 18 ordinary modes impossible {'high_triangle': 14, 'mixed_triangle': 1, 'small_side_deficit': 3}
+  k=11: impossible triangle parity
+EXCLUDED
+row (276, 66, 67, (12, 53, 69), (3, 20, 252), 268)
+cut_upper 536; some high k <= 2; edge_cap 51; nonedge_cap 39; mixed_cap 43; T0 1554; mixed_deficit 7
+  k=0: all 34 ordinary modes impossible {'high_triangle': 19, 'weight': 15}
+  k=1: impossible triangle parity
+  k=2: all 33 ordinary modes impossible {'high_triangle': 20, 'weight': 13}
+EXCLUDED
+Closed [(276, 33, 34, (9, 23, 36), (3, 45, 227), 126), (276, 41, 44, (4, 36, 46), (3, 89, 183), 106), (276, 66, 67, (12, 53, 69), (3, 20, 252), 268)]
