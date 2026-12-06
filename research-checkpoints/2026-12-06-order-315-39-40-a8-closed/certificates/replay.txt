@@ -1,0 +1,5 @@
+frame, nonbipartite remainders, and bipartite side bounds: PASS
+forbidden host (degree, required, available): [(17, 146, 98), (19, 130, 80), (21, 106, 54), (23, 74, 20), (25, 34, 22)]
+surviving base patterns: [(16, 27)] [(15, 15, 29)]
+final hosts (degree, required, available): [(16, 154, 78), (15, 154, 60)]
+Excluded: order 315, degrees 39/40, roots 8/30/42, rank 4 at root 8.
