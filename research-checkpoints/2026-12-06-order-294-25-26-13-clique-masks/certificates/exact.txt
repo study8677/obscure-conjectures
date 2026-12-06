@@ -1,0 +1,3 @@
+mask sizes: 1,2,3,11,12,13; sizes 3 and 11 select no other highs
+every high needs at least seven massive lows; global massive count seven through ten
+seven massive lows give mixed dot sum 133 < 154; remaining counts eight through ten
