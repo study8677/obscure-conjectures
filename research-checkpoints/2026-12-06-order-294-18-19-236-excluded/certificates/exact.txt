@@ -1,0 +1,19 @@
+No ordinary or attached high with mixed degree 0, 2 or 4.
+near-regular count 0 0 projection profiles 14 stars 672 local star witnesses 132
+near-regular count 1 0 projection profiles 14 stars 672 local star witnesses 132
+near-regular count 2 0 projection profiles 14 stars 672 local star witnesses 132
+near-regular count 3 0 projection profiles 14 stars 672 local star witnesses 132
+near-regular count 4 0 projection profiles 14 stars 672 local star witnesses 132
+near-regular count 5 0 projection profiles 14 stars 672 local star witnesses 132
+near-regular count 6 0 projection profiles 14 stars 672 local star witnesses 132
+near-regular count 7 0 projection profiles 14 stars 672 local star witnesses 132
+near-regular count 8 0 projection profiles 14 stars 672 local star witnesses 132
+near-regular count 9 0 projection profiles 14 stars 672 local star witnesses 132
+near-regular count 10 0 projection profiles 14 stars 672 local star witnesses 132
+near-regular count 11 0 projection profiles 14 stars 672 local star witnesses 132
+near-regular count 12 0 projection profiles 14 stars 672 local star witnesses 132
+near-regular count 13 0 projection profiles 14 stars 672 local star witnesses 132
+near-regular count 14 0 projection profiles 14 stars 672 local star witnesses 132
+near-regular count 15 0 projection profiles 14 stars 672 local star witnesses 132
+Mixed cut lower bound 6962/7 above upper bound 6844/7
+Order 294, degree 18/19, 236 highs excluded.
