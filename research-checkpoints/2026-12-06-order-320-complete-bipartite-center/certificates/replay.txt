@@ -1,0 +1,108 @@
+row 37/38 roots 4,32,40: mixed cost 3; mixed codegree cap 26; triangle intercept 1052
+  K3,19 excluded: deficit (full assigned A) 35 vs 34
+  K4,8 excluded: deficit (full assigned A) 19 vs 4
+  K4,10 excluded: deficit (full assigned A) 26 vs 10
+  K4,12 excluded: deficit (full assigned A) 31 vs 16
+  K4,14 excluded: deficit (full assigned A) 36 vs 22
+  K4,16 excluded: deficit (full assigned A) 40 vs 28
+  K4,18 excluded: deficit (full assigned A) 58 vs 34
+  K5,7 excluded: deficit (full assigned A) 40 vs 4
+  K5,9 excluded: deficit (full assigned A) 47 vs 10
+  K5,11 excluded: deficit (full assigned A) 54 vs 16
+  K5,13 excluded: deficit (full assigned A) 58 vs 22
+  K6,6 excluded: deficit (full assigned A) 36 vs 4
+  K6,8 excluded: deficit (full assigned A) 68 vs 10
+  K6,10 excluded: deficit (full assigned A) 76 vs 16
+  K6,12 excluded: deficit (full assigned A) 80 vs 22
+  K7,7 excluded: deficit (full assigned A) 92 vs 10
+  K7,9 excluded: deficit (full assigned A) 98 vs 16
+  K8,8 excluded: deficit (full assigned A) 120 vs 16
+  excluded 18; survivors 36
+  pure degree pairs excluded even without completeness hypothesis: [(3, 19), (4, 14), (4, 16), (4, 18), (5, 9), (5, 11), (5, 13), (6, 10), (6, 12), (7, 9)]
+  necessary possibilities: [(1, 11), (1, 13), (1, 15), (1, 17), (1, 19), (1, 21), (1, 23), (1, 25), (1, 27), (1, 29), (1, 31), (1, 33), (1, 35), (1, 37), (1, 39), (2, 10), (2, 12), (2, 14), (2, 16), (2, 18), (2, 20), (2, 22), (2, 24), (2, 26), (2, 28), (2, 30), (2, 32), (2, 34), (2, 36), (3, 9), (3, 11), (3, 13), (3, 15), (3, 17), (3, 21), (3, 23)]
+row 45/46 roots 4,40,48: mixed cost 3; mixed codegree cap 34; triangle intercept 1636
+  K3,15 excluded: deficit (full assigned A) 39 vs 22
+  K3,17 excluded: deficit (full assigned A) 41 vs 28
+  K3,19 excluded: deficit (full assigned A) 43 vs 34
+  K4,8 excluded: deficit (full assigned A) 29 vs 4
+  K4,10 excluded: deficit (full assigned A) 34 vs 10
+  K4,12 excluded: deficit (full assigned A) 39 vs 16
+  K4,14 excluded: deficit (full assigned A) 44 vs 22
+  K5,7 excluded: deficit (full assigned A) 56 vs 4
+  K5,9 excluded: deficit (full assigned A) 63 vs 10
+  K5,11 excluded: deficit (full assigned A) 70 vs 16
+  K6,6 excluded: deficit (full assigned A) 52 vs 4
+  K6,8 excluded: deficit (full assigned A) 94 vs 10
+  K6,10 excluded: deficit (full assigned A) 100 vs 16
+  K7,7 excluded: deficit (full assigned A) 124 vs 10
+  excluded 14; survivors 33
+  pure degree pairs excluded even without completeness hypothesis: [(3, 17), (3, 19), (4, 14), (5, 7), (5, 9), (5, 11), (6, 8), (6, 10)]
+  necessary possibilities: [(1, 11), (1, 13), (1, 15), (1, 17), (1, 19), (1, 21), (1, 23), (1, 25), (1, 27), (1, 29), (1, 31), (1, 33), (1, 35), (1, 37), (1, 39), (1, 41), (1, 43), (1, 45), (1, 47), (2, 10), (2, 12), (2, 14), (2, 16), (2, 18), (2, 20), (2, 22), (2, 24), (2, 26), (2, 28), (2, 30), (3, 9), (3, 11), (3, 13)]
+row 49/50 roots 8,40,52: mixed cost 5; mixed codegree cap 32; triangle intercept 1712
+  K3,15 excluded: deficit (full assigned A) 30 vs 18
+  K3,17 excluded: deficit (full assigned A) 32 vs 28
+  K4,12 excluded: deficit (full assigned A) 25 vs 8
+  K4,14 excluded: deficit (full assigned A) 56 vs 18
+  K4,16 excluded: deficit (full assigned A) 58 vs 28
+  K4,18 excluded: deficit (full assigned A) 60 vs 38
+  K4,20 excluded: deficit (full assigned A) 63 vs 48
+  K5,11 excluded: deficit (full assigned A) 52 vs 8
+  K5,13 excluded: deficit (full assigned A) 82 vs 18
+  K5,15 excluded: deficit (full assigned A) 84 vs 28
+  K6,10 excluded: deficit (full assigned A) 76 vs 8
+  K6,12 excluded: deficit (full assigned A) 81 vs 18
+  K6,14 excluded: deficit (full assigned A) 110 vs 28
+  K7,9 excluded: deficit (full assigned A) 100 vs 8
+  K7,11 excluded: deficit (full assigned A) 106 vs 18
+  K8,8 excluded: deficit (full assigned A) 124 vs 8
+  K8,10 excluded: deficit (full assigned A) 131 vs 18
+  K9,9 excluded: deficit (full assigned A) 156 vs 18
+  excluded 18; survivors 40
+  pure degree pairs excluded even without completeness hypothesis: [(3, 17), (4, 18), (4, 20), (5, 11), (5, 13), (5, 15), (6, 10), (6, 14), (7, 9), (7, 11), (8, 10), (9, 9)]
+  necessary possibilities: [(1, 15), (1, 17), (1, 19), (1, 21), (1, 23), (1, 25), (1, 27), (1, 29), (1, 31), (1, 33), (1, 35), (1, 37), (1, 39), (1, 41), (1, 43), (1, 45), (1, 47), (1, 49), (1, 51), (2, 14), (2, 16), (2, 18), (2, 20), (2, 22), (2, 24), (2, 26), (2, 28), (2, 30), (2, 32), (2, 34), (2, 36), (2, 38), (2, 40), (2, 42), (3, 13), (3, 19), (3, 21), (3, 23), (3, 25), (3, 27)]
+row 57/58 roots 4,52,60: mixed cost 3; mixed codegree cap 46; triangle intercept 2755
+  K3,12 excluded: deficit (full assigned A) 47 vs 10
+  K3,14 excluded: deficit (full assigned A) 50 vs 16
+  K3,16 excluded: deficit (full assigned A) 52 vs 22
+  K3,18 excluded: deficit (full assigned A) 54 vs 28
+  K3,20 excluded: deficit (full assigned A) 56 vs 34
+  K3,22 excluded: deficit (full assigned A) 58 vs 40
+  K3,24 excluded: deficit (full assigned A) 60 vs 46
+  K3,26 excluded: deficit (full assigned A) 62 vs 52
+  K3,28 excluded: deficit (full assigned A) 64 vs 58
+  K3,30 excluded: deficit (full assigned A) 66 vs 64
+  K4,9 excluded: deficit (full assigned A) 44 vs 4
+  K4,11 excluded: deficit (full assigned A) 49 vs 10
+  K4,13 excluded: deficit (full assigned A) 93 vs 16
+  K4,15 excluded: deficit (full assigned A) 95 vs 22
+  K4,17 excluded: deficit (full assigned A) 97 vs 28
+  K4,19 excluded: deficit (full assigned A) 99 vs 34
+  K4,21 excluded: deficit (full assigned A) 101 vs 40
+  K4,23 excluded: deficit (full assigned A) 103 vs 46
+  K4,25 excluded: deficit (full assigned A) 105 vs 52
+  K4,27 excluded: deficit (full assigned A) 107 vs 58
+  K5,8 excluded: deficit (full assigned A) 84 vs 4
+  K5,10 excluded: deficit (full assigned A) 90 vs 10
+  K5,12 excluded: deficit (full assigned A) 136 vs 16
+  K5,14 excluded: deficit (full assigned A) 138 vs 22
+  K5,16 excluded: deficit (full assigned A) 140 vs 28
+  K5,18 excluded: deficit (full assigned A) 142 vs 34
+  K5,20 excluded: deficit (full assigned A) 144 vs 40
+  K6,7 excluded: deficit (full assigned A) 127 vs 4
+  K6,9 excluded: deficit (full assigned A) 133 vs 10
+  K6,11 excluded: deficit (full assigned A) 179 vs 16
+  K6,13 excluded: deficit (full assigned A) 181 vs 22
+  K6,15 excluded: deficit (full assigned A) 183 vs 28
+  K6,17 excluded: deficit (full assigned A) 185 vs 34
+  K7,8 excluded: deficit (full assigned A) 175 vs 10
+  K7,10 excluded: deficit (full assigned A) 180 vs 16
+  K7,12 excluded: deficit (full assigned A) 224 vs 22
+  K7,14 excluded: deficit (full assigned A) 226 vs 28
+  K8,9 excluded: deficit (full assigned A) 222 vs 16
+  K8,11 excluded: deficit (full assigned A) 267 vs 22
+  K8,13 excluded: deficit (full assigned A) 269 vs 28
+  K9,10 excluded: deficit (full assigned A) 312 vs 22
+  K9,12 excluded: deficit (full assigned A) 316 vs 28
+  excluded 42; survivors 50
+  pure degree pairs excluded even without completeness hypothesis: [(3, 20), (3, 22), (3, 26), (3, 28), (3, 30), (4, 15), (4, 17), (4, 19), (4, 21), (4, 23), (4, 25), (4, 27), (5, 12), (5, 14), (5, 16), (5, 18), (5, 20), (6, 11), (6, 13), (6, 15), (6, 17), (7, 8), (7, 10), (7, 12), (7, 14), (8, 9), (8, 11), (8, 13), (9, 10), (9, 12)]
+  necessary possibilities: [(1, 12), (1, 14), (1, 16), (1, 18), (1, 20), (1, 22), (1, 24), (1, 26), (1, 28), (1, 30), (1, 32), (1, 34), (1, 36), (1, 38), (1, 40), (1, 42), (1, 44), (1, 46), (1, 48), (1, 50), (1, 52), (1, 54), (1, 56), (1, 58), (2, 11), (2, 13), (2, 15), (2, 17), (2, 19), (2, 21), (2, 23), (2, 25), (2, 27), (2, 29), (2, 31), (2, 33), (2, 35), (2, 37), (2, 39), (2, 41), (2, 43), (2, 45), (2, 47), (2, 49), (2, 51), (2, 53), (3, 10), (3, 32), (3, 34), (3, 36)]
