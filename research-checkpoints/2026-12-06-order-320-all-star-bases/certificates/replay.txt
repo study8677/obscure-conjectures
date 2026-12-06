@@ -1,0 +1,6 @@
+49/50: 61 degree-size envelopes; 210 common-low cases; strict margin >= 6
+57/58: 150 degree-size envelopes; 960 common-low cases; strict margin >= 68
+no degree-two smaller part in either spectrum
+49/50: degree-three local cases 109, strict minimum 42
+57/58: degree-three local cases 88, strict minimum 42
+only star bases in both rows; exactly four odd stars for 49/50
