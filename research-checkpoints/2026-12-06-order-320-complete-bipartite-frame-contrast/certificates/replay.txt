@@ -1,0 +1,5 @@
+37/38 roots 4,32,40; K3,9; mixed=28; alias size>=7; lower/upper [(0, 27, 0), (1, 53, 5)]
+37/38 roots 4,32,40; K2,10; mixed=28; alias size>=7; lower/upper [(0, 52, 0), (1, 76, 4), (2, 100, 12)]
+45/46 roots 4,40,48; K2,10; mixed=36; alias size>=7; lower/upper [(0, 68, 0), (1, 100, 4), (2, 132, 12)]
+57/58 roots 4,52,60; K2,11; mixed=47; alias size>=8; lower/upper [(0, 135, 0), (1, 177, 4)]
+all four complete components excluded by exact frame-contrast bounds
