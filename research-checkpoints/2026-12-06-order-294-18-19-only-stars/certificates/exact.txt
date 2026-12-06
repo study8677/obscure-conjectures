@@ -1,0 +1,8 @@
+Large components: no (5,6), and no weight-eight component with a degree-three host.
+Small base 0 (6, 6, 6, 6, 6) ((31, 6),) patterns 93 exact RHS -262287120
+Small base 2 (8, 8, 8) ((1, 2), (2, 2), (4, 2), (7, 6)) patterns 911 exact RHS -75190950
+Small base 3 (8, 8, 8) ((1, 1), (2, 1), (4, 1), (7, 7)) patterns 432 exact RHS -82803408
+Small base 4 (8, 8, 8) ((7, 8),) patterns 261 exact RHS -118512816
+Small base 5 (8, 8, 8, 8) ((1, 2), (7, 2), (11, 2), (13, 2), (14, 4)) patterns 890 exact RHS -499676
+Small base 6 (8, 8, 8, 8) ((1, 1), (2, 1), (7, 2), (11, 2), (13, 3), (14, 3)) patterns 887 exact RHS -499648
+Only the pure ordinary K1,8 base survives.
