@@ -1,0 +1,4 @@
+Lean 4.36.0, warnings as errors
+'StarIncidence.weighted_lower' depends on axioms: [propext, Quot.sound]
+'StarIncidence.at_most_three_light' depends on axioms: [propext, Quot.sound]
+audited 630 local constants
