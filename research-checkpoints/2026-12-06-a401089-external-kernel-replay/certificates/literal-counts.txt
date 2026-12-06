@@ -1,0 +1,4 @@
+'A401089.ExactSourceCounts.source_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401089.ExactSourceCounts.source_even_two_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401089.ExactSourceCounts.source_even_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401089.ExactSourceCounts.source_even_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

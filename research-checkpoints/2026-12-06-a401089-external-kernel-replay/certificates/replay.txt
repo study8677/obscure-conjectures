@@ -1,0 +1,16 @@
+9f799add5c60d62a13a08f00afff51ab1f362c7c5ee902c471992a85a2ab1026  theorems.ndjson
+Lean exporter commit: 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9
+Exported axioms: Classical.choice, Quot.sound, propext
+Exported proof: A401089.PentagonCardinality.a401089
+Exported proof: A401089.PentagonCardinality.a401089_at_phase
+Exported proof: A401089.SourceFormula.odd_formula
+Exported proof: A401089.SourceFormula.residues_two_four
+Exported proof: A401089.SourceFormula.residue_six
+Exported proof: A401089.SourceFormula.residue_zero
+Exported proof: A401089.SourceFormula.source_cases_exhaustive
+nanoda: PASS
+lean4lean: PASS
+leanchecker-paranoid: PASS
+con-leche: PASS
+con-ron: PASS
+leanchecker: PASS

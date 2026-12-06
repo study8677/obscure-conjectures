@@ -1,0 +1,9 @@
+# OEIS A401089: six kernel checks of the formula proofs
+
+This checkpoint rechecks the geometric counting theorem, its ordered-phase form, the four formula identities, and the exhaustive residue split in the [previously audited candidate](../2026-12-06-a401089-clean-build-and-source-audit/README.md). It uses the unchanged Lean 4.36.0 sources there and adds an independent export/recheck of the seven named theorems. The export has only the three standard axioms: `propext`, `Classical.choice`, and `Quot.sound`. All six bundled checkers accept it: the standard and paranoid Lean kernels, Lean4Lean, Nanoda, Con Leche and Con Ron.
+
+Run `LEAN_BIN=/path/to/lean-4.36.0/bin/lean bash replay.sh` on Linux with Bash and Python 3, with both sibling checkpoint directories present. To repeat just the export and kernel pass on an already rebuilt candidate, pass the directory containing its compiled oleans as the sole argument. The [certificate](certificates/replay.txt) identifies the exported theorem proofs, axioms and bit-for-bit export digest. The proof export is regenerated locally rather than stored in Git.
+
+The additional [literal source statements](ExactSourceCounts.lean) attach each OEIS formula directly to the geometric vertex-set count instead of requiring the reader to combine two lemmas. All four compile with warnings as errors and their [axiom receipts](certificates/literal-counts.txt) list only standard axioms. These four wrappers are not among the seven exported theorem targets.
+
+This is a verification of the listed theorem proof terms, not an audit of every local declaration in the imported modules; the preceding checkpoint records that separate audit. It is also not an independent Codex review of the mathematical modelling, the source's segment definition, or novelty. No main-branch merge or release is claimed.
