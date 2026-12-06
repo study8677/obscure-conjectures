@@ -1,0 +1,2 @@
+unselected-port squared norm lower bounds: 28/9 101/18
+one-low triangle budget: 43 < 72
