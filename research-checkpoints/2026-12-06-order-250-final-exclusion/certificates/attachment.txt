@@ -1,0 +1,5 @@
+1 paired tips exceed nonedge cap
+3 paired tips exceed nonedge cap
+5 paired tips exceed nonedge cap
+7 minimum deficit of singles 12 budget 8
+9 double low adjacent to six single lows exceeds mixed cap: 20 16
