@@ -1,0 +1,9 @@
+# Rank-one sign neighborhoods at degree 68/69
+
+Consider order 324, degrees 68/69, roots 12,54,72 with multiplicities 1,53,269, and 210 high vertices. The matrix \(P=(L-54I)(L-72I)-12J\) is a centered positive semidefinite Gram of rank one, supported on the eigenvalue-12 space, with diagonals zero and 12 at low and high vertices respectively. Thus a spanning eigenvector can be taken to be zero at lows and to have entries \(+1\) or \(-1\) at highs. Centering forces 105 highs of each sign.
+
+For a high vertex write \(o\) for its number of opposite-sign high neighbors, \(j\) for its low neighbors, and \(s=69-o-j\) for its same-sign high neighbors. The eigenvalue equation gives \(2o+j=12\). Thus \(o\le6\) and \(s\ge57\), so each of the induced same-sign graphs is connected: two components would each contain at least 58 of the 105 vertices.
+
+If opposite-sign highs are nonadjacent, their Gram product is \(-12\), which equals their codegree minus 12. They have no common neighbor. As a consequence two adjacent positive highs must have identical negative-neighbor sets: a negative neighbor of either would otherwise be a common neighbor witness with the other positive high. Connectedness propagates that same negative-neighbor set to all 105 positive highs. Any member of it would then have 105 opposite-sign high neighbors, contrary to the cap of six. Hence there are no opposite-sign edges.
+
+Every positive and negative high pair is now a nonedge with zero codegree. No low vertex can therefore have neighbors of both high signs. Its eigenvalue equation, with zero value at that vertex, demands equal counts of the two signs, hence it has no high neighbor at all. But each high has exactly 12 low neighbors once \(o=0\), a contradiction. The replay checks the exact diagonal and degree arithmetic underlying this proof.

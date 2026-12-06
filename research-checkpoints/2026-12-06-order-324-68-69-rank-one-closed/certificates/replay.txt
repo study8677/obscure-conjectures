@@ -1,0 +1,4 @@
+rank-one diagonals: 0 12 each high sign class: 105
+opposite-high cap: 6 same-sign degree floor: 57
+without opposite-high edges, low-neighbor count must be 12
+order-324 degree-68/69 spectrum excluded
