@@ -1,0 +1,2 @@
+twelve-axis trace: 288..294; low coordinate sum required 168, minimum 248
+twelve-axis nonbipartite attachment-free base excluded
