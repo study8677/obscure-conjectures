@@ -1,0 +1,3 @@
+feasible degree-size envelopes tested: 49
+common-low integer cases: 205 minimum strict margin: 16
+degree-37/38: only odd star high bases remain
