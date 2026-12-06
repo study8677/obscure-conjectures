@@ -1,0 +1,4 @@
+3 65536 65536 0 0
+5 1966080 1965120 0 0
+exact E7 stars excluded: 960
+ordinary survivors: 0 coarse rejects: 174
