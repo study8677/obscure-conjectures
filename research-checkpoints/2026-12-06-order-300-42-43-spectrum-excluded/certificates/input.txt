@@ -1,0 +1,67 @@
+{
+  "mixed_pairing_gap": "1",
+  "pure_rows": [
+    [
+      3,
+      18,
+      0,
+      0,
+      0,
+      24
+    ],
+    [
+      1,
+      18,
+      0,
+      0,
+      0,
+      26
+    ],
+    [
+      2,
+      17,
+      0,
+      0,
+      0,
+      26
+    ],
+    [
+      3,
+      16,
+      0,
+      0,
+      0,
+      26
+    ]
+  ]
+}
+M11 0 0 462 0 0
+M11 1 4 161 0 0
+M11 2 8 32 0 0
+M11 2 9 10 0 0
+M11 2 10 4 0 0
+M11 2 11 0 0 0
+M11 1 5 106 0 0
+M11 2 10 0 0 0
+M11 2 11 0 0 0
+M11 1 6 76 0 0
+M11 1 7 49 0 0
+M11 1 8 24 0 0
+M11 1 9 9 0 0
+M11 1 10 2 0 0
+M11 1 11 0 0 0
+0 4 10 Counter({'nodes': 118, 'negative_graphs': 10, 'middle_graphs': 6}) 0 []
+0 5 9 Counter({'nodes': 1797, 'middle_graphs': 31, 'negative_graphs': 9}) 0 []
+0 6 8 Counter({'nodes': 2302, 'middle_graphs': 31, 'negative_graphs': 11}) 0 []
+1 3 10 Counter({'nodes': 32, 'negative_graphs': 10, 'middle_graphs': 6}) 0 []
+1 4 9 Counter({'nodes': 45, 'negative_graphs': 9, 'middle_graphs': 5}) 0 []
+1 5 8 Counter({'nodes': 1557, 'middle_graphs': 31, 'negative_graphs': 11}) 0 []
+1 6 7 Counter({'nodes': 1682, 'middle_graphs': 15, 'negative_graphs': 10}) 0 []
+F7 2552 25440 0
+SUMMARY 0 8 6 18708 18708 526464
+SUMMARY 0 9 5 0 0 0
+SUMMARY 0 10 4 0 0 0
+SUMMARY 1 8 5 0 0 0
+SUMMARY 1 9 4 0 0 0
+SUMMARY 1 10 3 0 0 0
+FULL_GRAM 526464 0 0
