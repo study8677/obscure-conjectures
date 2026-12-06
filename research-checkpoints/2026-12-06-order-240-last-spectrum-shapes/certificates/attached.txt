@@ -1,0 +1,10 @@
+22 0 weighted low-edge lower/upper 2464 756
+22 1 weighted low-edge lower/upper 2244 817
+22 2 weighted low-edge lower/upper 2024 890
+20 2 weighted low-edge lower/upper 2580 1960
+20 3 weighted low-edge lower/upper 2400 1938
+20 4 weighted low-edge lower/upper 2220 1928
+18 5 weighted low-edge lower/upper 2556 2766
+18 6 weighted low-edge lower/upper 2412 2706
+16 8 weighted low-edge lower/upper 2576 3200
+remaining pure attachment profiles [(18, 5), (18, 6), (16, 8)]

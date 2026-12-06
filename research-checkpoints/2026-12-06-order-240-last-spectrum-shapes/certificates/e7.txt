@@ -1,0 +1,2 @@
+(24, 45) 8 17 required 24 cap 16
+(27, 1) 0 9 required 22 cap 14
