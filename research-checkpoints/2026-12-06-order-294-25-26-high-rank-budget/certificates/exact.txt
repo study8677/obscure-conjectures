@@ -1,0 +1,2 @@
+rank 85; eight spare dimensions can hold at most one exceptional component of size at most 28
+at cut <=1978 the indicated ordinary component list forces one 13-clique and no K8,2
