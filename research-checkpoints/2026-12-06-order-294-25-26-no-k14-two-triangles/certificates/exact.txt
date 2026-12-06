@@ -1,0 +1,5 @@
+weights 4/10, triangles demand 132, integer max 10, Hamming residual counts [4]
+weights 5/9, triangles demand 142, integer max 10, Hamming residual counts [1]
+weights 6/8, triangles demand 148, integer max 9, Hamming residual counts []
+weights 7/7, triangles demand 150, integer max 8, Hamming residual counts []
+all residual Hamming counts closed by the exact integer-lows arguments
