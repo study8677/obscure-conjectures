@@ -1,0 +1,4 @@
+cut budget 376156/7, even cut at most 1990, slack 46/7
+equality: highs 16/18 = 103/19; lows 11/13 = 123/49
+equality contradiction: 19*(92/7)^2 = 160816/49 > 828
+even cut at most 1988
