@@ -1,0 +1,2 @@
+52 modes before the high-weight pruning; 49 after
+small endpoint at most six, large endpoint at most 31
