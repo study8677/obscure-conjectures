@@ -1,0 +1,31 @@
+row (252, 45, 46, (2, 42, 48), (4, 62, 185), 152)
+cut_upper 2895; some high k <= 19; edge_cap 40; nonedge_cap 38; mixed_cap 37; T0 890; mixed_deficit 2
+  k=0: all 24 ordinary modes impossible {'high_triangle': 19, 'weight': 5}
+  k=1: impossible triangle parity
+  k=2: all 23 ordinary modes impossible {'high_triangle': 19, 'small_side_deficit': 1, 'weight': 3}
+  k=3: impossible triangle parity
+  k=4: all 22 ordinary modes impossible {'high_triangle': 18, 'mixed_triangle': 1, 'small_side_deficit': 2, 'weight': 1}
+  k=5: impossible triangle parity
+  k=6: all 21 ordinary modes impossible {'high_triangle': 17, 'mixed_triangle': 2, 'small_side_deficit': 2}
+  k=7: impossible triangle parity
+  heavy host 8 2 38 minimum 245 capacity 184
+  k=8: all 20 ordinary modes impossible {'heavy-host incidence': 1, 'high_triangle': 16, 'mixed_triangle': 1, 'small_side_deficit': 2}
+  k=9: impossible triangle parity
+  heavy host 10 2 36 minimum 297 capacity 244
+  k=10: all 19 ordinary modes impossible {'heavy-host incidence': 1, 'high_triangle': 15, 'mixed_triangle': 1, 'small_side_deficit': 2}
+  k=11: impossible triangle parity
+  heavy host 12 2 34 minimum 341 capacity 296
+  k=12: all 18 ordinary modes impossible {'heavy-host incidence': 1, 'high_triangle': 13, 'mixed_triangle': 1, 'small_side_deficit': 3}
+  k=13: impossible triangle parity
+  heavy host 14 2 32 minimum 377 capacity 340
+  k=14: all 17 ordinary modes impossible {'heavy-host incidence': 1, 'high_triangle': 11, 'mixed_triangle': 1, 'small_side_deficit': 4}
+  k=15: impossible triangle parity
+  heavy host 16 1 31 minimum 420 capacity 360
+  heavy host 16 2 30 minimum 405 capacity 376
+  k=16: all 16 ordinary modes impossible {'heavy-host incidence': 2, 'high_triangle': 9, 'small_side_deficit': 5}
+  k=17: impossible triangle parity
+  heavy host 18 1 29 minimum 442 capacity 392
+  heavy host 18 2 28 minimum 425 capacity 404
+  k=18: all 15 ordinary modes impossible {'heavy-host incidence': 2, 'high_triangle': 5, 'small_side_deficit': 8}
+  k=19: impossible triangle parity
+EXCLUDED
