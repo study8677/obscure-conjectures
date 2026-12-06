@@ -1,0 +1,2 @@
+lattice and third-moment screen: 41809 profiles of 5209681
+exact separating forms: 40828; positive minimum margin 1

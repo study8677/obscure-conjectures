@@ -1,0 +1,3 @@
+# Screen of the 1978-edge cut
+
+The [1978 upper bound](../2026-12-06-order-294-25-26-cut-1978/PROOF.md) leaves the cut at equality to be tested. Apply the [first- and third-moment histogram filters](../2026-12-06-order-294-25-26-cut-1984/PROOF.md) and the [simultaneous group constraints](../2026-12-06-order-294-25-26-cut-1982/PROOF.md). The exact histogram enumeration has 5,209,681 initial pairs. The independent lattice and weighted-edge checks reduce this to 41,809. The simultaneous group verifier has integer separating forms for 40,828 of those, leaving 981 in the replay. This only establishes necessary degree distributions, not realizations or a new cut bound. The compressed certificate fragments are joined by the standard-library checker before exact verification.
