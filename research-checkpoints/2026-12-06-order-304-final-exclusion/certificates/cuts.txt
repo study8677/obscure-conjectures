@@ -1,0 +1,4 @@
+mode 15 5 18 capacity 92 170 reachable 5311 one-low upper 210 required 223
+mode 15 6 17 capacity 110 176 reachable 5798 one-low upper 218 required 247
+No possible marked high of mixed degree <=15.
+EXCLUDED
