@@ -1,0 +1,15 @@
+# The degree-37/38 row cannot have a size-seventeen star with at most three classes
+
+Use the [odd-star reduction](../2026-12-06-order-320-37-38-a4-only-odd-stars/PROOF.md). At size 17 each high has 16 high and 22 low neighbors. The row has roots 4, 32 and 40. The positive semidefinite matrix \(P=(L-32I)(L-40I)-4J\) is supported on the eigenvalue-four space. Its diagonal is 22 at highs and 18 at lows. The high deficit budget is 88, with at least 66 spent on low neighbors. Partition the highs of this star into equality classes of the \(P\) Gram vectors. For sizes \(s_i\) the integral class-pairing matrix is \(A=I+21J-E\), where \(e_{ii}=0\), \(e_{ij}=e_{ji}\ge0\). Since at least \(17-s_i\) of the remaining 22 units go to distinct classes, the extra budget is
+\[
+b_i=s_i+5-\sum_{j\ne i}s_j e_{ij}\ge0.
+\]
+With at most three classes, the replay enumerates positive sizes summing to 17, in nondecreasing order, and every symmetric integer weight assignment between zero and the smaller of its two individual endpoint bounds. It tests all weighted budgets and exact semidefiniteness of \(A\). Equal-sized classes need not be canonically permuted: allowing duplicate presentations is harmless.
+
+Use the same [least-root/middle-root projection and integer multiplier method](../2026-12-06-order-320-45-46-a4-fifteen-star-closed/PROOF.md), here with the following constants and counts. Write \(Q=40I-L\) and \(C=8\). The two class-mean Grams are \(U=A/28\) and \(V=\operatorname{diag}(1/s_i)+(7/8)J-U\); the center contribution is \(1/8\). The low's least-root budget is \(18/28\), and its middle-root budget is \(3-1/8-18/28\), including the within-class contrasts costing \(r_i-r_i^2/s_i\). The mean products are \(a_i/28\) and \(r_i/s_i-a_i/28-1/8\). The mixed integer products \(a_i\) have \(|a_i|\le19\), \(a_i\ge19-b_i\) on a hit, and pair constraints \((a_i-a_j)^2\le18(44-2A_{ij})\). Capacity uses the same repeated-projection inequality, with 248 low vertices instead of 260.
+
+For a non-hit high its codegree with the low is \(a_i+4\) and includes all \(r=\sum_j r_j\) high hits; hence \(a_i\ge r-4\) whenever \(r_i<s_i\). At a hit its codegree is \(a_i+7\), at most \(r-1\) high hits plus 21 low hits, giving \(a_i\le r+13\) if \(r_i>0\). All \(a_i\) are at least \(-4\): non-hits by the codegree identity and hits by \(19-b_i\ge-3\).
+
+Incidence at class \(i\) is \(22s_i\). A pair of highs in this star has codegree \(P_{ij}+8\) including fifteen other highs, giving ordered within-class low coactivation \(15s_i(s_i-1)\) and cross-class coactivation \((A_{ij}-7)s_i s_j\). Deficit limits are \(\sum r_i(19-a_i)x\le s_i b_i\) over types with populations \(x\). Finally \(QP=36P\); expanding against a class \(j\) anchor using the high \(Q\)-block \(I+J\) gives \(\sum r_i a_j x=s_i(35A_{ij}-\sum_k s_k A_{kj})\). These equalities only need masks with a nonzero hit in this star.
+
+The exact replay proves an integer box-minimum contradiction for each of the 102 necessary templates. This only excludes size-seventeen stars with at most three projector classes. The size-seventeen star for four or more classes is not decided here.
