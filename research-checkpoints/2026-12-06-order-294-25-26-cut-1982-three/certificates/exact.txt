@@ -1,0 +1,5 @@
+lattice and third-moment screen: 1115 profiles of 345542
+exact dual exclusions: 1112; positive minimum margin 6
+(0, ((16, 107), (18, 15)), ((11, 127), (13, 45)))
+(1, ((16, 107), (18, 15)), ((9, 1), (11, 125), (13, 46)))
+(8, ((14, 1), (16, 105), (18, 16)), ((11, 127), (13, 45)))
