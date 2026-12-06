@@ -1,0 +1,7 @@
+# Reconciling the order-300 ledgers
+
+The consecutive exclusion currently reaches 299 by the [order-297 inertia proof](../2026-12-06-order-297-final-inertia/PROOF.md) and the earlier [order-298 and order-299 exact checks](../2026-12-06-orders-296-299-exclusions/PROOF.md) (the preceding [spectral roster](../2026-12-06-orders-296-300-screens/PROOF.md) handles 298).
+
+At order 300, the [spectral roster](../2026-12-06-orders-296-300-screens/PROOF.md) leaves 61 after its rank-one screen. The [marked-high ledgers](../2026-12-06-orders-297-300-marked-high-exclusions/PROOF.md) exclude 29 more; the [small-rank keys](../2026-12-06-order-300-nineteen-small-rank-exclusions/PROOF.md) exclude 19 of the remaining 32. The single [degree-34/37 modular exclusion](../2026-12-06-order-300-degree-34-37-mod-three/PROOF.md) reduces 13 to 12. The [47/48 grid checkpoint](../2026-12-06-order-300-degree-47-48-integer-grid/PROOF.md) leaves its basis 954 and therefore does not delete that row.
+
+The three compressed inputs are verbatim public ledger files (uncompressed content): the marked-high checkpoint's certificates/input.txt and certificates/cuts.txt and the 19-row checkpoint's certificates/keys.txt. The replay matches whole marked-high tuples and named rank-2/3 keys, removes the unique degree-34/37 row, and checks the exact degree-moment identities. The resulting list is in certificates/residual.txt. This is a consistency and handoff checkpoint, not an additional spectrum exclusion.
