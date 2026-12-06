@@ -1,0 +1,7 @@
+all-select 0, D in [444,444], gap 144573/800
+all-select 1, D in [402,454], gap 1441161/9200
+all-select 2, D in [360,464], gap 64687848/495635
+all-select 3, D in [318,474], gap 318806673/3146780
+all-select 4, D in [276,484], gap 1379793/20570
+all-select 5, D in [234,494], gap 909291/38720
+all-select 6, D in [300,504], gap 66/13
