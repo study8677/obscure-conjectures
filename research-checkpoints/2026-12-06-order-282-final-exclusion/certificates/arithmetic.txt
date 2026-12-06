@@ -1,0 +1,2 @@
+33 36 A B H positive negative mixed-codegree 564 2256 72 33 177 0
+91 99 A B H remainder 6909 11421 100 4

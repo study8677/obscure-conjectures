@@ -1,0 +1,11 @@
+# Rank-one obstruction at order 282
+
+The [necessary spectra screen](../2026-12-06-orders-281-285-screens/PROOF.md) leaves two rows, both with least nonzero Laplacian eigenvalue a=2 of multiplicity one. Write the two other eigenvalues as roots of z²−sz+t. Let P project onto the 2-eigenspace, D=4−2s+t, and let J denote the all-ones matrix. Spectral decomposition gives nDP=n(L²−sL+tI)−tJ. Its diagonal takes values A and B on the low and high vertices respectively. Since P has rank one, we may choose a 2-eigenvector whose coordinates have magnitudes √A and √B, with each sign chosen independently; its coordinates sum to zero. For distinct vertices i,j the same matrix identity reads
+n(common_neighbors(i,j)+(s−deg(i)−deg(j)) adjacency(i,j))−t = x_i x_j.
+
+In both rows B>t. Thus opposite-sign high vertices must be adjacent: if nonadjacent their codegree would be (t−B)/n<0. For a high vertex i the eigenequation gives 2=Σ_{j adjacent to i}(1−x_j/x_i). All summands are nonnegative, and an adjacent opposite-sign high contributes 2. If both high signs occurred, every vertex in either high sign class would see the entirety of the other, forcing both size at most one. Since H>2, all highs have the same sign, which we choose positive.
+
+* Degrees 91/99: (A,B)=(141·7²,141·9²). The zero-sum equation would require an integer multiple of 7 to equal −100·9, which is impossible.
+* Degrees 33/36: (A,B)=(564,4·564). Normalize the eigenvector so high coordinates are +2 and low coordinates ±1. The zero-sum equation forces 33 positive lows and 177 negative lows. At a negative low, a high neighbor contributes 3 to the eigenequation, a positive low contributes 2, and a negative low contributes zero. Consequently each negative low has no high neighbor and exactly one positive low neighbor. A negative low and a high have codegree (t−2A)/n=0 by the matrix identity, since they are nonadjacent. Thus any positive low touching a negative low cannot touch a high (it would be a common neighbor). At such a positive low, the eigenequation counts 2 per negative neighbor and zero per positive low neighbor, so it has exactly one negative neighbor. The mixed-sign low edges therefore require 177 distinct positive low endpoints, exceeding the 33 available.
+
+Both residual spectra are impossible.
