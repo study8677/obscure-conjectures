@@ -1,0 +1,9 @@
+survivor 322 61 65 integer (2, 56, 69) (1, 160, 160) 90
+survivor 322 73 81 integer (2, 69, 84) (1, 160, 160) 122
+survivor 322 81 89 integer (2, 77, 92) (1, 160, 160) 120
+survivor 322 86 89 integer (7, 77, 92) (1, 91, 229) 130
+survivor 322 97 101 integer (2, 92, 105) (1, 160, 160) 72
+survivor 322 101 113 integer (2, 98, 115) (1, 160, 160) 130
+survivor 322 141 145 integer (2, 138, 147) (1, 160, 160) 50
+order 322 necessary-spectra survivors 7
+order 323 necessary-spectra survivors 0

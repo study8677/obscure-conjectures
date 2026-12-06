@@ -1,0 +1,10 @@
+322 61 65 Gram diagonals 9 17 non-square product 153
+322 73 81 Gram diagonals 11 27 non-square product 297
+322 81 89 Gram diagonals 15 31 non-square product 465
+322 86 89 Gram diagonals 10 31 non-square product 310
+322 97 101 Gram diagonals 27 35 non-square product 945
+322 101 113 Gram diagonals 24 48 non-square product 1152
+322 141 145 Gram diagonals 60 68 non-square product 4080
+322 irreducible cubic trace candidates 0
+323 irreducible cubic trace candidates 0
+orders 322 and 323 excluded
