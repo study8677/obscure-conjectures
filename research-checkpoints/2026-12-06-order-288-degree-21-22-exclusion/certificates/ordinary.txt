@@ -1,0 +1,34 @@
+row (288, 21, 22, (2, 18, 24), (9, 95, 183), 72)
+cut_upper 1296; some high k <= 12; edge_cap 16; nonedge_cap 14; mixed_cap 13; T0 327/2; mixed_deficit 2
+  k=0: impossible triangle parity
+  k=1: assessed 11 ordinary modes {'high_triangle': 7, 'weight': 4}
+  k=2: impossible triangle parity
+  k=3: assessed 10 ordinary modes {'high_triangle': 6, 'small_side_deficit': 2, 'weight': 2}
+  k=4: impossible triangle parity
+  k=5: assessed 9 ordinary modes {'high_triangle': 5, 'mixed_triangle': 2, 'small_side_deficit': 2}
+  k=6: impossible triangle parity
+exceptional excluded by census 7 15
+ordinary unresolved 7 2 15
+  k=7: assessed 8 ordinary modes {'high_triangle': 4, 'mixed_triangle': 1, 'retained': 1, 'small_side_deficit': 2}
+  k=8: impossible triangle parity
+exceptional excluded by census 9 13
+retained attachment 9 15 4
+retained attachment 9 15 5
+retained attachment 9 15 6
+retained attachment 9 15 7
+ordinary unresolved 9 1 14
+ordinary unresolved 9 2 13
+ordinary unresolved 9 7 8
+  k=9: assessed 7 ordinary modes {'retained': 3, 'small_side_deficit': 4}
+  k=10: impossible triangle parity
+exceptional excluded by census 11 11
+retained attachment 11 13 2
+retained attachment 11 13 3
+retained attachment 11 13 4
+retained attachment 11 13 5
+retained attachment 11 13 6
+ordinary unresolved 11 1 12
+ordinary unresolved 11 6 7
+  k=11: assessed 6 ordinary modes {'retained': 2, 'small_side_deficit': 4}
+  k=12: impossible triangle parity
+attachments [(9, 15, 4), (9, 15, 5), (9, 15, 6), (9, 15, 7), (11, 13, 2), (11, 13, 3), (11, 13, 4), (11, 13, 5), (11, 13, 6)]

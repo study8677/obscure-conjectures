@@ -1,0 +1,8 @@
+clique 12 one-low 66 two-low 37 local types [(6, 57, 20), (7, 63, 14), (7, 64, 13)]
+K12 impossible: forced dense edges at a seven-dense mark contradict six-dense marks
+K12 impossible: one size-10 low cannot fill a three-size-10 mark
+clique 14 one-low 52 two-low 29 local types []
+clique 14 one-low 45 two-low 36 local types []
+K14 impossible in either projector partition
+72 is not a sum of 13- and 15-vertex host contributions
+EXCLUDED
