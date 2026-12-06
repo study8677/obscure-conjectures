@@ -1,0 +1,216 @@
+{
+  "graph_checks": [
+    {
+      "cross_rows": 28,
+      "full_graphs": 2,
+      "fulls": 2,
+      "low_graphs": 0,
+      "middles": 10,
+      "minimals": 0,
+      "psd_survivors": 0
+    },
+    {
+      "cross_rows": 283,
+      "full_graphs": 4,
+      "fulls": 3,
+      "low_graphs": 0,
+      "middles": 9,
+      "minimals": 0,
+      "psd_survivors": 0
+    },
+    {
+      "cross_rows": 1592,
+      "full_graphs": 14,
+      "fulls": 4,
+      "low_graphs": 0,
+      "middles": 8,
+      "minimals": 0,
+      "psd_survivors": 0
+    },
+    {
+      "cross_rows": 3210,
+      "full_graphs": 52,
+      "fulls": 5,
+      "low_graphs": 24,
+      "middles": 7,
+      "minimals": 0,
+      "psd_survivors": 0
+    },
+    {
+      "cross_rows": 997,
+      "full_graphs": 238,
+      "fulls": 6,
+      "low_graphs": 0,
+      "middles": 6,
+      "minimals": 0,
+      "psd_survivors": 0
+    },
+    {
+      "cross_rows": 150,
+      "full_graphs": 1114,
+      "fulls": 7,
+      "low_graphs": 0,
+      "middles": 5,
+      "minimals": 0,
+      "psd_survivors": 0
+    },
+    {
+      "cross_rows": 0,
+      "full_graphs": 35,
+      "fulls": 8,
+      "low_graphs": 0,
+      "middles": 4,
+      "minimals": 0,
+      "psd_survivors": 0
+    },
+    {
+      "cross_rows": 0,
+      "full_graphs": 0,
+      "fulls": 9,
+      "low_graphs": 0,
+      "middles": 3,
+      "minimals": 0,
+      "psd_survivors": 0
+    },
+    {
+      "cross_rows": 5,
+      "full_graphs": 1,
+      "fulls": 1,
+      "low_graphs": 0,
+      "middles": 10,
+      "minimals": 1,
+      "psd_survivors": 0
+    },
+    {
+      "cross_rows": 28,
+      "full_graphs": 2,
+      "fulls": 2,
+      "low_graphs": 0,
+      "middles": 9,
+      "minimals": 1,
+      "psd_survivors": 0
+    },
+    {
+      "cross_rows": 220,
+      "full_graphs": 4,
+      "fulls": 3,
+      "low_graphs": 0,
+      "middles": 8,
+      "minimals": 1,
+      "psd_survivors": 0
+    },
+    {
+      "cross_rows": 494,
+      "full_graphs": 14,
+      "fulls": 4,
+      "low_graphs": 0,
+      "middles": 7,
+      "minimals": 1,
+      "psd_survivors": 0
+    },
+    {
+      "cross_rows": 198,
+      "full_graphs": 41,
+      "fulls": 5,
+      "low_graphs": 0,
+      "middles": 6,
+      "minimals": 1,
+      "psd_survivors": 0
+    },
+    {
+      "cross_rows": 30,
+      "full_graphs": 120,
+      "fulls": 6,
+      "low_graphs": 0,
+      "middles": 5,
+      "minimals": 1,
+      "psd_survivors": 0
+    },
+    {
+      "cross_rows": 0,
+      "full_graphs": 9,
+      "fulls": 7,
+      "low_graphs": 0,
+      "middles": 4,
+      "minimals": 1,
+      "psd_survivors": 0
+    },
+    {
+      "cross_rows": 0,
+      "full_graphs": 0,
+      "fulls": 8,
+      "low_graphs": 0,
+      "middles": 3,
+      "minimals": 1,
+      "psd_survivors": 0
+    },
+    {
+      "cross_rows": 0,
+      "full_graphs": 0,
+      "fulls": 9,
+      "low_graphs": 0,
+      "middles": 2,
+      "minimals": 1,
+      "psd_survivors": 0
+    }
+  ],
+  "mixed_pairing_gap": "1",
+  "pure_rows": [
+    [
+      3,
+      20,
+      0,
+      0,
+      0,
+      22
+    ],
+    [
+      1,
+      20,
+      0,
+      0,
+      0,
+      24
+    ],
+    [
+      2,
+      19,
+      0,
+      0,
+      0,
+      24
+    ],
+    [
+      3,
+      18,
+      0,
+      0,
+      0,
+      24
+    ],
+    [
+      1,
+      18,
+      0,
+      0,
+      0,
+      26
+    ],
+    [
+      2,
+      17,
+      0,
+      0,
+      0,
+      26
+    ],
+    [
+      3,
+      16,
+      0,
+      0,
+      0,
+      26
+    ]
+  ]
+}
