@@ -1,0 +1,36 @@
+row 37/38, roots 4,32,40: 7 exact exclusions
+  K1,35
+  K1,37
+  K1,39
+  K2,34
+  K2,36
+  K3,11
+  K3,13
+row 45/46, roots 4,40,48: 6 exact exclusions
+  K1,43
+  K1,45
+  K1,47
+  K3,11
+  K3,13
+  K3,15
+row 49/50, roots 8,40,52: 6 exact exclusions
+  K1,43
+  K1,45
+  K1,47
+  K1,49
+  K1,51
+  K3,13
+row 57/58, roots 4,52,60: 13 exact exclusions
+  K1,54
+  K1,56
+  K1,58
+  K2,49
+  K2,51
+  K2,53
+  K3,10
+  K3,12
+  K3,14
+  K3,16
+  K3,18
+  K3,20
+  K3,22
