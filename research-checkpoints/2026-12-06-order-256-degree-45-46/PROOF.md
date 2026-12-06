@@ -1,0 +1,7 @@
+# Order 256: degree 45/46 and 144 highs
+
+The roots are 4,40,48, multiplicities 4,50,201. The [mixed-cut method](../2026-12-06-order-243-seventeen-cut-exclusions/PROOF.md) gives a high mark with even k≤20 low neighbors, so its induced high degree is at least 26. E6/E7 are ruled out by that degree, and E8 by the integral-center argument. The high edge/nonedge caps are 38/34, the mixed cap is 34, the triangle count at the mark is 821−k/2, and the total mixed deficit is at most 106−3k.
+
+As in the [degree-37/38 obstruction](../2026-12-06-order-256-degree-37-38/PROOF.md), the largest possible attachment host has weight 22: two tips at a larger host share J−2 highs, and some low must meet just one of them since 46>34. This would require squared norm at least 1/2+(J−2)/8>3. Thus the mark cannot be attached, and a host above 22 is pure everywhere. Triangle parity additionally makes odd-weight hosts pure.
+
+The ordinary cut ledger leaves at most the sixteen recorded pairs, each with a large host of weight at least 24. The [two-host enumeration](../2026-12-06-order-252-rank-seven-exclusion/PROOF.md) tests them using the exact projection norm ≤3 for a low, exact host incidence capacities and induced-low degree caps. Early pruning only uses upper bounds on the remaining incidence sums and on the maximum extra triangles; in particular each low selecting r common highs at the mark can contribute at most min(k−1,34−r) toward twice the two-low triangle count. No multiset of low types survives.
