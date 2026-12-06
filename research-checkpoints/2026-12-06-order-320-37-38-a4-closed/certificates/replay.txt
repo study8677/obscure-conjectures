@@ -1,0 +1,31 @@
+2 210 200
+3 280 264
+4 350 312
+5 420 364
+6 490 420
+7 560 480
+8 630 576
+9 700 612
+10 770 684
+11 840 760
+12 910 840
+13 980 924
+14 1050 968
+15 1120 1012
+16 1190 1056
+17 1260 1100
+18 1330 1144
+star size 11 requires t_i <= s_i + -16 on any unit-edge class
+star size 13 requires t_i <= s_i + -12 on any unit-edge class
+star size 15 requires t_i <= s_i + -8 on any unit-edge class
+star size 17 requires t_i <= s_i + -4 on any unit-edge class
+star size 19 requires t_i <= s_i + 0 on any unit-edge class
+star size 21 requires t_i <= s_i + 4 on any unit-edge class
+star size 23 requires t_i <= s_i + 8 on any unit-edge class
+star size 15 zero-excess pair bound 49 < 70
+star size 17 zero-excess pair bound 59 < 70
+star size 19 zero-excess pair bound 69 < 70
+single-class star size 15 types 42 exact margin 442965
+single-class star size 17 types 49 exact margin 613717
+single-class star size 19 types 44 exact margin 845633
+degree-37/38 spectrum excluded
