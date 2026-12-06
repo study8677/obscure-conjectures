@@ -1,0 +1,6 @@
+rank-four low/high diagonals: 38 40
+high min internal degree: 38 minimum equality-class size: 19
+two hosts; small host size 39 through 49, no twin or external edges
+middle budget: 4433/1431 small mask cost floor: 98333194/29671785
+all masks with 1 through m-4 hits excluded; coactivation ratio contradiction
+order-324 degree-56/58 spectrum excluded
