@@ -1,0 +1,54 @@
+order 291 necessary-spectra survivors 0
+order 292 necessary-spectra survivors 2
+order 293 necessary-spectra survivors 0
+order 294 necessary-spectra survivors 47
+order 295 necessary-spectra survivors 0
+survivor 292 56 59 quadratic (2, 114, 3212) (1, 145, 145) 60
+survivor 292 76 82 integer (2, 73, 84) (2, 72, 217) 216
+survivor 294 112 117 integer (6, 105, 119) (1, 69, 223) 172
+survivor 294 113 116 integer (6, 105, 119) (1, 55, 237) 254
+survivor 294 114 117 integer (8, 105, 119) (1, 62, 230) 124
+survivor 294 120 121 integer (14, 105, 123) (1, 33, 259) 56
+survivor 294 120 123 integer (14, 105, 125) (1, 26, 266) 238
+survivor 294 123 124 integer (14, 108, 126) (1, 31, 261) 86
+survivor 294 130 131 integer (24, 105, 133) (1, 13, 279) 276
+survivor 294 16 19 integer (1, 14, 21) (6, 177, 110) 30
+survivor 294 16 19 integer (1, 14, 21) (9, 57, 227) 290
+survivor 294 17 18 integer (1, 14, 21) (5, 133, 155) 124
+survivor 294 17 19 integer (2, 14, 21) (10, 59, 224) 276
+survivor 294 17 19 integer (2, 14, 21) (6, 135, 152) 48
+survivor 294 17 19 integer (2, 14, 21) (7, 116, 170) 105
+survivor 294 17 19 integer (2, 14, 21) (8, 97, 188) 162
+survivor 294 17 19 integer (2, 14, 21) (9, 78, 206) 219
+survivor 294 18 19 integer (3, 14, 21) (10, 73, 210) 170
+survivor 294 18 19 integer (3, 14, 21) (11, 61, 221) 236
+survivor 294 18 19 integer (3, 14, 21) (8, 97, 188) 38
+survivor 294 18 19 integer (3, 14, 21) (9, 85, 199) 104
+survivor 294 23 26 integer (1, 21, 28) (6, 182, 105) 2
+survivor 294 23 26 integer (1, 21, 28) (7, 101, 185) 182
+survivor 294 24 26 integer (2, 21, 28) (6, 140, 147) 6
+survivor 294 24 26 integer (2, 21, 28) (8, 62, 223) 253
+survivor 294 25 26 integer (3, 21, 28) (8, 76, 209) 122
+survivor 294 25 26 integer (3, 21, 28) (9, 51, 233) 272
+survivor 294 32 33 integer (7, 24, 35) (5, 53, 235) 124
+survivor 294 39 40 integer (10, 28, 42) (3, 45, 245) 114
+survivor 294 45 46 integer (1, 42, 49) (4, 101, 188) 228
+survivor 294 46 47 integer (12, 33, 49) (1, 48, 244) 28
+survivor 294 51 52 integer (7, 42, 55) (2, 65, 226) 180
+survivor 294 52 54 integer (9, 42, 56) (2, 58, 233) 107
+survivor 294 53 54 integer (10, 42, 56) (4, 29, 260) 236
+survivor 294 57 58 integer (14, 42, 60) (1, 42, 250) 20
+survivor 294 58 59 integer (6, 49, 63) (1, 76, 216) 286
+survivor 294 67 68 integer (3, 63, 70) (3, 73, 217) 100
+survivor 294 72 73 integer (6, 63, 77) (1, 83, 209) 160
+survivor 294 77 80 integer (4, 70, 84) (1, 83, 209) 244
+survivor 294 77 82 integer (6, 70, 84) (1, 104, 188) 88
+survivor 294 77 82 integer (7, 69, 84) (2, 34, 257) 262
+survivor 294 78 81 integer (6, 70, 84) (1, 90, 202) 114
+survivor 294 79 80 integer (6, 70, 84) (1, 83, 209) 146
+survivor 294 80 82 integer (7, 72, 84) (2, 55, 236) 139
+survivor 294 84 91 quadratic (4, 172, 7350) (1, 146, 146) 60
+survivor 294 86 89 integer (1, 84, 91) (2, 137, 154) 80
+survivor 294 91 96 integer (6, 84, 98) (1, 97, 195) 102
+survivor 294 93 94 integer (6, 84, 98) (1, 76, 216) 216
+survivor 294 93 96 integer (8, 84, 98) (1, 83, 209) 40
