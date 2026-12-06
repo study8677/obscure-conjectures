@@ -1,0 +1,7 @@
+1 14 -4 known axes exceed twelve
+2 12 -3 known axes exceed twelve
+3 10 -2 known axes exceed twelve
+4 8 -1 known axes exceed twelve
+5 6 0 no new host for any port
+6 4 1 new host weight 4 < 6
+7 2 2 new host weight 4 < 6
