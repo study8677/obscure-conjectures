@@ -1,0 +1,4 @@
+K5,7: needed gain 840; upper bound 420.
+K6,6: needed gain 936; upper bound 432.
+K7: one-low triangles need 208; upper bound 155.
+K8: one-low triangles need 232; upper bound 162.
