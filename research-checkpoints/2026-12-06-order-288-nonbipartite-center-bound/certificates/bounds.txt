@@ -1,0 +1,4 @@
+(33, 34, 4, 108) integral-projection host bound 1152/73 possible nonbipartite host counts above 12 [13, 14, 15]
+(41, 42, 4, 124) integral-projection host bound 1280/101 possible nonbipartite host counts above 12 []
+(45, 46, 6, 48) integral-projection host bound 1536/149 possible nonbipartite host counts above 12 []
+(45, 46, 8, 128) integral-projection host bound 32/3 possible nonbipartite host counts above 12 []
