@@ -1,0 +1,16 @@
+(9, 9, 9, 9): mark groups=1; masks=831; certificate margin=216000
+(9, 9, 11, 13): mark groups=7; masks=520; certificate margin=59181
+(9, 9, 15, 15): mark groups=4; masks=768; certificate margin=84000
+(9, 11, 11, 11): mark groups=3; masks=516; certificate margin=54000
+(9, 11, 13, 15): mark groups=12; masks=760; certificate margin=29519
+(9, 11, 17, 17): mark groups=7; masks=1072; certificate margin=69856
+(9, 13, 13, 13): mark groups=3; masks=756; certificate margin=52602
+(9, 13, 15, 17): mark groups=12; masks=1064; certificate margin=50000
+(9, 13, 19, 19): mark groups=7; masks=1456; certificate margin=70000
+(9, 15, 15, 15): mark groups=3; masks=1060; certificate margin=87912
+(9, 15, 17, 19): mark groups=12; masks=1448; certificate margin=49050
+(9, 17, 17, 17): mark groups=3; masks=1444; certificate margin=89946
+(9, 17, 23, 23): mark groups=7; masks=2484; certificate margin=67580
+(9, 19, 21, 23): mark groups=12; masks=2476; certificate margin=48524
+(9, 21, 21, 21): mark groups=3; masks=2472; certificate margin=90000
+all 15 rosters containing degree nine excluded; 19127 exact masks; minimum margin 29519
