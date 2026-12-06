@@ -4,11 +4,11 @@ This closes the seven outstanding spectra at order 320 with degrees 17 and 18 an
 
 ## Exhaustive center directions
 
-Let (c=sum_v q_v/20) be the full center of squared norm 16, pairing to one with every Gram vector. Its projection (w) into a given E7 component span is nonzero and belongs to the E7 dual lattice, since its products against the selected lattice generators are one. Apply a Weyl isometry to put (w) in the closed dominant chamber. Use the simply-laced Cartan matrix (A) for the chain on simple roots (0,1,2,3,4,5) with vertex 6 joined to vertex 2. Then (k), the vector of products with the simple roots, has nonnegative integer entries, and
-[
-0<|w|^2=k^{\mathsf T}A^{-1}kle16.
-]
-The inverse has strictly positive entries, so each (k_i^2(A^{-1})_{ii}le16). The generator checks this bounded Cartesian product exactly, retaining the 26 vectors obeying the full norm inequality. It generates the 126 E7 roots by taking the reflection closure of the simple roots. For each (k), the possible actual highs are the roots of simple-coordinate vector (x) with (k\cdot x=1). Their pairings are (x^{\mathsf T}Ay). Distinct selected roots never have negative pairing and pair by one precisely when adjacent. Their number is at most 28: the squared Gram of their tensor squares is the original Gram plus (2I), positive definite, and the symmetric-square space has dimension 28. Their number is at least twelve by minimum high degree eleven.
+Let (c=Σ_v q_v/20) be the full center of squared norm 16, pairing to one with every Gram vector. Its projection (w) into a given E7 component span is nonzero and belongs to the E7 dual lattice, since its products against the selected lattice generators are one. Apply a Weyl isometry to put (w) in the closed dominant chamber. Use the simply-laced Cartan matrix (A) for the chain on simple roots (0,1,2,3,4,5) with vertex 6 joined to vertex 2. Then (k), the vector of products with the simple roots, has nonnegative integer entries, and
+
+$$0<\lVert w\rVert^2=k^{\mathsf T}A^{-1}k\le16.$$
+
+The inverse has strictly positive entries, so each (k_i^2(A^{-1})_{ii}le16). The generator checks this bounded Cartesian product exactly, retaining the 26 vectors obeying the full norm inequality. It generates the 126 E7 roots by taking the reflection closure of the simple roots. For each (k), the possible actual highs are the roots of simple-coordinate vector (x) with (k · x = 1). Their pairings are (xᵀAy). Distinct selected roots never have negative pairing and pair by one precisely when adjacent. Their number is at most 28: the squared Gram of their tensor squares is the original Gram plus (2I), positive definite, and the symmetric-square space has dimension 28. Their number is at least twelve by minimum high degree eleven.
 
 ## Two exact subset checks
 
