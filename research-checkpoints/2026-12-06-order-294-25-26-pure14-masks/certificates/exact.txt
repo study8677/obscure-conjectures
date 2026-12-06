@@ -1,0 +1,2 @@
+excluded sizes 5–11 by norm; 4 and 12 by saturated norm and odd mixed parity
+remaining allowed positive mask sizes 1,2,3,13,14
