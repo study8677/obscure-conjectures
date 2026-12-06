@@ -1,0 +1,3 @@
+all-select 0, D in [360,360], gap at left 480987/12635, slope 2859/2660
+all-select 1, D in [318,362], gap at left 78515228/1461681, slope 52786/47151
+all-select 2, D in [276,356], gap at left 134297/2304, slope 2675/2304
