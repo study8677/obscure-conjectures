@@ -1,0 +1,9 @@
+3 24 11 12
+4 23 8 10
+5 22 7 None
+6 21 6 None
+7 20 5 None
+8 19 4 None
+9 18 4 None
+core external high maximum 10; even allowing the closing edge gives total 270 < 276
+marked weight-nine hosts have no weight-three port; 31 modes remain

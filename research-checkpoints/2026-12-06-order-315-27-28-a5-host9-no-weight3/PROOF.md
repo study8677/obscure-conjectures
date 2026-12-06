@@ -1,0 +1,17 @@
+# Marked weight-nine hosts have no weight-three port
+
+Use the [weight-nine cap](../2026-12-06-order-315-27-28-a5-hostcap9/PROOF.md), the simple ordinary base-graph representation, and \(W=9E_{21}=Q-P/16-(2/21)J_{\rm all}\). On a clique cohort of \(H\) high roots with the same \(P\)-vector, the \(W\) Gram is \(I+(13/84)\mathbf1\mathbf1^{\mathsf T}\). A high hitting \(r\) members of that cohort with common \(P\) pairing \(s\) satisfies the [cohort projection inequality](../2026-12-06-order-315-27-28-a5-host10-no-weight2/PROOF.md) at diagonal \(97/84\). An outside high can hit at most two clique highs by the simple base-graph geometry.
+
+If the host has a pendant (other-port weight one), its incident high has mixed degree twenty. The sixty units of its \(P\)-neighbor deficit are used by mixed edges, so all eight other host highs share its \(P\)-vector. The bound at \(H=9\) disallows two hits by any outside high, and bounds a one-hit high's \(P\) pairing by four. There is thus no base edge between any two leaves of the host. Every marked port there must have zero common external labels, which the remaining roster permits only at other-port weight three. Its neighbor sum would be at most \(8\cdot12+18\cdot9+2\cdot4<276\). Thus a weight-nine host with a pendant consists entirely of pendants and has no marked high.
+
+Now suppose a marked high \(x\) is the base edge \(uv\), with \(u\) of weight nine and \(v\) of weight three. It has eighteen mixed neighbors and two outside high neighbors. For \(D_x=\sum_{z\ne x\ {\rm in\ host}}(12-P_{xz})\), the two outside pairings must sum to at least \(18+D_x\), so \(D_x\le6\). Its equal-\(P\) cohort has size \(H\ge3\) and \(D_x\ge9-H\). The exact projection table gives, for \(4\le H\le9\), even twice the greatest permitted outside-high pairing below \(27-H\le18+D_x\). At \(H=3\), both outside pairings must equal twelve, and this is permitted only for two hits. If the other cohort members are \(uw_1,uw_2\), the two outside highs must thus be \(vw_1,vw_2\). All five highs have the same \(P\)-vector.
+
+These five roots span the four base axes \(u,v,w_1,w_2\) (there is a triangle). Write \(c=(1,1,1,1)/2\), of norm one. Each named root pairs by one with \(c\). For the matrix \(B\) of these roots as columns, their \(W\) Gram is \(B^{\mathsf T}(I-\frac{71}{84}cc^{\mathsf T})B\). A high edge from \(w_i\) to a new axis has \(Q\) projection \(z=e_{w_i}\) on the four-space. Its \(W\)-pairings with the five highs are \(B^{\mathsf T}(z-(s/16+2/21)c)\), where \(s\) is its common \(P\) pairing. Inverting the positive definite metric, the squared projection required is
+\[
+ \frac34+\frac{(1/2-(s/16+2/21))^2}{1-71/84}.
+\]
+It cannot exceed \(97/84\), so the maximum legal integer \(s\) is ten.
+
+Each \(w_i\) has odd weight either seven or nine, because \(vw_i\) has even mixed degree \(30-3-\deg(w_i)\le20\) and the cap is nine. At weight seven, \(vw_i\) has mixed degree twenty, so each adjacent high shares its \(P\)-vector. Some edge at \(w_i\) uses a new axis, hence would have \(s=12\), contrary to the projection bound. Both \(w_i\) must have weight nine. At \(vw_i\), then, the mixed degree is 18. Its high neighbors include \(uv,vw_{3-i},uw_i\) and seven other edges at \(w_i\). Of those seven at most one is \(w_iw_{3-i}\); the others use new axes with pairing at most ten. Thus its neighbor sum is at most \(4\cdot12+6\cdot10+18\cdot9=270<276\).
+
+This excludes the three weight-three/weight-nine marked modes, leaving 31. The other weight-nine hosts and the full spectral row remain open.
