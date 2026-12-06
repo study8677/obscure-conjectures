@@ -1,0 +1,4 @@
+Host 29 partitions: 4520 minimum bound: 684163/46 frame budget: 14688
+Host 28 mixed pairing sum: upper < 3397, lower >= 3416.
+Hosts 28, 29 and 30 are impossible; every high has mixed degree >= 12.
+The 220 low vectors span the rank-five least-positive projector.
