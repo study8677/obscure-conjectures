@@ -1,0 +1,7 @@
+# Five order-245 Gram exclusions
+
+The [spectral roster and rank-one screen](../2026-12-06-orders-241-245-screens/PROOF.md) leave seven rows. This checkpoint excludes the five rows in `certificates/keys.txt`, with candidate labels recording order, low/high degrees, least nonzero root, and the high population. The rows of degrees 38/40 and 39/40 are not covered.
+
+Apply the [exact low-rank moment method](../2026-12-05-order-225-rank-two-corrected/PROOF.md) to the PSD first-root projection scaled to integral entries. If its frame constant is S and one class has frame trace T<S, the opposite degree class spans the whole rank-r space and its frame determinant is at least S^(r−1)(S−T), by diagonalizing the first class and applying the product inequality from the [order-243 proof](../2026-12-06-order-243-final-exclusion/PROOF.md). The maximum basis determinant in the opposite class is at least that divided by its r-subset count. This bound selects all-low bases for the rows 43/44 and 46/47, and all-high bases for 57/58 and 67/68. For 32/33, use the unrestricted maximum basis and the bound S^r divided by the r-subset count of all vertices. Coordinate bounds are imposed only where the compared replacement is permitted by the basis class rule.
+
+Replay regenerates respectively 219, 36, 2, 543 and 4 bases (804 total), and verifies the exact certificates on every one. Numerical search is not used in the replay.
