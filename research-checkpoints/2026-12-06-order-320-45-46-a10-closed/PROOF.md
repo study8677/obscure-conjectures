@@ -1,0 +1,21 @@
+# Order 320: exclusion of degree 45/46, least root 10
+
+Consider the row with 144 highs, roots 10, 34, 48 and least-root multiplicity four. In the Gram matrix \(Q=48I-L\), lows and highs have squares three and two. Write \(P=(L-34I)(L-48I)-(51/10)J_{\rm all}\). Its corresponding squares are \(69/10,169/10\), with \(LP=10P\). Off-diagonal \(P\) equals codegree minus \(51/10\), and on an edge it also subtracts \(d_i+d_j-82\). The resulting Cauchy codegree caps are 32/22 on high pairs, 24 on mixed edges, and 20/12 on low pairs, in edge/nonedge order. The mixed pairing is at most \(99/10\), so at a high the 169 deficit permits at most 24 mixed neighbors. Its \(P\)-pairing sum over neighbors is \(36(169/10)\), giving the triangle identity \(2T=1303-k\) and hence odd \(k\le23\). Every high has at least 23 high neighbors.
+
+The [same norm-two root classification](../2026-12-06-order-320-37-38-a8-bipartite/PROOF.md) now rules out E6 and E7 by their bounds of 10 and 16. E8 is excluded by the same integral-center argument: an E8 component has at most 36 highs, strictly below 144, and the maximal non-top frame eigenvalue 38 is strictly below 48. Explicitly, for the E8-projected center of square \(0<s<20/3\), the integral pairings have sum \(48s\) and squared sum at most \(38s+10s^2/(20/3)<48s\). An opposite pair in an ordinary component would share all its at least 23 high neighbors, above the nonedge cap of 22. Thus only ordinary simple line bases remain.
+
+The endpoint weights satisfy \(A+B=48-k\ge25\), odd, so their parity makes the base bipartite. The edge cap of 32 gives host weight at most 34. For sides of size \(s\le t\) the center square is \(st/(s+t)\le20/3\), forcing \(s\le13\). Every vertex on the small side has degree at least \(25-s\) by the endpoint sum, so \(s(25-s)>144\) excludes \(10\le s\le13\). Therefore each small-side host \(J\) has \(16\le J\le34\), with opposite endpoint degree \(1\le A\le9\).
+
+## Host exclusions
+
+At a host \(17\le J\le28\), the residual norm after projection of a low hitting \(r\) highs is \(3-r+r^2/(J+1)\), excluding \(4\le r\le J-3\). Heavy lows have \(r\ge J-2\). Any two share at least \(J-4>12\) high neighbors, so are adjacent. If there are \(f\ge2\) heavy lows, that pair shares at least \(J-4+f-2\) neighbors, so \(f\le26-J\) by the low-edge cap. Including the case of a single heavy low, the total excess above three hits per heavy low is at most \(\max(1,26-J)(J-3)\).
+
+At a marked high on the host, the pairing sum across neighbors is \(36(169/10)\). The same-host high neighbors contribute baseline \((J-1)(J-171/10)\), since each shares exactly \(J-2\) highs and the high-edge pairing subtracts \(151/10\) from codegree. The other \(A-1\) highs contribute at most \(169/10\) each. A mixed neighbor contributes at most \(99/10\) and at most two extra clique activations in the baseline, with any remainder counted as heavy excess. Thus the required excess is at least
+\[
+36(169/10)-(J-1)(J-171/10)-(A-1)(169/10)-(48-J-A)(119/10).
+\]
+The exact mode table excludes every \(17\le J\le28\) and allowed opposite degree \(A\).
+
+If \(J=16\), the endpoint bound forces \(s=A=9\). The small side has nine vertices all of degree at least 16, hence exactly 16, using all 144 highs. Every right degree is at least nine and at most nine, so the base is \(K_{9,16}\). The [integer gauge lemma](../2026-12-06-order-315-39-40-a8-closed/PROOF.md) applies since there are 25 axes. A low has a representative with support at most three and entries \(\pm1\). No coordinate can be negative because every base vertex has degree at least nine, and every neighbor of a negative coordinate would have to be positive. At the host there are therefore at most three hits if its coordinate is zero and all sixteen if it is one. The full-hit lows form a clique (sharing sixteen highs); the edge codegree cap 20 permits at most six. The heavy excess is at most \(6(16-3)=78\), below the required 216 at \(J=16,A=9\).
+
+Hence every small-side host of every base has degree between 29 and 34. Summing their degrees must count each of the 144 high vertices exactly once. Four or fewer terms total at most 136; five or more total at least 145. This contradiction excludes the row. Ten other candidate spectra at order 320 and the overall problem remain open.
