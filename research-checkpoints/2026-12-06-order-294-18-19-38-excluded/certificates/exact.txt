@@ -1,0 +1,4 @@
+All 5-vertex Gram ranks: [(4, 105), (5, 919)]
+Required singleton lows 156 ; leaf cap per mark 5 ; exceptional coloop cap 3
+All exceptional-component cases contradict the high count or singleton bound.
+Order 294, degree 18/19, 38 highs excluded.
