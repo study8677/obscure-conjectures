@@ -1,0 +1,4 @@
+Lean 4.36.0, warnings as errors
+'SmallHubArithmetic.strict_ratio' does not depend on any axioms
+'SmallHubArithmetic.no_small_hub_masks' depends on axioms: [propext, Quot.sound]
+audited 10 local constants
