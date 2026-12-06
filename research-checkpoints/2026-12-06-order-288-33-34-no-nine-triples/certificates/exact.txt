@@ -1,0 +1,3 @@
+60 3 10989/5 [Fraction(5, 48), Fraction(29, 100), Fraction(4, 15)]
+anchors 2188 mean 793 anchor compatibility 714 exact dual rejections 109
+No disconnected odd base with nine triples survives.
