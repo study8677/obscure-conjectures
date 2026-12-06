@@ -1,0 +1,4 @@
+missed-port norm 28/9>3; massive neighbors >=7, coactivation <=6
+one degree-three port would require at least 13 massive lows but has only ten lows
+mixed degree ten: arithmetic/no profile/dual 98 0 61
+only residual (3,15) excluded by the weight-15 port argument
