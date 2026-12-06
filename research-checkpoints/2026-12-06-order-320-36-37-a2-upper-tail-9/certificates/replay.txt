@@ -1,0 +1,12 @@
+first 9
+320-36-37-a2-H290 min determinant 67517 bases 7109
+scalar 7109
+first 10
+320-36-37-a2-H290 min determinant 67517 bases 583
+scalar 583
+first 11
+320-36-37-a2-H290 min determinant 67517 bases 30
+scalar 30
+first 12
+320-36-37-a2-H290 min determinant 67517 bases 3
+scalar 3
