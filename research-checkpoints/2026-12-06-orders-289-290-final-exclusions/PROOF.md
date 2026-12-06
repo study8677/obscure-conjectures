@@ -1,0 +1,5 @@
+# Three final rows of orders 289 and 290
+
+After the [spectral screens](../2026-12-06-orders-286-290-screens/PROOF.md) and [marked-high exclusions](../2026-12-06-orders-288-290-marked-high-exclusions/PROOF.md), three rows remain. The [maximum-volume Gram and moment method](../2026-12-06-order-245-five-exclusions/PROOF.md) enumerates all rank-two basis patterns for lines 289 degrees 65/66 and 290 degrees 36/37. There are six and eighteen retained bases respectively, all excluded by exact certificates.
+
+The remaining rank-one row at 290 has degrees 97/109, least root 2, and the other roots solve z²−205z+10440=0. The [rank-one identity and same-high-sign argument](../2026-12-06-order-282-final-exclusion/PROOF.md) apply: the projector is scaled so its diagonal entries are 290·5² on lows and 290·7² on highs. The latter exceeds 10440, so opposite highs must be adjacent and each contributes 2 in the 2-eigenequation. The 116 highs therefore have a common sign. Zero sum would require ±116·7 to be a multiple of 5, which it is not. This closes the final row at 290.
