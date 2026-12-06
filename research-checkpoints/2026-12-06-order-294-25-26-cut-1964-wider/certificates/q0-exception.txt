@@ -1,0 +1,31 @@
+m 12 candidates Counter({10: 42, 5: 28, 6: 24, 4: 8, 11: 6}) components avg above 9.5 Counter({(8, 6, 2, 0): 40, (10, 5, 1, 0): 8, (4, 8, 1, 0): 6, (0, 12, 1, 0): 6, (6, 6, 2, 0): 4})
+m 10 candidates Counter({6: 172, 10: 76, 7: 76, 5: 24, 11: 16, 9: 8, 12: 4}) components avg above 9.5 Counter({(8, 8, 0, 0): 404, (4, 11, 0, 0): 24, (8, 7, 0, 0): 4})
+m 8 candidates Counter({9: 86, 8: 80, 10: 76, 12: 38, 11: 20, 7: 16, 13: 16, 14: 4, 19: 2}) components avg above 9.5 Counter({(0, 15, 0, 0): 190, (0, 10, 0, 0): 2})
+m 6 candidates Counter({12: 58, 11: 42, 14: 32, 9: 30, 15: 26, 13: 20, 10: 12, 16: 8, 17: 4, 20: 2, 19: 2}) components avg above 9.5 Counter()
+root graph 0: 23 columns, exact RHS -41
+root graph 1: 24 columns, exact RHS -170
+root graph 2: 35 columns, exact RHS -504
+root graph 3: 34 columns, exact RHS -132
+root graph 4: 31 columns, exact RHS -1030
+root graph 5: 23 columns, exact RHS -100
+root graph 6: 23 columns, exact RHS -170
+root graph 7: 23 columns, exact RHS -564
+root graph 8: 23 columns, exact RHS -60
+root graph 9: 23 columns, exact RHS -261
+root graph 10: 23 columns, exact RHS -9118
+root graph 11: 26 columns, exact RHS -88
+root graph 12: 23 columns, exact RHS -10
+root graph 13: 23 columns, exact RHS -300
+root graph 14: 23 columns, exact RHS -158
+root graph 15: 23 columns, exact RHS -22
+root graph 16: 26 columns, exact RHS -126
+root graph 17: 27 columns, exact RHS -350
+root graph 19: 13 columns, exact RHS -1730
+root graph 20: 25 columns, exact RHS -9340
+root graph 21: 25 columns, exact RHS -3048
+root graph 22: 25 columns, exact RHS -402
+root graph 23: 25 columns, exact RHS -47
+root graph 24: 25 columns, exact RHS -2580
+root graph 25: 25 columns, exact RHS -226
+remaining: [(18, (0, 10, 0, 0), 6)]
+only the ten-k18 profile remains
