@@ -1,0 +1,4 @@
+visited 1052038 singular 16 positive 16 canonical 4 squareclass 4
+four exact simplex Gram types; all have weighted degree two
+118419 bounded zero-sum codes checked; 30 sharp cases violate Ev=-2v
+order 320, degrees 36/37, least positive root 2: excluded
