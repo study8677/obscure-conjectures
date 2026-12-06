@@ -1,0 +1,11 @@
+11 5 12 one-low upper 132 triangles upper 204 deficit lower 16
+13 1 14 one-low upper 78 triangles upper 208 deficit lower 0
+13 2 13 one-low upper 97 triangles upper 205 deficit lower 5
+13 3 12 one-low upper 114 triangles upper 204 deficit lower 8
+13 4 11 one-low upper 129 triangles upper 203 deficit lower 9
+13 5 10 one-low upper 142 triangles upper 204 deficit lower 8
+15 1 12 one-low upper 88 triangles upper 204 deficit lower 0
+15 2 11 one-low upper 105 triangles upper 202 deficit lower 3
+15 3 10 one-low upper 120 triangles upper 202 deficit lower 4
+15 4 9 one-low upper 133 triangles upper 202 deficit lower 3
+15 5 8 one-low upper 144 triangles upper 204 deficit lower 0

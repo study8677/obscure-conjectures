@@ -1,0 +1,16 @@
+# Order 320, degree 25/26: eleven edge modes in attachment-free high components
+
+In the two spectra with roots 4, 20, 28, the [ordinary reduction](../2026-12-06-order-320-25-26-ordinary/PROOF.md) rules out exceptional root components, with three possible local attachment shapes still open. This packet deals only with high components containing no attachments. Such a component has a connected simple line base. An edge of endpoint degrees \(A\le B\) gives induced high degree \(A+B-2\) and odd mixed degree \(k=28-A-B\le15\), so the base is bipartite by endpoint parity. Its host weights are at most 20 by the high-edge codegree cap of 18. The marked high has \(U=A-1,V=B-1\) neighbors in two disjoint cliques, giving \(e=\binom U2+\binom V2\) high-only triangles.
+
+## Admissible hits of a low adjacent to the mark
+
+Write \(r,s\) for the number of hits in those two cliques. The mixed-edge codegree cap 14 gives \(r+s\le14\). The mixed nonedge cap 11 excludes \(r\ge11\) if \(r<U\), since any unhit high of that clique shares all \(r\) hit highs and the mark with the low. The corresponding statement holds for \(s\). The two-clique minimum squared norm of a low with these hits and its marked hit is
+\[
+r-r^2/A+s-s^2/B+
+\frac{(1-r/A-s/B)^2}{1/A+1/B}\le3 .
+\]
+Indeed, the two mutually orthogonal clique Gram blocks are identity plus all-ones; their projections cost \(r-r^2/A\) and \(s-s^2/B\), and the marked high's squared residual is \(1/A+1/B\) with remaining product \(1-r/A-s/B\). This proves the norm bound also when one clique is empty.
+
+For a host of weight at least 13, at most one low can hit the full host, since two such lows have at least thirteen common high neighbors, above even the low-edge cap of twelve. Classify every mixed neighbor of the mark by whether it fills either of the two large hosts (of weight at least 13). There are four such types. The multiplicity bounds for the three types other than neither are zero or one, with at most one total that fills each side. For each type take the largest admissible \(r+s\). Maximizing the resulting sum over all allowed multiplicities, which total \(k\), bounds the number \(X\) of triangles through the mark with one low. It is further bounded by \(U\min(k,20-A)+V\min(k,20-B)\), since along a high edge on a host of weight \(J\) at least \(J-2\) of its at most 18 common neighbors are high. Let \(Z\) be the smaller of these bounds. If \(Y\) denotes the two-low triangles at the mark, \(X+2Y\le14k\) and \(Y\le\binom k2\). The resulting upper bound on total triangles is \(e+\min(Z+\binom k2,\lfloor(Z+14k)/2\rfloor,14k)\), whereas exactly \((419-k)/2\) are required.
+
+In addition, on an adjacent high pair with at most \(A-2+k\) common neighbors at the \(A\)-host, the \(P\)-deficit at the mark is at least \(\max(0,20-A-k)\): the norm is \(49/4\) and the pairing equals codegree minus \(23/4\). Sum over both hosts and compare to the budget \(49-3k\) left after mixed neighbors. Both inequalities are necessary. The exact replay leaves eleven modes, all with \(k\in\{11,13,15\}\), \(1\le A\le5\) and \(8\le B\le14\). Thus a component with no attachments has a base whose two parts consist respectively of vertices of weights at most five and of weights eight through fourteen. Components with attachments are not addressed by this bound.
