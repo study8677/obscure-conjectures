@@ -1,0 +1,1 @@
+Rayleigh intercept 378/13 increment -111/1300 necessary lower bound 33
