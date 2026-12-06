@@ -1,0 +1,3 @@
+# Exact lower-rank checks at order 294
+
+After the [marked-high and rank-one checkpoint](../2026-12-06-orders-292-294-exclusions/PROOF.md), 15 candidates remain at order 294. Exactly four of these have rank two or three for the least positive Laplacian eigenvalue. Use the [maximum-volume basis and exact moment method](../2026-12-06-order-245-five-exclusions/PROOF.md) on the four rows listed in `certificates/keys.txt`, with every distribution of high and low basis vertices. The three rank-two basis counts are 2, 9, and 38; the rank-three count is 3,551. Each of the 3,600 bases has an independently replayed exact contradiction. Eleven other spectra, all higher-rank, are not covered.
