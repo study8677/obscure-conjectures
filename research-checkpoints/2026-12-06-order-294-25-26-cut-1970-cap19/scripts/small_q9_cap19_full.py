@@ -61,7 +61,7 @@ def system(R):
  n=len(R);d=len(R[0]);A=[[int(dot(x,y)==1)for y in R]for x in R]
  K=[26-sum(r)for r in A]
  H=[[(dot(a,b)==1) for b in R]for a in R]
- hist=[(h,19 if h==15 else 172)for h in range(1,20,2)]
+ hist=[(h,20 if h==15 else 4 if h==17 else 1 if h==19 else 172)for h in range(1,20,2)]
  def choices():
   for u in product((-1,1),repeat=d):yield u
   for k in range(1,4):
@@ -109,7 +109,7 @@ def system(R):
  return rows,b,E,len(U),n
 from bipart_small_h19_more import system as bip_system
 def exact_system(R,p):
- return bip_system(R,p,15,19) if p else system(R)
+ return bip_system(R,p,19,25) if p else system(R)
 
 if __name__=='__main__':
  from scipy.optimize import linprog
