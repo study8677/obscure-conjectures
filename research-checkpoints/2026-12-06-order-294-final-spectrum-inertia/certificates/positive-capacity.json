@@ -1,0 +1,15 @@
+{
+  "order": 294,
+  "high_vertices": 122,
+  "low_vertices": 172,
+  "high_minimum_induced_degree": 6,
+  "laplacian_eigenvalues_and_multiplicities": [[0,1],[3,8],[21,76],[28,209]],
+  "gram_shift": 28,
+  "threshold": 7,
+  "ordinary_small_components": {"K7":7,"K9":9,"K11":11,"K13":13,"line_graph_K5":10,"line_graph_octahedral":12},
+  "exceptional_mixed_degree_profiles": [[0,10,0,0],[0,0,0,7],[0,0,0,8],[0,3,0,9],[0,0,0,10],[0,0,0,12]],
+  "paired_port_host_degrees": [8,12],
+  "expected_positive_directions_allowed": 9,
+  "expected_positive_directions_required": 10,
+  "expected_max_high_vertices_under_budget": 117
+}
