@@ -1,0 +1,10 @@
+{
+  "high_least_projector_norm_squared": 10,
+  "least_projector_frame": 336,
+  "host_degree": 20,
+  "max_low_neighbors_per_host_edge": 8,
+  "neighbor_inner_product_sum": 220,
+  "high_internal_neighbors": 19,
+  "max_other_high_neighbor_pairing": 0,
+  "cut_high_populations_and_positive_budgets": [[136,7],[192,8]]
+}
