@@ -1,0 +1,19 @@
+row (270, 33, 34, (2, 30, 36), (6, 69, 194), 156)
+cut_upper 2371; some high k <= 15; edge_cap 28; nonedge_cap 26; mixed_cap 25; T0 454; mixed_deficit 2
+  k=0: all 18 ordinary modes impossible {'high_triangle': 13, 'weight': 5}
+  k=1: impossible triangle parity
+  k=2: all 17 ordinary modes impossible {'high_triangle': 13, 'small_side_deficit': 1, 'weight': 3}
+  k=3: impossible triangle parity
+  k=4: all 16 ordinary modes impossible {'high_triangle': 12, 'mixed_triangle': 1, 'small_side_deficit': 2, 'weight': 1}
+  k=5: impossible triangle parity
+  k=6: all 15 ordinary modes impossible {'high_triangle': 11, 'mixed_triangle': 2, 'small_side_deficit': 2}
+  k=7: impossible triangle parity
+  k=8: all 14 ordinary modes impossible {'high_triangle': 10, 'mixed_triangle': 2, 'small_side_deficit': 2}
+  k=9: impossible triangle parity
+  k=10: all 13 ordinary modes impossible {'high_triangle': 8, 'mixed_triangle': 2, 'small_side_deficit': 3}
+  k=11: impossible triangle parity
+  k=12: all 12 ordinary modes impossible {'high_triangle': 6, 'small_side_deficit': 4, 'two-host refinement': 2}
+  k=13: impossible triangle parity
+  k=14: all 11 ordinary modes impossible {'small_side_deficit': 9, 'two-host refinement': 2}
+  k=15: impossible triangle parity
+Local modes for refinement [(12, 1, 23), (12, 2, 22), (14, 1, 21), (14, 2, 20)]

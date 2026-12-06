@@ -1,0 +1,7 @@
+0 double lows; upper 392 required 2794
+1 double lows; impossible single-edge count 91/2
+2 double lows; upper 472 required 2354
+3 double lows; impossible single-edge count 55/2
+4 double lows; upper 580 required 1914
+5 double lows; impossible single-edge count 27/2
+6 double lows; upper 716 required 1474
