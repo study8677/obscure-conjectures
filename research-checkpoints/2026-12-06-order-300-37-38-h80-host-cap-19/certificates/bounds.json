@@ -1,0 +1,31 @@
+{
+  "half_low_code_bound_all_paired": 16,
+  "half_low_code_bound_nine_pairs": 12,
+  "heavy_clique_max": 6,
+  "ordinary_modes": [
+    [
+      8,
+      12,
+      228,
+      168
+    ],
+    [
+      6,
+      14,
+      244,
+      196
+    ],
+    [
+      4,
+      16,
+      260,
+      224
+    ],
+    [
+      2,
+      18,
+      276,
+      252
+    ]
+  ]
+}

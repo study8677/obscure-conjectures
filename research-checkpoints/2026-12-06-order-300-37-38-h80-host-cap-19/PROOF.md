@@ -1,0 +1,25 @@
+# Excluding host weight 20
+
+Continue the [host-weight reduction](../2026-12-06-order-300-37-38-h80-host-cap-20/PROOF.md) for the order-300 degree-37/38 spectrum with 80 highs. All highs have even mixed degree \(12\le k\le26\). Under \(Q=40I-L\), each low vector has squared norm three, and any two distinct low vectors pair by zero or one. Their common neighbor bounds are 16 if nonadjacent and 20 if adjacent. Each mixed edge has least-projector pairing at most 14.
+
+## Pure host
+
+For a low meeting \(r\) of the 20 clique highs, its squared projection norm is \(r-r^2/21\le3\). The heavy masks (meeting more than three highs) have \(r\in\{18,19,20\}\). If two such lows were nonadjacent, their overlap would be at most 16 by codegree, forcing 18 hits each and overlap exactly 16. Their projected pairing would be \(16-18^2/21=4/7\). Each residual has squared norm \(3-(18-18^2/21)=3/7\), so it is impossible for their full pairing to be zero. Thus the heavy lows are a clique; each pair shares at least 16 highs and all the other heavy lows, so at most six heavy lows exist.
+
+For a clique high with port weight \(A\), put \(k=20-A\). The same upper bound on high pairings as in the linked checkpoint now forces a mixed sum at least \(576-19\cdot8-10(A-1)-2k-6\cdot17\). In each allowed even mixed degree (12, 14, 16, 18), this exceeds \(14k\), as the script checks. Thus a pure host is impossible.
+
+## Attached host
+
+The host has one coordinate; every used external coordinate supports either both members of an attachment pair or one ordinary root. Fix an attached high. It must have 20 low neighbors. Every such low has host coordinate 1 or \(1/2\). For host coordinate 1, a low misses at most two of the 20 highs and can miss only ordinary roots. Two such lows, if nonadjacent, would each hit exactly 18 hosts with overlap 16, so they miss disjoint pairs of ordinary roots. Their coordinates would have squared norm three already (the host coordinate 1 and two ordinary coordinates \(-1\)). The pair would therefore have full pairing one, a contradiction. Hence the host-coordinate-1 lows form a clique with at most six members. With all roots attached, every such low meets all 20 highs, so the cap is instead two.
+
+Now consider the lows with host coordinate \(1/2\) meeting the fixed attached high. Every used coordinate is a half-integer. The total squared norm forces at most 12 used coordinates, so there must be either ten attachment pairs or nine attachment pairs and two ordinary roots. In these cases all used coordinates have absolute value \(1/2\), since replacing even one such value by \(3/2\) exceeds the norm budget.
+
+If all twenty roots are paired (ten attachment pairs), 11 coordinates contribute \(11/4\) squared norm, leaving residual squared norm at most \(1/4\). For two such lows the projected dot product is an odd multiple of \(1/4\) and the full dot product is 0 or 1. Their residual dot product must therefore be exactly \(\pm1/4\). If at least two lows exist, equality in Cauchy–Schwarz forces all residuals to have length \(1/2\) on a single common axis, with either sign. We can thus represent these lows by 12 signs. Two signs are fixed (the host and the external sign at the specified attached high), leaving a length-ten binary code. Distinct lows have distance 4 or 6: the full dot in 12 coordinates with absolute values \(1/2\) is \(3-d/2\). No two lows have the same word since their off-diagonal pairing cannot be three.
+
+If there are nine pairs, the 12 used coordinates exhaust norm three. Each low meets one high per pair and zero, one, or two ordinary edges. Its full high degree is even, and it cannot meet any high outside this component by orthogonality and zero residual norm. Thus it meets exactly one of the two ordinary roots, making their two signs opposite. Relative to the fixed attachment, two distinct lows differ in \(a\) of the eight other paired signs and a bit \(b\) indicating whether both ordinary signs differ. Their full dot allows only \(a+2b=4\) or 6.
+
+## Exact character-sum certificates for the two code bounds
+
+For binary words of length \(m\), define \(K_j(d)=\sum_i(-1)^i\binom di\binom{m-d}{j-i}\). The sum of \(K_j\) over ordered pairs of codewords is nonnegative: it is the sum, over coordinate subsets of size \(j\), of squares of the sums of the corresponding sign characters. For codewords with an extra bit, the same argument gives nonnegativity for \(K_j(a)(-1)^{e b}\) for \(e=0,1\). If a nonnegative linear combination of these kernels is minus one at every allowed distinct-pair distance and has diagonal value \(c\), the code has size at most \(1+c\).
+
+For the length-ten case take \(K_2(d)/3\), giving bound 16. Adding at most two host-coordinate-1 lows cannot reach 20. For the nine-pair case take \(K_1(a)(-1)^b/2+K_2(a)/4\) on eight paired signs and one bit; it gives bound 12, and adding six cannot reach 20 either. The exact values are in the replay. This excludes all attached hosts of weight 20, leaving only weights at most 19.
