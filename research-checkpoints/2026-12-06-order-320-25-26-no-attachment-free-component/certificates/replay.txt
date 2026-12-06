@@ -1,0 +1,4 @@
+8 10
+9 8
+10 6
+no attachment-free component; the complete spectra remain open
