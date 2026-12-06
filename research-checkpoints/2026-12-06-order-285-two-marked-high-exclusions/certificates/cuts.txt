@@ -1,0 +1,18 @@
+row (285, 27, 28, (7, 19, 30), (4, 56, 224), 117)
+cut_upper 2069; some high k <= 9; edge_cap 17; nonedge_cap 10; mixed_cap 10; T0 210; mixed_deficit 6
+  k=0: all 15 ordinary modes impossible {'high_triangle': 5, 'weight': 10}
+  k=1: impossible triangle parity
+  k=2: all 14 ordinary modes impossible {'high_triangle': 5, 'small_side_deficit': 1, 'weight': 8}
+  k=3: impossible triangle parity
+  k=4: all 13 ordinary modes impossible {'high_triangle': 6, 'small_side_deficit': 1, 'weight': 6}
+  k=5: impossible triangle parity
+  k=6: all 12 ordinary modes impossible {'high_triangle': 6, 'small_side_deficit': 2, 'weight': 4}
+  k=7: impossible triangle parity
+  k=8: all 11 ordinary modes impossible {'high_triangle': 6, 'small_side_deficit': 3, 'weight': 2}
+  k=9: impossible triangle parity
+EXCLUDED
+row (285, 54, 55, (5, 48, 57), (4, 34, 246), 284)
+cut_upper 56; some high k <= 0; edge_cap 46; nonedge_cap 41; mixed_cap 42; T0 2373/2; mixed_deficit 3
+  k=0: impossible triangle parity
+EXCLUDED
+Closed [(285, 27, 28, (7, 19, 30), (4, 56, 224), 117), (285, 54, 55, (5, 48, 57), (4, 34, 246), 284)]
