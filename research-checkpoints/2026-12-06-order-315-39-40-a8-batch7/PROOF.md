@@ -1,0 +1,4 @@
+# Seventh batch of exact Gram-base exclusions
+The [modular checkpoint](../2026-12-06-order-315-39-40-a8-modular-prescreen/PROOF.md) yields 37,500 ordered bases at order 315, degrees 39/40, least root 8. The [preceding batch](../2026-12-06-order-315-39-40-a8-batch6/PROOF.md) brought the exact exclusion count to 11,759. This packet verifies exact moment or neighborhood separators for 4,049 of the next 4,096 entries. Positions here are not the original, unfiltered numerical IDs.
+
+The ordered stream is hash-checked; every certificate is independently replayed with integers, and the coverage script checks the complete list of missing IDs in the specified range. Being on that list does not imply that a graph exists on that basis. The cumulative count is 15,808 exact exclusions, leaving 21,692 across all the tested and untested ranges. The spectral row remains open.
