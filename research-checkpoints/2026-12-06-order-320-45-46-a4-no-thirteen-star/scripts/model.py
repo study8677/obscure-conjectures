@@ -1,7 +1,6 @@
 from fractions import Fraction as F
 from itertools import combinations_with_replacement,product
 from math import comb
-from scipy.optimize import linprog
 
 def parts():
  for g in range(1,5):
