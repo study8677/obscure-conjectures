@@ -1,0 +1,22 @@
+row (256, 29, 30, (4, 24, 32), (6, 54, 195), 136)
+cut_upper 2040; some high k <= 15; edge_cap 22; nonedge_cap 18; mixed_cap 18; T0 300; mixed_deficit 3
+  k=0: all 16 ordinary modes impossible {'high_triangle': 9, 'weight': 7}
+  k=1: impossible triangle parity
+  k=2: all 15 ordinary modes impossible {'high_triangle': 9, 'small_side_deficit': 1, 'weight': 5}
+  k=3: impossible triangle parity
+  k=4: all 14 ordinary modes impossible {'high_triangle': 9, 'mixed_triangle': 1, 'small_side_deficit': 1, 'weight': 3}
+  k=5: impossible triangle parity
+  k=6: all 13 ordinary modes impossible {'high_triangle': 8, 'mixed_triangle': 3, 'small_side_deficit': 1, 'weight': 1}
+  k=7: impossible triangle parity
+  k=8: all 12 ordinary modes impossible {'high_triangle': 7, 'mixed_triangle': 2, 'small_side_deficit': 1, 'two-host refinement': 2}
+  k=9: impossible triangle parity
+  k=10: all 11 ordinary modes impossible {'high_triangle': 5, 'small_side_deficit': 2, 'two-host refinement': 4}
+  k=11: impossible triangle parity
+attachment case uses parity ledger 12 18
+  k=12: all 10 ordinary modes impossible {'small_side_deficit': 1, 'two-host refinement': 9}
+  k=13: impossible triangle parity
+exceptional case uses root ledger 14 16
+attachment case uses parity ledger 14 16
+  k=14: all 9 ordinary modes impossible {'two-host refinement': 9}
+  k=15: impossible triangle parity
+Local modes for refinement [(8, 3, 21), (8, 4, 20), (10, 1, 21), (10, 2, 20), (10, 3, 19), (10, 4, 18), (12, 1, 19), (12, 2, 18), (12, 3, 17), (12, 4, 16), (12, 5, 15), (12, 7, 13), (12, 8, 12), (12, 9, 11), (12, 10, 10), (14, 1, 17), (14, 2, 16), (14, 3, 15), (14, 4, 14), (14, 5, 13), (14, 6, 12), (14, 7, 11), (14, 8, 10), (14, 9, 9)]
