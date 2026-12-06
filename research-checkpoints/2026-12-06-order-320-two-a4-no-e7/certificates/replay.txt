@@ -1,0 +1,19 @@
+degree 38: size tested degree-fail pair-fail survivors
+18 10200 0 2280 7920
+19 23760 23760 0 0
+20 13662 13662 0 0
+21 4752 4752 0 0
+22 1296 1296 0 0
+23 270 270 0 0
+24 45 45 0 0
+27 1 1 0 0
+degree 46: size tested degree-fail pair-fail survivors
+18 10200 10200 0 0
+19 23760 23760 0 0
+20 13662 13662 0 0
+21 4752 4752 0 0
+22 1296 1296 0 0
+23 270 270 0 0
+24 45 45 0 0
+27 1 1 0 0
+37/38: all 7920 capacity survivors contain incompatible saturated projections
