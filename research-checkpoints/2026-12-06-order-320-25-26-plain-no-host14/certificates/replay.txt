@@ -1,0 +1,2 @@
+without a full low: at least seven near lows, at most four disjoint missed triples
+attachment-free weight-fourteen hosts excluded
