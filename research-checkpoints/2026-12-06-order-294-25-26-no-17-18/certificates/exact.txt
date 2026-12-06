@@ -1,0 +1,3 @@
+active lows 20, trace(A^2) 212, lambda >= 53/5
+trace lower bound 57539/250 > 212
+17-clique one-low triangle budget 34 < 42
