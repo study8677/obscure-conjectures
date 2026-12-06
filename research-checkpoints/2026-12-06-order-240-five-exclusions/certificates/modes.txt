@@ -1,0 +1,12 @@
+9 3 18 mixed triangle lower/upper 47 36
+9 4 17 mixed triangle lower/upper 75 45
+11 1 18 mixed triangle lower/upper 27 22
+11 2 17 mixed triangle lower/upper 53 33
+11 3 16 mixed triangle lower/upper 81 74
+13 1 16 mixed triangle lower/upper 55 60
+13 2 15 mixed triangle lower/upper 83 79
+13 6 11 mixed triangle lower/upper 155 131
+13 7 10 mixed triangle lower/upper 163 131
+13 8 9 mixed triangle lower/upper 167 127
+ordinary modes [(13, 1, 16)]
+Cut at 140 highs: 1820 1750
