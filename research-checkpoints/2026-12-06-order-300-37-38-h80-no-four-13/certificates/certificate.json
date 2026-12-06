@@ -1,0 +1,71 @@
+{
+  "four_host_rows_excluded": 13,
+  "gauge_checks": {
+    "10": {
+      "gauge_denominator": 36,
+      "labeled_multiplicity_vectors": 282,
+      "maximum_minimum_leaf_count": 5
+    },
+    "11": {
+      "gauge_denominator": 34,
+      "labeled_multiplicity_vectors": 360,
+      "maximum_minimum_leaf_count": 4
+    },
+    "12": {
+      "gauge_denominator": 32,
+      "labeled_multiplicity_vectors": 451,
+      "maximum_minimum_leaf_count": 4
+    },
+    "13": {
+      "gauge_denominator": 30,
+      "labeled_multiplicity_vectors": 556,
+      "maximum_minimum_leaf_count": 3
+    },
+    "14": {
+      "gauge_denominator": 28,
+      "labeled_multiplicity_vectors": 286,
+      "maximum_minimum_leaf_count": 2
+    },
+    "15": {
+      "gauge_denominator": 26,
+      "labeled_multiplicity_vectors": 120,
+      "maximum_minimum_leaf_count": 1
+    },
+    "16": {
+      "gauge_denominator": 24,
+      "labeled_multiplicity_vectors": 35,
+      "maximum_minimum_leaf_count": 1
+    },
+    "17": {
+      "gauge_denominator": 22,
+      "labeled_multiplicity_vectors": 4,
+      "maximum_minimum_leaf_count": 0
+    },
+    "5": {
+      "gauge_denominator": 46,
+      "labeled_multiplicity_vectors": 52,
+      "maximum_minimum_leaf_count": 9
+    },
+    "6": {
+      "gauge_denominator": 44,
+      "labeled_multiplicity_vectors": 80,
+      "maximum_minimum_leaf_count": 8
+    },
+    "7": {
+      "gauge_denominator": 42,
+      "labeled_multiplicity_vectors": 116,
+      "maximum_minimum_leaf_count": 7
+    },
+    "8": {
+      "gauge_denominator": 40,
+      "labeled_multiplicity_vectors": 161,
+      "maximum_minimum_leaf_count": 7
+    },
+    "9": {
+      "gauge_denominator": 38,
+      "labeled_multiplicity_vectors": 216,
+      "maximum_minimum_leaf_count": 6
+    }
+  },
+  "surviving_H80_ordinary_rows": 0
+}
