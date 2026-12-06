@@ -1,0 +1,5 @@
+Lean 4.36.0, warnings as errors
+'DirectionBounds.upper_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectionBounds.lower_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectionBounds.affine_max' depends on axioms: [propext, Quot.sound]
+audited 19 local constants
