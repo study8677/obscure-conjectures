@@ -1,0 +1,2 @@
+six-vector determinant 103 forbidden; K5,7 contrast gives eigen-energy 5<8
+all pure (5,7) components excluded
