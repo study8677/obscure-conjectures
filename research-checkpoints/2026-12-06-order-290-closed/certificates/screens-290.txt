@@ -1,0 +1,3 @@
+survivor 290 36 37 integer (5, 29, 40) (2, 86, 201) 104 : retain
+survivor 290 55 56 integer (10, 44, 58) (4, 25, 260) 270 : retain
+survivor 290 97 109 quadratic (2, 205, 10440) (1, 144, 144) 116 : retain

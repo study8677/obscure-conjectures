@@ -1,0 +1,16 @@
+rank-two basis dot 0 integral compatible anchored supports 64 all excluded
+rank-two basis dot 1 integral compatible anchored supports 6 all excluded
+rank-two basis dot 2 integral compatible anchored supports 96 all excluded
+rank-two basis dot 3 integral compatible anchored supports 96 all excluded
+rank-two basis dot 4 integral compatible anchored supports 96 all excluded
+rank-two basis dot 5 integral compatible anchored supports 6 all excluded
+row (290, 55, 56, (10, 44, 58), (4, 25, 260), 270)
+cut_upper 1080; some high k <= 4; edge_cap 42; nonedge_cap 32; mixed_cap 35; T0 1060; mixed_deficit 6
+  k=0: all 29 ordinary modes impossible {'high_triangle': 16, 'weight': 13}
+  k=1: impossible triangle parity
+  k=2: all 28 ordinary modes impossible {'high_triangle': 17, 'weight': 11}
+  k=3: impossible triangle parity
+  k=4: all 27 ordinary modes impossible {'high_triangle': 17, 'small_side_deficit': 1, 'weight': 9}
+EXCLUDED
+Rank-one opposite high classes cannot coexist; a single sign cannot balance.
+All three remaining order-290 spectra are excluded.
