@@ -1,0 +1,5 @@
+degree-count ledger {4: [], 5: [(17, 17)], 6: [(8, 8), (16,)]} only six 18-hosts and one 16-host survive
+component count 1 exactly rejected [(((7, 62),), Fraction(34144, 69), 0)]
+component count 2 exactly rejected [(((2, 17), (5, 45)), Fraction(9416, 19), 84), (((2, 18), (5, 44)), Fraction(121264, 245), 84), (((3, 26), (4, 36)), Fraction(71808, 145), 84), (((3, 27), (4, 35)), Fraction(96536, 195), 84)]
+component count 3 exactly rejected [(((2, 17), (2, 18), (3, 27)), Fraction(9416, 19), 11), (((2, 18), (2, 18), (3, 26)), Fraction(71808, 145), 11)]
+EXCLUDED
