@@ -1,0 +1,3 @@
+# Five exact exclusions at order 285
+
+The [spectral and rank-one screens](../2026-12-06-orders-281-285-screens/PROOF.md) leave nine rows. For each of the five rank-two rows listed in `certificates/keys.txt`, run the same [maximum-volume projector census and exact moment replay](../2026-12-06-order-245-five-exclusions/PROOF.md) as in the [order 284 exclusion](../2026-12-06-order-284-final-exclusion/PROOF.md). Each census includes all splits of the two selected vertices into low and high degrees. The retained basis counts are respectively 3, 8, 12, 6 and 18; replay verifies a structural impossibility or moment contradiction for each. Four order-285 rows are outside this checkpoint.
