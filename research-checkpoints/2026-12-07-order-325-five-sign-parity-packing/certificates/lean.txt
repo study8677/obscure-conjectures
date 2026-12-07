@@ -1,0 +1,3 @@
+'starFractionForced' depends on axioms: [propext, Quot.sound]
+'integerExteriorForced' depends on axioms: [propext, Quot.sound]
+'packingComparison' does not depend on any axioms
