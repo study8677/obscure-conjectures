@@ -1,0 +1,1 @@
+Tested 12728 large profiles; retained 0 with at least one large size-six smaller side and none larger.

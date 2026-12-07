@@ -1,0 +1,3 @@
+'SevenForcedArithmetic.degreeCap' does not depend on any axioms
+'SevenForcedArithmetic.modeCap' depends on axioms: [propext, Quot.sound]
+'SevenForcedArithmetic.rankCap' depends on axioms: [propext, Quot.sound]
