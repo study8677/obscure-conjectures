@@ -1,0 +1,3 @@
+'bitObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'chargeMismatch' depends on axioms: [propext, Quot.sound]
+'remaining' does not depend on any axioms
