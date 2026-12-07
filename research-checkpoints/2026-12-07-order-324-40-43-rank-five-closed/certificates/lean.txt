@@ -1,0 +1,5 @@
+'DenseClosingArithmetic.outsideBudget' does not depend on any axioms
+'DenseClosingArithmetic.sixModes' does not depend on any axioms
+'DenseClosingArithmetic.degree36' does not depend on any axioms
+'DenseClosingArithmetic.pairCap' does not depend on any axioms
+'DenseClosingArithmetic.finalRank' does not depend on any axioms

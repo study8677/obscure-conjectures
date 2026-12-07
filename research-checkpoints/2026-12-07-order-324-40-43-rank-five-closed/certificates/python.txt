@@ -1,0 +1,3 @@
+With at most five host modes, outside order exceeds 36.
+With six host modes or degree 36, seven safe sites violate the frame rank.
+The order-324 degree-40/43 spectral row is excluded.
