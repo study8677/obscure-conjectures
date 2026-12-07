@@ -1,0 +1,6 @@
+'SmallHostSideArithmetic.sides' does not depend on any axioms
+'SmallHostSideArithmetic.upper' does not depend on any axioms
+'SmallHostSideArithmetic.candidate' does not depend on any axioms
+'SmallHostSideArithmetic.only_balanced_case' does not depend on any axioms
+'SmallHostSideArithmetic.balanced_edge_lower' depends on axioms: [propext, Quot.sound]
+'SmallHostSideArithmetic.deletion_contradiction' depends on axioms: [propext, Quot.sound]

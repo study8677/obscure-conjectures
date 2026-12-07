@@ -1,0 +1,2 @@
+216 ordered size pairs ; unique pair (14, 14)
+balanced edge floor 184 ; high eigenvalue count at least 15
