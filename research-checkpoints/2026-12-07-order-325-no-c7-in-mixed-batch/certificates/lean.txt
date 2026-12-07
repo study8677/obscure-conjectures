@@ -1,0 +1,5 @@
+'labelCap' depends on axioms: [propext, Quot.sound]
+'oneSource' depends on axioms: [propext, Quot.sound]
+'remaining' does not depend on any axioms
+'ownerBudget' depends on axioms: [propext, Quot.sound]
+'starBudgets' does not depend on any axioms
