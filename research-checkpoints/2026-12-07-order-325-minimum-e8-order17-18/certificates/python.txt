@@ -1,0 +1,42 @@
+18 12543 5040 {'deficit_masks': 8, 'raw_deficits': 977}
+18 13299 45360 {'deficit_masks': 44, 'raw_deficits': 1009}
+18 14142 60480 {'deficit_masks': 44, 'raw_deficits': 1009}
+18 61944 336 {'deficit_masks': 72, 'raw_deficits': 1063}
+18 62196 15120 {'deficit_masks': 72, 'raw_deficits': 1009}
+18 111929 80640 {'deficit_masks': 72, 'raw_deficits': 1009}
+17 6142 6048 {'rank': 8, 'ordinary_sites': 8}
+17 12799 60480 {'rank': 7}
+17 13303 181440 {'rank': 7}
+17 13309 181440 {'rank': 8, 'ordinary_sites': 8}
+17 14143 120960 {'rank': 7}
+17 14191 120960 {'rank': 8, 'ordinary_sites': 8}
+17 14199 362880 {'rank': 8, 'ordinary_sites': 8}
+17 14206 120960 {'rank': 7}
+17 29119 30240 {'rank': 7}
+17 29627 362880 {'rank': 7}
+17 30334 181440 {'rank': 8, 'ordinary_sites': 8}
+17 30398 362880 {'rank': 7}
+17 32303 120960 {'rank': 7}
+17 61945 6048 {'rank': 7}
+17 62015 30240 {'rank': 7}
+17 62075 362880 {'rank': 7}
+17 62195 90720 {'rank': 8, 'ordinary_sites': 8}
+17 62197 181440 {'rank': 7}
+17 62201 181440 {'rank': 8, 'ordinary_sites': 8}
+17 62204 90720 {'rank': 7}
+17 63079 90720 {'rank': 7}
+17 63083 362880 {'rank': 8, 'ordinary_sites': 8}
+17 63086 181440 {'rank': 7}
+17 103902 362880 {'rank': 8, 'ordinary_sites': 8}
+17 111463 362880 {'rank': 8, 'ordinary_sites': 8}
+17 111469 725760 {'rank': 8, 'ordinary_sites': 8}
+17 111481 725760 {'rank': 8, 'ordinary_sites': 8}
+17 111484 72576 {'rank': 8, 'ordinary_sites': 8}
+17 111859 362880 {'rank': 8, 'ordinary_sites': 8}
+17 111931 725760 {'rank': 7}
+17 111934 725760 {'rank': 8, 'ordinary_sites': 8}
+17 111981 725760 {'rank': 8, 'ordinary_sites': 8}
+17 111982 725760 {'rank': 7}
+rank counts Counter({7: 17, 8: 16})
+35 262/105 302/105
+39 334/125 374/125
