@@ -1,0 +1,3 @@
+'SmallBase325Arithmetic.costSlots' does not depend on any axioms
+'SmallBase325Arithmetic.incidence' does not depend on any axioms
+'SmallBase325Arithmetic.integral' depends on axioms: [propext, Quot.sound]
