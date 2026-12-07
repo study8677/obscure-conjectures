@@ -1,0 +1,3 @@
+56 coarse triples; s >=22 and adjusted degree k <=16
+all residual trace budgets fail; two-mark pair multiplicity <=2
+seven directions with Rayleigh quotient >=15

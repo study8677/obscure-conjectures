@@ -1,0 +1,25 @@
+# Excluding an eight-vertex smaller side in the 42/43 row
+
+Use the Q=45I−L Gram representation of the degree-42/43 rank-five row. Its ambient positive rank is 49, its least positive eigenvalue is 13, and it has only six eigenvalues above 13. There are 136 lows of squared norm 3 and 188 highs of squared norm 2. Let the unique large ordinary bipartite base B have sides s≥t=8, order v=s+t, and N edges.
+
+Apply the [same coarse shape screen](../2026-12-07-order-324-42-43-host-side-eight/PROOF.md) as for the nine-vertex side. It uses common base degree parity, at most six degree-above-13 vertices on a side, the exclusion of degree 13 on that side if there are six, and the normalized projection cost bound. For j=188−N outside high vertices, their cost is at least j/24 and, when j>0, at least j/(2+min(42,2 floor((j−1)/2))). The exact replay verifies that any survivor has s≥22, hence v≥30, and that floor((272+2N−360)/(s−8))≤16.
+
+## Three sites would violate a residual trace bound
+
+Use the [sparse gauge](../2026-12-07-order-324-42-43-sparse-low-cuts/PROOF.md) with mark vector z and signed sum S=A−B', where A and B' are the sums of z on the two sides. Let σ be the alternating base vector. The low projection to the original incidence span is z−(S/v)σ. Suppose there are three-mark lows. Their residuals are S/sqrt(v) times a common unit vector w: for each pair their residual inner product differs from SS'/v by an integer of magnitude at most 18/v<1, as in the nine-side proof.
+
+Writing P for the total Gram sum divided by 45, its dot with each vertex vector is 1. In the enlarged host space (identifying w with σ/sqrt(v)) the two coordinate values of P are ξ and 1−ξ. The three-site equation is ξ A+(1−ξ)B'=1. As in the nine-side proof, the possibilities are ξ∈{0,1/3,2/3,1}; the norm budget s ξ²+8(1−ξ)²≤324/45 leaves only ξ=1/3, since s≥22. The three-site types are therefore (A,B')=(3,0) or (−1,2), so |S|=3.
+
+By the same integrality test, every low projects to z in this enlarged space: for m≤2, dotting with a three-site low shows the correction on its missing coordinate is integral after multiplication by 3/sqrt(v). Its magnitude is bounded by
+(3/sqrt(v)) sqrt(3−m+S²/v) + 3|S|/v < 1
+for v≥30, |S|≤m, m≤2 (check at v=30, where this bound is largest). It is therefore zero. Each high vector outside B is perpendicular to the old host space. Its dot with a three-site low can only come from w and has magnitude at most 3 sqrt(2/v)<1. This dot is an adjacency bit, so it is zero; hence every outside high is also orthogonal to w.
+
+Let P' be the projection of P perpendicular to the enlarged host space, and D=||P'||²=324/45−(s+4t)/9. A low's remaining squared norm is 3−m and its dot with P' equals 1−(A+2B')/3. Since A+B'≤m, its remaining squared norm is at most three times this dot plus B'. Summing over lows gives at most 3(45D−j)+(30t−N): the outside highs have dot 1 with P', and the enlarged Y-coordinate sum of 45P has value 30t, of which N is from host high edges. The residual frame trace, adding the outside high vectors of squared norm 2, is therefore at most 135D+30t−188. Its residual ambient dimension is 49−s−t, so its trace is at least 13(49−s−t). Substituting D gives the necessary inequality 2s+17t≤147. With s≥22 and t=8 this is impossible. Thus every low has at most two sites.
+
+## Two-site marks force too many high modes
+
+After choosing the sparse signed integer gauges, put a_u equal to the sum of all low marks at base vertex u. Each ordinary host edge uv gives (deg_B(u)+a_u)+(deg_B(v)+a_v)=45 by the total degree of the corresponding high vertex. Hence these weighted degrees are k on X and 45−k on Y. The signed total marks are (s−8)k+360−2N, which is at most 272 since each low has at most two marks. The exact initial screen therefore gives k≤16 and weighted degree at least 29 on the eight-vertex side.
+
+In a low's two-site configuration with both marks in Y, both must be positive: a negative mark requires a positive neighbor in the opposite side. For each two-element set in Y, at most two lows have that exact pair of positive marks. Indeed, for identical pairs their actual host projections coincide with squared norm 2−4/v. Their residuals have squared norm 1+4/v and pairwise inner product at most −1+4/v, since complete off-diagonal low inner products are at most 1. The squared-norm-of-sum bound gives multiplicity at most 1+(1+4/v)/(1−4/v)=2v/(v−4)<3.
+
+Now restrict to vectors supported on Y with coordinate sum zero, a seven-dimensional space in the incidence span. On it the gauge offsets cancel, so the full frame quadratic form is that of the base degree diagonal plus the sum of outer products of the low integer mark vectors on Y. Its diagonal is at least the weighted degree 29 (each integer mark is at most its square). Every off-diagonal has magnitude at most two, by the pair multiplicity bound. For any x the off-diagonal sum is bounded below by −14 times its squared norm, using 2|x_i x_j|≤x_i²+x_j². Thus on seven dimensions the frame quadratic form is at least 15 times squared norm. This contradicts the six-eigenvalue budget above 13 and eliminates t=8.

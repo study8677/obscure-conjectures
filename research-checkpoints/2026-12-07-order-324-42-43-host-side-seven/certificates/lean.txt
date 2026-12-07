@@ -1,0 +1,4 @@
+'SideEightArithmetic.projection_trace_impossible' depends on axioms: [propext, Quot.sound]
+'SideEightArithmetic.minor_perturbation_bound' does not depend on any axioms
+'SideEightArithmetic.pair_multiplicity' depends on axioms: [propext, Quot.sound]
+'SideEightArithmetic.above_thirteen' does not depend on any axioms
