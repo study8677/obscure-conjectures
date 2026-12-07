@@ -1,0 +1,3 @@
+'uniqueExterior' depends on axioms: [propext, Quot.sound]
+'packingCap' depends on axioms: [propext, Quot.sound]
+'comparison' does not depend on any axioms
