@@ -1,0 +1,2 @@
+27 high roots: all 28 even switches have rank seven
+28 high roots: even moments and rational-root bounds imply degree twelve

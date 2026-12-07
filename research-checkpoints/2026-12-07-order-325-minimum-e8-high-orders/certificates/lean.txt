@@ -1,0 +1,2 @@
+'E8FullSectionArithmetic.rankArithmetic' does not depend on any axioms
+'E8FullSectionArithmetic.budget' depends on axioms: [propext, Quot.sound]
