@@ -1,0 +1,4 @@
+'OddModeArithmetic.excludedHubs' does not depend on any axioms
+'OddModeArithmetic.oneModeCandidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddModeArithmetic.modeOrder' depends on axioms: [propext, Quot.sound]
+'OddModeArithmetic.tripleBound' does not depend on any axioms

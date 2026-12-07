@@ -1,0 +1,3 @@
+Rank 15 with one mode has order <=67.
+Rank 16 with p<=5 has order <=73+p.
+The ranks 15,15,16 are excluded if one rank-15 component has one mode.
