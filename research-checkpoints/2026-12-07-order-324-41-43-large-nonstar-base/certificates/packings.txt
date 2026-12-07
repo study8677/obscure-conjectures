@@ -1,0 +1,5 @@
+33,: B(4,21,24,84,4),O(11,0,11,55,1), quiet-needed 0
+34,: B(4,21,24,84,4),O(11,0,11,55,1), quiet-needed 0
+35,: B(3,22,24,66,3),O(14,0,14,71,2), quiet-needed 0
+35,: B(4,21,24,84,4),O(11,0,11,55,1), quiet-needed 0
+viable stars 3, packs 4, compact options 275, options 24649

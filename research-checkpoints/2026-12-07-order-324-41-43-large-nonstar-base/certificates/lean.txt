@@ -1,0 +1,5 @@
+'NonstarArithmetic.modeQuota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonstarArithmetic.missingO11' depends on axioms: [propext, Quot.sound]
+'NonstarArithmetic.missingO14' does not depend on any axioms
+'NonstarArithmetic.residualO11' does not depend on any axioms
+'NonstarArithmetic.residualO14' does not depend on any axioms
