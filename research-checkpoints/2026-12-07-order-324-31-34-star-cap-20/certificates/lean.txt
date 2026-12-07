@@ -1,0 +1,7 @@
+'StarTwentyArithmetic.C2' does not depend on any axioms
+'StarTwentyArithmetic.cliqueSlots' does not depend on any axioms
+'StarTwentyArithmetic.balanced' does not depend on any axioms
+'StarTwentyArithmetic.slots' does not depend on any axioms
+'StarTwentyArithmetic.sizes' does not depend on any axioms
+'StarTwentyArithmetic.denseLocal' does not depend on any axioms
+'StarTwentyArithmetic.sets' does not depend on any axioms
