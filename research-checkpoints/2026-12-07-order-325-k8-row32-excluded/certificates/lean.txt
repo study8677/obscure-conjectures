@@ -1,0 +1,5 @@
+'EightSites32.smallB' depends on axioms: [propext, Quot.sound]
+'EightSites32.oneOutside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightSites32.signGap' does not depend on any axioms
+'EightSites32.incidenceGap' does not depend on any axioms
+'EightSites32.exactTriangles' does not depend on any axioms

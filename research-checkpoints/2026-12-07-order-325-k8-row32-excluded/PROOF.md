@@ -1,0 +1,36 @@
+# The \(K_8\) ordinary base is also impossible in the 325 degree-32/33 row
+
+Use the [ordinary \(K_8\) projection types](../2026-12-07-order-325-full-minimum-e8-ordinary/PROOF.md) and the [325 parity and triangle identities](../2026-12-07-order-325-parity-and-degree-caps/PROOF.md). Write \(P_0=(1/2,\ldots,1/2)\) on the eight ordinary sites, and \(P_\mathrm{out}\) for the part of the common vector outside their span. The types are A with projection \(e_i\) and residual squared norm two, B with projection \(P_0-e_i\) and unit residual, C with projection \(P_0\) and unit residual, and Z with zero projection. The respective dots with \(P_\mathrm{out}\) of the residuals are \(1/2,-1/2,-1,1\). The B lows are unique per index and all distinct B residuals are orthogonal, since projected dot one at distinct indices forces residual dot zero or minus one, with minus one impossible by the common \(P_\mathrm{out}\) dot. All B vertices are therefore mutually adjacent. Type C is unique by the same opposite-residual argument.
+
+## Type C is impossible
+
+A C low sees all 28 component highs, producing 168 high-high triangles. Only four other neighbors remain. Each contributes at most 21 mixed triangles, with equality only for a B low; an outside high contributes zero mixed triangles against the component highs. The four other vertices give at most six remaining triangles. The triangle upper bound \(168+4\cdot21+6=258\) equals the required value at 28 high neighbors, and any additional outside high would raise the requirement. Thus all four must be B, each with residual dot \(-1/2\) with the C residual because their projection dot is \(3/2\). The unit C residual must then be minus half the sum of these four orthonormal B residuals, by equality of squared lengths. Its \(P_\mathrm{out}\) dot would be \(+1\), not \(-1\). So C is absent.
+
+## The number of B lows is seven, and each must have four A neighbors
+
+For each site define counts \(A_i,B_i\) by label and let \(b=\sum_i B_i\). Each high has 12 high neighbors and 21 low neighbors, giving \(A_i+A_j+b-B_i-B_j=21\) for all pairs. Thus \(A_i-B_i=t\) is constant, \(2t+b=21\), and \(b\) is odd with \(1\le b\le7\).
+
+An outside high can touch at most one B low. Indeed touching two forces its projection onto their orthonormal unit residuals to have squared norm two, exhausting its own norm. It would be the sum of those two residuals, with \(P_\mathrm{out}\) dot \(-1\) rather than one. Fix a B low \(w\). It has 21 high neighbors on the block and \(h\ge1\) outside high neighbors by parity. Its 11 other neighbors include all \(b-1\) other Bs. It has 105 high-high triangles inside the block. Each other B supplies 15 mixed triangles with block highs, each A at most six and Z none; an outside high supplies zero. Every one of the \(h\) outside highs misses all the other B neighbors. For \(b\le5\), even allowing all remaining vertices to contribute as many as possible gives
+\[
+T(w)\le105+15(b-1)+6(11-h-(b-1))+\binom{11}{2}-h(b-1)
+\le220+8(b-1)\le252.
+\]
+But \(T(w)\ge(488+22)/2=255\). Hence \(b=7\), \(t=7\); denote by \(0\) the unique non-B label, so there are exactly seven \(A_0\) lows.
+
+## Signs along the seven B residuals
+
+Let \(r_j\) be the orthonormal residuals of the seven B lows. An A residual has dot \(\pm1/2\) with each \(r_j\) for a different label, because the projection dot is \(1/2\). At its own label \(j\), the projection dot is \(-1/2\), so the residual dot is \(+1/2\) (the other possibility \(3/2\) exceeds \(\sqrt2\)) and the vertices are nonadjacent. Let \(p\) count the positive signs of an A residual, and let \(\rho\) be its remainder orthogonal to the seven \(r_j\). Then \(\|\rho\|^2=1/4\), and its dot with the remainder of \(P_\mathrm{out}\) after removing the seven \(r_j\)-directions equals \((2p-5)/4\). The latter remainder of \(P_\mathrm{out}\) has squared norm \(65/7-2-7/4=155/28\). Thus \(p\le4\), because at \(p=5\) the dot squared \(25/16\) exceeds \(155/112\). An A therefore misses at least three Bs, and misses at least four unless it is of label \(0\) and \(p=4\).
+
+For fixed B \(w\), among its 11 remaining neighbors there are all six other Bs, \(h\) outside highs, and at most \(f=5-h\) As (any other lows are Z). The \(h\) outside highs miss all six other Bs. Each actual A neighbor misses at least three of the six other Bs. Writing \(f\) now for the actual number of such As, we have
+\[
+T(w)\le105+90+6f+55-6h-3f=250+3f-6h.
+\]
+If \(h\ge3\), \(f\le2\) and this is below 255. Thus \(h=1\); likewise \(f\le3\) puts it below 255, so \(f=4\). The displayed upper bound is now 256. To meet 255, at least three of the four A neighbors must be label \(0\) with \(p=4\), since each other A costs an additional missing edge.
+
+## Equality on a family of sign sets
+
+For each B label \(i\), let \(g_i\) be its unique outside high neighbor. The projection of \(g_i\) onto the B residual span is exactly \(r_i\), since it touches no other B. Thus \(g_i=r_i+v_i\) where \(v_i\) is unit and its \(P_\mathrm{out}\) dot is \(3/2\). A label-0, \(p=4\) low adjacent to B \(i\) has full dot \(1/2+\rho\cdot v_i\) with \(g_i\). The bit condition forces \(\rho=\pm v_i/2\) by equality in Cauchy–Schwarz; its \(P_\mathrm{out}\) remainder dot \(3/4\) forces the plus sign. So this A is adjacent to \(g_i\), and its remainder is \(v_i/2\).
+
+Every one of these A lows has a positive sign set of size four in the seven B labels, consisting exactly of the Bs it touches. Such sets of two lows always intersect, so the corresponding remainders \(\rho\) are identical by using a shared \(i\). Two distinct such A lows must have sign sets intersecting in one or two sites: their full dot is \(3-d_{\rm Ham}/2\), where \(d_{\rm Ham}\) is the distance of the two sign sets, from their identical ordinary label and common remainder. They are adjacent precisely if the sets intersect in two. Their complementary triples thus intersect in zero or one. There are at least six triples, since each B has at least three such A neighbors, requiring at least 21 incidences, and each A supplies four. In a family of at least six triples on seven sites with no shared pair, two triples cannot be disjoint. Otherwise any other triple has to take one site from each of the two disjoint triples and the single remaining site; those extra triples can number at most three, since they cannot repeat pairs with the remaining site. This would allow at most five total. Consequently all the label-0, \(p=4\) A lows in the family are pairwise adjacent.
+
+At least one B label \(i\) has four such A neighbors, since the incidence sum is at least \(6\cdot4=24\), larger than \(7\cdot3\). They are exactly its four A neighbors. Count triangles through that B vertex. The high-high block count is 105 and mixed triangles with block highs are exactly \(6\cdot15+4\cdot6=114\). Among the other eleven neighbors there are \(\binom62=15\) B-B edges, \(4\cdot3=12\) A-B edges (each A has three other positive B signs), six A-A edges, four edges from \(g_i\) to the As, and none from \(g_i\) to the other Bs. This gives exactly \(105+114+37=256\) triangles. But \(w\) has exactly 22 high neighbors, so the required count is 255. This contradiction rules out the \(K_8\) component in degree 32/33.

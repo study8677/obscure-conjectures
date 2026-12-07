@@ -1,0 +1,1 @@
+b=7 forced; h=1 and four A neighbors; six-code incidence gives triangle count 256, required 255
