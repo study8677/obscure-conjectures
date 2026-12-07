@@ -1,0 +1,5 @@
+'ExceptionRankArithmetic.hyperplane_degree_cap' depends on axioms: [propext, Quot.sound]
+'ExceptionRankArithmetic.eight_needed' depends on axioms: [propext, Quot.sound]
+'ExceptionRankArithmetic.one_exception' depends on axioms: [propext, Quot.sound]
+'ExceptionRankArithmetic.with_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionRankArithmetic.without_exception' depends on axioms: [propext, Quot.sound]
