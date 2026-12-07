@@ -1,0 +1,17 @@
+{
+  "majority_anchor_match_min": 3,
+  "four_by_three_gram_patterns": 24,
+  "full_three_paired_foreign_adjacencies": [
+    0
+  ],
+  "failed_sign_code_nodes": {
+    "14": 16896,
+    "15": 1344,
+    "16": 336
+  },
+  "four_paired_negative_psd": {
+    "shapes": 232,
+    "prefixes": 5564,
+    "psd_tests": 162394
+  }
+}
