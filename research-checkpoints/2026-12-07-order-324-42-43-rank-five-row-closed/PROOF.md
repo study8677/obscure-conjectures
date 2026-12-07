@@ -1,0 +1,19 @@
+# The final \(K_{5,23}\) host case is impossible
+
+The model is the order-324 degree-42/43 rank-five spectral row (136 lows, 188 highs, frame eigenvalues 45/36/13 with multiplicities 1/5/43). The [large-host reduction](../2026-12-07-order-324-42-43-large-bipartite-base/PROOF.md) forces a large ordinary bipartite host with two sides; the [rank-aware size screen](../2026-12-07-order-324-42-43-host-side-four-or-five/PROOF.md) and [four-side exclusion](../2026-12-07-order-324-42-43-host-side-exactly-five/PROOF.md) force the smaller side to be five. The five-side, no-three-mark, two-distance and [side-25 exclusions](../2026-12-07-order-324-42-43-exclude-side-25/PROOF.md) leave only the complete \(K_{5,23}\) host at weighted level 14. Its gauges are positive and have at most two marks. There are 34 candidate X clique-size partitions after the coarse budget.
+
+Write \(m\) for the number of X co-mark cliques and \(c_C\) for the size of clique \(C\). As proved in the side-25 checkpoint, the projection of \(F-13I\) to the X/Y contrast spaces has rank at most five, and the norm of the image of an X contrast is the norm of its vector of clique sums. The YY co-mark graph is simple. We give a column-first exact replay of its remaining necessary Gram constraints and the mark budgets; this order allows pruning at each added Y site.
+
+For \(y\) in the smaller side, let \(x_C(y)=q_{Cy}-1\), where \(q_{Cy}\) is the base bit plus XY co-mark count at one site of \(C\). The base is complete, so \(x_C(y)\ge0\) and the XY marks at \(y\) total \(\sum_C c_C x_C(y)\le8\). At every X site of a size-\(c\) clique, the XX co-marks already use \(c-1\) marks, leaving \(10-c\); thus \(\sum_y x_C(y)\le10-c_C\). The total singleton count on X is \(\sum_C c_C(10-c_C-\sum_y x_C(y))\). At each Y site, of its eight marks, subtract the XY count and its YY co-mark graph degree; the remainder is its singleton count. The total singleton budget is 25. Distinct Y sites may be relabeled freely in the complete host.
+
+In a partial list of selected Y columns choose one as index zero, and choose YY adjacency bits between all pairs of listed sites. For \(i>0\) let \(z_i\) be the difference of its column with column zero, in \(\mathbb R^m\). The projected X image Gram for the Y contrasts \(e_i-e_0\) is
+\[
+\langle z_i,z_j\rangle-\frac{(\sum_C z_{iC})(\sum_C z_{jC})}{m}.
+\]
+The full Y form on these contrasts is
+\[
+18(\delta_{ij}+1)+a_{ij}-a_{i0}-a_{0j},
+\]
+with \(a_{ij}\) the YY bit and zero diagonal. Subtracting the projected X form, the residual matrix must be PSD of rank at most \(6-m\), even for a partial list. For any two columns, the centered squared distance cannot exceed the corresponding full Y contrast form \(36-2a_{ij}\). These are the tests in the replay; it scales by \(m\) to use integer Bareiss elimination. It checks nonnegative pivots, zero columns at zero pivots, and a rank bound counting positive pivots.
+
+The search enumerates every positive size partition \(23=\sum c_C\) with \(3\le m\le6\), \(c_C\le10\), and \(\sum c_C(10-c_C)\le25+40\). The last inequality follows by using at most 25 singletons and forty Y marks. It generates every allowed column and chooses a sorted list of five, including repetitions. At each addition it considers all YY bits to the existing sites that fit their remaining Y capacity. It rejects a row-total overflow, or a singleton lower bound above 25 even if each remaining Y site were to use all eight marks on XY. It rejects any impossible Gram prefix. At the end it applies the exact singleton budget on both sides. These are all necessary conditions, and none of the 34 partitions accepts a configuration (59,507 visited nodes and 2,355,238 exact rank tests). Hence the last host is impossible and the rank-five spectral row is excluded. Other spectra remain open.
