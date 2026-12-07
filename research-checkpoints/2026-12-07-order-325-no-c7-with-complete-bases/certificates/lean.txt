@@ -1,0 +1,2 @@
+'dimensionCap' depends on axioms: [propext, Quot.sound]
+'ownerObstructions' does not depend on any axioms

@@ -1,0 +1,3 @@
+(1, 7) combinatorial owner capacity 7
+(3, 5) combinatorial owner capacity 1
+Krawtchouk values 77 -3 -3 13 minimum needed owner marks 9
