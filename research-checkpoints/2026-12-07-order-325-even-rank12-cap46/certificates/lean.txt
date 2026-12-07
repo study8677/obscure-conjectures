@@ -1,0 +1,3 @@
+'EvenRankTwelve.chooseTwo' does not depend on any axioms
+'EvenRankTwelve.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenRankTwelve.triangleGap' does not depend on any axioms
