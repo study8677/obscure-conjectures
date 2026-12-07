@@ -1,0 +1,2 @@
+Remaining size-ten shapes: [(24, 10, 6, 172), (25, 10, 6, 172)]
+No large ordinary bipartite base has smaller side eleven or more.

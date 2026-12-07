@@ -1,0 +1,5 @@
+'SideCapArithmetic.dcap' does not depend on any axioms
+'SideCapArithmetic.cap' does not depend on any axioms
+'SideCapArithmetic.canPass' does not depend on any axioms
+'SideCapArithmetic.passing' does not depend on any axioms
+'SideCapArithmetic.table' does not depend on any axioms
