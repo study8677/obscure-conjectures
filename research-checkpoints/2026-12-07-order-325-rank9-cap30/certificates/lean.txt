@@ -1,0 +1,3 @@
+'RankNineCap.parityCap' depends on axioms: [propext, Quot.sound]
+'RankNineCap.triangleGaps' does not depend on any axioms
+'RankNineCap.residualGap' does not depend on any axioms

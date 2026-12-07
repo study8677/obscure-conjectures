@@ -1,0 +1,2 @@
+L=32 complete_cap_violated=True four_cycle_pair_negative_upper=253
+L=36 complete_cap_violated=True four_cycle_pair_negative_upper=333
