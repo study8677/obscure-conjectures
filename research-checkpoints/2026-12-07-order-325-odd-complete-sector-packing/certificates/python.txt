@@ -1,0 +1,3 @@
+(3, 7, 21) [(134, Fraction(24, 5), Fraction(807, 10), Fraction(597, 350)), (134, Fraction(24, 5), Fraction(183, 2), Fraction(2247, 1250))]
+(7, 9, 63) [(354, Fraction(21, 8), Fraction(2001, 16), Fraction(2801, 560)), (354, Fraction(21, 4), Fraction(2379, 16), Fraction(10041, 2000))]
+(3, 11, 23) [(654, Fraction(6, 7), Fraction(128839, 1078), Fraction(225931, 113190)), (654, Fraction(6, 7), Fraction(140851, 1078), Fraction(275827, 134750))]
