@@ -1,0 +1,21 @@
+{
+  "three_side_input": 31700,
+  "three_side_remaining": 6619,
+  "three_side_excluded": 25081,
+  "three_side_mode_counts": {
+    "0": 116,
+    "1": 650,
+    "2": 2527,
+    "3": 3326
+  },
+  "other_sides_new_exclusions": {
+    "10": 2,
+    "4": 16103,
+    "5": 16440,
+    "6": 6383,
+    "7": 1759,
+    "8": 272,
+    "9": 46
+  },
+  "other_sides_total_new_exclusions": 41005
+}
