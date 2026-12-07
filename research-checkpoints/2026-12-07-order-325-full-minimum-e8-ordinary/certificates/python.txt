@@ -1,0 +1,2 @@
+paired_roots=28 orientations=72 orthogonal_caps_per_orientation=8
+degree_36_37: C_low_excluded=True B_triangle_cap=348 required_at_least=353

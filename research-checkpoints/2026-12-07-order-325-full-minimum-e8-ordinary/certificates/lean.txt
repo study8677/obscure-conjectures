@@ -1,0 +1,3 @@
+'FullE8.bParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullE8.cGap' does not depend on any axioms
+'FullE8.bGap' does not depend on any axioms

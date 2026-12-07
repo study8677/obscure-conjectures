@@ -1,0 +1,29 @@
+# Minimum-cost E8 at order 28 is ordinary, and \(K_8\) fails in 36/37
+
+Use the [minimum E8 moment and parity analysis](../2026-12-07-order-325-minimum-e8-high-orders/PROOF.md) and the [325 triangle identity](../2026-12-07-order-325-parity-and-degree-caps/PROOF.md). At minimum cost two choose root coordinates \(P=(1,1,0,\ldots,0)\). The high span selects one root from each of the 28 pairs \((r,P-r)\). Their induced degree is 12, and the only low-projection types are \(0\), \((k,P\cdot y,\|y\|^2)=(7,1/2,1),(21,3/2,2),(28,2,2)\).
+
+## A cap vector fixes the orientation
+
+The type with \(k=28\) has \(y=P\) by equality in Cauchy–Schwarz. Its residual off the high component has squared norm one and pairs with the residual of \(P\) to \(-1\). There cannot be two such lows: their common projection has squared norm two, and the adjacency bit forces their unit residuals to be opposite, incompatible with their common \(P\) dot \(-1\). Since each high has at least 21 low neighbors in these rows, there is a low of type 7 or 21. A type-21 projection \(y\) gives a type-7 *vector* \(P-y\) by complementing all the bits. Thus there is a vector \(z\) of squared norm one satisfying \(z\cdot P=1/2\) and having bit evaluations on all chosen roots.
+
+For a complementary root pair, the evaluations of \(z\) on its two members sum to \(1/2\). Exactly one is a bit, and every evaluation on any of the 56 roots must belong to \(\{-1/2,0,1/2,1\}\). In particular the integer roots \(e_1\pm e_j,e_2\pm e_j\), \(3\le j\le8\), imply by sums and differences that all coordinates of \(z\) are quarter-integers. Hence \(4z\) is an integer vector whose squared norm is 16 and whose first two coordinates sum to two.
+
+The exact replay generates all these integer vectors by the squared-norm budget and checks every one against the 56 standard E8 roots in this section. There are 576 such cap vectors, grouping into 72 orientations by which root in each pair gives a bit. Each orientation has exactly eight cap vectors, all pairwise orthogonal. The enumeration uses only these lattice, norm, and evaluation conditions, not a heuristic root search.
+
+For the orientation of our component, the eight cap vectors therefore give an orthonormal basis. Every chosen root has only bit coordinates in that basis and squared norm two, so is a sum of two distinct basis vectors. The 28 roots are distinct, so they exhaust all pairs. This is exactly the ordinary incidence representation of \(K_8\), not an exceptional rank-eight component.
+
+## The ordinary \(K_8\) type in degree 36/37
+
+The same projection types apply to any ordinary \(K_8\) base: an integral projection has at most one positive mark since every pair is an edge and no negative coordinate fits the norm; three marks would exhaust its norm and give a half-integer \(P\) dot. A half projection has all entries \(\pm1/2\) by its norm budget, with at most one negative. Write \(P\) for the vector with all halves on the eight component sites when discussing projections onto this span. Type A has projection \(e_j\), residual norm squared two, and dot \(1/2\) with the part of the common vector outside the component; type B has projection \(P-e_j\), residual norm squared one, and outside dot \(-1/2\). Type C has projection \(P\), unit residual, outside dot \(-1\); type Z has projection zero.
+
+There is at most one B for each index, since if the projections agree the residuals would need to be opposite despite having the same outside dot. For distinct B indices the projection dot is one. Thus their residual dot is zero or minus one, and minus one is again impossible by the common outside dot. The B residuals are orthonormal, and the corresponding low vertices are all adjacent.
+
+Suppose a C low \(w\) exists. We have already shown uniqueness. It has 28 high neighbors inside the component, giving \(8\binom72=168\) high-high triangles. The other eight neighbors (of any kind) account for at most \(\binom82=28\) triangles with both vertices outside those 28 highs. To reach the required triangle count at least \((684+28)/2=356\), at least 160 mixed triangles with one vertex in the 28 are needed. Only lows among its eight remaining neighbors can supply such triangles, since outside highs are orthogonal to the component. Each supplies at most 21, and a non-B at most seven. Unless all eight are B the mixed count is at most \(7\cdot21+7=154\). But the residual dot of \(w\) with each adjacent B must be \(-1/2\) (their projection dot is \(3/2\)), impossible with eight orthonormal B residuals and a unit residual for \(w\). Thus no C exists in this row.
+
+Let \(A_i\) count A lows at site \(i\) and \(B_i\in\{0,1\}\) count B lows at \(i\), and write \(b=\sum_i B_i\). Every high \(\{i,j\}\) has 12 high neighbors within \(K_8\), no other high neighbors, and therefore 25 low neighbors. The low count is
+\[
+A_i+A_j+b-B_i-B_j=25.
+\]
+Consequently all \(A_i-B_i\) are equal, and \(b\) is odd. Since there are eight possible B labels, \(1\le b\le7\).
+
+Choose a B low \(w\). It has 21 high neighbors in the component and at least one outside high neighbor by even parity. The 21 block highs give \(7\binom62=105\) triangles. Among its 15 other neighbors there are at most 14 lows. Each of the at most six other B lows contributes 15 mixed triangles with the block highs (they share the \(K_6\) on sites not omitted by either). An A low contributes at most six and a Z low none. Thus mixed triangles with the block highs contribute at most \(6\cdot15+8\cdot6=138\), and triangles with both vertices among the 15 other neighbors at most \(\binom{15}2=105\). The sum is at most 348, strictly less than the required \((684+22)/2=353\) or more. This excludes the \(K_8\) component in 36/37. For genuinely exceptional minimum-cost E8 components, order 28 is excluded in both rows and order 27 was already excluded.
