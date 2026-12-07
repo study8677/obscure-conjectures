@@ -1,0 +1,3 @@
+'E6Full.universalCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E6Full.balancedCap' depends on axioms: [propext, Quot.sound]
+'E6Full.neighborGap' does not depend on any axioms

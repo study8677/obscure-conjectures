@@ -1,0 +1,2 @@
+matched_sections=54 cube_degree=10
+orthogonal_characters=16 singleton_group_cap=2 common_low_cap=15
