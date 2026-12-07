@@ -1,0 +1,3 @@
+'RankNineTenMissing.fourNegativeGap' does not depend on any axioms
+'RankNineTenMissing.satellitePair' depends on axioms: [propext, Quot.sound]
+'RankNineTenMissing.caps' does not depend on any axioms
