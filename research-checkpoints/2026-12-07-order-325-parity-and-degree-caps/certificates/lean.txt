@@ -1,0 +1,5 @@
+'Order325ParityArithmetic.C2' does not depend on any axioms
+'Order325ParityArithmetic.check' does not depend on any axioms
+'Order325ParityArithmetic.tables' does not depend on any axioms
+'Order325ParityArithmetic.costs' does not depend on any axioms
+'Order325ParityArithmetic.connectorDistance' does not depend on any axioms
