@@ -1,0 +1,2 @@
+{'earlier_k9_profiles': 2134, 'remaining_profiles': 0, 'safe_degree_caps': [[1, 17], [2, 14], [3, 12], [4, 10], [5, 9], [6, 8], [7, 7]]}
+PASS: the seven-side ordinary bipartite host family is excluded
