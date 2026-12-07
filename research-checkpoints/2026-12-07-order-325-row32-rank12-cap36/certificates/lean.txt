@@ -1,0 +1,2 @@
+'RankTwelveRow32.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwelveRow32.triangleGap' does not depend on any axioms

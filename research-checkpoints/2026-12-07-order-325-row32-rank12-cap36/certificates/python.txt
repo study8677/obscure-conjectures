@@ -1,0 +1,1 @@
+sorted(orders38)=[(22, 16, 1, 3, 3)]; triangle_upper=253; required=255
