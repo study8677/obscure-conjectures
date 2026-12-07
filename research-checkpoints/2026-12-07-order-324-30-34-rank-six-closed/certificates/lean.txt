@@ -1,0 +1,4 @@
+'R6ClosingArithmetic.triangleConstant' does not depend on any axioms
+'R6ClosingArithmetic.productCap' depends on axioms: [propext, Quot.sound]
+'R6ClosingArithmetic.twoSideZeroMode' does not depend on any axioms
+'R6ClosingArithmetic.largeSideZeroMode' does not depend on any axioms

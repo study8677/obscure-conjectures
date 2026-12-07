@@ -1,0 +1,9 @@
+10 : 0 profiles, 0 retained.
+9 : 41 profiles, 0 retained.
+8 : 687 profiles, 0 retained.
+7 : 2020 profiles, 0 retained.
+6 : 4030 profiles, 0 retained.
+5 : 5930 profiles, 0 retained.
+4 : 7756 profiles, 0 retained.
+3 : 8219 profiles, 0 retained.
+2 : 3011 profiles, 0 retained.
