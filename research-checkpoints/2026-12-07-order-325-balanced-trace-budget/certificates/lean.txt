@@ -1,0 +1,6 @@
+'BalancedTrace.feasible' does not depend on any axioms
+'BalancedTrace.check' does not depend on any axioms
+'BalancedTrace.trace32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalancedTrace.trace36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalancedTrace.row32' does not depend on any axioms
+'BalancedTrace.row36' does not depend on any axioms
