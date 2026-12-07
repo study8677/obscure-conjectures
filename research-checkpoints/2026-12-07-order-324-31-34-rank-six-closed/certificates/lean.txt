@@ -1,0 +1,6 @@
+'OddClosingArithmetic.triangleConstant' does not depend on any axioms
+'OddClosingArithmetic.highOdd' depends on axioms: [propext, Quot.sound]
+'OddClosingArithmetic.pairedProducts' depends on axioms: [propext, Quot.sound]
+'OddClosingArithmetic.sumParity' depends on axioms: [propext, Quot.sound]
+'OddClosingArithmetic.hubLimit' depends on axioms: [propext, Quot.sound]
+'OddClosingArithmetic.smallSide' does not depend on any axioms
