@@ -1,0 +1,3 @@
+half-coordinate budget and 4 petal bit patterns checked
+553 small connected nonbipartite bases checked
+weighted degree sum: 744 > 714

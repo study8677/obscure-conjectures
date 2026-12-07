@@ -1,0 +1,8 @@
+'IntegralLineArithmetic.half_integer_over_budget' depends on axioms: [propext, Quot.sound]
+'IntegralLineArithmetic.even_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegralLineArithmetic.alternating_fixed' depends on axioms: [propext, Quot.sound]
+'IntegralLineArithmetic.gap_local' depends on axioms: [propext, Quot.sound]
+'IntegralLineArithmetic.square_bounds_integer' depends on axioms: [propext, Quot.sound]
+'IntegralLineArithmetic.sum_squares_bound' depends on axioms: [propext, Quot.sound]
+'IntegralLineArithmetic.final_budget' depends on axioms: [propext, Quot.sound]
+'IntegralLineArithmetic.odd_budget' depends on axioms: [propext, Quot.sound]
