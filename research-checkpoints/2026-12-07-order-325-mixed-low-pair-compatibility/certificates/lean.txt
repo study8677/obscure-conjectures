@@ -1,0 +1,3 @@
+'conflictSplit' depends on axioms: [propext, Quot.sound]
+'contrastScalar' depends on axioms: [propext, Quot.sound]
+'remaining' does not depend on any axioms
