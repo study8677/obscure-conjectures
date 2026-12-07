@@ -1,0 +1,2 @@
+root section: 27, row sum 18, square identity G^2=6G+8J
+29 verified bases cover 80730 five-erasures; 56 admissible low projections
