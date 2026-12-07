@@ -1,0 +1,10 @@
+(3, 9, 27) 1 [(518, Fraction(37, 10), Fraction(363, 4), Fraction(263, 140)), (518, Fraction(21, 5), Fraction(405, 4), Fraction(963, 500))]
+(3, 11, 21) 1 [(711, Fraction(141, 175), Fraction(85473, 700), Fraction(9451, 4900)), (711, Fraction(141, 175), Fraction(93237, 700), Fraction(4971, 2500))]
+(3, 11, 21) 2 [(687, Fraction(141, 175), Fraction(85473, 700), Fraction(9451, 4900)), (687, Fraction(141, 175), Fraction(93237, 700), Fraction(4971, 2500))]
+(3, 11, 21) 3 [(679, Fraction(141, 175), Fraction(85473, 700), Fraction(9451, 4900)), (679, Fraction(141, 175), Fraction(93237, 700), Fraction(4971, 2500))]
+(3, 13, 23) 1 [(1357, Fraction(1, 2), Fraction(317897, 2288), Fraction(493247, 240240)), (1357, Fraction(3, 4), Fraction(343065, 2288), Fraction(596779, 286000))]
+(3, 13, 23) 2 [(1309, Fraction(5, 8), Fraction(317611, 2288), Fraction(163939, 80080)), (1309, Fraction(3, 4), Fraction(343065, 2288), Fraction(596779, 286000))]
+(3, 13, 23) 3 [(1293, Fraction(5, 8), Fraction(317611, 2288), Fraction(163939, 80080)), (1293, Fraction(3, 4), Fraction(343065, 2288), Fraction(596779, 286000))]
+(3, 13, 23) 4 [(1285, Fraction(3, 4), Fraction(317325, 2288), Fraction(490387, 240240)), (1285, Fraction(3, 4), Fraction(343065, 2288), Fraction(596779, 286000))]
+(1, (Fraction(263, 140), Fraction(963, 500))) (3, (Fraction(9451, 4900), Fraction(4971, 2500))) (4, (Fraction(490387, 240240), Fraction(596779, 286000)))
+packing 67283329/10010000
