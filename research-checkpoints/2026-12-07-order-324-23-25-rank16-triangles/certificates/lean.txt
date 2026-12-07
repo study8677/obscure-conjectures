@@ -1,0 +1,4 @@
+'RankSixteenTriangleArithmetic.chooseTwo' does not depend on any axioms
+'RankSixteenTriangleArithmetic.balanced' does not depend on any axioms
+'RankSixteenTriangleArithmetic.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSixteenTriangleArithmetic.wedges' does not depend on any axioms
