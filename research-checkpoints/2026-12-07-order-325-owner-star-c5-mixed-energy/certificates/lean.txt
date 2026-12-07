@@ -1,0 +1,3 @@
+'pairedRequired' depends on axioms: [propext, Quot.sound]
+'signDistanceCount' depends on axioms: [propext, Quot.sound]
+'energyArithmetic' does not depend on any axioms
