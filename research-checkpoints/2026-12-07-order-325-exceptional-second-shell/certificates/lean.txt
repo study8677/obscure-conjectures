@@ -1,0 +1,3 @@
+'SecondShell.coordinateCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondShell.pairCaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondShell.budgetsImprove' does not depend on any axioms

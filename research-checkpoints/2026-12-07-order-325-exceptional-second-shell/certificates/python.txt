@@ -1,0 +1,2 @@
+E6: root_count=72 initial_costs=['4/3', '2', '10/3'] section=20 cap=10
+E7: root_count=126 initial_costs=['3/2', '2', '7/2'] section=32 cap=16

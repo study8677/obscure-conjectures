@@ -1,0 +1,11 @@
+# The second E6 and E7 dual shells give stronger component budgets
+
+Use the [exceptional dual root lattice setup](../2026-12-07-exceptional-component-dual-cost/PROOF.md). At minimum cost the order-325 caps already established are [12 at cost \(4/3\) in E6](../2026-12-07-order-325-minimum-e6-cap12/PROOF.md) and [14 at cost \(3/2\) in E7](../2026-12-07-order-325-minimum-e7-cap14/PROOF.md). Here examine the higher shells.
+
+For the simple diagrams of arm lengths \(1,2,2\) and \(1,2,3\), let \(A\) be their simple-root Gram matrix. Writing \(x\) for the integer dots of the projected common vector with the simple roots, its squared cost is \(C=x^\mathsf T A^{-1}x\). If \(C<9/2\), Cauchy–Schwarz against a simple root of squared norm two gives \(|x_i|\le2\). These finite ranges suffice to check the stated initial cost shells.
+
+The exact replay computes and verifies the inverse Cartan matrices after multiplying by denominators three and two, respectively. It also generates the roots in the simple-root coordinate basis by successive reflections; the generated sets have 72 and 126 roots. The initial nonzero costs in the coordinate box are \(4/3,2,10/3\) and \(3/2,2,7/2\), respectively. At cost two every vector \(A^{-1}x\) is itself a root, as replayed by converting its coordinates to integers and testing membership in the exact reflection closure. The unit-dot sections of those roots have sizes 20 and 32.
+
+If \(r\cdot P=1\) in such a section with \(P\) a root of norm squared two, then \(P-r\) is the reflection of \(P\) in \(r\). It is a root in the same section, and its dot with \(r\) is \(1-2=-1\). This fixed-point-free involution partitions the section into pairs from which at most one can occur in a Gram component (whose distinct root dots are zero or one). Therefore the cost-two caps are ten in E6 and sixteen in E7.
+
+In particular the respective allowable budgets are: E6 cost \(4/3\) with at most twelve highs, cost two with at most ten, or cost at least \(10/3\) with at most 21; E7 cost \(3/2\) with at most fourteen, cost two with at most sixteen, or cost at least \(7/2\) with at most 28. The last order bounds are the general tensor-rank caps; no claim about attaining these budgets is made.
