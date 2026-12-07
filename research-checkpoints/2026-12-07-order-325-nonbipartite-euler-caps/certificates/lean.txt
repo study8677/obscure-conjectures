@@ -1,0 +1,3 @@
+'OddBaseEulerArithmetic.missingDegree' depends on axioms: [propext, Quot.sound]
+'OddBaseEulerArithmetic.positiveTriangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddBaseEulerArithmetic.extreme' does not depend on any axioms
