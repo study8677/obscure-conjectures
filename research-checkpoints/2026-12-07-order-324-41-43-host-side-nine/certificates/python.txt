@@ -1,0 +1,2 @@
+Same-side co-mark count at most five for v >= 26, four for v >= 30.
+Both size-ten host shapes violate the seven-site rank bound (169 > 168).

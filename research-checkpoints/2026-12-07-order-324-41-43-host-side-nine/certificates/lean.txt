@@ -1,0 +1,4 @@
+'SideRankArithmetic.capFive' does not depend on any axioms
+'SideRankArithmetic.capFour' does not depend on any axioms
+'SideRankArithmetic.sevenSites' does not depend on any axioms
+'SideRankArithmetic.sizeTen' depends on axioms: [propext, Classical.choice, Quot.sound]
