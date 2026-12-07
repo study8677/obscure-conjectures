@@ -1,0 +1,5 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'traceRatio' does not depend on any axioms
+'deficit10' depends on axioms: [propext, Quot.sound]
+'deficit2' depends on axioms: [propext, Quot.sound]
+'trace_values' does not depend on any axioms
