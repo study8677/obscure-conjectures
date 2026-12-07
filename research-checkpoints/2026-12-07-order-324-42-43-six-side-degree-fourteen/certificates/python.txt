@@ -1,0 +1,2 @@
+Only weighted degree 14 remains: 53 (s,N) pairs, 22 <= s <= 31
+X pair multiplicities are 0 or 1; the identical-projection groups number 2 through 6

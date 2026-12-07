@@ -1,0 +1,4 @@
+'SideSixFourteenArithmetic.degreeCap' depends on axioms: [propext, Quot.sound]
+'SideSixFourteenArithmetic.capTraceCorrection' depends on axioms: [propext, Quot.sound]
+'SideSixFourteenArithmetic.degreeFloor' depends on axioms: [propext, Quot.sound]
+'SideSixFourteenArithmetic.minimumGroups' depends on axioms: [propext, Quot.sound]
