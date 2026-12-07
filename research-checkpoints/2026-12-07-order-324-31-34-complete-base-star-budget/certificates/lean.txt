@@ -1,0 +1,2 @@
+'CompleteBaseStarArithmetic.dense' does not depend on any axioms
+'CompleteBaseStarArithmetic.budget' does not depend on any axioms
