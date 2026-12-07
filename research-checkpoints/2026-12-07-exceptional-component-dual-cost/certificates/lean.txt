@@ -1,0 +1,12 @@
+'ExceptionalDualArithmetic.B6' does not depend on any axioms
+'ExceptionalDualArithmetic.B7' does not depend on any axioms
+'ExceptionalDualArithmetic.edge' does not depend on any axioms
+'ExceptionalDualArithmetic.A' does not depend on any axioms
+'ExceptionalDualArithmetic.inverseCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalDualArithmetic.inverseSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalDualArithmetic.inverseSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalDualArithmetic.ternary' does not depend on any axioms
+'ExceptionalDualArithmetic.dot' does not depend on any axioms
+'ExceptionalDualArithmetic.energy' does not depend on any axioms
+'ExceptionalDualArithmetic.minimumSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalDualArithmetic.minimumSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
