@@ -1,0 +1,3 @@
+allowable_omissions=2016 exact_orbit=2016
+M=35 projection_types=[((Fraction(0, 1), Fraction(0, 1)), 1), ((Fraction(1, 2), Fraction(1, 1)), 8), ((Fraction(1, 2), Fraction(2, 1)), 1), ((Fraction(1, 1), Fraction(2, 1)), 6), ((Fraction(3, 2), Fraction(2, 1)), 8), ((Fraction(2, 1), Fraction(2, 1)), 1)] middle_trace_lower=262/105
+M=39 projection_types=[((Fraction(0, 1), Fraction(0, 1)), 1), ((Fraction(1, 2), Fraction(1, 1)), 8), ((Fraction(1, 2), Fraction(2, 1)), 1), ((Fraction(1, 1), Fraction(2, 1)), 6), ((Fraction(3, 2), Fraction(2, 1)), 8), ((Fraction(2, 1), Fraction(2, 1)), 1)] middle_trace_lower=334/125

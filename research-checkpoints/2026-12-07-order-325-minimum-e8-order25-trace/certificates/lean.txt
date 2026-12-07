@@ -1,0 +1,3 @@
+'EightTwentyFive.sumLower' depends on axioms: [propext, Quot.sound]
+'EightTwentyFive.row32' does not depend on any axioms
+'EightTwentyFive.row36' does not depend on any axioms
