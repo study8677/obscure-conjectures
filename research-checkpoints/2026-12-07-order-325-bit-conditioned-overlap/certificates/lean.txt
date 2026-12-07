@@ -1,0 +1,2 @@
+'weightedBitBound' depends on axioms: [propext, Quot.sound]
+'omitSelf' depends on axioms: [propext, Quot.sound]
