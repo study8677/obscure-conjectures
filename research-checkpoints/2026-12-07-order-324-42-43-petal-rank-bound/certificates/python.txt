@@ -1,0 +1,2 @@
+Delsarte rows ((66, 2, -6), (220, -12, 0)) ; code bound 328/9 versus minimum 44
+225 exact bipartite projection identities checked

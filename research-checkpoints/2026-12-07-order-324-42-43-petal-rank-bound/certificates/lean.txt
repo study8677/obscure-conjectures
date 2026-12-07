@@ -1,0 +1,4 @@
+'PetalCodeArithmetic.petal_lower' depends on axioms: [propext, Quot.sound]
+'PetalCodeArithmetic.pair_combination' depends on axioms: [propext, Quot.sound]
+'PetalCodeArithmetic.impossible_large_code' depends on axioms: [propext, Quot.sound]
+'PetalCodeArithmetic.half_budget' depends on axioms: [propext, Quot.sound]
