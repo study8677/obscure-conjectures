@@ -1,0 +1,5 @@
+'DenseSevenTailArithmetic.failsDot' does not depend on any axioms
+'DenseSevenTailArithmetic.tailCheck' does not depend on any axioms
+'DenseSevenTailArithmetic.upperTail' does not depend on any axioms
+'DenseSevenTailArithmetic.borderlineCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseSevenTailArithmetic.markQuota' depends on axioms: [propext, Quot.sound]

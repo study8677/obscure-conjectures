@@ -1,0 +1,2 @@
+Smaller side seven: larger side at least 69 is impossible.
+At larger side 68, all 230 highs are in the host, k=9, and at least 72 lows have type (5,0,5).
