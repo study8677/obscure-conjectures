@@ -1,0 +1,31 @@
+0,18,20,20,20,23,23 types 32 tested 5797 triplecuts 298 forced-distinct 4
+0,19,19,20,20,23,23 types 33 tested 6480 triplecuts 116 forced-distinct 9
+0,19,20,23,23,23,23 types 35 tested 6501 triplecuts 457 forced-distinct 0
+0,20,20,22,23,23,23 types 31 tested 5059 triplecuts 227 forced-distinct 2
+1,17,19,20,20,23,23 types 59 tested 31062 triplecuts 2016 forced-distinct 0
+1,17,20,23,23,23,23 types 36 tested 7368 triplecuts 604 forced-distinct 0
+1,18,18,20,20,23,23 types 31 tested 5338 triplecuts 102 forced-distinct 11
+1,18,19,19,20,23,23 types 49 tested 18887 triplecuts 792 forced-distinct 8
+1,18,19,20,20,22,23 types 66 tested 43569 triplecuts 1980 forced-distinct 0
+1,18,19,23,23,23,23 types 36 tested 7338 triplecuts 701 forced-distinct 0
+1,18,20,20,20,22,22 types 29 tested 4495 triplecuts 105 forced-distinct 11
+1,18,20,22,23,23,23 types 43 tested 12584 triplecuts 1084 forced-distinct 0
+1,19,19,19,19,23,23 types 22 tested 1981 triplecuts 37 forced-distinct 0
+1,19,19,19,20,22,23 types 43 tested 13164 triplecuts 457 forced-distinct 0
+1,19,19,20,20,22,22 types 38 tested 9177 triplecuts 164 forced-distinct 0
+1,19,19,22,23,23,23 types 33 tested 5770 triplecuts 387 forced-distinct 1
+1,19,20,21,23,23,23 types 42 tested 11198 triplecuts 742 forced-distinct 0
+1,19,20,22,22,23,23 types 42 tested 11572 triplecuts 917 forced-distinct 0
+1,20,20,21,22,23,23 types 36 tested 7578 triplecuts 242 forced-distinct 0
+1,20,20,22,22,22,23 types 29 tested 4110 triplecuts 169 forced-distinct 0
+4,17,20,20,23,23 types 34 tested 5736 triplecuts 210 forced-distinct 3
+4,18,20,20,22,23 types 39 tested 9576 triplecuts 233 forced-distinct 5
+4,19,19,19,23,23 types 18 tested 973 triplecuts 14 forced-distinct 1
+4,19,19,20,22,23 types 37 tested 7912 triplecuts 177 forced-distinct 0
+4,19,20,20,22,22 types 33 tested 6302 triplecuts 93 forced-distinct 0
+4,19,22,23,23,23 types 18 tested 861 triplecuts 27 forced-distinct 0
+4,20,20,20,21,22 types 20 tested 1540 triplecuts 9 forced-distinct 2
+4,20,22,22,23,23 types 21 tested 1540 triplecuts 46 forced-distinct 0
+exact forbidden triples 12406 distinct-type triples 12035
+whole profiles excluded {'1,18,18,20,20,23,23': [[25, 37, 51]], '1,18,20,20,20,22,22': [[23, 27, 46]]}
+remaining profiles 26
