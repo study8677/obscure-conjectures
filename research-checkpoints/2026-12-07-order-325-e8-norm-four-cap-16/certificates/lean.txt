@@ -1,0 +1,2 @@
+'reducedCap' depends on axioms: [propext, Quot.sound]
+'replayCount' does not depend on any axioms
