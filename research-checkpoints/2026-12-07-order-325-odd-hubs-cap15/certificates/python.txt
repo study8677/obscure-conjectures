@@ -1,0 +1,2 @@
+s=17 cap=13 triangle_max=452 required=459
+s=19 cap=11 triangle_max=439 required=460

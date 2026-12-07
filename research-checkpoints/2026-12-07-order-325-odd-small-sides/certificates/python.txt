@@ -1,0 +1,4 @@
+near_complete_arithmetic_candidates=[(80, 7, 7)]; exceptional_pair_isolated=True
+k=2 maximum_triples=2
+k=3 maximum_triples=1
+k=4 maximum_triples=1
