@@ -1,0 +1,3 @@
+'OddRankTwelve.edgeCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddRankTwelve.onlyFullSlots' depends on axioms: [propext, Quot.sound]
+'OddRankTwelve.triangleGap' depends on axioms: [propext, Quot.sound]

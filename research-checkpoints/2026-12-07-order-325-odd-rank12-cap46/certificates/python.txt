@@ -1,0 +1,4 @@
+e=24 q=24 cap=0 low_neighbors=12 slots=4
+e=22 q=26 cap=1 low_neighbors=14 slots=6
+e=20 q=28 cap=2 low_neighbors=16 slots=8
+degree_multisets=120 max_upper=320 required=352
