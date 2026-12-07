@@ -1,0 +1,2 @@
+roots=72 minimum_pairing_vectors=54 section_size=16
+accepted_large_subsets={16: 54}

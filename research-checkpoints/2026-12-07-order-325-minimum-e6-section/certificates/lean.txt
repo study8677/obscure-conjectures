@@ -1,0 +1,6 @@
+'E6Gap.scaled' does not depend on any axioms
+'E6Gap.dot' does not depend on any axioms
+'E6Gap.cost' does not depend on any axioms
+'E6Gap.ternary' does not depend on any axioms
+'E6Gap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E6Gap.numberAtMin' depends on axioms: [propext, Classical.choice, Quot.sound]
