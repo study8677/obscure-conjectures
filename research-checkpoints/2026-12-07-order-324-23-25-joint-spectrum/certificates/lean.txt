@@ -1,0 +1,3 @@
+'JointSpectrumArithmetic.cap' depends on axioms: [propext, Quot.sound]
+'JointSpectrumArithmetic.trace' depends on axioms: [propext, Quot.sound]
+'JointSpectrumArithmetic.profile' does not depend on any axioms
