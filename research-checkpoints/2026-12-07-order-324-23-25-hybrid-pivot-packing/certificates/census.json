@@ -1,0 +1,20 @@
+{
+  "input": 1028,
+  "hybrid_excluded": 68,
+  "outside_excluded": 12,
+  "combined_excluded": 72,
+  "remaining": 956,
+  "base_sizes": [
+    20,
+    43
+  ],
+  "remaining_by_smaller_side": {
+    "10": 54,
+    "11": 187,
+    "2": 31,
+    "3": 387,
+    "4": 182,
+    "5": 115
+  },
+  "remaining_sha256": "b934d184d4194aa50356817604dc99f32af009c159f424b22f3b593c83414fff"
+}

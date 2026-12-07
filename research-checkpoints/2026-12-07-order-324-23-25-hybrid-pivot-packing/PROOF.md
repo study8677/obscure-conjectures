@@ -1,0 +1,21 @@
+# A hybrid positive-block and twin pivot
+
+Let M be the host signless Laplacian minus nine times identity. On a chosen side of size a there are j=p−1 sites of degree above nine, and q>0 sites of degree nine. By the [full zero-row rank bound](../2026-12-07-order-324-23-25-full-zero-row-rank), the q degree-nine sites have incidence rank one, so their neighborhoods coincide in a nine-site set. Eliminate the j positive diagonal sites first. Write their degrees as d_i, their positive diagonals as u_i=d_i−9, and D as the sum of their degrees. In the opposite block their eliminations subtract one rank-one term per row, with coefficient 1/u_i.
+
+Select any common neighbor y of degree e and one degree-nine twin x. Let A_i be one if y adjoins high site i and zero otherwise. Eliminate the x,y block, which has first diagonal zero and off-diagonal one, hence one positive direction. Omit all other degree-nine twins. The remaining form is negative semidefinite, since all p positive directions were consumed.
+
+Test on the two sums of retained coordinate vectors, one per side. The negative first-side diagonal is 9(a−j)−N+D. The negative opposite aggregate diagonal is
+$$
+9b-N+63(9-e)+sum_i (d_i-9A_i)^2/u_i.
+$$
+To see the correction, the y diagonal before the two-site pivot is e−9−sum of A_i/u_i. The opposite coupling to x is the indicator of its eight other neighbors, while the sum of opposite couplings to y is minus the sum of A_i(d_i−A_i)/u_i. Combining these terms with the initial high eliminations gives each numerator (d_i−A_i)²+64A_i−16A_i(d_i−A_i)=(d_i−9A_i)².
+
+After discarding the twins, there are originally N−D−9q edges incident on the first side. Deleting y and subtracting the residual template rectangle subtracts nine times its number e−q−sum A_i of remaining first-side neighbors. Thus the off-diagonal sum is N−D−9(e−sum A_i). Both negative diagonals must be nonnegative, and their product at least the square of this cross sum. The exact histogram search tests each degree e by considering all compatible zero-one patterns A. An opposite site of degree exceeding a−q must be selected in the common neighborhood; otherwise there must still be at least nine eligible sites. Use both orientations.
+
+## Stronger residual component packing
+
+The [earlier outside packing](../2026-12-07-order-324-23-25-cap16-repacking) can now apply the full degree-nine rank bound to every ordinary nonstar bipartite component, not only to those of smaller-side size at most eight. For a component of given potential order m and mode count p, bound each side's degree capacity as follows. If j<p positive sites occur, at most p−j+floor((m−b)/9) degree-nine sites are possible on the side of size a. All other sites have degrees at most eight. If j=p, there are no degree-nine sites and the [aggregate saturated-mode test](../2026-12-07-order-324-23-25-aggregate-mode-contrasts) applies to the residual form. For a fixed total D of positive-site degrees, upper-bound the sum of d²/(d−9) by allocating the degrees as far toward the endpoints 10 and the degree cap as possible. This is a valid upper bound because the function is convex on that interval. Enumerate D consistent with the residual degree range. If neither case allows m, decrement the component's maximum order. For zero modes all sites have degree at most eight, and at most seven on the smaller side of sizes two to eight, as previously proved.
+
+Also cap both site degrees at thirteen for ordinary nonstar hosts on at least 41 sites. The [mixed three- and four-mark proof](../2026-12-07-order-324-23-25-mixed-three-four-blocks) applies there even without refining the residual common charge: the overlap of a four-mark and pure three-mark low would force dot product at least 2−12/v minus the square root of (16/v)(1+9/v), which exceeds one for v>40. This follows by squaring v−12>0: the squared difference is v(v−40). Degree fifteen was already excluded above size 32. Stars retain their former cap.
+
+Recompute the exact integer outside packing under these capacities. The two screens are independent on their shared input, so the checker takes the intersection of their survivors, not a sum of exclusion counts. The full spectral row remains open.
