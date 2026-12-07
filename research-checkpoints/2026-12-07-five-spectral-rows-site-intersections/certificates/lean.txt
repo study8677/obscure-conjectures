@@ -1,0 +1,12 @@
+[true, true, true, true, true]
+'FiveRowContrastArithmetic.Params' does not depend on any axioms
+'FiveRowContrastArithmetic.r23' does not depend on any axioms
+'FiveRowContrastArithmetic.r31' does not depend on any axioms
+'FiveRowContrastArithmetic.r41' does not depend on any axioms
+'FiveRowContrastArithmetic.r32' does not depend on any axioms
+'FiveRowContrastArithmetic.r36' does not depend on any axioms
+'FiveRowContrastArithmetic.group' does not depend on any axioms
+'FiveRowContrastArithmetic.allowed' does not depend on any axioms
+'FiveRowContrastArithmetic.outside' does not depend on any axioms
+'FiveRowContrastArithmetic.checkC' depends on axioms: [propext]
+'FiveRowContrastArithmetic.rowCheck' depends on axioms: [propext]
