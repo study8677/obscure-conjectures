@@ -1,0 +1,4 @@
+E6 admissible_(order,rank)={(10, 5): 12}
+E7 admissible_(order,rank)={(15, 6): 32}
+thin odd 6x24: excess at most 12, required 36
+minimum E8: mixed parity at order 26 is invariant up to complementation

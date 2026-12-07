@@ -1,0 +1,5 @@
+'ThinAndParity.coverGap' depends on axioms: [propext, Quot.sound]
+'ThinAndParity.twoHubGap' depends on axioms: [propext, Quot.sound]
+'ThinAndParity.e6rankCap' depends on axioms: [propext, Quot.sound]
+'ThinAndParity.e7rankCap' depends on axioms: [propext, Quot.sound]
+'ThinAndParity.mixedParity' depends on axioms: [propext, Quot.sound]
