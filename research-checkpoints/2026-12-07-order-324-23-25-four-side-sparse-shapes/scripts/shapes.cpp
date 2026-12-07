@@ -1,0 +1,181 @@
+#include <algorithm>
+#include <array>
+#include <bitset>
+#include <cassert>
+#include <cstdint>
+#include <iostream>
+#include <vector>
+using namespace std;
+using Z=__int128_t;
+using I=long long;
+using U=uint64_t;
+using D=array<int,4>;
+using M=array<array<I,4>,4>;
+constexpr int A=4, MINB=16, MAXB=53;
+int DEL;
+struct Case{array<U,5>want{},ok{};U all=0;};
+Case Q[MAXB+1];
+vector<int> masks={15,7,11,13,14,3,5,6,9,10,12};
+int pc(int t){return __builtin_popcount(t);}
+Z det(const M&m,int t){
+ int a=__builtin_ctz(t),r=t^(1<<a);
+ if(!r)return m[a][a];
+ Z d=0;
+ int s=1;
+ for(int j=r|(1<<a);j;j&=j-1){
+  // Row and column subsets differ except on the first cofactor.
+  int b=__builtin_ctz(j);
+  int rr[3],cc[3],n=0,k=0;
+  for(int v=0;v<4;v++){
+   if((r>>v)&1)rr[n++]=v;
+   if(((t^(1<<b))>>v)&1)cc[k++]=v;
+  }
+  Z z=0;
+  if(n==1)z=m[rr[0]][cc[0]];
+  else if(n==2)z=Z(m[rr[0]][cc[0]])*m[rr[1]][cc[1]]-Z(m[rr[0]][cc[1]])*m[rr[1]][cc[0]];
+  else {
+   const auto &u=m[rr[0]],&v=m[rr[1]],&w=m[rr[2]];
+   int x=cc[0],y=cc[1],q=cc[2];
+   z=Z(u[x])*(Z(v[y])*w[q]-Z(v[q])*w[y])
+     -Z(u[y])*(Z(v[x])*w[q]-Z(v[q])*w[x])
+     +Z(u[q])*(Z(v[x])*w[y]-Z(v[y])*w[x]);
+  }
+  d+=s*Z(m[a][b])*z;s=-s;
+ }
+ return d;
+}
+int modes(const M&m){
+ array<Z,5> f{1,0,0,0,0};
+ for(int t=1;t<16;t++)f[pc(t)]+=det(m,t);
+ int p=0,sgn=1;
+ for(int j=1;j<=4;j++)if(f[j]){
+  int s=((f[j]>0)==(j%2==0))?1:-1;
+  p+=(s!=sgn);sgn=s;
+ }
+ return p;
+}
+int inertia(M mat,int n){
+ if(!n)return 0;
+ // Independent exact congruence via rational-free pivot on 128-bit.
+ array<array<Z,4>,4> a{};
+ for(int i=0;i<n;i++)for(int j=0;j<n;j++)a[i][j]=mat[i][j];
+ int out=0;
+ for(int k=0;k<n;k++){
+  int i=k;
+  while(i<n&&!a[i][i])i++;
+  if(i==n){
+   int u=-1,v=-1;
+   for(int x=k;x<n&&u<0;x++)for(int y=x+1;y<n;y++)if(a[x][y]){u=x;v=y;break;}
+   if(u<0)return out;
+   Z cross=a[u][v];
+   for(int h=k;h<n;h++)if(h!=v){a[v][h]+=a[u][h];a[h][v]=a[v][h];}
+   a[v][v]+=2*cross;
+   i=v;
+  }
+  if(i!=k){swap(a[i],a[k]);for(int j=0;j<n;j++)swap(a[j][i],a[j][k]);}
+  Z v=a[k][k];assert(v);
+  out+=v>0;
+  // Positive scaling. Normalize by shared factor after each step.
+  for(int x=k+1;x<n;x++)for(int y=k+1;y<n;y++)a[x][y]=(v*a[x][y]-a[x][k]*a[k][y])*(v>0?1:-1);
+  Z g=0;
+  for(int x=k+1;x<n;x++)for(int y=x;y<n;y++){
+   Z h=a[x][y];if(h<0)h=-h;
+   while(h){Z r=g%h;g=h;h=r;}
+  }
+  if(g>1)for(int x=k+1;x<n;x++)for(int y=k+1;y<n;y++)a[x][y]/=g;
+ }
+ return out;
+}
+int upper(int n,int b){
+ const int v=A+b,L=v<26?5:4,D=12*v-A*b,C=L*L*A*A;
+ auto forbid=[=](int j){return ((L-4+j)*v-2*L*L)*D+2*C>0;};
+ if(n<L-1||((4-L)*v+L*L)*D<C)return 0;
+ if(forbid(0))return 1;
+ if(forbid(1))return n/(L-1);
+ if(forbid(2))return n*(n-1)/((L-1)*(L-2));
+ return 103;
+}
+U interval(int lo,int hi){
+ if(lo>hi)return 0;
+ U u=hi==63?~U(0):(U(1)<<(hi+1))-1;
+ return u^((U(1)<<lo)-1);
+}
+U kset(int d,int n,int b){
+ const int t=b+4<26?14:13;
+ if(d<t)return ~U(0);
+ if(d>t)return U(1)<<d;
+ return interval(t,min(63,t+upper(n,b)));
+}
+bool connected(const M&mat){
+ int reach=1;
+ for(int t=0;t<3;t++)for(int i=0;i<4;i++)if(reach&(1<<i))
+  for(int j=0;j<4;j++)if(i!=j&&mat[i][j])reach|=1<<j;
+ return reach==15;
+}
+int active;
+void leaves(int used,const D&d,const M&mat){
+ if(!connected(mat))return;
+ for(int b=MINB;b<=MAXB;b++){
+  auto &q=Q[b]; if(!q.all)continue;
+  auto s=b-used;
+  if(s<0||s>68-used-DEL)continue;
+  int lim=min(17,b);
+  for(int x0=max(0,s-3*lim+d[1]+d[2]+d[3]);x0<=min(s,lim-d[0]);x0++){
+   int D0=d[0]+x0;U a0=q.all&kset(D0,x0,b);if(!a0)continue;
+   for(int x1=max(0,s-x0-2*lim+d[2]+d[3]);x1<=min(s-x0,lim-d[1]);x1++){
+    int D1=d[1]+x1;if(D1<D0)continue;
+    U a1=a0&kset(D1,x1,b);if(!a1)continue;
+    for(int x2=max(0,s-x0-x1-lim+d[3]);x2<=min(s-x0-x1,lim-d[2]);x2++){
+     int x3=s-x0-x1-x2,D2=d[2]+x2,D3=d[3]+x3;
+     if(D1>D2||D2>D3)continue;
+     U a2=a1&kset(D2,x2,b)&kset(D3,x3,b);
+     if(!a2)continue;
+     M x=mat;D ds{D0,D1,D2,D3},xs{x0,x1,x2,x3};
+     for(int i=0;i<4;i++)x[i][i]+=840*(ds[i]-9)+105*xs[i];
+     int p=modes(x);
+     U newly=a2&q.want[p];
+     if(newly){assert(p==inertia(x,4));q.ok[p]|=newly;q.want[p]^=newly;
+      q.all=0;for(auto w:q.want)q.all|=w;
+      if(!q.all){--active;goto nextb;}
+     }
+    }
+   }
+  }
+ nextb:;
+ }
+}
+void walk(int i,int delta,int used,D d,M m){
+ if(!active)return;
+ if(!delta){leaves(used,d,m);return;}
+ if(i==(int)masks.size())return;
+ int t=masks[i],j=pc(t),c=delta/(j-1),u=840/(9-j);
+ for(int k=0;k<4;k++)if(t&(1<<k))c=min(c,17-d[k]);
+ for(int z=0;z<=c;z++){
+  walk(i+1,delta-z*(j-1),used+z,d,m);
+  for(int k=0;k<4;k++)if(t&(1<<k)){
+   ++d[k];for(int h=0;h<4;h++)if(t&(1<<h))m[k][h]+=u;
+  }
+ }
+}
+int main(int argc,char**argv){
+ assert(argc==2);DEL=stoi(argv[1]);
+ // Cross-check unrelated integer matrices, including zero diagonal pivots.
+ U seed=0x243f6a8885a308d3ull;
+ for(int j=0;j<4096;j++){
+  M x{};
+  for(int u=0;u<4;u++)for(int v=u;v<4;v++){
+   seed^=seed<<13;seed^=seed>>7;seed^=seed<<17;
+   x[u][v]=x[v][u]=(u==v&&j%3==0)?0:I(seed%13)-6;
+  }
+  assert(modes(x)==inertia(x,4));
+ }
+ int b,p,k;
+ vector<array<int,3>> input;
+ while(cin>>b>>p>>k){
+  assert(MINB<=b&&b<=MAXB&&0<=p&&p<=4&&0<=k&&k<=63);
+  Q[b].want[p]|=U(1)<<k;Q[b].all|=U(1)<<k;input.push_back({b,p,k});
+ }
+ for(auto x:Q)if(x.all)++active;
+ walk(0,DEL,0,D{},M{});
+ for(auto x:input)cout<<x[0]<<' '<<x[1]<<' '<<x[2]<<' '<<((Q[x[0]].ok[x[1]]>>x[2])&1)<<'\n';
+}

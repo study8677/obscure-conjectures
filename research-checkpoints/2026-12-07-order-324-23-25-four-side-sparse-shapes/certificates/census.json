@@ -1,0 +1,23 @@
+{
+  "input": 18747,
+  "four_side_input": 7915,
+  "tested": 5514,
+  "excluded": 4566,
+  "four_side_remaining": 3349,
+  "remaining": 14181,
+  "exclusions_by_excess": {
+    "10": 378,
+    "11": 341,
+    "12": 341,
+    "13": 342,
+    "14": 305,
+    "3": 382,
+    "4": 397,
+    "5": 420,
+    "6": 437,
+    "7": 415,
+    "8": 411,
+    "9": 397
+  },
+  "remaining_sha256": "0d9a6bf95e0f79e8b892e1058a1c3f616d4a86d57788bdbdf457e85a786c497f"
+}
