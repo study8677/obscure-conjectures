@@ -1,0 +1,22 @@
+{'input': 6410, 'excluded': 1105, 'remaining': 5305, 'partitions_examined': 136454, 'exclusions_by_smaller_side': {'10': 239, '11': 198, '4': 6, '5': 192, '6': 113, '7': 89, '8': 74, '9': 194}, 'remaining_sha256': 'ff6a9daee9756324dc348d00172d639bda68231fba80cb2c0f0728ab333af7dd'}
+PASS: exact degree-partition neighbor-capacity screen
+{'input': 5305, 'excluded': 181, 'remaining': 5124, 'exclusions_by_smaller_side': {'5': 153, '6': 21, '7': 7}, 'remaining_sha256': '2cf5a6129880536398ff3174b439932c8f7a3c8ca16616da22abfca9e1138db2'}
+PASS: degree eight supplies an extra positive host mode
+{'input': 5124, 'excluded': 84, 'remaining': 5040, 'exclusions_by_smaller_side': {'10': 58, '11': 20, '9': 6}, 'fully_eliminated_smaller_sides_this_step': [9], 'remaining_sha256': '444b878f8d368bdff3c304d5c9a549c977e387a2f296aa762cd2f84ca95c372b'}
+PASS: joint degree histograms exclude all nine-site-side profiles
+{'input': 5040, 'excluded': 1586, 'remaining': 3454, 'exclusions_by_smaller_side': {'2': 36, '3': 291, '4': 647, '5': 528, '6': 71, '7': 13}, 'fully_eliminated_smaller_sides_this_step': [7], 'remaining_sha256': '8cc156c4b4d9397d93691e844d78c556a44ccc4e68af82d3393faf7bdd923184'}
+PASS: nonstar degree at most sixteen eliminates all seven-site sides
+{'input': 3454, 'remaining': 2266, 'excluded': 1188, 'base_sizes': [20, 49], 'smaller_sides': [2, 11], 'survivors_by_smaller_side': {'10': 184, '11': 483, '2': 33, '3': 554, '4': 540, '5': 453, '6': 19}, 'remaining_sha256': 'a11e2c481a3bf879a0dfa4e623c69bb223a0264473c15d48fb208643eb0e2c83'}
+PASS: degree-sixteen and rank caps in exact outside packing
+{'input': 6410, 'excluded': 1105, 'remaining': 5305, 'partitions_examined': 136454, 'exclusions_by_smaller_side': {'10': 239, '11': 198, '4': 6, '5': 192, '6': 113, '7': 89, '8': 74, '9': 194}, 'remaining_sha256': 'ff6a9daee9756324dc348d00172d639bda68231fba80cb2c0f0728ab333af7dd'}
+PASS: exact degree-partition neighbor-capacity screen
+{'input': 5305, 'excluded': 181, 'remaining': 5124, 'exclusions_by_smaller_side': {'5': 153, '6': 21, '7': 7}, 'remaining_sha256': '2cf5a6129880536398ff3174b439932c8f7a3c8ca16616da22abfca9e1138db2'}
+PASS: degree eight supplies an extra positive host mode
+{'input': 5124, 'excluded': 84, 'remaining': 5040, 'exclusions_by_smaller_side': {'10': 58, '11': 20, '9': 6}, 'fully_eliminated_smaller_sides_this_step': [9], 'remaining_sha256': '444b878f8d368bdff3c304d5c9a549c977e387a2f296aa762cd2f84ca95c372b'}
+PASS: joint degree histograms exclude all nine-site-side profiles
+{'input': 5040, 'excluded': 1586, 'remaining': 3454, 'exclusions_by_smaller_side': {'2': 36, '3': 291, '4': 647, '5': 528, '6': 71, '7': 13}, 'fully_eliminated_smaller_sides_this_step': [7], 'remaining_sha256': '8cc156c4b4d9397d93691e844d78c556a44ccc4e68af82d3393faf7bdd923184'}
+PASS: nonstar degree at most sixteen eliminates all seven-site sides
+{'input': 3454, 'excluded': 344, 'remaining': 3110, 'exclusions_by_smaller_side': {'3': 56, '4': 137, '5': 137, '6': 14}, 'fully_eliminated_smaller_sides_this_step': [], 'remaining_sha256': '497d25a7f6fcfb2ed0675bcc5eb4d372a7cd485231f20fbc3123427c5ec02781'}
+PASS: four-positive-block mixed triangle caps
+{'before_intersection': 2266, 'input': 1960, 'excluded': 365, 'remaining': 1595, 'exclusions_by_smaller_side': {'3': 83, '4': 175, '5': 107}, 'fully_eliminated_smaller_sides_this_step': [], 'base_sizes': [20, 43], 'remaining_sha256': '5d6388d625ebc9d3dbc4d0c7debaa5324439dead7f44d121b4e653c9a79669fa'}
+PASS: mixed three- and four-mark clique capacity

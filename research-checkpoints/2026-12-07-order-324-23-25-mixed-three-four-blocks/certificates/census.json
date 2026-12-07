@@ -1,0 +1,17 @@
+{
+  "before_intersection": 2266,
+  "input": 1960,
+  "excluded": 365,
+  "remaining": 1595,
+  "exclusions_by_smaller_side": {
+    "3": 83,
+    "4": 175,
+    "5": 107
+  },
+  "fully_eliminated_smaller_sides_this_step": [],
+  "base_sizes": [
+    20,
+    43
+  ],
+  "remaining_sha256": "5d6388d625ebc9d3dbc4d0c7debaa5324439dead7f44d121b4e653c9a79669fa"
+}
