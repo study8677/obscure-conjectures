@@ -1,0 +1,2 @@
+{'pareto_options': 77, 'rounded_minimum_cost': 12078946, 'forced_side': 3}
+PASS: some ordinary bipartite host has smaller side at least three

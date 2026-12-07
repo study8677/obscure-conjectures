@@ -1,0 +1,14 @@
+{
+  "parts": [
+    "duals-0.b64",
+    "duals-1.b64",
+    "duals-2.b64"
+  ],
+  "sha256": "b7d15a61555385c97aa0b483e4341feccda37531ba4b53f64b9d58c455848312",
+  "concrete_hosts": 1595,
+  "certified_hosts": 1595,
+  "duals": 2581,
+  "two_side_input": 4370,
+  "two_side_remaining": 652,
+  "all_remaining": 149939
+}
