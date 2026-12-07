@@ -1,0 +1,2 @@
+'frameBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'scalarCounts' does not depend on any axioms
