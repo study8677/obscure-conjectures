@@ -1,0 +1,9 @@
+'SideFiveArithmetic.residualTraceCut' depends on axioms: [propext, Quot.sound]
+'SideFiveArithmetic.rankTwelve' depends on axioms: [propext, Quot.sound]
+'SideFiveArithmetic.rankEleven' does not depend on any axioms
+'SideFiveArithmetic.oddQuarter' depends on axioms: [propext, Quot.sound]
+'SideFiveArithmetic.completeHost' does not depend on any axioms
+'SideFiveArithmetic.partitions' does not depend on any axioms
+'SideFiveArithmetic.onlyGroups' does not depend on any axioms
+'SideFiveArithmetic.YMixed' depends on axioms: [propext, Quot.sound]
+'SideFiveArithmetic.altitudeMismatch' does not depend on any axioms

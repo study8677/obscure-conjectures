@@ -1,0 +1,13 @@
+Coarse five-side triples: 102
+At most two marks: [(23, 115, (14, 15)), (25, 119, (14,)), (25, 121, (14,)), (25, 123, (14,)), (25, 125, (14,)), (27, 131, (14,)), (27, 133, (14,)), (27, 135, (14,)), (29, 145, (14,))]
+With three marks: [(23, 115), (25, 121), (25, 123), (25, 125)]
+23 115 []
+25 119 []
+25 121 []
+25 123 [('O', 12, 65, '3')]
+25 125 [('O', 12, 63, '3')]
+27 131 []
+27 133 [('O', 11, 55, '11/4')]
+27 135 [('O', 11, 53, '11/4')]
+Rank-12 and rank-11 dense ordinary nonbipartite components fail the half-integral projection test.
+Complete K_{29,5}: X groups (10,10,9); the Y-contrast norm bound excludes them.
