@@ -1,0 +1,11 @@
+4095 63 {'rank_bound': 7}
+16223 15120 {'deficit_masks': 12, 'raw_deficits': 1025}
+95737 40320 {'deficit_masks': 6, 'raw_deficits': 1025}
+97455 15120 {'deficit_masks': 0, 'raw_deficits': 1025}
+111423 72576 {'deficit_masks': 0, 'raw_deficits': 1009}
+111870 120960 {'deficit_masks': 12, 'raw_deficits': 1025}
+112477 181440 {'deficit_masks': 4, 'raw_deficits': 1025}
+246780 3780 {'deficit_masks': 40, 'raw_deficits': 1025}
+247290 22680 {'deficit_masks': 40, 'raw_deficits': 1025}
+35 262/105 302/105
+39 334/125 374/125
