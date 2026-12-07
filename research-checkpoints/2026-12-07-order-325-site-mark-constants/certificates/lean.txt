@@ -1,0 +1,3 @@
+'SiteConstants.lowerConstant' depends on axioms: [propext, Quot.sound]
+'SiteConstants.noDuplicate' depends on axioms: [propext, Quot.sound]
+'SiteConstants.traceGap' does not depend on any axioms
