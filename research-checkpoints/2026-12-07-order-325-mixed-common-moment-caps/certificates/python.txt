@@ -1,0 +1,20 @@
+0,0,0,4,4,0,0,0 types 11 extra directions 0 margin 51372351/49
+0,0,1,3,3,1,0,0 types 30 extra directions 0 margin 2054690503/1960
+0,0,2,2,2,2,0,0 types 38 extra directions 0 margin 513711847/490
+0,0,3,1,1,3,0,0 types 31 extra directions 0 margin 205453243/196
+0,1,0,3,3,0,1,0 types 32 extra directions 0 margin 12840277589/12250
+0,1,1,2,2,1,1,0 types 64 extra directions 0 margin 154079947381/147000
+0,1,2,1,1,2,1,0 types 63 extra directions 0 margin 6420429529/6125
+0,1,3,0,0,3,1,0 types 31 extra directions 0 margin 1048312579/1000
+0,2,0,2,1,2,1,0 types 47 extra directions 0 margin 6420676644/6125
+0,2,1,1,0,3,1,0 types 50 extra directions 0 margin 308159568949/294000
+1,0,0,3,2,1,1,0 types 43 extra directions 0 margin 16437972679/15680
+1,0,1,2,1,2,1,0 types 66 extra directions 0 margin 49311449303/47040
+1,0,2,1,0,3,1,0 types 53 extra directions 0 margin 16435387711/15680
+1,0,3,0,0,2,2,0 types 32 extra directions 0 margin 335451427/320
+1,1,0,2,0,3,1,0 types 54 extra directions 0 margin 410957946129/392000
+1,1,0,2,1,1,2,0 types 68 extra directions 0 margin 29351160329/28000
+1,1,1,1,0,2,2,0 types 76 extra directions 0 margin 1232840364979/1176000
+2,0,0,2,0,2,2,0 types 40 extra directions 0 margin 2054329553/1960
+0,0,4,0,0,4,0,0 types 13 extra directions 3 margin 3801703/15
+mixed remaining 8
