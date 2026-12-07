@@ -1,0 +1,6 @@
+39 (8, 42, 84) (-9, 13) 452 17091/3125 trace lower bound
+39 (5, 53, 63) (-7, 10) 507 2496/725 excluded by marks
+39 (6, 52, 84) (-7, 10) 485 15067/3625 excluded by marks
+39 (10, 14, 82) (-28, 40) 262 1057/150 excluded by trace
+39 (9, 15, 84) (-26, 37) 237 158/25 excluded by trace
+35 (7, 45, 77) (-5, 9) 440 2629/546 excluded by marks
