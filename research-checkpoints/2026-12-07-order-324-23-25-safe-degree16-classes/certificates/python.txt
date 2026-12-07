@@ -1,0 +1,8 @@
+{'input': 1595, 'reserved_leaf_excluded': 13, 'six_side_excluded': 5, 'remaining': 1577, 'reserved_leaf_exclusions_by_smaller_side': {'3': 10, '4': 3}, 'base_sizes': [20, 43], 'remaining_sha256': '6499eb33a85e9065dd15ce8d6bcd02671185476bb38b1d8a6059a3920172d835'}
+PASS: reserved leaves and degree-five block counts eliminate every six-site side
+{'input': 1577, 'excluded': 154, 'remaining': 1423, 'exclusions_by_smaller_side': {'10': 29, '11': 125}, 'remaining_by_smaller_side': {'10': 155, '11': 358, '2': 33, '3': 405, '4': 257, '5': 215}, 'remaining_sha256': '2b1f1cfa0822fae9dd35acfac9f4947b8b6c6d28ebe7ea63f6a4b8bc5ac743dc'}
+PASS: full zero-row incidence rank and saturated positive modes
+{'input': 1423, 'excluded': 192, 'remaining': 1231, 'exclusions_by_smaller_side': {'10': 59, '11': 133}, 'remaining_by_smaller_side': {'10': 96, '11': 225, '2': 33, '3': 405, '4': 257, '5': 215}, 'remaining_sha256': '22fb495f2b5b5209d52c3a8d940034df929baba0ca9b88197608649be5d28a99'}
+PASS: single-mode twin neighborhoods and two-site Schur restrictions
+{'input': 1231, 'excluded': 152, 'remaining': 1079, 'exclusions_by_smaller_side': {'2': 2, '3': 18, '4': 75, '5': 57}, 'remaining_by_smaller_side': {'10': 96, '11': 225, '2': 31, '3': 387, '4': 182, '5': 158}, 'remaining_sha256': '76666a07e982f2df969e0873d42957cda9695df2fc3fa805b944e825b786aecf'}
+PASS: safe degree-sixteen types and exact histogram capacity
