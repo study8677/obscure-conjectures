@@ -1,0 +1,7 @@
+'SideSixGroupCertificate.distanceNumerator' does not depend on any axioms
+'SideSixGroupCertificate.flag' does not depend on any axioms
+'SideSixGroupCertificate.pairThresholdTable' does not depend on any axioms
+'SideSixGroupCertificate.normalBranch' depends on axioms: [propext, Quot.sound]
+'SideSixGroupCertificate.mainGroupLarger' depends on axioms: [propext, Quot.sound]
+'SideSixGroupCertificate.largeGroupDegree' depends on axioms: [propext, Quot.sound]
+'SideSixGroupCertificate.largeGroupImpossible' depends on axioms: [propext, Quot.sound]
