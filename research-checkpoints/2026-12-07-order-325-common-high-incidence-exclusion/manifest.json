@@ -1,0 +1,39 @@
+{
+  "profiles": {
+    "0,19,20,20,20,22,23": {
+      "leaf": 11,
+      "present": 1,
+      "present_conflicts": 10,
+      "residue": 1
+    },
+    "0,20,20,20,20,22,22": {
+      "leaf": 3,
+      "present": 1,
+      "present_conflicts": 1
+    },
+    "1,17,20,20,20,22,23": {
+      "leaf": 37,
+      "present": 8,
+      "present_conflicts": 41,
+      "residue": 13
+    },
+    "1,20,20,20,20,21,21": {
+      "leaf": 2,
+      "present": 1
+    },
+    "4,18,19,20,23,23": {
+      "integer": 3,
+      "leaf": 32,
+      "present": 18,
+      "present_conflicts": 11,
+      "residue": 1
+    }
+  },
+  "totals": {
+    "integer": 3,
+    "leaf": 85,
+    "present": 29,
+    "present_conflicts": 63,
+    "residue": 15
+  }
+}

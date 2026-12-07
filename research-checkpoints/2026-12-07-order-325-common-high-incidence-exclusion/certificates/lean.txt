@@ -1,0 +1,3 @@
+'listSumDivisible' depends on axioms: [propext]
+'latticeShift' depends on axioms: [propext, Quot.sound]
+'incidenceInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
