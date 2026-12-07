@@ -1,0 +1,121 @@
+from fractions import Fraction as F
+from itertools import product,combinations,combinations_with_replacement,permutations
+
+def projections(a,b,omitted,root=0):
+    """Enumerate spanning-tree edge bits, then test the remaining edge bits."""
+    n=a+b
+    edges=[(i,a+j) for i in range(a) for j in range(b) if (i,j) not in omitted]
+    sign=(1,)*a+(-1,)*b
+    known={root}
+    tree=[]
+    while len(known)<n:
+        i,j=next((i,j) for i,j in edges if (i in known) != (j in known))
+        if j in known:
+            i,j=j,i
+        known.add(j)
+        tree.append((i,j))
+    out={}
+    for bits in product((0,1),repeat=n-1):
+        raw=[0]*n
+        for (i,j),bit in zip(tree,bits,strict=True):
+            raw[j]=bit-raw[i]
+        shift=sum(x*d for x,d in zip(raw,sign,strict=True))
+        yy=tuple(n*x-shift*d for x,d in zip(raw,sign,strict=True))
+        q2=sum(x*x for x in yy)
+        if q2>3*n*n or any(yy[i]+yy[j] not in (0,n) for i,j in edges):
+            continue
+        q=F(q2,n*n)
+        y=tuple(F(x,n) for x in yy)
+        s=(b*sum(y[:a])+a*sum(y[a:]))/n
+        k=sum(y[i]+y[j] for i,j in edges)
+        assert y not in out
+        out[y]=q,s,k
+    return edges,out
+
+def sector(y):
+    return sum(x*x for x in y)-sum(y)**2/len(y)
+
+def trace(m,a,b,h,low):
+    return (2*h+low-9*(a+b-1)-F((m-9)*a*b*m,(a+b)*325))/(m-14)
+
+
+def penalty_bound(a,b,e,ps,weights,sectors):
+    M=39
+    weights=[(a+b)*w for w in weights]
+    degrees=[sum(i in p for p in e) for i in range(a+b)]
+    C=F(325,M)-F(a*b,a+b)
+    base=sum(w*(F(M*(b if i<a else a),a+b)-degrees[i])
+             for i,w in enumerate(weights))
+    base+=sum(t*(len(J)-1)*(9-F(sum(degrees[i] for i in J),len(J)))
+              for J,t in sectors)
+    loss=F(0)
+    for y,(q,s,k) in ps.items():
+        if (1-s)**2>C*(3-q) or (k%2 and q>=F(9,4)):
+            continue
+        rhs=sum(w*x for w,x in zip(weights,y,strict=True))
+        rhs+=sum(t*sector(tuple(y[i] for i in J)) for J,t in sectors)
+        if q>=rhs:
+            continue
+        d=q-1+(1-s)**2/C
+        cap=min(241,2//d) if d>0 else 241
+        if k>21:
+            cap=min(cap,1)
+        loss+=cap*(rhs-q)
+    return base-loss
+
+def five_hub_shapes():
+    pairs=list(combinations(range(5),2))
+    quads=list(combinations(range(5),4))
+    maps={z:[] for z in pairs+quads}
+    for p in permutations(range(5)):
+        for z in maps:
+            maps[z].append(tuple(sorted(p[i] for i in z)))
+    for k in range(3):
+        for a in combinations_with_replacement(quads,k):
+            for b in combinations_with_replacement(pairs,5-2*k):
+                omits=b+a
+                if any(sum(i in z for z in omits)%2 for i in range(5)):
+                    continue
+                if any(tuple(sorted(maps[z][j] for z in omits))<tuple(sorted(omits))
+                       for j in range(120)):
+                    continue
+                yield {(i,j) for j,z in enumerate(omits) for i in z}
+
+def run(a,b,h,shapes,weights):
+    out=[]
+    for om in shapes:
+        e=[(i,a+j) for i in range(a) for j in range(b) if (i,j) not in om]
+        assert len(e)==h
+        d=[sum(i in pair for pair in e) for i in range(a+b)]
+        if min(d[i]+d[j]-2 for i,j in e)<6:
+            continue
+        reachable={0}
+        for _ in d:
+            for i,j in e:
+                if i in reachable or j in reachable:
+                    reachable.update((i,j))
+        if len(reachable)!=len(d):
+            continue
+        e2,proj=projections(a,b,om)
+        assert e2==e and projections(a,b,om,a+b-1)[1]==proj
+        low=max(penalty_bound(a,b,e,proj,w,S) for w,S in weights)
+        t=trace(39,a,b,h,low)
+        print((a,b,h),sorted(om),len(proj),str(low),str(t))
+        out.append((t,low))
+    return len(out),min(out)
+
+L0=tuple(range(3,12))
+L1=tuple(range(3,16))
+L2=tuple(range(5,16))
+r0=run(3,9,18,[{(i,j) for i in range(3) for j in range(3*i,3*i+3)}],
+       [([F(11,108)]*3+[0]*9,[(L0,F(5,8))])])
+r1=run(3,13,21,[{(i,j) for j in range(9) for i in range(3) if i!=j//3}],
+       [([F(357,4864)]*3+[F(-9,4864)]*9+[0]*4,[(L1,F(455,608)),(L1[:9],F(27,608))])])
+r2=run(5,11,45,five_hub_shapes(),
+       [(w,[(L2,F(79,144))]) for w in ([F(15,176)]*5+[0]*11,[0]*5+[F(15,176)]*11)])
+print(r0,r1,r2)
+s=r0[1][0]+r1[1][0]+r2[1][0]
+assert r0==(1,(F(893,500),F(463,4))) and r1==(1,(F(78927,38000),F(46725,304)))
+assert r2==(7,(F(15577,4400),F(25675,176)))
+assert s>6
+print('sum',s)
