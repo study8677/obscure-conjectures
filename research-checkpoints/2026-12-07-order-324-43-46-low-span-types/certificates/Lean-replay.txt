@@ -1,0 +1,4 @@
+'LowSpanCodes.basis_count' does not depend on any axioms
+'LowSpanCodes.rank_three_code_bound' does not depend on any axioms
+'LowSpanCodes.planar_codes' does not depend on any axioms
+'LowSpanCodes.planar_incompatibility' does not depend on any axioms
