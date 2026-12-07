@@ -1,0 +1,1 @@
+PASS: {'omission_orbit': 315, 'root_reflections': 63, 'raw_types': {'1/2,1/2': 48, '3/2,3/2': 48, '3/2,2': 576, '3/2,5/2': 192, '2,2': 1}, 'ordinary_masks': 72, 'orthonormal_sites_per_mask': 8, 'trace_bounds': [[35, '262/105', '302/105'], [39, '334/125', '374/125']]}
