@@ -1,0 +1,5 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'site_lower' depends on axioms: [propext, Quot.sound]
+'gram_upper' depends on axioms: [propext, Quot.sound]
+'pair_constants' does not depend on any axioms
+'exclude_both' depends on axioms: [propext, Quot.sound]
