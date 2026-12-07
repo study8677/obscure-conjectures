@@ -1,0 +1,22 @@
+{
+  "encoding": "base64+zlib",
+  "trees": {
+    "1,18,20,20,20,21,23": {
+      "present_conflicts": 25,
+      "leaf": 705,
+      "integer": 608,
+      "present": 71
+    }
+  },
+  "sha256": "1c40fc1bdcd7bc3aff94e598192766b521e072c0ed9d8dd8d2be513c356c2c52",
+  "chunks": [
+    "58e91b9338170e46b972456a0c2c7e04b8165304edd85f7fc1df5c3f9df601b7",
+    "be09cab293c6ef6931b1df903e7cf5c4f9b59937aca35f309eaf49bb90af4262",
+    "c88c395e4b6c05585a3f379c7567d39d6710c2e75d10eba5af64ecda6662f6bd",
+    "2fb77a5aadd13282e920de26b6043f7b4c0a7b61d40a070cbedba0101a863e10",
+    "790fb82d5e7b190d5eb4d1fba4ec6977d4cf725c2387075a4451f0b25fa8afdd",
+    "6fd0a3a2dcfd6abe5782241a5244ac299cc98ed8decb84b3c28ba3d7e0693a42",
+    "13f154710a647bba4224c491478819256aa11ce95cc9a4e924c67cf73ace7019",
+    "cd370329739c722612e37afa2f4dd5f273c78b70ea36ba933ba86d26387afde6"
+  ]
+}

@@ -1,0 +1,5 @@
+'thresholdBound' depends on axioms: [propext, Quot.sound]
+'overlapSum' does not depend on any axioms
+'reserveSum' does not depend on any axioms
+'aggregateBound' depends on axioms: [propext, Quot.sound]
+'capacityExclusion' depends on axioms: [propext, Quot.sound]

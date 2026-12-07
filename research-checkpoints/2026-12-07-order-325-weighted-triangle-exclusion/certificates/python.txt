@@ -1,0 +1,2 @@
+1,18,20,20,20,21,23 63 62 262 [('integer', 608), ('leaf', 705), ('present', 71), ('present_conflicts', 25)]
+residual profiles 34
