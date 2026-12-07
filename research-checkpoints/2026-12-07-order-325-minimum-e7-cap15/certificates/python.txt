@@ -1,0 +1,2 @@
+10 133056 133056 2201 149 7560 applicable nonstandard evaluations all have P dot zero
+11 202311 202284 3356 149 18144 applicable nonstandard evaluations all have P dot zero
