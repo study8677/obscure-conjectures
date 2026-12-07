@@ -1,0 +1,9 @@
+# Outside packing with the nonstar degree cap and the incidence-rank cap
+
+Start with the [degree-sixteen survivor census](../2026-12-07-order-324-23-25-nonstar-degree-at-most16). Keep the [exact outside packing](../2026-12-07-order-324-23-25-global-repacking/PROOF.md) and refine the capacity options for ordinary bipartite bases as follows.
+
+First, for an ordinary base with smaller side a≥2 and at least twenty sites, cap every site degree by sixteen. The new cap holds for any such connected nonstar base, not just the largest. Keep the previous bound of seventeen for stars; a star need not obey the new result.
+
+Second, for ordinary bipartite bases with 2≤a≤8, apply the [incidence-mode rank bound](../2026-12-07-order-324-23-25-nine-site-mode-rank/PROOF.md). A zero-mode base has at most 7a edges. If its p is positive and its hypothetical order is m, the upper bound from any allowed pair j,q of counts of sites of degree at least ten and degree nine is (jD+9q+8(a-j-q)), where D is the applicable smaller-side degree cap. Also require (q=0) or (p>j) and (9max(0,j+q-p)le m-b). Starting from the previous maximum order m, decrement until some pair satisfies these necessary conditions or the order would be less than the rank a+b−1. This cannot place the cap below the actual order of any base.
+
+All remaining component options, size caps (allowing ties), costs, and rank and mode budgets are unchanged. If the chosen largest host has a two-site smaller side, there must still be a qualifying outside host with smaller side at least three. The checker computes the residual integer packing for each possible host size, subtracts the chosen host's contribution to rank, modes and required vertices, and compares its rounded-down cost plus the residual lower bound with 12,000,000. The resulting profiles remain necessary conditions, not a solution of the spectral row.

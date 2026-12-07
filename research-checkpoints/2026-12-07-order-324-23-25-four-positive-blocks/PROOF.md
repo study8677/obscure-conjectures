@@ -1,0 +1,12 @@
+# Four opposite marks cannot overlap in two places
+
+In an ordinary bipartite host with at least 33 sites, the sparse gauge support is at most four. A site of degree d≥14 is never marked, by the [weighted site bound](../2026-12-07-order-324-23-25-weighted-site-degree-cap). A low adjoining four distinct highs in its incident clique therefore marks exactly four opposite sites positively and has no other marks.
+
+The projected squared norm of each such low is (4-16/v), where v is the number of host sites: its alternating signed sum has magnitude four. If two such lows share at least two of the opposite marks, their projected dot product is at least (2-16/v). Their residual vectors have squared norm at most (16/v), because each full low has squared norm four. Cauchy's inequality would give inner product at least (2-32/v>1), impossible. Thus the four-mark blocks for any fixed site d≥14 intersect in at most one vertex.
+
+For the host edge xy, each background low of this type that adjoins the represented high selects y and three other neighbors of x. These triples are pairwise disjoint, so at most floor((d−1)/3) such lows adjoin that high. If it has l low neighbors, they contribute at most (2l+min(l,lfloor(d-1)/3
+floor)) mixed triangles at x: the exceptional lows can contribute three each, all other lows at most two each. Combine this with the previous [weighted edge cap](../2026-12-07-order-324-23-25-weighted-triangle-edge-caps); make the same test at either endpoint of sufficient degree.
+
+In particular a site of degree fifteen in a host on at least 33 sites cannot have any neighbor of degree at least two. The represented high has (h=13+e) high neighbors and (l=12-e) low neighbors if the opposite degree is e. The checker tests the twelve possible values of e by adding the refined bound at the degree-fifteen endpoint, the old mixed bound (lmin(e-1,9)) at the other endpoint, the high-high clique terms, and (inom{l}{2}). This reaches the required (169+e) triangles only at e=1. A connected host with such a site would be a star, so exclude degree fifteen entirely in the indicated size range.
+
+The verifier repeats the exact joint degree capacity check on the degree-sixteen census, with these edge and degree restrictions. It does not exclude a shape if its host has fewer than 33 sites on the basis of this lemma. This is a separate screen on the same census as the new outside packing and the exclusion counts can overlap.
