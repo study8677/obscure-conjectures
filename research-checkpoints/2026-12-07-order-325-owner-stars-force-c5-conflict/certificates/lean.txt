@@ -1,0 +1,3 @@
+'requiresTwoStars' depends on axioms: [propext, Quot.sound]
+'parityCapacity' depends on axioms: [propext, Quot.sound]
+'halvesNeeded' depends on axioms: [propext, Quot.sound]
