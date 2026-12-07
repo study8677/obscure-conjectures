@@ -1,0 +1,3 @@
+'lowerTraceNumerator' does not depend on any axioms
+'traceNumerators' does not depend on any axioms
+'countPartitions' does not depend on any axioms
