@@ -1,0 +1,13 @@
+# Two-level tests after eliminating the hub coordinates
+
+Use the setting of the [hub-inertia test](../2026-12-07-order-324-41-43-six-side-hub-inertia/PROOF.md) on the remaining level-ten profiles. On the six-site side enumerate parity-compatible degrees. If there are more hubs (degree at least ten) than the mode budget, reject the sequence. If there are fewer, the present test makes no claim. If the hubs exhaust the mode budget, the Schur complement of their positive diagonal block in \(Q_B-9I\) must be negative semidefinite. A nonhub degree nine is impossible by the earlier zero-diagonal argument.
+
+Let \(H_j\) be the hub degrees, \(q\) their number, and \(\Delta=qs-\sum H_j\) the missing hub incidence count. Take any nonempty subset of nonhubs on the six-site side, of size \(\ell\) and total degree \(D\). Its X neighborhood union has size \(m\) between the maximum individual degree and \(\min(s,D)\). Its sites have at least \(qm-\Delta+D\) total degree, by their hub incidences and the \(D\) incidences to the subset. They also have at least \(m d_0-2\min(\Delta,qm)\) total degree, where \(d_0\) is the least integer of common degree parity above or equal to \(q+1\). This second bound follows as in the one-neighborhood test: each site has a chosen nonhub neighbor, and missing a hub can reduce its parity-rounded degree lower bound by at most two. Let \(A\) be the smaller of \((9-q)m+\Delta-D\) and \((9-d_0)m+2\min(\Delta,qm)\). Then the sum of \(9-d_i\) on the union is at most \(A\), and its sum over all X is \(T=9s-N\).
+
+In the Schur complement give X sites in the union coefficient one and sites outside coefficient \(z\in[-1,0]\), all selected nonhubs common coefficient \(w\), and other nonhubs coefficient zero. The negative contribution of the X diagonal is bounded in magnitude by \((1-z^2)A+z^2T\). Its correction from hub \(j\) has magnitude
+\[
+\frac{[x_j+z(H_j-x_j)]^2}{H_j-9},
+\]
+where \(x_j\) is that hub's number of neighbors in the union. Its allowed interval is \([\max(0,m+H_j-s),\min(m,H_j)]\), and the convex square is at most the larger endpoint value. The selected nonhubs contribute \(2Dw-(9\ell-D)w^2\), attaining \(D^2/(9\ell-D)\). If this exceeds the sum of the preceding upper bounds on the negative terms, the Schur form has a positive direction. A sequence is impossible if one subset gives such a contradiction for every possible union size \(m\); the chosen \(z\) may vary with \(m\).
+
+The verifier uses the nine rational samples \(z=-i/16\), \(0\le i\le8\), all degree-compatible six-site sequences and all subsets by their degree multisets. It rejects a profile only when every sequence is impossible. Exactly 12 additional parity-tagged profiles are removed, leaving 921.

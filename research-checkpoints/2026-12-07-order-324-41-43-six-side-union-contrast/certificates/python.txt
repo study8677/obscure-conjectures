@@ -1,0 +1,39 @@
+Counter({'cap': 28887, 'p cap': 13342, 'trace': 7997})
+-4 2 72 72 144 144 [(3, 2)]
+-3 2 72 72 144 144 [(3, 2)]
+-2 2 72 72 144 144 [(3, 2)]
+-1 2 72 72 144 144 [(3, 2)]
+0 2 72 72 144 144 [(3, 2)]
+1 2 72 72 144 144 [(3, 2)]
+2 2 72 72 144 144 [(3, 2)]
+3 18 70 72 144 148 [(3, 2)]
+4 18 70 72 144 148 [(3, 2)]
+5 18 70 72 144 148 [(3, 2)]
+6 18 70 72 144 148 [(3, 2)]
+7 18 70 72 144 148 [(3, 2)]
+8 18 70 72 144 148 [(3, 2)]
+9 4453 21 69 99 172 [(3, 2), (3, 3), (4, 4)]
+10 3159 21 53 99 172 [(3, 2), (3, 3), (4, 4)]
+11 255 21 31 99 138 [(3, 3), (4, 4)]
+12 8 21 22 99 104 [(4, 4)]
+Counter({'parity': 5741, 'incidence': 3169, 'dual': 504, 'low-k': 124}) Counter({10: 1892, 11: 31, 9: 21})
+9 21 41 47 [0]
+10 1892 22 49 [0, 1]
+11 31 22 26 [0, 1]
+{'coarse_profiles': 7997, 'duals': 427, 'cuts': {'parity': 5741, 'incidence': 3169, 'dual': 504, 'low-k': 124}, 'survivors': {'10': 1892, '11': 31, '9': 21}}
+PASS: the six-side family reduced to level 9, 10, and 11; family remains open
+[41, 100, 9, 0, 2] exact dual margin 2316000767/2209
+[42, 100, 9, 0, 2] exact dual margin 16773273/16
+[43, 102, 9, 0, 2] exact dual margin 2517154888/2401
+[43, 104, 9, 0, 2] exact dual margin 2517320679/2401
+[44, 104, 9, 0, 2] exact dual margin 26211646/25
+[45, 106, 9, 0, 2] exact dual margin 303006993/289
+[46, 108, 9, 0, 2] exact dual margin 177188562/169
+[47, 110, 9, 0, 2] exact dual margin 2944808333/2809
+PASS: all 21 level-nine cases excluded; remaining parity-tagged profiles {10: 1892, 11: 31}
+Direct exclusions 15 fully branched exclusions 467 verified branch duals 2982
+PASS: remaining profiles {'10': 1005, '11': 3}
+fully excluded 75 remaining Counter({10: 933})
+which kk11 [[[22, 4, 100, 11, 4, 4, 0], 117, {'hubs': 112, 'one': 4, 'shared': 1}], [[22, 4, 102, 11, 4, 4, 0], 98, {'hubs': 96, 'one': 2}], [[22, 4, 104, 11, 4, 4, 0], 83, {'hubs': 82, 'one': 1}]]
+PASS: no level-eleven profile survives; 933 level-ten profiles remain
+PASS: 12 additional profiles excluded; 921 level-ten profiles remain
