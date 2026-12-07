@@ -1,0 +1,16 @@
+[(17, 326, 63, 60), (18, 161, 68, 61), (19, 51, 75, 62), (20, 6, 80, 63), (16, 497, 61, 59)]
+'RankSixteenPairArithmetic.chooseTwo' does not depend on any axioms
+'RankSixteenPairArithmetic.chooseThree' does not depend on any axioms
+'RankSixteenPairArithmetic.degrees' does not depend on any axioms
+'RankSixteenPairArithmetic.select' does not depend on any axioms
+'RankSixteenPairArithmetic.insertSorted' does not depend on any axioms
+'RankSixteenPairArithmetic.cheapest' does not depend on any axioms
+'RankSixteenPairArithmetic.bound' depends on axioms: [propext]
+'RankSixteenPairArithmetic.row' depends on axioms: [propext]
+'RankSixteenPairArithmetic.rectangleOverlap' does not depend on any axioms
+'RankSixteenPairArithmetic.slotArithmetic' does not depend on any axioms
+'RankSixteenPairArithmetic.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankSixteenPairArithmetic.pairStep' depends on axioms: [propext]
+'RankSixteenPairArithmetic.pairBound' depends on axioms: [propext]
+'RankSixteenPairArithmetic.pairRow' depends on axioms: [propext]
+'RankSixteenPairArithmetic.uncovered' does not depend on any axioms
