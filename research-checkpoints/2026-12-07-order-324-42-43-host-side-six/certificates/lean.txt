@@ -1,0 +1,3 @@
+'SideSevenArithmetic.trace_branch' depends on axioms: [propext, Quot.sound]
+'SideSevenArithmetic.norm_branch' does not depend on any axioms
+'SideSevenArithmetic.modes_branch' does not depend on any axioms

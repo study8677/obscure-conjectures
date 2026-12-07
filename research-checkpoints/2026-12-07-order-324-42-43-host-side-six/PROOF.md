@@ -1,0 +1,11 @@
+# Excluding a seven-vertex smaller side
+
+Use the same notation as the [eight-side exclusion](../2026-12-07-order-324-42-43-host-side-seven/PROOF.md), now with t=7. The same exact coarse shape screen over the s,N,parity triples implies s≥23, hence v≥30, and floor((272+2N−315)/(s−7))≤15.
+
+Assume first that one low has three marked sites. The same enlarged host space W used in the eight-side proof contains the common three-site residual direction, every low projects to its integer mark vector z, and all outside highs are orthogonal to it. The two side coordinates of the projected total Gram vector P (normalized by 45) are ξ and 1−ξ, with ξ∈{0,1/3,2/3,1}. The norm budget excludes ξ=1 and ξ=2/3 because s≥23. For ξ=1/3 the same residual trace argument gives 2s+17t≤147; but 2·23+17·7=165. Thus only ξ=0 remains.
+
+Then the projection of P to W has squared norm 7, so its remaining part P' has squared norm 324/45−7=1/5. For an outside high, its inner product with P' would have to be 1, while its squared norm is 2; Cauchy–Schwarz would require 1≤2/5. Thus all highs belong to the host. For a low, its residual dot with P' is 1−B', an integer, where B' is the sum of its marks on Y. Its magnitude squared is at most 3/5, so the dot is zero. As 45P' is the sum of all residuals, this forces P' to be zero, contradicting squared norm 1/5. Therefore every low has at most two marks.
+
+The weighted base degree on the seven-vertex side Y is 45−k≥30, by the same total-mark bound and the coarse k cap 15. Each possible two-site configuration within Y consists of positive marks, and its multiplicity is at most two by the identical-pair residual argument of the eight-side proof. On the six-dimensional mean-zero space supported on Y the frame quadratic form is therefore at least (30−2·6)=18 times squared norm.
+
+The vector P itself is a frame eigenvector of eigenvalue 45: its dot with every graph Gram vector is one, and the sum of those vectors is 45P. Its incidence-space projection is constant along each host side, so P is orthogonal to the mean-zero space on Y. It is also orthogonal to that space for the quadratic form of the frame minus 13I because it is an eigenvector. It supplies a seventh positive direction, contrary to the six-mode budget. This excludes t=7 without excluding the row.

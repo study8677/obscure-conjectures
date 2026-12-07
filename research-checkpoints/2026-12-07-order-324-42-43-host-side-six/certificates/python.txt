@@ -1,0 +1,2 @@
+416 coarse triples; s >=23 and adjusted degree k <=15
+residual norm branch 1/5; six side modes plus top mode
