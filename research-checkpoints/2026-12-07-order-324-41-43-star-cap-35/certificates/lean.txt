@@ -1,0 +1,4 @@
+'StarBoundArithmetic.leafCap' does not depend on any axioms
+'StarBoundArithmetic.closedIntervals' does not depend on any axioms
+'StarBoundArithmetic.signedBudget' depends on axioms: [propext, Quot.sound]
+'StarBoundArithmetic.monotoneBound' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,1 @@
+Large star components have at most 35 vertices each.
