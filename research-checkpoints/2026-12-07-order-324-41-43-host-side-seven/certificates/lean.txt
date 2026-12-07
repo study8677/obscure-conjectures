@@ -1,0 +1,5 @@
+'SideEightTraceArithmetic.failsDot' does not depend on any axioms
+'SideEightTraceArithmetic.safeDegreeTwo' does not depend on any axioms
+'SideEightTraceArithmetic.boundedA' does not depend on any axioms
+'SideEightTraceArithmetic.markContradiction' depends on axioms: [propext, Quot.sound]
+'SideEightTraceArithmetic.outsideOrder' does not depend on any axioms
