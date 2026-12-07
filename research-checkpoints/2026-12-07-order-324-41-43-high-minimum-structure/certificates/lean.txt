@@ -1,0 +1,5 @@
+'SevereHighDegreeArithmetic.c2' does not depend on any axioms
+'SevereHighDegreeArithmetic.cost' does not depend on any axioms
+'SevereHighDegreeArithmetic.triangles' does not depend on any axioms
+'SevereHighDegreeArithmetic.nonbip' does not depend on any axioms
+'SevereHighDegreeArithmetic.owners' depends on axioms: [propext, Classical.choice, Quot.sound]
