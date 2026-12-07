@@ -1,0 +1,3 @@
+'RankTenCap.axisValues' depends on axioms: [propext, Quot.sound]
+'RankTenCap.extremalSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTenCap.triangleGaps' does not depend on any axioms

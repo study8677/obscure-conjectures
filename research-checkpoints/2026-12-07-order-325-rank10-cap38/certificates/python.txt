@@ -1,0 +1,4 @@
+M=35 axis_values=(0,1)
+M=39 axis_values=(0,1)
+L=32 maximum=253 required=253 equality={((0, 1, 2), (2, 2, 2, 2), 3, 0, 0): 6, ((1, 1, 1), (2, 2, 2, 2), 3, 0, 0): 1}
+L=36 maximum=327 required=351 equality={}
