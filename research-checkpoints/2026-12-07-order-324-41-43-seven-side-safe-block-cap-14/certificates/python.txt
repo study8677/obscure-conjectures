@@ -1,0 +1,3 @@
+{'chosen_sites': 18, 'min_degree': 1, 'max_triangles': 641, 'min_high_neighbors': 2, 'min_triangles': 642}
+{'chosen_sites': 15, 'min_degree': 2, 'max_triangles': 644, 'min_high_neighbors': 5, 'min_triangles': 645}
+PASS: at most 17 safe sites in total and at most 14 with host degree at least 2
