@@ -1,0 +1,3 @@
+'OrdinaryTrace.rankNineDeficit' depends on axioms: [propext, Quot.sound]
+'OrdinaryTrace.mixedRankGap' does not depend on any axioms
+'OrdinaryTrace.collectiveRankEightGap' does not depend on any axioms

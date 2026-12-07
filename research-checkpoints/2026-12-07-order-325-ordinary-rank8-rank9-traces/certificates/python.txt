@@ -1,0 +1,4 @@
+M=35 r=8 trace_lower=132 middle_trace_lower=272/105
+M=35 r=9 trace_lower=613/4 middle_trace_lower=1319/420
+M=39 r=8 trace_lower=148 middle_trace_lower=344/125
+M=39 r=9 trace_lower=685/4 middle_trace_lower=1643/500
