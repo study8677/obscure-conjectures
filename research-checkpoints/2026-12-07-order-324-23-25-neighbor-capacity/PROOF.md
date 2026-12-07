@@ -7,7 +7,7 @@ For each degree list, retain the exact counts of degrees at least ten and exactl
 An opposite vertex of degree e can connect only to sites whose degrees are compatible with e in the weighted triangle table from the earlier proof. If fewer than e such sites occur, its degree e is unavailable. For any selected union of degree classes on the smaller side, let n be its total degree demand and let c(e) be the smaller of e and the number of selected sites compatible with e. Each opposite vertex of degree e gives at most c(e) edges to the subset. We test every nonempty proper union of degree classes; it is not necessary to test subsets that split a class, and omitting them is a relaxation.
 
 There are b opposite vertices and their total degree is N, so among all nonnegative real distributions on available degrees with that total mass and first moment, the maximum possible capacity is attained with support on at most two degrees. Indeed the feasible compact polytope has an extreme maximizer; any positive support on three distinct degrees permits a nonzero perturbation preserving both moments in both directions, contradicting extremality. For a pair x<y bracketing N/b, the maximum candidate contribution is
-[
-rac{(by-N)c(x)+(N-bx)c(y)}{y-x}.
-]
+$$
+\frac{(by-N)c(x)+(N-bx)c(y)}{y-x}.
+$$
 The one-degree case is checked as well. The implementation cross-multiplies exactly. If no such capacity reaches n then this small-side degree partition is impossible. Every real host has a degree partition passing all these necessities; the tuple is removed only if none passes. The tests do not imply existence for any surviving tuple because the distributions can differ among subset tests and may have nonintegral counts.

@@ -1,0 +1,19 @@
+{
+  "input": 1595,
+  "reserved_leaf_excluded": 13,
+  "six_side_excluded": 5,
+  "remaining": 1577,
+  "reserved_leaf_exclusions_by_smaller_side": {
+    "3": 10,
+    "4": 3
+  },
+  "base_sizes": [
+    20,
+    43
+  ],
+  "remaining_sha256": "6499eb33a85e9065dd15ce8d6bcd02671185476bb38b1d8a6059a3920172d835",
+  "input_sha256": "5d6388d625ebc9d3dbc4d0c7debaa5324439dead7f44d121b4e653c9a79669fa",
+  "input_parts": [
+    "input-0.b64"
+  ]
+}

@@ -3,10 +3,10 @@
 Work in the [order-324 degree-23/25 model](../2026-12-07-order-324-23-25-largest-host-screen/PROOF.md). The Gram vectors have squared norms four for lows and two for highs, and inner product one on edges and zero otherwise. The low vertex has degree 23; if it has h high neighbors, it belongs to 43+h triangles.
 
 Suppose eleven of its high neighbors form a clique. Let u be the sum of their vectors, v the sum of all twelve remaining neighbor vectors, and l the low vector. Then u²=132, l·u=11, l·v=12 and u·v=x≥0. There are 55 edges within the clique, so the number of edges among the twelve remaining neighbors is 43+h−55−x=h−12−x. Their vectors' individual squared norms total 2(h−11)+4(23−h)=70−2h. Therefore v²=46−2x. With c=1/12 and d=6/23,
-[
- |l-cu-dv|^2=4-rac{11}{12}-rac{144}{46}+2d(c-d)x
- le -rac{13}{276}<0.
-]
+$$
+ |l-cu-dv|^2=4-\frac{11}{12}-\frac{144}{46}+2d(c-d)x
+ le -\frac{13}{276}<0.
+$$
 This is impossible.
 
 ## Consequence for bipartite sites of sufficiently large degree
