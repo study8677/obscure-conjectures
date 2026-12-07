@@ -1,0 +1,334 @@
+0,18,20,20,20,23,23 types 32 tested 5797 triplecuts 298 forced-distinct 4
+0,19,19,20,20,23,23 types 33 tested 6480 triplecuts 116 forced-distinct 9
+0,19,20,23,23,23,23 types 35 tested 6501 triplecuts 457 forced-distinct 0
+0,20,20,22,23,23,23 types 31 tested 5059 triplecuts 227 forced-distinct 2
+1,17,19,20,20,23,23 types 59 tested 31062 triplecuts 2016 forced-distinct 0
+1,17,20,23,23,23,23 types 36 tested 7368 triplecuts 604 forced-distinct 0
+1,18,18,20,20,23,23 types 31 tested 5338 triplecuts 102 forced-distinct 11
+1,18,19,19,20,23,23 types 49 tested 18887 triplecuts 792 forced-distinct 8
+1,18,19,20,20,22,23 types 66 tested 43569 triplecuts 1980 forced-distinct 0
+1,18,19,23,23,23,23 types 36 tested 7338 triplecuts 701 forced-distinct 0
+1,18,20,20,20,22,22 types 29 tested 4495 triplecuts 105 forced-distinct 11
+1,18,20,22,23,23,23 types 43 tested 12584 triplecuts 1084 forced-distinct 0
+1,19,19,19,19,23,23 types 22 tested 1981 triplecuts 37 forced-distinct 0
+1,19,19,19,20,22,23 types 43 tested 13164 triplecuts 457 forced-distinct 0
+1,19,19,20,20,22,22 types 38 tested 9177 triplecuts 164 forced-distinct 0
+1,19,19,22,23,23,23 types 33 tested 5770 triplecuts 387 forced-distinct 1
+1,19,20,21,23,23,23 types 42 tested 11198 triplecuts 742 forced-distinct 0
+1,19,20,22,22,23,23 types 42 tested 11572 triplecuts 917 forced-distinct 0
+1,20,20,21,22,23,23 types 36 tested 7578 triplecuts 242 forced-distinct 0
+1,20,20,22,22,22,23 types 29 tested 4110 triplecuts 169 forced-distinct 0
+4,17,20,20,23,23 types 34 tested 5736 triplecuts 210 forced-distinct 3
+4,18,20,20,22,23 types 39 tested 9576 triplecuts 233 forced-distinct 5
+4,19,19,19,23,23 types 18 tested 973 triplecuts 14 forced-distinct 1
+4,19,19,20,22,23 types 37 tested 7912 triplecuts 177 forced-distinct 0
+4,19,20,20,22,22 types 33 tested 6302 triplecuts 93 forced-distinct 0
+4,19,22,23,23,23 types 18 tested 861 triplecuts 27 forced-distinct 0
+4,20,20,20,21,22 types 20 tested 1540 triplecuts 9 forced-distinct 2
+4,20,22,22,23,23 types 21 tested 1540 triplecuts 46 forced-distinct 0
+exact forbidden triples 12406 distinct-type triples 12035
+whole profiles excluded {'1,18,18,20,20,23,23': [[25, 37, 51]], '1,18,20,20,20,22,22': [[23, 27, 46]]}
+remaining profiles 26
+0,18,20,20,20,23,23 types 32 tested 5797 triplecuts 298 forced-distinct 4
+0,19,19,20,20,23,23 types 33 tested 6480 triplecuts 116 forced-distinct 9
+0,19,20,23,23,23,23 types 35 tested 6501 triplecuts 457 forced-distinct 0
+0,20,20,22,23,23,23 types 31 tested 5059 triplecuts 227 forced-distinct 2
+1,17,19,20,20,23,23 types 59 tested 31062 triplecuts 2016 forced-distinct 0
+1,17,20,23,23,23,23 types 36 tested 7368 triplecuts 604 forced-distinct 0
+1,18,18,20,20,23,23 types 31 tested 5338 triplecuts 102 forced-distinct 11
+1,18,19,19,20,23,23 types 49 tested 18887 triplecuts 792 forced-distinct 8
+1,18,19,20,20,22,23 types 66 tested 43569 triplecuts 1980 forced-distinct 0
+1,18,19,23,23,23,23 types 36 tested 7338 triplecuts 701 forced-distinct 0
+1,18,20,20,20,22,22 types 29 tested 4495 triplecuts 105 forced-distinct 11
+1,18,20,22,23,23,23 types 43 tested 12584 triplecuts 1084 forced-distinct 0
+1,19,19,19,19,23,23 types 22 tested 1981 triplecuts 37 forced-distinct 0
+1,19,19,19,20,22,23 types 43 tested 13164 triplecuts 457 forced-distinct 0
+1,19,19,20,20,22,22 types 38 tested 9177 triplecuts 164 forced-distinct 0
+1,19,19,22,23,23,23 types 33 tested 5770 triplecuts 387 forced-distinct 1
+1,19,20,21,23,23,23 types 42 tested 11198 triplecuts 742 forced-distinct 0
+1,19,20,22,22,23,23 types 42 tested 11572 triplecuts 917 forced-distinct 0
+1,20,20,21,22,23,23 types 36 tested 7578 triplecuts 242 forced-distinct 0
+1,20,20,22,22,22,23 types 29 tested 4110 triplecuts 169 forced-distinct 0
+4,17,20,20,23,23 types 34 tested 5736 triplecuts 210 forced-distinct 3
+4,18,20,20,22,23 types 39 tested 9576 triplecuts 233 forced-distinct 5
+4,19,19,19,23,23 types 18 tested 973 triplecuts 14 forced-distinct 1
+4,19,19,20,22,23 types 37 tested 7912 triplecuts 177 forced-distinct 0
+4,19,20,20,22,22 types 33 tested 6302 triplecuts 93 forced-distinct 0
+4,19,22,23,23,23 types 18 tested 861 triplecuts 27 forced-distinct 0
+4,20,20,20,21,22 types 20 tested 1540 triplecuts 9 forced-distinct 2
+4,20,22,22,23,23 types 21 tested 1540 triplecuts 46 forced-distinct 0
+exact forbidden triples 12406 distinct-type triples 12035
+whole profiles excluded {'1,18,18,20,20,23,23': [[25, 37, 51]], '1,18,20,20,20,22,22': [[23, 27, 46]]}
+remaining profiles 26
+0,18,20,20,20,23,23 17 False {'bounds': 5, 'leaf': 12} [49, 47]
+0,19,19,20,20,23,23 21 False {'bounds': 7, 'leaf': 14} [53, 51]
+0,19,20,23,23,23,23 5 False {'bounds': 1, 'leaf': 3, 'residue': 1} [39, 39]
+0,20,20,22,23,23,23 7 False {'bounds': 1, 'leaf': 4, 'residue': 2} [37, 36]
+1,17,19,20,20,23,23 16 False {'leaf': 14, 'residue': 2} [77, 75]
+1,17,20,23,23,23,23 8 False {'bounds': 1, 'leaf': 5, 'residue': 2} [43, 43]
+1,18,18,20,20,23,23 26 False {'bounds': 7, 'leaf': 19} [54, 52]
+1,18,19,19,20,23,23 24 False {'bounds': 2, 'leaf': 21, 'residue': 1} [72, 71]
+1,18,19,20,20,22,23 22 False {'leaf': 12, 'residue': 10} [89, 88]
+1,18,19,23,23,23,23 5 False {'bounds': 1, 'leaf': 4} [40, 40]
+1,18,20,20,20,22,22 24 False {'bounds': 6, 'leaf': 18} [49, 48]
+1,18,20,22,23,23,23 9 False {'bounds': 1, 'leaf': 5, 'residue': 3} [51, 51]
+1,19,19,19,19,23,23 13 False {'bounds': 1, 'leaf': 12} [33, 32]
+1,19,19,19,20,22,23 17 False {'bounds': 1, 'leaf': 9, 'residue': 7} [59, 59]
+1,19,19,20,20,22,22 15 False {'leaf': 15} [54, 53]
+1,19,19,22,23,23,23 6 False {'leaf': 4, 'residue': 2} [37, 37]
+1,19,20,21,23,23,23 8 False {'leaf': 7, 'residue': 1} [49, 49]
+1,19,20,22,22,23,23 7 False {'leaf': 6, 'residue': 1} [49, 49]
+1,20,20,21,22,23,23 13 False {'bounds': 1, 'leaf': 7, 'residue': 5} [49, 48]
+1,20,20,22,22,22,23 9 False {'bounds': 1, 'leaf': 7, 'residue': 1} [38, 37]
+4,17,20,20,23,23 9 False {'bounds': 1, 'leaf': 7, 'residue': 1} [43, 41]
+4,18,20,20,22,23 13 False {'bounds': 1, 'leaf': 2, 'residue': 10} [51, 50]
+4,19,19,19,23,23 7 False {'bounds': 1, 'leaf': 6} [23, 22]
+4,19,19,20,22,23 15 False {'bounds': 1, 'leaf': 4, 'residue': 10} [50, 50]
+4,19,20,20,22,22 7 False {'leaf': 7} [41, 40]
+4,19,22,23,23,23 13 False {'leaf': 11, 'residue': 2} [28, 27]
+4,20,20,20,21,22 18 False {'leaf': 15, 'residue': 3} [32, 31]
+4,20,22,22,23,23 11 False {'bounds': 2, 'leaf': 7, 'residue': 2} [30, 29]
+Totals {'bounds': 42, 'closed': 0, 'leaf': 257, 'probes': 365, 'residue': 66}
+Residual profiles 28
+Target 4,19,22,23,23,23 rules 13 leaves {'bounds': 5, 'leaf': 4, 'residue': 5} types [28, 27]
+Remaining profiles 25
+Anchored caps 82 pair exclusions 563
+0,18,20,20,20,23,23 probes 18 closed False leaves {'bounds': 4, 'leaf': 13, 'residue': 1}
+0,19,19,20,20,23,23 probes 15 closed True leaves {'leaf': 9, 'residue': 7}
+0,19,20,23,23,23,23 probes 2 closed False leaves {'leaf': 2}
+0,20,20,22,23,23,23 probes 4 closed False leaves {'bounds': 2, 'leaf': 2}
+1,18,19,19,20,23,23 probes 13 closed False leaves {'bounds': 8, 'leaf': 5}
+1,18,19,23,23,23,23 probes 1 closed False leaves {'leaf': 1}
+1,18,20,22,23,23,23 probes 1 closed False leaves {'leaf': 1}
+1,19,19,19,20,22,23 probes 5 closed False leaves {'residue': 5}
+1,19,19,22,23,23,23 probes 6 closed False leaves {'bounds': 1, 'leaf': 4, 'residue': 1}
+1,19,20,21,23,23,23 probes 1 closed False leaves {'leaf': 1}
+1,20,20,21,22,23,23 probes 9 closed False leaves {'leaf': 7, 'residue': 2}
+4,17,20,20,23,23 probes 7 closed False leaves {'bounds': 3, 'leaf': 3, 'residue': 1}
+4,18,20,20,22,23 probes 10 closed False leaves {'bounds': 5, 'leaf': 3, 'residue': 2}
+4,19,19,20,22,23 probes 4 closed False leaves {'leaf': 1, 'residue': 3}
+4,20,20,20,21,22 probes 1 closed False leaves {'leaf': 1}
+4,20,22,22,23,23 probes 2 closed False leaves {'leaf': 1, 'residue': 1}
+Newly excluded ['0,19,19,20,20,23,23'] remaining 24
+Certified filtered dots and bits {'bits': 1214, 'dots': 1537, 'incompatible': 587}
+Direct closures ['0,18,20,20,20,23,23']
+0,18,20,20,20,23,23 probes 0 closed True leaves {'bounds': 1}
+0,19,20,23,23,23,23 probes 1 closed False leaves {'leaf': 1}
+0,20,20,22,23,23,23 probes 4 closed False leaves {'leaf': 4}
+1,18,19,19,20,23,23 probes 1 closed False leaves {'leaf': 1}
+1,18,19,23,23,23,23 probes 1 closed False leaves {'leaf': 1}
+1,19,19,22,23,23,23 probes 2 closed False leaves {'leaf': 2}
+1,20,20,21,22,23,23 probes 24 closed False leaves {'bounds': 1, 'leaf': 22, 'residue': 1}
+4,17,20,20,23,23 probes 1 closed False leaves {'leaf': 1}
+4,18,20,20,22,23 probes 22 closed True leaves {'leaf': 23}
+4,20,20,20,21,22 probes 0 closed True leaves {'leaf': 1}
+Newly excluded ['0,18,20,20,20,23,23', '4,18,20,20,22,23', '4,20,20,20,21,22'] remaining 21
+Target 1,20,20,21,22,23,23 incompatible mandatory types [4, 6, 11, 15, 28, 36, 40]
+Remaining profiles 20
+{'fixed-dot': 23, 'multiplicity Gram': 26, 'multiplicity sum': 38, 'triple': 73}
+No complete profile excluded; remaining 20
+0,19,20,23,23,23,23 32 [(('lo', 'leaf'), 1), (('up', 'leaf'), 31)]
+0,20,20,22,23,23,23 26 [(('lo', 'leaf'), 3), (('up', 'leaf'), 23)]
+1,17,19,20,20,23,23 57 [(('up', 'bounds'), 1), (('up', 'leaf'), 56)]
+1,17,20,23,23,23,23 34 [(('lo', 'leaf'), 1), (('up', 'leaf'), 33)]
+1,18,19,19,20,23,23 38 [(('lo', 'leaf'), 3), (('up', 'leaf'), 35)]
+1,18,19,20,20,22,23 64 [(('up', 'bounds'), 1), (('up', 'leaf'), 63)]
+1,18,19,23,23,23,23 33 [(('lo', 'leaf'), 1), (('up', 'leaf'), 32)]
+1,18,20,22,23,23,23 40 [(('lo', 'leaf'), 1), (('up', 'leaf'), 39)]
+1,19,19,19,19,23,23 24 [(('lo', 'leaf'), 3), (('up', 'leaf'), 21)]
+1,19,19,19,20,22,23 39 [(('lo', 'leaf'), 1), (('up', 'leaf'), 38)]
+1,19,19,20,20,22,22 37 [(('up', 'bounds'), 1), (('up', 'leaf'), 36)]
+1,19,19,22,23,23,23 25 [(('lo', 'leaf'), 3), (('up', 'leaf'), 22)]
+1,19,20,21,23,23,23 39 [(('lo', 'leaf'), 1), (('up', 'leaf'), 38)]
+1,19,20,22,22,23,23 39 [(('up', 'leaf'), 39)]
+1,20,20,22,22,22,23 27 [(('lo', 'leaf'), 1), (('up', 'leaf'), 26)]
+4,17,20,20,23,23 27 [(('lo', 'leaf'), 2), (('up', 'leaf'), 25)]
+4,19,19,19,23,23 20 [(('lo', 'leaf'), 3), (('up', 'leaf'), 17)]
+4,19,19,20,22,23 33 [(('lo', 'leaf'), 2), (('up', 'bounds'), 1), (('up', 'leaf'), 30)]
+4,19,20,20,22,22 32 [(('up', 'leaf'), 32)]
+4,20,22,22,23,23 20 [(('lo', 'leaf'), 3), (('up', 'leaf'), 17)]
+Exact frequency bounds 686 remaining profiles 20
+1,18,19,19,20,23,23 type 52 lower 45 occupied stars 2 upper 36
+1,19,19,19,19,23,23 type 27 lower 71 occupied stars 3 upper 54
+1,19,19,19,20,22,23 type 45 lower 56 occupied stars 3 upper 54
+4,19,19,19,23,23 type 16 lower 57 occupied stars 3 upper 54
+4,19,19,20,22,23 type 34 lower 41 occupied stars 2 upper 36
+4,17,20,20,23,23 heavy type lower 29 single-star cap 26 remaining common squared norm 5/24
+Profiles remaining 14
+Excluded 1,17,19,20,20,23,23 {'leaf': 15, 'present': 18, 'residue': 4}
+Excluded 1,18,19,20,20,22,23 {'bounds': 1, 'leaf': 5, 'present': 8, 'residue': 3}
+Totals {'bounds': 1, 'leaf': 20, 'present': 26, 'residue': 7}
+Profiles remaining 12
+1,20,20,22,22,22,23 exact lower 62 parity packing upper 48 arithmetic cases 24
+Profiles remaining 11
+Excluded 1,19,20,21,23,23,23 {'gram': 141, 'integer': 472, 'leaf': 573, 'present': 287, 'residue': 46}
+Profiles remaining 10
+Excluded 1,19,19,20,20,22,22 {'gram': 1, 'leaf': 19, 'present': 20, 'residue': 1}
+Profiles remaining 9
+0,18,20,20,20,23,23 types 32 tested 5797 triplecuts 298 forced-distinct 4
+0,19,19,20,20,23,23 types 33 tested 6480 triplecuts 116 forced-distinct 9
+0,19,20,23,23,23,23 types 35 tested 6501 triplecuts 457 forced-distinct 0
+0,20,20,22,23,23,23 types 31 tested 5059 triplecuts 227 forced-distinct 2
+1,17,19,20,20,23,23 types 59 tested 31062 triplecuts 2016 forced-distinct 0
+1,17,20,23,23,23,23 types 36 tested 7368 triplecuts 604 forced-distinct 0
+1,18,18,20,20,23,23 types 31 tested 5338 triplecuts 102 forced-distinct 11
+1,18,19,19,20,23,23 types 49 tested 18887 triplecuts 792 forced-distinct 8
+1,18,19,20,20,22,23 types 66 tested 43569 triplecuts 1980 forced-distinct 0
+1,18,19,23,23,23,23 types 36 tested 7338 triplecuts 701 forced-distinct 0
+1,18,20,20,20,22,22 types 29 tested 4495 triplecuts 105 forced-distinct 11
+1,18,20,22,23,23,23 types 43 tested 12584 triplecuts 1084 forced-distinct 0
+1,19,19,19,19,23,23 types 22 tested 1981 triplecuts 37 forced-distinct 0
+1,19,19,19,20,22,23 types 43 tested 13164 triplecuts 457 forced-distinct 0
+1,19,19,20,20,22,22 types 38 tested 9177 triplecuts 164 forced-distinct 0
+1,19,19,22,23,23,23 types 33 tested 5770 triplecuts 387 forced-distinct 1
+1,19,20,21,23,23,23 types 42 tested 11198 triplecuts 742 forced-distinct 0
+1,19,20,22,22,23,23 types 42 tested 11572 triplecuts 917 forced-distinct 0
+1,20,20,21,22,23,23 types 36 tested 7578 triplecuts 242 forced-distinct 0
+1,20,20,22,22,22,23 types 29 tested 4110 triplecuts 169 forced-distinct 0
+4,17,20,20,23,23 types 34 tested 5736 triplecuts 210 forced-distinct 3
+4,18,20,20,22,23 types 39 tested 9576 triplecuts 233 forced-distinct 5
+4,19,19,19,23,23 types 18 tested 973 triplecuts 14 forced-distinct 1
+4,19,19,20,22,23 types 37 tested 7912 triplecuts 177 forced-distinct 0
+4,19,20,20,22,22 types 33 tested 6302 triplecuts 93 forced-distinct 0
+4,19,22,23,23,23 types 18 tested 861 triplecuts 27 forced-distinct 0
+4,20,20,20,21,22 types 20 tested 1540 triplecuts 9 forced-distinct 2
+4,20,22,22,23,23 types 21 tested 1540 triplecuts 46 forced-distinct 0
+exact forbidden triples 12406 distinct-type triples 12035
+whole profiles excluded {'1,18,18,20,20,23,23': [[25, 37, 51]], '1,18,20,20,20,22,22': [[23, 27, 46]]}
+remaining profiles 26
+0,18,20,20,20,23,23 types 32 tested 5797 triplecuts 298 forced-distinct 4
+0,19,19,20,20,23,23 types 33 tested 6480 triplecuts 116 forced-distinct 9
+0,19,20,23,23,23,23 types 35 tested 6501 triplecuts 457 forced-distinct 0
+0,20,20,22,23,23,23 types 31 tested 5059 triplecuts 227 forced-distinct 2
+1,17,19,20,20,23,23 types 59 tested 31062 triplecuts 2016 forced-distinct 0
+1,17,20,23,23,23,23 types 36 tested 7368 triplecuts 604 forced-distinct 0
+1,18,18,20,20,23,23 types 31 tested 5338 triplecuts 102 forced-distinct 11
+1,18,19,19,20,23,23 types 49 tested 18887 triplecuts 792 forced-distinct 8
+1,18,19,20,20,22,23 types 66 tested 43569 triplecuts 1980 forced-distinct 0
+1,18,19,23,23,23,23 types 36 tested 7338 triplecuts 701 forced-distinct 0
+1,18,20,20,20,22,22 types 29 tested 4495 triplecuts 105 forced-distinct 11
+1,18,20,22,23,23,23 types 43 tested 12584 triplecuts 1084 forced-distinct 0
+1,19,19,19,19,23,23 types 22 tested 1981 triplecuts 37 forced-distinct 0
+1,19,19,19,20,22,23 types 43 tested 13164 triplecuts 457 forced-distinct 0
+1,19,19,20,20,22,22 types 38 tested 9177 triplecuts 164 forced-distinct 0
+1,19,19,22,23,23,23 types 33 tested 5770 triplecuts 387 forced-distinct 1
+1,19,20,21,23,23,23 types 42 tested 11198 triplecuts 742 forced-distinct 0
+1,19,20,22,22,23,23 types 42 tested 11572 triplecuts 917 forced-distinct 0
+1,20,20,21,22,23,23 types 36 tested 7578 triplecuts 242 forced-distinct 0
+1,20,20,22,22,22,23 types 29 tested 4110 triplecuts 169 forced-distinct 0
+4,17,20,20,23,23 types 34 tested 5736 triplecuts 210 forced-distinct 3
+4,18,20,20,22,23 types 39 tested 9576 triplecuts 233 forced-distinct 5
+4,19,19,19,23,23 types 18 tested 973 triplecuts 14 forced-distinct 1
+4,19,19,20,22,23 types 37 tested 7912 triplecuts 177 forced-distinct 0
+4,19,20,20,22,22 types 33 tested 6302 triplecuts 93 forced-distinct 0
+4,19,22,23,23,23 types 18 tested 861 triplecuts 27 forced-distinct 0
+4,20,20,20,21,22 types 20 tested 1540 triplecuts 9 forced-distinct 2
+4,20,22,22,23,23 types 21 tested 1540 triplecuts 46 forced-distinct 0
+exact forbidden triples 12406 distinct-type triples 12035
+whole profiles excluded {'1,18,18,20,20,23,23': [[25, 37, 51]], '1,18,20,20,20,22,22': [[23, 27, 46]]}
+remaining profiles 26
+0,18,20,20,20,23,23 17 False {'bounds': 5, 'leaf': 12} [49, 47]
+0,19,19,20,20,23,23 21 False {'bounds': 7, 'leaf': 14} [53, 51]
+0,19,20,23,23,23,23 5 False {'bounds': 1, 'leaf': 3, 'residue': 1} [39, 39]
+0,20,20,22,23,23,23 7 False {'bounds': 1, 'leaf': 4, 'residue': 2} [37, 36]
+1,17,19,20,20,23,23 16 False {'leaf': 14, 'residue': 2} [77, 75]
+1,17,20,23,23,23,23 8 False {'bounds': 1, 'leaf': 5, 'residue': 2} [43, 43]
+1,18,18,20,20,23,23 26 False {'bounds': 7, 'leaf': 19} [54, 52]
+1,18,19,19,20,23,23 24 False {'bounds': 2, 'leaf': 21, 'residue': 1} [72, 71]
+1,18,19,20,20,22,23 22 False {'leaf': 12, 'residue': 10} [89, 88]
+1,18,19,23,23,23,23 5 False {'bounds': 1, 'leaf': 4} [40, 40]
+1,18,20,20,20,22,22 24 False {'bounds': 6, 'leaf': 18} [49, 48]
+1,18,20,22,23,23,23 9 False {'bounds': 1, 'leaf': 5, 'residue': 3} [51, 51]
+1,19,19,19,19,23,23 13 False {'bounds': 1, 'leaf': 12} [33, 32]
+1,19,19,19,20,22,23 17 False {'bounds': 1, 'leaf': 9, 'residue': 7} [59, 59]
+1,19,19,20,20,22,22 15 False {'leaf': 15} [54, 53]
+1,19,19,22,23,23,23 6 False {'leaf': 4, 'residue': 2} [37, 37]
+1,19,20,21,23,23,23 8 False {'leaf': 7, 'residue': 1} [49, 49]
+1,19,20,22,22,23,23 7 False {'leaf': 6, 'residue': 1} [49, 49]
+1,20,20,21,22,23,23 13 False {'bounds': 1, 'leaf': 7, 'residue': 5} [49, 48]
+1,20,20,22,22,22,23 9 False {'bounds': 1, 'leaf': 7, 'residue': 1} [38, 37]
+4,17,20,20,23,23 9 False {'bounds': 1, 'leaf': 7, 'residue': 1} [43, 41]
+4,18,20,20,22,23 13 False {'bounds': 1, 'leaf': 2, 'residue': 10} [51, 50]
+4,19,19,19,23,23 7 False {'bounds': 1, 'leaf': 6} [23, 22]
+4,19,19,20,22,23 15 False {'bounds': 1, 'leaf': 4, 'residue': 10} [50, 50]
+4,19,20,20,22,22 7 False {'leaf': 7} [41, 40]
+4,19,22,23,23,23 13 False {'leaf': 11, 'residue': 2} [28, 27]
+4,20,20,20,21,22 18 False {'leaf': 15, 'residue': 3} [32, 31]
+4,20,22,22,23,23 11 False {'bounds': 2, 'leaf': 7, 'residue': 2} [30, 29]
+Totals {'bounds': 42, 'closed': 0, 'leaf': 257, 'probes': 365, 'residue': 66}
+Residual profiles 28
+Target 4,19,22,23,23,23 rules 13 leaves {'bounds': 5, 'leaf': 4, 'residue': 5} types [28, 27]
+Remaining profiles 25
+Anchored caps 82 pair exclusions 563
+0,18,20,20,20,23,23 probes 18 closed False leaves {'bounds': 4, 'leaf': 13, 'residue': 1}
+0,19,19,20,20,23,23 probes 15 closed True leaves {'leaf': 9, 'residue': 7}
+0,19,20,23,23,23,23 probes 2 closed False leaves {'leaf': 2}
+0,20,20,22,23,23,23 probes 4 closed False leaves {'bounds': 2, 'leaf': 2}
+1,18,19,19,20,23,23 probes 13 closed False leaves {'bounds': 8, 'leaf': 5}
+1,18,19,23,23,23,23 probes 1 closed False leaves {'leaf': 1}
+1,18,20,22,23,23,23 probes 1 closed False leaves {'leaf': 1}
+1,19,19,19,20,22,23 probes 5 closed False leaves {'residue': 5}
+1,19,19,22,23,23,23 probes 6 closed False leaves {'bounds': 1, 'leaf': 4, 'residue': 1}
+1,19,20,21,23,23,23 probes 1 closed False leaves {'leaf': 1}
+1,20,20,21,22,23,23 probes 9 closed False leaves {'leaf': 7, 'residue': 2}
+4,17,20,20,23,23 probes 7 closed False leaves {'bounds': 3, 'leaf': 3, 'residue': 1}
+4,18,20,20,22,23 probes 10 closed False leaves {'bounds': 5, 'leaf': 3, 'residue': 2}
+4,19,19,20,22,23 probes 4 closed False leaves {'leaf': 1, 'residue': 3}
+4,20,20,20,21,22 probes 1 closed False leaves {'leaf': 1}
+4,20,22,22,23,23 probes 2 closed False leaves {'leaf': 1, 'residue': 1}
+Newly excluded ['0,19,19,20,20,23,23'] remaining 24
+Certified filtered dots and bits {'bits': 1214, 'dots': 1537, 'incompatible': 587}
+Direct closures ['0,18,20,20,20,23,23']
+0,18,20,20,20,23,23 probes 0 closed True leaves {'bounds': 1}
+0,19,20,23,23,23,23 probes 1 closed False leaves {'leaf': 1}
+0,20,20,22,23,23,23 probes 4 closed False leaves {'leaf': 4}
+1,18,19,19,20,23,23 probes 1 closed False leaves {'leaf': 1}
+1,18,19,23,23,23,23 probes 1 closed False leaves {'leaf': 1}
+1,19,19,22,23,23,23 probes 2 closed False leaves {'leaf': 2}
+1,20,20,21,22,23,23 probes 24 closed False leaves {'bounds': 1, 'leaf': 22, 'residue': 1}
+4,17,20,20,23,23 probes 1 closed False leaves {'leaf': 1}
+4,18,20,20,22,23 probes 22 closed True leaves {'leaf': 23}
+4,20,20,20,21,22 probes 0 closed True leaves {'leaf': 1}
+Newly excluded ['0,18,20,20,20,23,23', '4,18,20,20,22,23', '4,20,20,20,21,22'] remaining 21
+Target 1,20,20,21,22,23,23 incompatible mandatory types [4, 6, 11, 15, 28, 36, 40]
+Remaining profiles 20
+{'fixed-dot': 23, 'multiplicity Gram': 26, 'multiplicity sum': 38, 'triple': 73}
+No complete profile excluded; remaining 20
+0,19,20,23,23,23,23 32 [(('lo', 'leaf'), 1), (('up', 'leaf'), 31)]
+0,20,20,22,23,23,23 26 [(('lo', 'leaf'), 3), (('up', 'leaf'), 23)]
+1,17,19,20,20,23,23 57 [(('up', 'bounds'), 1), (('up', 'leaf'), 56)]
+1,17,20,23,23,23,23 34 [(('lo', 'leaf'), 1), (('up', 'leaf'), 33)]
+1,18,19,19,20,23,23 38 [(('lo', 'leaf'), 3), (('up', 'leaf'), 35)]
+1,18,19,20,20,22,23 64 [(('up', 'bounds'), 1), (('up', 'leaf'), 63)]
+1,18,19,23,23,23,23 33 [(('lo', 'leaf'), 1), (('up', 'leaf'), 32)]
+1,18,20,22,23,23,23 40 [(('lo', 'leaf'), 1), (('up', 'leaf'), 39)]
+1,19,19,19,19,23,23 24 [(('lo', 'leaf'), 3), (('up', 'leaf'), 21)]
+1,19,19,19,20,22,23 39 [(('lo', 'leaf'), 1), (('up', 'leaf'), 38)]
+1,19,19,20,20,22,22 37 [(('up', 'bounds'), 1), (('up', 'leaf'), 36)]
+1,19,19,22,23,23,23 25 [(('lo', 'leaf'), 3), (('up', 'leaf'), 22)]
+1,19,20,21,23,23,23 39 [(('lo', 'leaf'), 1), (('up', 'leaf'), 38)]
+1,19,20,22,22,23,23 39 [(('up', 'leaf'), 39)]
+1,20,20,22,22,22,23 27 [(('lo', 'leaf'), 1), (('up', 'leaf'), 26)]
+4,17,20,20,23,23 27 [(('lo', 'leaf'), 2), (('up', 'leaf'), 25)]
+4,19,19,19,23,23 20 [(('lo', 'leaf'), 3), (('up', 'leaf'), 17)]
+4,19,19,20,22,23 33 [(('lo', 'leaf'), 2), (('up', 'bounds'), 1), (('up', 'leaf'), 30)]
+4,19,20,20,22,22 32 [(('up', 'leaf'), 32)]
+4,20,22,22,23,23 20 [(('lo', 'leaf'), 3), (('up', 'leaf'), 17)]
+Exact frequency bounds 686 remaining profiles 20
+1,18,19,19,20,23,23 type 52 lower 45 occupied stars 2 upper 36
+1,19,19,19,19,23,23 type 27 lower 71 occupied stars 3 upper 54
+1,19,19,19,20,22,23 type 45 lower 56 occupied stars 3 upper 54
+4,19,19,19,23,23 type 16 lower 57 occupied stars 3 upper 54
+4,19,19,20,22,23 type 34 lower 41 occupied stars 2 upper 36
+4,17,20,20,23,23 heavy type lower 29 single-star cap 26 remaining common squared norm 5/24
+Profiles remaining 14
+Excluded 1,17,19,20,20,23,23 {'leaf': 15, 'present': 18, 'residue': 4}
+Excluded 1,18,19,20,20,22,23 {'bounds': 1, 'leaf': 5, 'present': 8, 'residue': 3}
+Totals {'bounds': 1, 'leaf': 20, 'present': 26, 'residue': 7}
+Profiles remaining 12
+1,20,20,22,22,22,23 exact lower 62 parity packing upper 48 arithmetic cases 24
+Profiles remaining 11
+C6 sign-code inequalities 18 extra count bounds {'lo': 5, 'up': 18}
+Profiles remaining 11
+Pure-type caps 37 implied count bounds [(('lo', 'leaf'), 1), (('up', 'bounds'), 3), (('up', 'leaf'), 20)]
+Profiles remaining 9
