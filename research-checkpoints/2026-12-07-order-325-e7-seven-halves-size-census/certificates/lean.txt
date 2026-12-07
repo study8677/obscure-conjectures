@@ -1,0 +1,2 @@
+'traceArithmetic' does not depend on any axioms
+'hubPrivateLeavesImpossible' depends on axioms: [propext, Quot.sound]
