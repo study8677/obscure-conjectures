@@ -1,0 +1,2 @@
+(1, 19, 20, 22, 22, 23, 23) outside common cost 373/420 pair would require 116 certified cap 86 exact margin 21921231/98000
+(1, 20, 20, 22, 22, 22, 23) outside common cost 92/105 pair would require 144 certified cap 98 exact margin 3085203/6125

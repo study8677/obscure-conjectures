@@ -1,4 +1,4 @@
-# At least three non-star complete bipartite bases plus cocktails
+# At least two non-star complete bipartite bases plus cocktails
 
 In the order-325 degree-36/37 row, suppose every high
 component comes from a complete bipartite base or
@@ -51,10 +51,10 @@ types. Identical components are grouped, but the possible
 nonzero slots are enumerated with their multiplicities.
 
 The checker generates every retained low type. In each
-of the 121 profiles the integer-weight witness has
+of the 635 profiles the integer-weight witness has
 nonnegative coefficients on lower-bound rows, evaluates
 nonpositively on every type, and gives a strictly positive
 value on the graph-wide necessary totals. This gives an
 exact separation proof for the entire stated subfamily.
-Packings with fewer non-star complete bases or with
+Packings with zero or one non-star complete base or with
 other component forms are outside this checkpoint.

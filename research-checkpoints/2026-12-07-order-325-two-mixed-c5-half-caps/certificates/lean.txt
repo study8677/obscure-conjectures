@@ -1,0 +1,2 @@
+'pairingDemand' does not depend on any axioms
+'capsContradictPairing' does not depend on any axioms
