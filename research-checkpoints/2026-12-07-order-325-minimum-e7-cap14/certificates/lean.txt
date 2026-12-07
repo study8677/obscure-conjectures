@@ -1,0 +1,2 @@
+'E7ScalarExtensionArithmetic.budgets' depends on axioms: [propext, Quot.sound]
+'E7ScalarExtensionArithmetic.cases' does not depend on any axioms
