@@ -1,0 +1,2 @@
+{'input': 543, 'excluded': 21, 'exclusions_by_smaller_side': {'3': 3, '4': 4, '5': 14}, 'remaining': 522, 'remaining_sha256': '81654c88d4148adc005bb4302fe4adc13d010d4ab73944e43c9cb46cf3820f6a'}
+PASS: tight weighted incidence tests for one or two positive sites

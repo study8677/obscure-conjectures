@@ -1,0 +1,12 @@
+{
+  "input": 543,
+  "input_sha256": "c63747b992bc6649955027f574cd2b9e9a1bae3985b9a17d0d4dba2eb5f47529",
+  "excluded": 21,
+  "exclusions_by_smaller_side": {
+    "3": 3,
+    "4": 4,
+    "5": 14
+  },
+  "remaining": 522,
+  "remaining_sha256": "81654c88d4148adc005bb4302fe4adc13d010d4ab73944e43c9cb46cf3820f6a"
+}
