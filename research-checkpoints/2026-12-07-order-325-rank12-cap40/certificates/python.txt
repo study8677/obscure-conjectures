@@ -1,0 +1,2 @@
+dense_cases=71854 max_t=4 leaf_cases=1960 max_leaf_t=1
+sparse={12: 2, 14: 2, 16: 4, 18: 7}

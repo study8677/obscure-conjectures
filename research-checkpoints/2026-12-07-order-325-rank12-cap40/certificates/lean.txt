@@ -1,0 +1,4 @@
+'RankTwelveCap.chooseTwo' does not depend on any axioms
+'RankTwelveCap.dense' depends on axioms: [propext, Quot.sound]
+'RankTwelveCap.denseWithLeaf' depends on axioms: [propext, Quot.sound]
+'RankTwelveCap.sparse' depends on axioms: [propext, Quot.sound]
