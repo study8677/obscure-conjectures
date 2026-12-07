@@ -1,0 +1,2 @@
+126 32 5376 5364 278
+All projected bit columns of squared norm at most 3 satisfy q >= s.

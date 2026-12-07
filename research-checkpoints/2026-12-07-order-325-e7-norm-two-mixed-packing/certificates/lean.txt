@@ -1,0 +1,3 @@
+'traceRatio' does not depend on any axioms
+'traceValues' does not depend on any axioms
+'e7TraceAndPacking' does not depend on any axioms
