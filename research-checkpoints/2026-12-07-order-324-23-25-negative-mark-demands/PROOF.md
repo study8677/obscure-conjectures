@@ -1,0 +1,11 @@
+# Negative gauge demand must be supplied by every neighbor
+
+Use the usual gauge support limit L, either four or five. At a site of degree e and weighted level h, at least max(0,e−h) lows must mark that site negatively, since each positive mark adds one and each negative mark subtracts one from its degree. Each such negative mark requires positive marks at all of its neighbors.
+
+If a site on the other side has degree d≥L, it cannot be marked negatively: a negative mark there requires its d positive neighbors and its own mark, beyond the support limit. It is therefore positively marked exactly k−d times, where k is its side's weighted level. Each of those lows can carry at most L−1 marks elsewhere, so the sum of negative demands at its neighbors cannot exceed (L−1)(k−d). Bound the sum from below by taking the d cheapest opposite positions in the feasible degree histogram that are compatible in the weighted degree-pair table. Sum the same credits over all sites of degree at least L. A right site of degree e has at least e minus the number of compatible smaller-degree sites as its neighbors among the credited sites, truncated at zero. Multiply this by its negative-mark demand and sum to get the aggregate demand check. Both tests apply symmetrically. Restore reserved leaves to the original opposite histogram for this calculation; they are real sites and the test is not on the reduced incidence network.
+
+## Full-support negatives cannot repeat
+
+If a site has degree L−1, a negative mark there uses the full support of one negative and all L−1 neighbors positive. Its alternating signed sum has magnitude L. Two distinct such lows sharing j identical raw signed marks have projected dot product j−L²/v and residual dot product at least minus their residual energy cap 4−L+L²/v. The resulting lower bound is j+L−4−2L²/v. For L=4 and v≥26, or L=5 and v≥20, this is strictly greater than one when j≥L−1. Therefore one site of degree L−1 cannot be negatively marked twice. Moreover, when its entire opposite side has L−1 sites, at most one such site on its own side can receive a negative mark: any two would share that full neighbor set in their raw gauges.
+
+The exact histogram search applies these restrictions to the existing candidate list and checks the output digest. It does not claim realizability for profiles that pass.
