@@ -1,0 +1,6 @@
+{'input': 6410, 'excluded': 1105, 'remaining': 5305, 'partitions_examined': 136454, 'exclusions_by_smaller_side': {'10': 239, '11': 198, '4': 6, '5': 192, '6': 113, '7': 89, '8': 74, '9': 194}, 'remaining_sha256': 'ff6a9daee9756324dc348d00172d639bda68231fba80cb2c0f0728ab333af7dd'}
+PASS: exact degree-partition neighbor-capacity screen
+{'input': 5305, 'excluded': 181, 'remaining': 5124, 'exclusions_by_smaller_side': {'5': 153, '6': 21, '7': 7}, 'remaining_sha256': '2cf5a6129880536398ff3174b439932c8f7a3c8ca16616da22abfca9e1138db2'}
+PASS: degree eight supplies an extra positive host mode
+{'input': 5124, 'excluded': 84, 'remaining': 5040, 'exclusions_by_smaller_side': {'10': 58, '11': 20, '9': 6}, 'fully_eliminated_smaller_sides_this_step': [9], 'remaining_sha256': '444b878f8d368bdff3c304d5c9a549c977e387a2f296aa762cd2f84ca95c372b'}
+PASS: joint degree histograms exclude all nine-site-side profiles

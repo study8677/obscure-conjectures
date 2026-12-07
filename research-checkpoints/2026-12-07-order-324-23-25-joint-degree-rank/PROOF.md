@@ -1,0 +1,13 @@
+# Use one distribution of opposite degrees for every capacity and mode test
+
+Start with the survivors of the [additional degree-eight mode screen](../2026-12-07-order-324-23-25-eight-site-positive-mode). Re-enumerate the degree lists on the smaller side and the weighted triangle admissibility of opposite degrees as in the [capacity screen](../2026-12-07-order-324-23-25-neighbor-capacity/PROOF.md).
+
+For a given smaller-side list and available opposite degrees, branch exactly on the number of sites of each opposite degree, highest degree first. At each node, track remaining mass and total degree. Counts need only range between the necessary integer bounds obtained by putting all remaining sites at the minimum or at the new maximum remaining degree. The remaining required capacity for each selected union of smaller-side degree types is reduced by the contribution of already fixed counts. If no real distribution of the residual mass and degree can satisfy even one such requirement, use the same two-point bound as in the capacity screen to prune safely. The leaves required by smaller-side critical sites add a linear lower bound on the count of opposite degree-one sites. At a terminal histogram every capacity cut must be passed by the very same integer distribution.
+
+The [generalized degree-nine rank argument](../2026-12-07-order-324-23-25-four-side-complete-shapes/PROOF.md) is necessary in either orientation. Let H count the omitted opposite sites (degrees at least nine), and let X be their actual excess, the sum of their degrees minus one per omitted site. For the selected side, j sites have degree at least ten and q have degree nine. With r the incidence rank on the retained columns, the positive mode count p satisfies p≥j+r. Each of the q−r nonbasis rows has at least max(0,9−H) entries in retained columns, and each entry consumes one retained excess because the column also has an entry of a basis row. Thus
+[
+(N-b)-Xgemax(0,j+q-p)max(0,9-H).
+]
+When q>0 and H<9, some retained row is nonzero and p>j. Unlike the earlier bound, now both degree lists are fixed, so H and X are known exactly, and both orientations can be checked. The count of degrees at least ten also cannot already exceed p at an intermediate node.
+
+Every real host yields an integer histogram passing all these necessities. A tuple is rejected only if the search fails for every smaller-side partition and every compatible opposite histogram. Exact flow realization, connectedness beyond the earlier restrictions, and the full spectrum are not asserted for any survivor. The checker eliminates the six last profiles with smaller side nine, in addition to exclusions at sizes ten and eleven. It makes no claim that the spectral row is impossible.

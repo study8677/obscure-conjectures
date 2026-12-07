@@ -1,0 +1,11 @@
+{
+  "input": 5305,
+  "excluded": 181,
+  "remaining": 5124,
+  "exclusions_by_smaller_side": {
+    "5": 153,
+    "6": 21,
+    "7": 7
+  },
+  "remaining_sha256": "2cf5a6129880536398ff3174b439932c8f7a3c8ca16616da22abfca9e1138db2"
+}
