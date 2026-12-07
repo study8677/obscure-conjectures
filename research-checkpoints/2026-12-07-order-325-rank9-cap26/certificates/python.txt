@@ -1,0 +1,5 @@
+missing=6 L=32 Nshapes=66 triangle_upper_minus_required=[-38, -20]
+missing=6 L=36 Nshapes=66 triangle_upper_minus_required=[-38, -44]
+missing=8 L=32 Nshapes=1188 triangle_upper_minus_required=[-12, -4]
+missing=8 L=36 Nshapes=1188 triangle_upper_minus_required=[-4, -20]
+ordinary-coordinate budget gaps verified

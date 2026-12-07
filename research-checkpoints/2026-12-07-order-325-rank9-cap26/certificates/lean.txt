@@ -1,0 +1,4 @@
+'RankNineDense.row36' depends on axioms: [propext, Quot.sound]
+'RankNineDense.row32triple' depends on axioms: [propext, Quot.sound]
+'RankNineDense.row32rest' depends on axioms: [propext, Quot.sound]
+'RankNineDense.evenCap' depends on axioms: [propext, Quot.sound]
