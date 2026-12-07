@@ -1,0 +1,7 @@
+'ComponentCapArithmetic.wedges' does not depend on any axioms
+'ComponentCapArithmetic.check' does not depend on any axioms
+'ComponentCapArithmetic.oddBaseCaps' does not depend on any axioms
+'ComponentCapArithmetic.residualCases' does not depend on any axioms
+'ComponentCapArithmetic.fifteenEdgeCaps' does not depend on any axioms
+'ComponentCapArithmetic.twinAug' depends on axioms: [propext, Quot.sound]
+'ComponentCapArithmetic.starEquality' does not depend on any axioms
