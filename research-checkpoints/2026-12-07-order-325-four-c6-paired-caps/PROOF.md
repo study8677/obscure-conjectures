@@ -1,0 +1,66 @@
+# Four-C₆ paired bounds and cross-component pure nonedges
+
+Keep the degree-36/37 order-325 row and the profile labels of the [count model](../2026-12-07-order-325-integer-type-count-bounds/README.md). In each of the three listed profiles a C₆ half has either exactly the six single-petal marks of one C₆ (pure) or those six plus one mark on the complete bipartite base (paired). Each C₆ requires at least 28 halves by the [petal frame inequality](../2026-12-07-order-325-tight-c6-cross-nonedges/PROOF.md). The type counts, though necessary for realizability, are not themselves a graph.
+
+## Aggregate paired-half bounds
+
+Starting from the exact count model, include the [six-sign code rows](../2026-12-07-order-325-six-sign-code-bounds/PROOF.md) and the [small-base caps](../2026-12-07-order-325-small-base-packing-bounds/PROOF.md). For each profile add the inequality that the number of paired halves is at least the threshold below. The replay substitutes the certified lower bounds and expresses the remaining system by columns (B_i) with nonnegative counts and right hand side (z). Equation multipliers are unrestricted and greater-than inequality multipliers must be nonnegative. Each stored integer multiplier vector (w) has (wB_ile 0) for every column and (wz>0), an exact contradiction.
+
+| Profile | Impossible lower bound | Minimum pure total |
+|---|---:|---:|
+| 0,19,20,23,23,23,23 | 79 | 34 |
+| 1,17,20,23,23,23,23 | 83 | 30 |
+| 1,18,19,23,23,23,23 | 83 | 30 |
+
+If at most one C₆ hosted pure halves, the other three would already require at least 84 paired halves. Thus at least two C₆ components host pure halves.
+
+## Foreign pure neighbors and a required cross-component nonedge
+
+Pure exterior vectors have squared norm (5/4) and charge (1/2). Between different sources their exterior dot is the low-low adjacency bit. Fix a pure half and two of its pure neighbors in a common foreign C₆. Both neighbors have exterior dot one with the anchor. Orthogonal projection off that anchor and Cauchy give mutual exterior dot at least (2/(5/4)-5/4=7/20). The projected high dot of the pair, from its two six-bit words at Hamming distance (j), is ((7-2j)/4). The full dot is a bit. The feasible distances are therefore 3 through 6; distances 3 or 4 force adjacency, and 5 or 6 force a nonedge. Replaying the maximum clique search in the six-cube with adjacency defined by distance at least three gives maximum 8. Pinning one word to zero loses no cases since XOR by a fixed word preserves every pair distance. Each recursion branch removes the first candidate and intersects the remaining candidates with its neighborhood; the size bound only prunes branches unable to beat an already found clique.
+
+Suppose all cross-source pure pairs were adjacent. In each nonempty source, all pairs have a common foreign pure neighbor, so the preceding within-source pair restrictions apply. A word cannot have two others at distance at least five: both would be within distance one of its antipode and hence within distance two of one another. The induced pure graph would therefore be a complete graph minus a matching. With at least 30 pure vertices, each pure vertex would have at least 28 pure neighbors, giving at least (inom{28}{2}-14=364) triangles at that vertex. But a low with six high neighbors has exactly ((684+6)/2=345) triangles by the [order-325 local identity](../2026-12-07-order-325-bit-conditioned-overlap/PROOF.md). Hence some cross-source pure pair is a nonedge.
+
+## Negative relative parity cannot use such a nonedge in the K₂,₈ cases
+
+Orient paired exterior directions by the side of their base mark, positive for the large side. By [the earlier dot enumeration](../2026-12-07-order-325-six-sign-code-bounds/PROOF.md), their squared norm on a base of size (v) is (1/4+1/v), charge (1/2-2/v), and cross-source dot (1/v). A pure half has dot zero with paired directions from foreign sources and dot (+1/4) or (-1/4) with an oriented paired direction from its own source.
+
+Consider a cross-source pure nonedge and suppose one of its pure endpoints has the negative sign relative to a paired direction in its own source. If the other pure endpoint also has a paired direction in its own source, take those two paired directions. Otherwise take a paired direction from any other source, if available. The two pure exterior directions are orthogonal. Write (G) for the Gram matrix of these four directions and (c) for their charges. The squared common-direction budget must be at least (c^T G^{-1}c), the squared norm of the common direction's projection on their span. For (v=10), the exact lower bounds for negative/positive, negative/negative, and negative/no own direction are (19/20,6/5,97/95), respectively. All exceed the exterior budgets in the remaining K₂,₈ cases. Accordingly, **if at least two paired sources occur**, a negative-relative pure half is adjacent to every pure half from any other source, so every other source hosts at most eight pure halves. This last condition is not asserted for K₂,₆.
+
+## The two four-C₆ K₂,₈ profiles must have all four sources paired
+
+We already know at least two sources contain pure halves. In any source, pure words are distinct: at distance zero the only exterior dot allowed by its diagonal is (-3/4), whereas equal charge (1/2) and (R<1) force the dot to be strictly greater than (-3/4). Within a fixed ordinary parity, the possible exterior dots are therefore (1/4) and (5/4). The latter identifies equal exterior vectors, and those words have pairwise distances at least four. An equal-vector class has at most four words. Indeed five words at distance at least four would give total pairwise distance at least 40, but six coordinates contribute at most (6lfloor25/4
+floor=36). Thus (k) distinct exterior directions selected in one parity give exterior Gram matrix (I+(1/4)J) and charge vector ((1/2)mathbf{1}), hence common squared norm at least (k/(k+4)).
+
+If there are no paired sources, four sources demand at least 112 pure halves, exceeding each established type cap. If there are (n) paired sources, their oriented representatives span common squared norm (n(3/10)^2/(1/4+n/10)). They are orthogonal to all pure vectors in the unpaired sources. Check the following three cases:
+
+- (n=1): choose two pure vertices in distinct unpaired sources and nonadjacent across them, using the foreign degree cap of eight. A third unpaired source has at least (28-16=12) vertices nonadjacent to both. At least six use one parity, hence two have distinct exterior vectors. The four chosen pure directions and the paired representative require at least (2/5+1/3+9/35>781/840).
+- (n=2): choose one pure vertex in an unpaired source. In the other unpaired source at least (28-8=20) are nonadjacent to it, and some fixed parity contains two distinct exterior directions. The total energy is at least (1/5+1/3+2/5>781/840).
+- (n=3): the sole unpaired source has at least 28 pure halves. At least fourteen have one parity and thus give four distinct directions. The total energy is at least (1/2+27/55>781/840).
+
+Therefore (n=4) in both profiles.
+
+## Remaining four-source configuration in the K₂,₈ profiles
+
+A pure vertex of negative relative parity cannot coexist with a positive-relative pure vertex in a different source: the four-paired-anchor Gram test requires (151/140) if the two are nonadjacent and (23/20) if adjacent. Two negative-relative pure vertices in different sources cannot be nonadjacent (the bound is (44/35)). If a negative-relative pure vertex occurred, every other nonempty pure source would therefore consist of negative-relative vertices. Because there are at least two nonempty pure sources, this also forces all pure vertices in the first source to have negative relative parity. All cross-source pure pairs would be edges, which was ruled out above. Thus the pure vertices in each source all have positive relative parity and use a single ordinary word parity.
+
+Project off the span of the four oriented paired representatives. Their Gram matrix is ((1/4)I+(1/10)J) with inverse (4I-(8/13)J). A pure vertex has dot (1/4) only with its own paired representative. In the orthogonal complement, each pure exterior squared norm is (d=5/4-(4-8/13)/16), and a foreign adjacency forces dot (x=1+(8/13)/16). If two pure vertices in one source neighbor a common foreign pure vertex, their mutual original exterior dot is at least (2x^2/d-d+(4-8/13)/16>1/4). Their common parity then forces identical exterior vectors. Thus between any two sources, the adjacency graph on pure exterior classes is a partial matching. A class has size at most four, so a pure vertex has at most four pure neighbors in every foreign source in this case.
+
+Neither of the following is possible: two distinct same-source classes with no adjacency to a pure class in a second source, or three classes from three distinct sources with no mutual adjacency. In each case the three classes together with the four paired representatives require common energy (138/145>781/840), by the exact Gram test. If any pure source had at least nine vertices, fixing a foreign pure vertex would leave at least five nonneighbors in that source, hence two distinct same-source classes, a contradiction. So each source has at most eight pure vertices. With at least 30 in total, all four sources have at least six pure vertices and hence at least two classes. If one source had at least three classes, choose nonadjacent classes from two other sources, then a class in that source avoiding both, since each foreign class matches at most one. This too is impossible. Each source consequently has exactly two pure classes. For any three sources, absence of an independent transversal on the two classes per source forces the partial matchings to be perfect and consistent: the verifier enumerates all seven partial matchings between two pairs, and checks this for all triples. Label the two classes in one source and carry the labels along its three perfect matchings. Consistency on triples forces the same labels to match for every pair.
+
+The next section excludes this rigid pattern.
+
+## Screening types with no C₆ marks inside the rigid pattern
+
+In each source the (h) pure and (l) large-side paired words share one parity. The six distance-five neighbors of each of the (s) small-side paired words cannot be pure or large-side paired; any such neighbor is counted at most twice (at most one occurrence per small-side site). Thus (h+l+3sle32). Since (h+l+sge28) and (hle8), this gives (sle2) and (lge18). For one large-side site, the paired words have fixed parity and distance at least four, so there are at most four per site as above. At least five different large-side sites occur in each source.
+
+Write (u_i) for the four oriented paired directions and (r_i^+,r_i^-) for the two pure directions in source (i), with consistently matched labels. Across sources the pure dots are one for matching labels, zero otherwise. Within a source the distinct same-parity pure dots are (1/4). It follows that (D=r_i^+-r_i^-) is independent of (i): all such differences have squared norm two and mutual dot two. Also (A=(r_i^++r_i^-)/2-u_i) is independent of (i): each has squared norm (3/5) and their mutual dot is (3/5). We have (Dperp A,u_i), (Acdot u_i=-1/10), and their common charges are zero and (1/5), respectively. The resulting span uses (29/35) of common squared norm. Explicitly the paired span uses (36/65); the squared norm and charge of (A) residual to that span are (7/13) and (5/13).
+
+For a low exterior vector (w) with no C₆ marks, each (r_i^pmcdot w) is a bit. Enumerate (Delta=Dcdot win{-1,0,1}) and (y_i=u_icdot w). If (Delta
+e0), the mean pure bit is (1/2) in each source, else it is zero or one. For each source the value (y_i) must be possible against all of the at least five active large-side sites. For a mark of size (k) on the large side, the projected base dot at a site is its mark indicator minus (k/10); for a mark of size (k) on the small side it is (k/10) at every large-side site. Subtract the appropriate projected dot from the two possible low bits and retain only values compatible with both exterior norms and at least five sites. Each candidate (a=Acdot w) then satisfies (a+y_i) in the indicated pure mean set. Subtract the orthogonal projections on the paired span, the residual of (A), and (D), in that order. The remaining exterior charge squared is bounded above by the product of the remaining exterior squared norm and (R-29/35). Every step uses rational arithmetic.
+
+Enumerating these necessary conditions rules out 20 and 17 types without C₆ marks, respectively. That additional screen is not needed for the final contradiction below.
+
+
+## Final contradiction for both K₂,₈ profiles
+
+The word-count argument above gives (lge18) independently in each of the four sources, thus at least 72 large-side paired halves in total. The earlier [exact type-count certificates](../2026-12-07-order-325-integer-type-count-bounds/README.md) give at most 59 in both profiles; this verifier reconstructs and checks the caps on the specific large-side paired type. This excludes the two K₂,₈ component profiles, not the K₂,₆ profile or the complete order-325 spectral row.
