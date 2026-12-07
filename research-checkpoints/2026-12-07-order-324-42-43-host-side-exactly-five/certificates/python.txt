@@ -1,0 +1,2 @@
+20 four-side host triples: even, s >= 32, N >= 122, k <= 12 with at most two marks
+No four-side realization; smaller side exactly five

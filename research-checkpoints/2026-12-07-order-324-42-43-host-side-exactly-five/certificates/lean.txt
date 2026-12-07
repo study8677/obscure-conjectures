@@ -1,0 +1,4 @@
+'SideFourArithmetic.sideNorm' depends on axioms: [propext, Quot.sound]
+'SideFourArithmetic.noYMass' depends on axioms: [propext, Quot.sound]
+'SideFourArithmetic.twoSiteFloor' depends on axioms: [propext, Quot.sound]
+'SideFourArithmetic.residualNorm' does not depend on any axioms
