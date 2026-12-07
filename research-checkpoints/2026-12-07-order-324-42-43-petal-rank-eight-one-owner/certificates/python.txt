@@ -1,0 +1,6 @@
+rank ten: diagonal 93, distinct cap -3, size <=32
+rank 9 owners 1 : pairs 8 diagonal 385 distinct cap -15 size <= 26
+rank 5 owners 2 : pairs 8 diagonal 31 distinct cap -1 size <= 32
+rank 6 owners 2 : pairs 10 diagonal 31 distinct cap -1 size <= 32
+rank 7 owners 2 : pairs 10 diagonal 155 distinct cap -5 size <= 32
+rank 8 owners 2 : pairs 10 diagonal 465 distinct cap -15 size <= 32
