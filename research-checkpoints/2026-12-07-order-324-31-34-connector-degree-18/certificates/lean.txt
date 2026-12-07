@@ -1,0 +1,3 @@
+'ConnectorEighteenArithmetic.dots' does not depend on any axioms
+'ConnectorEighteenArithmetic.localBounds' does not depend on any axioms
+'ConnectorEighteenArithmetic.globalBounds' does not depend on any axioms
