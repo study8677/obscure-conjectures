@@ -1,0 +1,7 @@
+'LineRankArithmetic.spectral_rank' does not depend on any axioms
+'LineRankArithmetic.high_lower' depends on axioms: [propext, Quot.sound]
+'LineRankArithmetic.component_order' depends on axioms: [propext, Quot.sound]
+'LineRankArithmetic.ordinary_bound' depends on axioms: [propext, Quot.sound]
+'LineRankArithmetic.ordinary_with_petals_bound' depends on axioms: [propext, Quot.sound]
+'LineRankArithmetic.petal_bound' depends on axioms: [propext, Quot.sound]
+'LineRankArithmetic.final_degree_contradiction' depends on axioms: [propext, Quot.sound]
