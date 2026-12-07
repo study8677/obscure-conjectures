@@ -1,0 +1,2 @@
+{'input': 615, 'excluded': 8, 'shape_certificate_count': 24, 'remaining': 607, 'remaining_sha256': 'b0dcb2f91901a15c21c4ae7717d7b43b84ae93e9ea49130b178b8c21dcc3eb04'}
+PASS: split two-site orbit equality certificates
