@@ -1,0 +1,6 @@
+L=32 (e,q)=(20,17) upper=246
+L=36 (e,q)=(20,17) upper=324
+L=32 e=18 upper=242 required=253
+L=36 e=18 upper=313 required=351
+L=32 e=16 upper=249 required=252
+L=36 e=16 upper=326 required=350

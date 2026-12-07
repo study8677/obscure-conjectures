@@ -1,0 +1,3 @@
+'RankTenCap36.oddCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTenCap36.fourNegatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTenCap36.triangleGaps' does not depend on any axioms
