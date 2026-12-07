@@ -1,0 +1,2 @@
+matchings=3 incompatible_same_matching_pairs=1134
+pre_degree_check_caps={1: 40, 2: 38, 3: 34, 4: 32}; final=38
