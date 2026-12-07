@@ -1,0 +1,2 @@
+{'input': 6410, 'excluded': 1105, 'remaining': 5305, 'partitions_examined': 136454, 'exclusions_by_smaller_side': {'10': 239, '11': 198, '4': 6, '5': 192, '6': 113, '7': 89, '8': 74, '9': 194}, 'remaining_sha256': 'ff6a9daee9756324dc348d00172d639bda68231fba80cb2c0f0728ab333af7dd'}
+PASS: exact degree-partition neighbor-capacity screen

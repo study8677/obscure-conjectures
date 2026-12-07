@@ -1,0 +1,22 @@
+{
+  "input": 18747,
+  "prior_rank_removed": 7872,
+  "four_side_tested": 3926,
+  "four_side_new_exclusions": 2058,
+  "four_side_remaining": 1868,
+  "larger_side_new_exclusions": 39,
+  "remaining": 8778,
+  "remaining_by_smaller_side": {
+    "10": 842,
+    "11": 965,
+    "2": 92,
+    "3": 1009,
+    "4": 1868,
+    "5": 1467,
+    "6": 724,
+    "7": 717,
+    "8": 513,
+    "9": 581
+  },
+  "remaining_sha256": "eebbce293f97c2c777ec2bc9e490f300a9d223153999bdbca6777bbc765a3a14"
+}
