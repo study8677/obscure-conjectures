@@ -1,0 +1,3 @@
+'R6SideArithmetic.dcap' does not depend on any axioms
+'R6SideArithmetic.check' does not depend on any axioms
+'R6SideArithmetic.table' does not depend on any axioms
