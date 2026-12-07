@@ -1,0 +1,2 @@
+{'input': 607, 'excluded': 15, 'standard_profiles': 14, 'strengthened_profiles': 1, 'concrete_certificates': 5312, 'remaining': 592, 'remaining_sha256': '5ce19657f27ae619538b2cab648e78252c9437a379465d9ec3e490ac0d535bd9'}
+PASS: extension and strengthened three-site orbit certificates

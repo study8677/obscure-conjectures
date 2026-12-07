@@ -1,0 +1,22 @@
+{
+  "input": 607,
+  "input_sha256": "b0dcb2f91901a15c21c4ae7717d7b43b84ae93e9ea49130b178b8c21dcc3eb04",
+  "parts": [
+    "cert-00.b64",
+    "cert-01.b64",
+    "cert-02.b64",
+    "cert-03.b64",
+    "cert-04.b64",
+    "cert-05.b64",
+    "cert-06.b64",
+    "cert-07.b64",
+    "cert-08.b64"
+  ],
+  "certificate_sha256": "6cdb99ab6bc2f89f75652e2700d43c3010d8a14ed132f4d1050295e07a7aec3f",
+  "excluded": 15,
+  "standard_profiles": 14,
+  "strengthened_profiles": 1,
+  "concrete_certificates": 5312,
+  "remaining": 592,
+  "remaining_sha256": "5ce19657f27ae619538b2cab648e78252c9437a379465d9ec3e490ac0d535bd9"
+}
