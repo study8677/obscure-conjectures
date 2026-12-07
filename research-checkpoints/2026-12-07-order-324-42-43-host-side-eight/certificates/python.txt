@@ -1,0 +1,4 @@
+coarse (s,parity,N) [(26, 0, 188), (27, 0, 188), (28, 0, 188), (29, 0, 188), (30, 0, 188), (31, 0, 188), (32, 0, 188), (33, 0, 188), (34, 0, 188), (35, 0, 188), (36, 0, 188)]
+small-host Schur upper 1784/13
+unmarked trace budget and two three-site types checked
+residual trace at most 94; minimum 156

@@ -1,0 +1,6 @@
+'SideNineArithmetic.schur_small_hosts' does not depend on any axioms
+'SideNineArithmetic.small_side_trace' does not depend on any axioms
+'SideNineArithmetic.residual_integrality_bounds' does not depend on any axioms
+'SideNineArithmetic.mark_vectors' does not depend on any axioms
+'SideNineArithmetic.two_mark_vectors' does not depend on any axioms
+'SideNineArithmetic.trace_contradiction' depends on axioms: [propext, Quot.sound]
