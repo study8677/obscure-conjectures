@@ -1,0 +1,37 @@
+# Excluding orders 34 and 35 at ordinary nonbipartite rank 10
+
+Use the [rank-10 axis reduction](../2026-12-07-order-325-rank10-cap38/PROOF.md) and [cap of 35](../2026-12-07-order-325-rank10-cap35/PROOF.md). We retain the notation \(c(v)=\sqrt2\langle v,u\rangle\) and \(p=c(P)\in\{0,1\}\) on each half-residual axis. At most one axis of each kind occurs. Every one-ordinary-mark low marks its site positively (otherwise a base edge incident to that site gets dot \(-1\)); its axis coefficient on every such axis is either \(+1\) or \(-1\). When focusing on a single axis, a group of one-mark lows with a fixed site and sign has size at most four; at size four the residual sum off the ordinary span plus that axis is zero. Consequently a full group (size four) forbids any opposite-sign one-mark low at a different site: the average of its four dots with such a low would be \(-1/2\).
+
+## No charged axis
+
+There is only one uncharged axis. Fix a half low \(w\) and let \(J\) be its three ordinary negative sites, \(I\) its seven positive sites, \(e\) the base edges in \(I\), and \(q\) the cross count. For order \(m\) put \(t=21-e\) and \(r=21-q\), the respective missing counts. The high-neighbor parity makes \(e\) even. Since three negative sites have the same parity, \(q\) and \(m\) have that parity. Thus at order 34 the even base gives \(q\le18\), whereas at order 35 the odd base gives \(q\le21\); also \(e\le20\) in both.
+
+Let \(H\) count all half lows. All have three ordinary negatives. Two half lows of the same sign must have ordinary negative intersection of size zero or one, and opposite signs must have intersection of size one or two, as follows by adding their residual dot \(1/2\) or \(-1/2\) to their ordinary dot. Therefore each opposite-sign half relative to \(w\) uses at least two missing cross edges (it retains one or two sites from \(J\) and adds two or one from \(I\)). No cross edge can be reused among those half lows, because then their negative sets would intersect in at least two sites despite having the same sign as each other. This gives at most \(\lfloor r/2\rfloor\) opposite-sign half lows. For same-sign halves other than \(w\), either their three negatives in \(I\) use a triangle of missing edges or they retain one site of \(J\) and add two from \(I\). These mixed halves use disjoint pairs of cross misses, at most \(\lfloor r/2\rfloor\) such halves, and if \(t=1\) there can be at most one because the same new \(I\)-pair cannot occur twice. The wholly positive-site triples use disjoint triples of missing positive edges, at most \(\lfloor t/3\rfloor\). Thus in each case
+\[
+H\le 1+\lfloor r/2\rfloor+\lfloor t/3\rfloor+
+\begin{cases}
+\min(1,\lfloor r/2\rfloor)&t=1,\\
+\lfloor r/2\rfloor&t>1.
+\end{cases}
+\]
+The number \(H\) is odd: the vertex sum at an ordinary site is \(M/2\), and exactly the \(H\) half lows have half-integer coordinate there. At orders 34 and 35 the listed limits and \(m=e+q\) give \(H\le5\), as replayed.
+
+For each ordinary site \(i\), write \(g_i\) for its base degree, \(A_i\) for its count of one-mark lows of either sign, and \(\nu_i\) for the number of half lows negative at that site. An ordinary two-mark low with two positive marks uses a missing base edge, each support at most once by projection uniqueness (the latter applies even before adjoining the axis, since any other projection dots integrally with the two marks). A two-mark low with a negative ordinary mark requires a degree-one site, and pairs it with its unique positively marked neighbor. Each such site contributes at most one two-mark type by the same uniqueness. Let \(\ell_i\) be the number of degree-one sites adjacent to \(i\). There is no leaf in the even case, and at most one leaf in the odd case: a positive site has at most \(t+r=42-m\) missing incident edges even if all internal and cross omissions hit it; since its full possible degree is nine, it has degree at least \(m-33\ge2\) at \(m=35\). A negative leaf, if any, is in \(J\); two leaves would force \(q\le9\), below the \(q\ge15\) for order 35. Hence \(\ell_i\le1\) and \(\ell_i=0\) for every \(i\in J\).
+
+Using the site sum \(M/2\), even when omitting possible negative integral contributions, gives
+\[
+M/2\le g_i+(9-g_i)+\ell_i+A_i+H/2-\nu_i.
+\]
+Since \(M\ge35,H\le5\), this requires \(A_i\ge6+\nu_i-\ell_i\ge5\) at every site, so both one-mark axis signs occur at every site. At any \(i\in J\), \(w\) forces \(\nu_i\ge1\) and hence \(A_i\ge7\). This forces a full group of one sign, which forbids the opposite sign at other sites. Contradiction.
+
+## A charged axis
+
+Choose a positive half low \(w\) on it (existence from the axis reduction). It has four ordinary negatives and six positives. Since \(q\) is even, only order 34 remains. We have \(q\le24,e\le14\), so \((e,q)\) is \((14,20),(12,22)\), or \((10,24)\).
+
+In each case \(w\) is the only positive half on the charged axis. A second such half must have a negative set intersecting that of \(w\) in one or two sites, by the same-sign dot rule for two four-sets. This takes at least three cross misses (one retained negative with three new negatives), or four (two retained and two new). If \(q=22\) or 24 there are too few. If \(q=20\), the positive graph is \(K_6\) minus one edge, so the new negatives must be its two missing-edge endpoints. All four cross misses would have to lie exactly between these two positive sites and two of the negative sites. Then all negative degrees would be even, while the other positives would have degree nine, impossible.
+
+Let \(A\) count positive-sign one-mark lows on the charged axis. A zero-mark positive contribution \(c=2\) occurs at most once by norm-two uniqueness, because projected dots along this axis with all vertices are integral. If there is also an uncharged axis, each one-mark low has \(c=\pm1\) along it as well. Projecting onto the ordinary span plus both axes gives every one-mark low squared norm two, and its projected dot with every vertex is integral. With a half low, an ordinary half plus its half-axis contribution is integral; with a one-mark low the two axis dots sum to an integer, and with all other projections integrality is immediate (a zero-mark low has even coefficients). So each norm-two projection is unique, by the opposite-residual eigenvalue-two argument. For positive sign on the charged axis there are at most two choices per site (the sign on the uncharged axis), hence \(A\le20\). The sum \(M=\sum_v c(v)\le1+20+2\) excludes the uncharged axis.
+
+There is no negative half on the charged axis either. If one existed its two negative ordinary sites would forbid positive one-mark lows on both, and there would be no zero-mark \(c=2\); thus \(A\le32\) and \(M\le1+A-1\le32\). Therefore \(w\) is the only half low. Now \(A\ge M-3\ge32\), forcing two full positive one-mark groups and consequently no negative one-mark lows. The ordinary base has no leaves in these cases: for \(q\ge22\) each negative site has degree at least four and every positive site has cross degree at least two; for \(q=20,e=14\), positive internal degree is at least four, and a negative site has degree at least two. Thus no negative integral ordinary marks occur. At any ordinary site \(i\), the high and two-mark contributions together are at most \(g_i+(9-g_i)=9\), and the positive one-mark contribution at most four. Adding the only half contribution, at most \(1/2\), gives \(13.5<M/2\), a final contradiction.
+
+Together the cases exclude orders 34 and 35, leaving cap 33 in both spectral rows.

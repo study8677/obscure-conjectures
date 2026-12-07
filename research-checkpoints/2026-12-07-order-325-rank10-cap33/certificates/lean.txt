@@ -1,0 +1,3 @@
+'RankTenCap33.coordinateLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTenCap33.chargedCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTenCap33.chargeGaps' depends on axioms: [propext, Classical.choice, Quot.sound]
