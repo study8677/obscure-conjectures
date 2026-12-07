@@ -1,0 +1,4 @@
+parity 6 4752
+parity 7 13662
+bases 577 evaluations 123 defect 67
+standard projections only; exact scalar budgets exclude both sizes
