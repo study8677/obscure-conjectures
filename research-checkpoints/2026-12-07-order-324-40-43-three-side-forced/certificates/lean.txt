@@ -1,0 +1,5 @@
+'TwoHubArithmetic.degree36' does not depend on any axioms
+'TwoHubArithmetic.oneModeCap' depends on axioms: [propext, Quot.sound]
+'TwoHubArithmetic.twoModeCap' depends on axioms: [propext, Quot.sound]
+'TwoHubArithmetic.rankBudget' depends on axioms: [propext, Quot.sound]
+'TwoHubArithmetic.globalBudget' does not depend on any axioms
