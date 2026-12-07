@@ -1,0 +1,16 @@
+type 5 connector pair dot lower bound 318/259
+type 11 connector pair dot lower bound 438/259
+0 -2
+1 -2/13
+2 14/13
+3 -2/13
+4 0
+5 0
+6 0
+7 0
+8 0
+9 0
+10 0
+11 0
+12 -1/9
+positive separation margin 22

@@ -1,0 +1,3 @@
+'neighborLimit' depends on axioms: [propext, Quot.sound]
+'connectorArithmetic' does not depend on any axioms
+'separationMargin' does not depend on any axioms
