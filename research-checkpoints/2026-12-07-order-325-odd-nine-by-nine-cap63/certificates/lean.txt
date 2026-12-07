@@ -1,0 +1,3 @@
+'NineByNineStrong.unsignedExcess' does not depend on any axioms
+'NineByNineStrong.signedReduction' does not depend on any axioms
+'NineByNineStrong.triangleGaps' does not depend on any axioms
