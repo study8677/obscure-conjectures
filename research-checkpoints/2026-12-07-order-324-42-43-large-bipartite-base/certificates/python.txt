@@ -1,0 +1,2 @@
+E8 explicit basis: determinant 1; integral even Gram
+188/26 exceeds 324/45; at most one rank-26-or-more base

@@ -1,0 +1,4 @@
+'HostCostArithmetic.insufficient_26' does not depend on any axioms
+'HostCostArithmetic.unique_large_ranks' depends on axioms: [propext, Quot.sound]
+'HostCostArithmetic.petal_efficiency' depends on axioms: [propext, Quot.sound]
+'HostCostArithmetic.nonbip_efficiency' depends on axioms: [propext, Quot.sound]

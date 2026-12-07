@@ -1,0 +1,2 @@
+24 host orders checked; at most 3 nonmodal locations
+19530 independent integer variance fixtures passed
