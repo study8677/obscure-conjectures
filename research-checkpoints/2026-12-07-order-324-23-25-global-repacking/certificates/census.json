@@ -1,0 +1,26 @@
+{
+  "input": 70915,
+  "remaining": 24881,
+  "excluded": 46034,
+  "base_sizes": [
+    20,
+    57
+  ],
+  "smaller_sides": [
+    2,
+    11
+  ],
+  "survivors_by_smaller_side": {
+    "10": 848,
+    "11": 999,
+    "2": 95,
+    "3": 1518,
+    "4": 10420,
+    "5": 7597,
+    "6": 1561,
+    "7": 731,
+    "8": 516,
+    "9": 596
+  },
+  "remaining_sha256": "5df02159449cfeb0d7bc0fba0d68efaf22e1c8c7f13d787966efc6e42e255895"
+}
