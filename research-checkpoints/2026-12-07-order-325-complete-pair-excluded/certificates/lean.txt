@@ -1,0 +1,2 @@
+'CompletePair.projectionGap' does not depend on any axioms
+'CompletePair.triangleGaps' does not depend on any axioms
