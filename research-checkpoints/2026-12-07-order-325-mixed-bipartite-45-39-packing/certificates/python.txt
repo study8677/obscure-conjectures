@@ -1,0 +1,2 @@
+allowed pairs 14 required 334260 upper 329688 gap 4572
+pair values [Fraction(0, 1), Fraction(1368, 1), Fraction(1368, 1), Fraction(1260, 1), Fraction(1332, 1), Fraction(1368, 1), Fraction(1368, 1), Fraction(1368, 1), Fraction(1332, 1), Fraction(1368, 1), Fraction(1368, 1), Fraction(1332, 1), Fraction(1258, 1), Fraction(1332, 1)]
