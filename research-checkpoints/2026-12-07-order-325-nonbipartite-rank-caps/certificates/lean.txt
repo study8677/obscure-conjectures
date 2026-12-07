@@ -1,0 +1,4 @@
+'OddBase325Arithmetic.c2' does not depend on any axioms
+'OddBase325Arithmetic.optionCap' does not depend on any axioms
+'OddBase325Arithmetic.cap' does not depend on any axioms
+'OddBase325Arithmetic.table' does not depend on any axioms
