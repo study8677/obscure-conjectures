@@ -1,0 +1,9 @@
+# Negative marks exclude level nine in the six-side family
+
+The [first six-side screen](../2026-12-07-order-324-41-43-six-side-first-screen/PROOF.md) leaves 21 parity-tagged level-nine profiles, all with even base degrees and guaranteed-safe threshold two on Y. They amount to eight distinct tuples \((s,N,k,\pi,g)\) after forgetting the host mode count; the following conditions do not depend on that count.
+
+Every X site has degree at least two. If there were 15 safe X sites, select fifteen of them. Some Y site sees at least \(\lceil15\cdot2/6\rceil=5\) selected safe neighbors. The [safe-block triangle inequality](../2026-12-07-order-324-41-43-seven-side-hosts-closed/PROOF.md) would give \(15+2+5\le21\), impossible. Thus at least \(s-14\) X sites are not safe. Each needs some negative mark, so the number of negative X marks summed over the lows is at least \(s-14\). All Y sites, which also have even degree at least two, are safe.
+
+Enumerate a low's sign counts \((a,b,c,d)\) as in the preceding screen and retain the same exact Cauchy bound. Also impose \(d=0\) on the safe side, and if \(b>0\) then \(c\ge2\) (the two or more neighbors of a negatively marked X site need positive Y marks). The aggregate system consists of columns \((1,A,B,-e,-x^2,b)\) and right hand side \((152,sk-N,6(45-k)-N,-U,-V,s-14)\). The first three rows are equalities; the last three are lower bounds. An integer dual vector with nonnegative entries on the lower-bound rows has nonpositive dot against every column and strictly positive dot against the right hand side for each of the eight tuples. The verifier reconstructs and checks these inequalities without a numerical solver.
+
+This excludes every level-nine case. It does not exclude the remaining 1,892 level-ten and 31 level-eleven parity-tagged profiles.
