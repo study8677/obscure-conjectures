@@ -1,0 +1,3 @@
+25 119 shapes 70 states 592 trace 0 rank 0 feasible 0
+25 121 shapes 57 states 66206 trace 0 rank 0 feasible 0
+25 125 shapes 11 states 32446660 trace 4 rank 12 feasible 0
