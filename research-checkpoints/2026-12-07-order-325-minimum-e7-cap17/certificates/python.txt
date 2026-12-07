@@ -1,0 +1,2 @@
+8 34155 34155 695 123 0 no applicable nonstandard evaluations
+9 73920 73920 1323 128 1800 applicable nonstandard evaluations all have P dot zero
