@@ -1,0 +1,2 @@
+five stars: middle_trace_lower=15938/2625>6
+seven stars: middle_trace_lower=7231/1000>6

@@ -1,0 +1,5 @@
+'KSevenStars.bOne11' does not depend on any axioms
+'KSevenStars.bOne13' does not depend on any axioms
+'KSevenStars.starSaturated' does not depend on any axioms
+'KSevenStars.fiveStars' does not depend on any axioms
+'KSevenStars.sevenStars' does not depend on any axioms
