@@ -1,0 +1,10 @@
+(4, 8, 24) 1 [(339, Fraction(4, 1), Fraction(2230, 21), Fraction(5011, 2205)), (339, Fraction(4, 1), Fraction(846, 7), Fraction(2109, 875))]
+(4, 8, 24) 2 [(317, Fraction(4, 1), Fraction(2230, 21), Fraction(5011, 2205)), (317, Fraction(4, 1), Fraction(846, 7), Fraction(2109, 875))]
+(4, 8, 24) 3 [(304, Fraction(4, 1), Fraction(2230, 21), Fraction(5011, 2205)), (304, Fraction(4, 1), Fraction(846, 7), Fraction(2109, 875))]
+(4, 8, 24) 4 [(302, Fraction(4, 1), Fraction(2230, 21), Fraction(5011, 2205)), (302, Fraction(4, 1), Fraction(846, 7), Fraction(2109, 875))]
+(4, 9, 32) 1 [(283, Fraction(948, 325), Fraction(298274, 2925), Fraction(146894, 61425)), (283, Fraction(948, 325), Fraction(340466, 2925), Fraction(182606, 73125))]
+(4, 10, 28) 1 [(451, Fraction(17, 7), Fraction(4304, 35), Fraction(1889, 735)), (451, Fraction(17, 7), Fraction(4824, 35), Fraction(2329, 875))]
+(4, 10, 28) 2 [(453, Fraction(16, 7), Fraction(4309, 35), Fraction(1894, 735)), (453, Fraction(17, 7), Fraction(4824, 35), Fraction(2329, 875))]
+(4, 10, 28) 3 [(447, Fraction(17, 7), Fraction(4304, 35), Fraction(1889, 735)), (447, Fraction(17, 7), Fraction(4824, 35), Fraction(2329, 875))]
+(4, 10, 28) 4 [(449, Fraction(17, 7), Fraction(4304, 35), Fraction(1889, 735)), (449, Fraction(17, 7), Fraction(4824, 35), Fraction(2329, 875))]
+(4, (Fraction(5011, 2205), Fraction(2109, 875))) (1, (Fraction(146894, 61425), Fraction(182606, 73125))) (4, (Fraction(1889, 735), Fraction(2329, 875)))
