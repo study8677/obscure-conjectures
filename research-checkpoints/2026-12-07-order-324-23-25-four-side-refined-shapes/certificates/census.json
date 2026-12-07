@@ -1,0 +1,9 @@
+{
+  "input": 592,
+  "input_sha256": "5ce19657f27ae619538b2cab648e78252c9437a379465d9ec3e490ac0d535bd9",
+  "tested": 182,
+  "excluded": 49,
+  "remaining": 543,
+  "remaining_four_side": 133,
+  "remaining_sha256": "c63747b992bc6649955027f574cd2b9e9a1bae3985b9a17d0d4dba2eb5f47529"
+}
