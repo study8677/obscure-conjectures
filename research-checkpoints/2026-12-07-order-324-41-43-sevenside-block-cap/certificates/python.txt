@@ -1,0 +1,2 @@
+At most 33 safe blocks; at most 32 with base degrees >=3.
+A degree-36 site would force 36 safe blocks, hence is impossible.

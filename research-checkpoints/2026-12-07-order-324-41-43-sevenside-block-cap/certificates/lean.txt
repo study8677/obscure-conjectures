@@ -1,0 +1,6 @@
+'BlockArithmetic.triangleConstant' does not depend on any axioms
+'BlockArithmetic.triangleLower' depends on axioms: [propext, Quot.sound]
+'BlockArithmetic.lowBlock' depends on axioms: [propext, Quot.sound]
+'BlockArithmetic.triangleUpper' depends on axioms: [propext, Quot.sound]
+'BlockArithmetic.threeDegreeCase' does not depend on any axioms
+'BlockArithmetic.degree36' does not depend on any axioms
