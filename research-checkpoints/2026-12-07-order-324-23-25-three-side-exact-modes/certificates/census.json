@@ -1,0 +1,11 @@
+{
+  "three_side_input": 31700,
+  "three_side_remaining": 19637,
+  "three_side_excluded": 12063,
+  "mode_counts": {
+    "0": 116,
+    "1": 2715,
+    "2": 7802,
+    "3": 9004
+  }
+}

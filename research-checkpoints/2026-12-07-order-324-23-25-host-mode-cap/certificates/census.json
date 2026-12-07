@@ -1,0 +1,10 @@
+{
+  "original_census": 159156,
+  "excluded_by_smaller_side": {
+    "3": 11356,
+    "4": 7359,
+    "5": 4454,
+    "6": 704
+  },
+  "excluded_total": 23873
+}

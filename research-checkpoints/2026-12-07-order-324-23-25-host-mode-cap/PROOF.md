@@ -1,0 +1,5 @@
+# Mode cap from an independent side
+
+Let the bipartite host have side sizes a <= b with a <= 8. Its unsigned incidence matrix maps the nonzero spectrum of the high-block Gram matrix to the nonzero spectrum of the host's signless Laplacian Q. The b vertices on the larger side have degree at most a and are pairwise nonadjacent. The corresponding coordinate subspace of dimension b is strictly negative for Q - 9I. No subspace of dimension more than a can be strictly positive, because it intersects that b-dimensional subspace nontrivially. Consequently at most a eigenvalues of the high block exceed 9. This applies to any such ordinary bipartite host, not only the largest.
+
+The checker applies the lemma to the established largest-host census for a = 3 through 8. The two-side case has its own sharper independent checkpoint; higher side sizes are not tested here. Some exclusions for size three are also covered by the exact shape check if both checkpoints are used; do not add overlapping counts.
