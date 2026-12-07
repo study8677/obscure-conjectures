@@ -1,0 +1,5 @@
+'JointMarkArithmetic.siteCount' does not depend on any axioms
+'JointMarkArithmetic.largeBaseNorm' depends on axioms: [propext, Quot.sound]
+'JointMarkArithmetic.jointBudget' depends on axioms: [propext, Quot.sound]
+'JointMarkArithmetic.contrastCount' depends on axioms: [propext, Quot.sound]
+'JointMarkArithmetic.starBudget' depends on axioms: [propext, Quot.sound]

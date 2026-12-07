@@ -1,0 +1,2 @@
+At most four marks jointly over all large ordinary bipartite bases.
+At most 608 total marks; large star components account for at most 76 high vertices.
