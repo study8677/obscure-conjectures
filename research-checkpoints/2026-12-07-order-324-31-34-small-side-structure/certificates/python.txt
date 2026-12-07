@@ -1,0 +1,1 @@
+four-side 56; five-side at most two triple connectors; private20 needs t>=4

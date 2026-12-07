@@ -1,0 +1,5 @@
+'SmallSideStructureArithmetic.side' does not depend on any axioms
+'SmallSideStructureArithmetic.slot' does not depend on any axioms
+'SmallSideStructureArithmetic.graph' does not depend on any axioms
+'SmallSideStructureArithmetic.deficits' depends on axioms: [propext, Quot.sound]
+'SmallSideStructureArithmetic.three' does not depend on any axioms
