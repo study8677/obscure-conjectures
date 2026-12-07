@@ -1,0 +1,3 @@
+rank16: p=1..4, pair-bound sums <=29 or <=28, required >=31
+rank15: order 73 forces exactly 62 wedges and at least three modes
+potential order packings by rank16 mode count: 0 0 0 1 4

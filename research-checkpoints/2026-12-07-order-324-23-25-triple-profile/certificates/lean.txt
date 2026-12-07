@@ -1,0 +1,5 @@
+'TripleProfileArithmetic.fullNegatives' does not depend on any axioms
+'TripleProfileArithmetic.pairSumInt' depends on axioms: [propext, Quot.sound]
+'TripleProfileArithmetic.cliqueSum' depends on axioms: [propext, Quot.sound]
+'TripleProfileArithmetic.rank15Wedges' does not depend on any axioms
+'TripleProfileArithmetic.tripleImpossible' depends on axioms: [propext, Quot.sound]
