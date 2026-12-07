@@ -1,0 +1,9 @@
+# A degree cap at any site in a large ordinary bipartite base
+
+Use the degree-41/43 row and its [joint sparse gauges](../2026-12-07-order-324-41-43-joint-four-mark-budget/PROOF.md). Let y be a site in an ordinary bipartite base on at least 26 sites, d its base degree, U its neighbor set, and D the sum of the base degrees of the sites in U. To bound high degrees it suffices to consider d≥25. A negative mark at y is impossible, as it would require all d neighbors marked positively by the same low. Let A be the count of lows positively marking y. For these lows any mark in U must be negative to keep the edge bit in {0,1}; each of them uses at most three such marks. Lows not marking y cannot use a negative mark in U.
+
+Each edge yu corresponds to a high with induced high degree d+deg_B(u)−2. Its number of low neighbors is thus 45−d−deg_B(u), because its full degree is 43. The sum of all its low bits equals A plus the signed total of marks at u. Summing over U and then replacing signed by absolute marks, the total B of marks in U obeys
+`B≤d(45−d)−D−(d−6)A`.
+On the other hand the [neighbor-class contrast bound](../2026-12-07-order-324-41-43-joint-four-mark-budget/PROOF.md) gives B≥9d−D. For d≥37 these contradict each other even with A=0. Thus d≤36.
+
+If d=36 both bounds must be equalities and A must be zero, so B=324−D. To see that B≤152 in this equality case, count differing leaf-pairs over all lows as in the contrast proof: for a low with b marks in U this number equals b(d−b), because all its y-incidence bits are ones on marked sites and zeros elsewhere when A=0. It is at most b(d−1) and is strictly less for b≥2. The spectral lower bound for the total over pairs is (d−1)(9d−D)=(d−1)B. Hence every low has at most one mark on U. There are 152 lows, so D≥172. If y is on a side of size at most four, every neighbor u has degree at most four, making D≤4·36<172, so degree 36 cannot arise there.

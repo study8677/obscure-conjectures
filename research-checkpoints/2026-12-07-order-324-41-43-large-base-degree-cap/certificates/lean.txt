@@ -1,0 +1,4 @@
+'HubCapArithmetic.hubUpper' depends on axioms: [propext, Quot.sound]
+'HubCapArithmetic.equalityConsequences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HubCapArithmetic.degreeNeed' depends on axioms: [propext, Quot.sound]
+'HubCapArithmetic.smallSide' does not depend on any axioms

@@ -1,0 +1,2 @@
+Base degree at most 36; equality needs neighbor-degree sum at least 172.
+If the site is on a side with at most four sites, maximum degree is 35.
