@@ -1,0 +1,10 @@
+'DensePetalArithmetic.choose' does not depend on any axioms
+'DensePetalArithmetic.K' does not depend on any axioms
+'DensePetalArithmetic.f1' does not depend on any axioms
+'DensePetalArithmetic.f0' does not depend on any axioms
+'DensePetalArithmetic.fLeaf' does not depend on any axioms
+'DensePetalArithmetic.coreCheck' does not depend on any axioms
+'DensePetalArithmetic.oneOwner' does not depend on any axioms
+'DensePetalArithmetic.form' does not depend on any axioms
+'DensePetalArithmetic.testRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DensePetalArithmetic.multiOwner' depends on axioms: [propext, Classical.choice, Quot.sound]

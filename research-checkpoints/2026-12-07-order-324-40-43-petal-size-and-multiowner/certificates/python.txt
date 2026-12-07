@@ -1,0 +1,10 @@
+710 -279/11
+4743 -217
+153 -131/22
+663 -25
+1695 -65
+153 -7
+153 -7
+153 -7
+153 -7
+Owner side one has order <= 30; two distinct owners force rank <= 14.
