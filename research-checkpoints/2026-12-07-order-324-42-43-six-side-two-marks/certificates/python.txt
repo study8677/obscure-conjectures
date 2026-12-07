@@ -1,0 +1,2 @@
+605 coarse triples, 111 after the degree floor; even parity only
+Three-site marks excluded for t=6; large side 22..35; weighted degree 13..16

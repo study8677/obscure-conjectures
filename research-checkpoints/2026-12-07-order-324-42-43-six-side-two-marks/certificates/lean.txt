@@ -1,0 +1,5 @@
+'SideSixMarksArithmetic.traceAffine' depends on axioms: [propext, Quot.sound]
+'SideSixMarksArithmetic.discardLargeXi' depends on axioms: [propext, Quot.sound]
+'SideSixMarksArithmetic.integerDotBudget' does not depend on any axioms
+'SideSixMarksArithmetic.twoNonleaves' depends on axioms: [propext, Quot.sound]
+'SideSixMarksArithmetic.isolationBounds' does not depend on any axioms
