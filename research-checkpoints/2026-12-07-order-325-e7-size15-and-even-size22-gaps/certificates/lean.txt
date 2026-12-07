@@ -1,0 +1,2 @@
+'degreeSumImpossible' depends on axioms: [propext, Quot.sound]
+'incompatiblePairs' does not depend on any axioms

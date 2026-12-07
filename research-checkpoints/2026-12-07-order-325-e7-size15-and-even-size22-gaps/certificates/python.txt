@@ -1,0 +1,2 @@
+rank histogram among 15-root candidates [(6, 32)]
+labeled hub-pair count vectors ruled out 24
