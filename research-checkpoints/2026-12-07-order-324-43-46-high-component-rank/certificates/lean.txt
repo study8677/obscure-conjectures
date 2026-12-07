@@ -1,0 +1,15 @@
+'HighComponentArithmetic.choose2' does not depend on any axioms
+'HighComponentArithmetic.bipCheck' does not depend on any axioms
+'HighComponentArithmetic.bipartition_budget' does not depend on any axioms
+'HighComponentArithmetic.deficit_contradicts_bipartite' does not depend on any axioms
+'HighComponentArithmetic.some_degree_high' does not depend on any axioms
+'HighComponentArithmetic.strong_rank' depends on axioms: [propext, Quot.sound]
+'HighComponentArithmetic.dominant_rank' depends on axioms: [propext, Quot.sound]
+'HighComponentArithmetic.no_other_bipartite' depends on axioms: [propext, Quot.sound]
+'HighComponentArithmetic.no_three_strong' depends on axioms: [propext, Quot.sound]
+'HighComponentArithmetic.rank24_outside' depends on axioms: [propext, Quot.sound]
+'HighComponentArithmetic.rank25plus_outside' depends on axioms: [propext, Quot.sound]
+'HighComponentArithmetic.base_capacity' depends on axioms: [propext, Quot.sound]
+'HighComponentArithmetic.first_rank' depends on axioms: [propext, Quot.sound]
+'HighComponentArithmetic.refined_rank' depends on axioms: [propext, Quot.sound]
+'HighComponentArithmetic.outside_28' depends on axioms: [propext, Quot.sound]

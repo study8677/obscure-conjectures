@@ -1,0 +1,4 @@
+28 ordered bipartitions; minimum base capacity 324 ; deficit at least 950
+outside dominant component caps 42 86
+240 E8 roots; exceptional degree cap 28
+dominant rank floor 31 ; vertex floor 250 ; exceptional component cap 2
