@@ -1,0 +1,7 @@
+V 35 5 ; - 0 0 ; 55 2750000 2825000
+V 36 5 ; - 0 0 ; 55 2750000 2809757
+V 37 5 ; - 0 0 ; 55 2750000 2795239
+V 38 5 ; - 0 0 ; 55 2750000 2781396
+V 39 5 ; - 0 0 ; 55 2750000 2768182
+V 40 5 ; - 0 0 ; 55 2750000 2755556
+Tested 22334 large profiles; retained 6 with smaller side at most five and at least one large nonstar.

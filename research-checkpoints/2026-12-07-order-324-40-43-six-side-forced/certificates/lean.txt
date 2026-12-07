@@ -1,0 +1,3 @@
+'SixForcedArithmetic.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixForcedArithmetic.exactOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixForcedArithmetic.atleastSix' depends on axioms: [propext, Quot.sound]
