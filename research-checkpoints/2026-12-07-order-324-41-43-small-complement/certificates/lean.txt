@@ -1,0 +1,4 @@
+'SmallComplementArithmetic.bound' does not depend on any axioms
+'SmallComplementArithmetic.exact' does not depend on any axioms
+'SmallComplementArithmetic.contradictionTable' does not depend on any axioms
+'SmallComplementArithmetic.deletion' depends on axioms: [propext, Quot.sound]
