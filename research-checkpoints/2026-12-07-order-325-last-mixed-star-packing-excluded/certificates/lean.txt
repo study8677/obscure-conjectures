@@ -1,0 +1,3 @@
+'fourTripletBlocks' depends on axioms: [propext, Quot.sound]
+'lowEdgeBalance' depends on axioms: [propext, Quot.sound]
+'localNumbers' does not depend on any axioms
