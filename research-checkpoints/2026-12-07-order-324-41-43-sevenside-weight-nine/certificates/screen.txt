@@ -1,0 +1,4 @@
+Outside budget profiles: 7727
+After safe degree and side weight caps: 14576
+After trace: 2142
+Eight k=10 profiles fail exact linear certificates. Every remaining profile has k=9.

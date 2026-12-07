@@ -1,0 +1,5 @@
+'WeightArithmetic.safeContrast' depends on axioms: [propext, Quot.sound]
+'WeightArithmetic.zeroComark' depends on axioms: [propext, Quot.sound]
+'WeightArithmetic.dual' does not depend on any axioms
+'WeightArithmetic.singleCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightArithmetic.individualCertificates' depends on axioms: [propext, Classical.choice, Quot.sound]
