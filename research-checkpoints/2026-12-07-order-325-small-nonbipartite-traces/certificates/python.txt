@@ -1,0 +1,6 @@
+M=35 r=5 deficit=35/2 trace_lower=70 middle_lower=43/42
+M=39 r=5 deficit=35/2 trace_lower=80 middle_lower=61/50
+M=35 r=6 deficit=33/2 trace_lower=177/2 middle_lower=101/70
+M=39 r=6 deficit=33/2 trace_lower=201/2 middle_lower=411/250
+M=35 r=7 deficit=14 trace_lower=217/2 middle_lower=29/15
+M=39 r=7 deficit=14 trace_lower=245/2 middle_lower=266/125
