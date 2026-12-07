@@ -1,0 +1,2 @@
+H=33 upper=348 possible_cases=[(4, 3, 0, 0), (6, 0, 1, 0), (7, 0, 0, 1), (8, 0, 1, 2)]
+H=37 upper=454 possible_cases=[]

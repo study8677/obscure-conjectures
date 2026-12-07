@@ -1,0 +1,4 @@
+'MissingTriangle.cGaps' does not depend on any axioms
+'MissingTriangle.bCountGaps' does not depend on any axioms
+'MissingTriangle.universalSigns' depends on axioms: [propext, Quot.sound]
+'MissingTriangle.lastCase' does not depend on any axioms
