@@ -1,0 +1,3 @@
+M=35 excluded_axis_gaps={'3/2': Fraction(20, 13), '5/2': Fraction(447, 13)} negative_integral_cap=5
+M=39 excluded_axis_gaps={'3/2': Fraction(17, 5), '5/2': Fraction(40, 1)} negative_integral_cap=6
+opposite_axis_mark_cases=19976

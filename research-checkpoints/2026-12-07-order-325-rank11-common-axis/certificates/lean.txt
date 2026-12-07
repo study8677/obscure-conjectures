@@ -1,0 +1,6 @@
+'RankElevenAxis.axisBudget' does not depend on any axioms
+'RankElevenAxis.fixed35' depends on axioms: [propext]
+'RankElevenAxis.fixed39' depends on axioms: [propext]
+'RankElevenAxis.neg35' depends on axioms: [propext, Quot.sound]
+'RankElevenAxis.neg39' depends on axioms: [propext, Quot.sound]
+'RankElevenAxis.twoOthers' depends on axioms: [propext, Quot.sound]
