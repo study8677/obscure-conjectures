@@ -1,0 +1,3 @@
+'TenWide.largeHubBudget' depends on axioms: [propext, Quot.sound]
+'TenWide.blockBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TenWide.finalCap' depends on axioms: [propext, Quot.sound]

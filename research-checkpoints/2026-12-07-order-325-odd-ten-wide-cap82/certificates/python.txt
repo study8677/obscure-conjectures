@@ -1,0 +1,2 @@
+b=12 min_degree_nine_sites_in_block=6 omitted_site_capacity=3
+b=14 min_degree_nine_sites_in_block=3 omitted_site_capacity=5
