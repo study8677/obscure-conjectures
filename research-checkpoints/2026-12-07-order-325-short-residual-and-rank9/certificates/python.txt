@@ -1,0 +1,1 @@
+active clique ≤3, each case forces high degree ≤2; K9 consumes residual budget ≥3/4

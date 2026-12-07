@@ -1,0 +1,2 @@
+'ShortResidualArithmetic.one' depends on axioms: [propext, Quot.sound]
+'ShortResidualArithmetic.cases' does not depend on any axioms
