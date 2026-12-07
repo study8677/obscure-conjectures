@@ -1,0 +1,4 @@
+'OutsideBudgetArithmetic.rankBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutsideBudgetArithmetic.rankBudgetWithExtra' depends on axioms: [propext, Quot.sound]
+'OutsideBudgetArithmetic.exceptionalRankAtMostSeven' depends on axioms: [propext, Quot.sound]
+'OutsideBudgetArithmetic.evenDegreeCap' depends on axioms: [propext, Quot.sound]
