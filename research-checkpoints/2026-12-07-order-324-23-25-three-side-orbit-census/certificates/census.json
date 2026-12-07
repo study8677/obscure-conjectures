@@ -1,0 +1,16 @@
+{
+  "input": 691,
+  "excluded": 76,
+  "shape_free": 14,
+  "orbit_certified": 62,
+  "shape_certificates": 1463,
+  "remaining": 615,
+  "certificate_parts": [
+    "duals-0.b64",
+    "duals-1.b64",
+    "duals-2.b64",
+    "duals-3.b64"
+  ],
+  "certificate_sha256": "2eaa6be6ef4ef094db91ae6750570f453fac81fc99d5a997a38e3d04de6a73bb",
+  "remaining_sha256": "54584ef73c02043cb21c36697212a1c06b8dbc3b6965043bafc9d751659fcb1a"
+}
