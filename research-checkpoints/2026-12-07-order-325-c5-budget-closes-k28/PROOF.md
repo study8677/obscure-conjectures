@@ -1,0 +1,21 @@
+# C₅ and C₆ cannot fit in the same exterior budget
+
+Use the degree-36/37 order-325 type model and the [pure/paired geometry and code bounds](../2026-12-07-order-325-four-c6-paired-caps/PROOF.md). The exact type signatures for both profiles say the C₅ halves consist of a C₅ half plus a singleton or complementary mark in one star. The exceptional type marking halves in both C₅s has certified count zero. Every C₅ or C₆ component must contain at least 28 halves by the petal frame lower bound. The C₆ halves have only the pure or K₂,₈-paired forms.
+
+All exterior vectors of C₅ halves are orthogonal to all exterior vectors of C₆ halves. Their high projections occupy disjoint blocks, so their exterior dot is the full low-low bit. The exterior squared norm of a C₅ half is at most (3/5), and of a C₆ half at most (5/4), so Cauchy makes the bit zero. This permits subtracting a necessary C₅ squared-norm budget from (R), leaving the stated budget for the span of C₆ half exterior directions. In particular if both adjusted paired parities occur in a C₆, averaging their oriented representatives consumes (9/10) regardless of whether any pure half occurs. Both reduced budgets are less than (9/10), so every paired source uses only one adjusted parity. With (n) paired sources their oriented directions have norm squared (7/20), charge (3/10), and mutual dot (1/10); their span has energy (n(3/10)^2/(1/4+n/10)). It is orthogonal to all pure halves in unpaired sources.
+
+## One C₅ and three C₆s
+
+Profile `1,18,20,22,23,23,23` has (R=19/21). Each allowed C₅ half consumes at least (4/15) by its charge-to-norm ratio, leaving (67/105) for C₆. The certified count of pure C₆ halves is at least fourteen. As in the earlier geometry, any pure vertex has at most eight pure neighbors in a foreign source, and one parity of an unpaired source with at least 28 halves supplies at least four distinct exterior directions. A chosen set of (k) such same-parity directions consumes (k/(k+4)).
+
+- No paired sources: choose two nonadjacent pure vertices from distinct sources. At least twelve pure vertices in the third source are not adjacent to either, so two distinct same-parity exterior directions can be selected there. They consume, together, at least (2/5+1/3).
+- One paired source: choose a pure vertex from an unpaired source and two nonneighbors with distinct same-parity exterior directions in the other unpaired source. The paired direction and these three pure vertices consume at least (9/35+1/5+1/3).
+- Two paired sources: choose four distinct same-parity exterior directions in the unpaired source. The energy is at least (2/5+1/2).
+
+Each exceeds (67/105). If all three sources are paired, any negative-relative pure vertex together with those three paired directions consumes (101/115), again impossible. Thus pure vertices use positive relative parity, and all pure words in a source are in the same ordinary parity. Two distinct exterior directions in one source then consume (11/15) together with the three paired directions; this too is impossible. Each source therefore allows at most one pure exterior class with at most four words, for at most twelve pure vertices. This contradicts the certified minimum of fourteen.
+
+## Two C₅s and two C₆s
+
+Profile `1,19,20,22,22,23,23` has (R=373/420). Choose a half in each C₅ source. Orient its exterior vector by the sign of its charge, positive for a singleton and negative for a complementary star mark. Each oriented charge is at least (5/12), with squared norm at most (7/12). Across different C₅ sources the star projections determine the dot: different stars give oriented exterior dot zero, and a common star with (v) leaves gives (1/(v+1)le1/12). Indeed, subtract the star projection dot from a full bit and use the exterior norm bound; the candidate projected dots are (0) for disjoint stars, (delta-1/(v+1)) for matching mark sides ((delta) indicates the same leaf), and (1/(v+1)) for opposite mark sides. Consequently the sum of the two oriented directions consumes at least ((5/6)^2/(2(7/12)+2(1/12))=25/48), leaving (617/1680).
+
+If a C₆ source is unpaired, four distinct same-parity pure exterior directions there consume at least (1/2). If both are paired, their representatives alone consume (2/5). Both exceed (617/1680). This excludes the profile without assuming the presence of any pure type.
