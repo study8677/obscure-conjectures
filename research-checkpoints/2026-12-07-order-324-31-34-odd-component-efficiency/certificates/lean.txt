@@ -1,0 +1,4 @@
+'OddEfficiencyArithmetic.wordCap' depends on axioms: [propext, Quot.sound]
+'OddEfficiencyArithmetic.dropOne' depends on axioms: [propext, Quot.sound]
+'OddEfficiencyArithmetic.efficiency' does not depend on any axioms
+'OddEfficiencyArithmetic.totalBudget' does not depend on any axioms

@@ -1,0 +1,3 @@
+56 minimal E7 dual weights; each section has 27 roots, degree 16.
+Exceptional and petal components each have order/cost <= 16.
+The rank-five row requires an ordinary bipartite base of order >= 17.
