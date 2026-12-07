@@ -1,0 +1,52 @@
+{
+  "cone": {
+    "parts": [
+      "cone-0.b64",
+      "cone-1.b64",
+      "cone-2.b64",
+      "cone-3.b64",
+      "cone-4.b64"
+    ],
+    "sha256": "22b3b705e31c4c82b8fbf64cb3ffe6e9c16084220e65d6a1d58670585ce7efed"
+  },
+  "negative": {
+    "parts": [
+      "negative-0.b64",
+      "negative-1.b64",
+      "negative-2.b64"
+    ],
+    "sha256": "1244a6e3e8459252ff3dc6a9273acb90fb560c432b803ca28915dccb2ebd4c4c"
+  },
+  "degree_shapes": 60642,
+  "after_absolute_trace": 328552,
+  "cone_duals": 1395,
+  "after_cone": 244105,
+  "negative_duals": 520,
+  "after_negative": 225470,
+  "band_removed": {
+    "largest": 62752,
+    "nine": 3562
+  },
+  "remaining": 159156,
+  "base_sizes": [
+    20,
+    64
+  ],
+  "smaller_sides": [
+    2,
+    12
+  ],
+  "sizes": {
+    "2": 9869,
+    "3": 31700,
+    "4": 43980,
+    "5": 38910,
+    "6": 16807,
+    "7": 6438,
+    "8": 2629,
+    "9": 2514,
+    "10": 3548,
+    "11": 2659,
+    "12": 102
+  }
+}
