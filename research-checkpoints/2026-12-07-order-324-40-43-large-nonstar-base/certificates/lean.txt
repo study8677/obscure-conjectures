@@ -1,0 +1,8 @@
+'DenseBaseArithmetic.ord' does not depend on any axioms
+'DenseBaseArithmetic.nonbipBudget' does not depend on any axioms
+'DenseBaseArithmetic.dcap' does not depend on any axioms
+'DenseBaseArithmetic.bipBudget' does not depend on any axioms
+'DenseBaseArithmetic.siteCount' does not depend on any axioms
+'DenseBaseArithmetic.markQuota' depends on axioms: [propext, Quot.sound]
+'DenseBaseArithmetic.twoStars' does not depend on any axioms
+'DenseBaseArithmetic.finalBudget' does not depend on any axioms

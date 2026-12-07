@@ -1,0 +1,3 @@
+An owner-side-one petal has at most 32 high vertices.
+At most one base of order >=35 can be a star.
+The resulting weighted budget forces a nonstar ordinary bipartite base of order >=35.
