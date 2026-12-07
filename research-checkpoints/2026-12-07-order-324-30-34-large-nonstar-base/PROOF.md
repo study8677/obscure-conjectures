@@ -1,0 +1,24 @@
+# A large ordinary bipartite base in the degree-30/34 rank-six row
+
+The Laplacian row with roots 2,27,36 of multiplicities 6,68,249 gives 273 highs of degree 34 by the trace, leaving 51 lows of degree 30. The shifted Gram matrix Q=36I−L has squared norms two and six at the highs and lows. Its positive ambient rank is 75 and its eigenvalues there are 36,34 (six times),9 (68 times). Let P be the sum of the Gram vectors divided by 36, so its dot with every vertex vector is one and its squared norm is nine. For each high component write r for rank, m for order, p for its number of modes above nine, and C for its normalized projection cost. The sums of r,p,C are at most 75,7,9 respectively. All its positive eigenvalues are at most 36, so its Gram trace gives 2m≤9r+27p. If p=0 the Gram-sum inequality also gives m≤9C.
+
+Projection costs for [ordinary and petal components](../2026-12-07-order-324-42-43-petal-rank-bound/PROOF.md) are unchanged in this normalization: r/4 for a nonbipartite ordinary base, ab/(a+b) for a bipartite ordinary base with side sizes a,b, and the owner-side size for petals. The [exceptional dual cost](../2026-12-07-exceptional-component-dual-cost/PROOF.md) gives cost at least 4/3,3/2,2 for ranks six, seven, eight, and order at most r(r+1)/2.
+
+## The component envelopes
+
+For a petal, the [twin difference calculation](../2026-12-07-order-324-41-43-large-bipartite-base/PROOF.md) uses only Q²−9Q and gives at least 28 strictly half-integral lows, forcing rank at most 24 because low squared norm is six. With owner side size one, ranks 22–24 are impossible:
+- At rank 24 the half-integral vector has squared norm six in the petal span and dot 1/2 with P there, so it cannot meet the full dot one.
+- For ranks 22 and 23 every half-integral coordinate is ±1/2 (the next magnitude adds at least two to the squared norm). The fixed owner is +1/2 and the residual has common positive dot 1/2 with P outside the component. At rank 23 the residuals have squared norm 1/4, and integrality of full dots forces pairwise residual dots ±1/4. They are equal as opposite vectors are impossible. At rank 22 residual norm squared is 1/2, and the same calculation gives equal residuals within each sign parity and orthogonal residuals between parities. Represent by a single fixed +1/2 coordinate or by (1/2,±1/2) respectively.
+- The resulting low sign words of length 24 have two fixed signs (the owner and a residual coordinate). The 22 free signs have pair distances 10 or 12. The squared degree-two character sum bound has diagonal 231 and off-diagonal −9 at both distances, so 231M−9M(M−1)≥0; M≤26 contradicts at least 28 lows.
+
+Thus owner side one gives rank at most 21. Its component is a clique minus the disjoint nonedges of petal twins, hence its minimum high-induced degree is at least m−2 and m≤36 (all full high degrees are 34). For every petal with base sides a,b and k petals use m≤ab+2k and r=a+b+k, with cost a. These yield the finite petal option table.
+
+For a nonbipartite ordinary base, do not use an odd-top-root obstruction since 36 is even. Instead its cost r/4≤9 gives r≤36. For each base edge ij the induced high degree is d_i+d_j−2≤34. Summing over edges gives Σ_i d_i²≤36m. Together with Σd_i=2m and Cauchy–Schwarz this gives m≤9r. Also use both [missing-edge trace bounds](../2026-12-07-order-324-41-43-large-nonstar-base/PROOF.md) at cutoff nine, and the same extra degree cap for p=1. These bounds depend on the cutoff, not the top root.
+
+For an ordinary bipartite base on v≤35 sites, each site has base degree at most 35, since it has at least one neighbor in a connected base and d_i+d_j−2≤34 on every edge. At most p sites on each side have degree above nine, and if there are exactly p then every other site has degree at most eight by the same Schur diagonal argument. Cap degrees additionally by the opposite side size and maximize the total on either side. The minimum of the two caps is a necessary edge upper bound. If both sides have size above nine, one can further use the complete-bipartite missing-edge trace bound. In all four types the trace bound 2m≤9r+27p remains applicable.
+
+## Summing the proof
+
+The exact table verifies m≤17C+(137/10)p+(3/10)r for every above-nine-mode envelope in these ranges. It is immediate for p=0 from m≤9C. If every ordinary bipartite base had size at most 35, adding the inequalities would give total high order at most 17·9+(137/10)·7+(3/10)·75=1357/5<273, impossible. Therefore some ordinary bipartite base has size at least 36.
+
+It cannot be a star: a star with at least 35 leaves gives a clique on at least 35 high vertices, whose maximum possible size by degree is 35. At size 35 each clique vertex has its entire degree within the clique, contradicting the connected graph with lows. Thus the large base is nonstar.

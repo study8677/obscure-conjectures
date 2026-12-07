@@ -1,0 +1,5 @@
+'R6BaseArithmetic.trim' does not depend on any axioms
+'R6BaseArithmetic.cap' does not depend on any axioms
+'R6BaseArithmetic.ordinaryNonbip' does not depend on any axioms
+'R6BaseArithmetic.wordQuota' depends on axioms: [propext, Quot.sound]
+'R6BaseArithmetic.totalBudget' does not depend on any axioms

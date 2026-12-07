@@ -1,0 +1,2 @@
+15,451 component envelopes satisfy the cost-mode-rank inequality.
+273 > 1357/5: an ordinary bipartite nonstar base on >=36 sites is necessary.
