@@ -1,0 +1,17 @@
+{
+  "input": 5040,
+  "excluded": 1586,
+  "remaining": 3454,
+  "exclusions_by_smaller_side": {
+    "2": 36,
+    "3": 291,
+    "4": 647,
+    "5": 528,
+    "6": 71,
+    "7": 13
+  },
+  "fully_eliminated_smaller_sides_this_step": [
+    7
+  ],
+  "remaining_sha256": "8cc156c4b4d9397d93691e844d78c556a44ccc4e68af82d3393faf7bdd923184"
+}
