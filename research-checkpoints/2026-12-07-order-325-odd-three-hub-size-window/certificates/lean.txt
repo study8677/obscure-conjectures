@@ -1,0 +1,3 @@
+'fill' depends on axioms: [propext, Quot.sound]
+'window' depends on axioms: [propext, Quot.sound]
+'twoSmallObstructions' depends on axioms: [propext, Classical.choice, Quot.sound]
