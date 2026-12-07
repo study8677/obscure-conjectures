@@ -1,0 +1,20 @@
+10 1045503 378 {'rank_bound': 7}
+10 1570751 60480 {'deficit_masks': 0, 'raw_deficits': 861}
+10 3405822 5040 {'deficit_masks': 0, 'raw_deficits': 1789}
+10 3406845 45360 {'deficit_masks': 0, 'raw_deficits': 1125}
+10 3502079 15120 {'rank_bound': 7}
+10 3514367 12096 {'rank_bound': 7}
+10 3538671 80640 {'deficit_masks': 0, 'raw_deficits': 833}
+10 16776711 336 {'rank_bound': 6}
+12 65535 5040 {'rank_bound': 7}
+12 249855 3780 {'rank_bound': 7}
+12 261983 22680 {'deficit_masks': 0, 'raw_deficits': 881}
+12 518141 15120 {'deficit_masks': 0, 'raw_deficits': 1117}
+12 1045500 63 {'unit_obstruction': 2, 'raw_deficits': 1487}
+12 1178619 40320 {'deficit_masks': 0, 'raw_deficits': 1021}
+12 1242879 120960 {'deficit_masks': 0, 'raw_deficits': 929}
+12 1301471 181440 {'deficit_masks': 0, 'raw_deficits': 977}
+12 3512318 72576 {'deficit_masks': 0, 'raw_deficits': 1049}
+12 3659629 15120 {'deficit_masks': 0, 'raw_deficits': 1117}
+35 302/105
+39 374/125
