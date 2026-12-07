@@ -1,0 +1,2 @@
+roots, norm-four vectors, unit section 240 2160 64
+spectral values [-5, -1, 3, 7] independent set upper bound 26
