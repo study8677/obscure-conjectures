@@ -1,0 +1,3 @@
+'LeafMarkBudget.noThreeNegative' depends on axioms: [propext, Quot.sound]
+'LeafMarkBudget.minAtFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeafMarkBudget.profileGap' does not depend on any axioms
