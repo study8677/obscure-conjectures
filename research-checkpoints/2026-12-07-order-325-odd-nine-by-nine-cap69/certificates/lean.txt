@@ -1,0 +1,3 @@
+'NineByNine.universalCount' depends on axioms: [propext, Quot.sound]
+'NineByNine.projectionGap' does not depend on any axioms
+'NineByNine.triangleGaps' does not depend on any axioms

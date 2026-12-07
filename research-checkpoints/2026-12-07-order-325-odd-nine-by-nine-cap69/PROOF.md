@@ -1,0 +1,21 @@
+# Odd ordinary bipartite \(9\times9\) bases have at most 69 edges
+
+Use the [ordinary bipartite Gram representation](../2026-12-07-order-324-23-25-component-caps/PROOF.md) and [325 parity and triangle identities](../2026-12-07-order-325-parity-and-degree-caps/PROOF.md). If the connected all-odd base has \(m\ge71\) edges, each side has at least four universal (degree-nine) sites: with at most three, its degree sum would be at most \(3\cdot9+6\cdot7=69\). We show that four on each side are impossible.
+
+## All lows mark at most two sites of the component
+
+In the ordinary coordinates on the two sides, every high is \(e_i+e_j\) across a base edge. A low's projection is described by coordinates \(\alpha_i,\beta_j\) such that \(\alpha_i+\beta_j\in\{0,1\}\) for each base edge. There is gauge freedom to shift all \(\alpha_i\) by a constant and subtract it from all \(\beta_j\). In any representative its squared projection norm is the squared norm of that representative minus \((\sum\alpha_i-\sum\beta_j)^2/18\), the square along the normalized gauge direction.
+
+If either side's coordinates are constant, choose them all zero by this gauge. The other side has only zeros and ones because the base has no isolated sites. If there are \(k\) ones, the squared projection is \(k-k^2/18\), so \(k\le3\) (as \(k\le9\)). Now suppose neither side is constant. All universal sites on one side have the same coordinate: two different coordinates at universal sites would force every opposing coordinate to be constant, since both sums with each opposing coordinate are bits. Thus choose the universal \(\alpha\) value zero, and the universal \(\beta\) value is the common bit \(c\in\{0,1\}\). Every \(\beta_j\) belongs to \(\{0,1\}\), and every \(\alpha_i\) belongs to \(\{-c,1-c\}\), using edges to the universal sites.
+
+If \(c=1\), let \(k\) count nonzero entries, which are \(-1\) on the first side and \(+1\) on the second. At least four (the universal \(\beta\)'s) are nonzero and at least four (the universal \(\alpha\)'s) are zero, so \(4\le k\le14\). The squared projection is \(k-k^2/18>3\) on that range, impossible. If \(c=0\), the marks are positive and only at the at most five nonuniversal sites of each side. Their number \(k\le10\); again squared projection is at least \(k-k^2/18\), so \(k\le3\).
+
+In either case any two marked sites on opposing sides cannot be joined by a base edge, which would have bit 2. Thus the high neighbor count inside the component is the sum of the degrees of the marked sites, since their incidence lists are disjoint. Three marks would give an odd count because all base degrees are odd. But the squared projection for three marks is at least \(3-9/18=5/2\), so the residual off this entire high component has squared norm at most \(1/2\). It cannot touch another high component. Indeed by Cauchy–Schwarz a dot of one with an outside high \(g\) would require the residual to be \(g/2\). A high neighbor of \(g\) lies in the same outside component and would then have dot \(1/2\) with the low; such a neighbor exists by the minimum high-induced degree. This contradicts adjacency bits. Therefore three marks would give an odd total high-neighbor count, contrary to parity. At most two ordinary sites are marked by any low.
+
+## Triangles at a universal edge
+
+Choose a high \(g\) from a base edge with both endpoints universal. It has 16 high neighbors, arranged in two disjoint eight-cliques; its two-high triangle count is 56. A low neighbor marks exactly one endpoint of \(g\), contributing eight common highs through that endpoint. Any second mark accounts for at most one further common high: outside the two endpoints, a site can lie on at most one of the neighboring base edges. Thus every low neighbor gives at most nine mixed triangles. There are \(H-16\) low neighbors, where the high degree \(H\) is 33 or 37. The total triangles through \(g\) are at most
+\[
+56+9(H-16)+\binom{H-16}{2}.
+\]
+This is 345 in the first row and 455 in the second, less than the spectral requirements \((678+16)/2=347\) and \((902+16)/2=459\), respectively. Hence the base cannot have four universal sites on each side. Its edge count is odd by the degree sum on a side of nine odd sites; the bound is therefore \(m\le69\).
