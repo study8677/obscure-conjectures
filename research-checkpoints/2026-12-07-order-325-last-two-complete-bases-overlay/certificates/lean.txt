@@ -1,0 +1,2 @@
+'activatedDegreeBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'certificateCount' does not depend on any axioms

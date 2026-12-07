@@ -1,0 +1,2 @@
+2,8,2,8,0,0,0,4 47 125 conflicts, then split/activation/leaf counts 2 1 4
+remaining overlays from two complete bipartite bases and ordinary stars 0
