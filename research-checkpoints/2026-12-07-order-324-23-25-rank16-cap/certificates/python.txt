@@ -1,0 +1,2 @@
+two additional half lows force >=14 missing cross edges
+at most 11 missing edges impossible; rank-16 cap 68

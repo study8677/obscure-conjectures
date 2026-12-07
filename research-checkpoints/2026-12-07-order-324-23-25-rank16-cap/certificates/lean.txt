@@ -1,0 +1,5 @@
+'RankSixteenHalfArithmetic.overlap' does not depend on any axioms
+'RankSixteenHalfArithmetic.rectangle' does not depend on any axioms
+'RankSixteenHalfArithmetic.residual' depends on axioms: [propext, Quot.sound]
+'RankSixteenHalfArithmetic.slotBounds' does not depend on any axioms
+'RankSixteenHalfArithmetic.cap' depends on axioms: [propext, Quot.sound]
