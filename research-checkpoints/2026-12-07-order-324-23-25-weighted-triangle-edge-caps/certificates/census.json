@@ -1,0 +1,17 @@
+{
+  "input": 18747,
+  "excluded": 2375,
+  "remaining": 16372,
+  "edge_degree_product": 132,
+  "exclusions_by_smaller_side": {
+    "10": 270,
+    "11": 50,
+    "4": 6,
+    "5": 121,
+    "6": 500,
+    "7": 608,
+    "8": 439,
+    "9": 381
+  },
+  "excluded_sha256": "3c9985a1b94b517df1c85df9f26ebd0339af5b902d6adf3fa7cc1f22f45c7c44"
+}
