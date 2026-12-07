@@ -1,0 +1,3 @@
+'DoubleNineArithmetic.degree' does not depend on any axioms
+'DoubleNineArithmetic.norms' does not depend on any axioms
+'DoubleNineArithmetic.budget' does not depend on any axioms
