@@ -1,0 +1,15 @@
+{
+  "input": 956,
+  "two_zero_excluded": 187,
+  "complement_excluded": 20,
+  "remaining": 749,
+  "remaining_by_smaller_side": {
+    "10": 12,
+    "11": 22,
+    "2": 31,
+    "3": 387,
+    "4": 182,
+    "5": 115
+  },
+  "remaining_sha256": "1d0d1608b077811469cbf742b5b9329fd8e227ad1a0de6988ca54d51fba26901"
+}
