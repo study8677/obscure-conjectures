@@ -1,0 +1,3 @@
+'SphericalRankArithmetic.dimensions' does not depend on any axioms
+'SphericalRankArithmetic.discriminants' does not depend on any axioms
+'SphericalRankArithmetic.squareInterval' does not depend on any axioms
