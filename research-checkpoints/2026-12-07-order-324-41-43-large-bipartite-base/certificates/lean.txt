@@ -1,0 +1,6 @@
+'LargeBaseArithmetic.ord' does not depend on any axioms
+'LargeBaseArithmetic.nonbipBudget' does not depend on any axioms
+'LargeBaseArithmetic.edgeCap' does not depend on any axioms
+'LargeBaseArithmetic.bipBudget' does not depend on any axioms
+'LargeBaseArithmetic.codeCap' depends on axioms: [propext, Quot.sound]
+'LargeBaseArithmetic.totalBudget' does not depend on any axioms

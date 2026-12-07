@@ -1,0 +1,3 @@
+Petal ranks 14–16 with owner-side size one excluded by residual signs and the 14-bit distance bound.
+Nonbipartite ranks through 16 and ordinary bipartite base sizes through 25 pass the weighted cost–mode bound.
+172 > 4296/25: some ordinary bipartite base has at least 26 sites.
