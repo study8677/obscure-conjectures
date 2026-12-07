@@ -1,0 +1,6 @@
+'DenseSideArithmetic.dcap' does not depend on any axioms
+'DenseSideArithmetic.cap' does not depend on any axioms
+'DenseSideArithmetic.canPass' does not depend on any axioms
+'DenseSideArithmetic.passing' does not depend on any axioms
+'DenseSideArithmetic.table' does not depend on any axioms
+'DenseSideArithmetic.closeShape' does not depend on any axioms

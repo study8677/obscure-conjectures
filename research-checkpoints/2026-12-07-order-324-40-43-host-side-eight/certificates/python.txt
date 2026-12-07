@@ -1,0 +1,3 @@
+Remaining size-nine shapes: [(35, 9, 6, 230), (36, 9, 6, 230)]
+No large ordinary bipartite base has smaller side ten or more.
+Both size-nine shapes violate the frame trace; smaller side at most eight.
