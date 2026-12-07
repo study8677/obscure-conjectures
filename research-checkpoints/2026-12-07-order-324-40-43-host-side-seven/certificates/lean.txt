@@ -1,0 +1,9 @@
+'DenseEightArithmetic.dcap' does not depend on any axioms
+'DenseEightArithmetic.pass' does not depend on any axioms
+'DenseEightArithmetic.failsDot' does not depend on any axioms
+'DenseEightArithmetic.negativeCases' does not depend on any axioms
+'DenseEightArithmetic.projectionCases' does not depend on any axioms
+'DenseEightArithmetic.traceFails' does not depend on any axioms
+'DenseEightArithmetic.survives' does not depend on any axioms
+'DenseEightArithmetic.profileTable' does not depend on any axioms
+'DenseEightArithmetic.closingTable' does not depend on any axioms
