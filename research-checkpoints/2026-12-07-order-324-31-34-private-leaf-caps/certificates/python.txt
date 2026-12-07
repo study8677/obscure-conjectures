@@ -1,0 +1,1 @@
+size-two maximum 18; private limits at 22,24,26: 18,0,21
