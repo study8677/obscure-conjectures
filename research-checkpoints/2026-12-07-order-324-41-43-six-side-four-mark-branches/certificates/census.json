@@ -1,0 +1,47 @@
+{
+  "parts": [
+    "branch-0.b64",
+    "branch-1.b64",
+    "branch-2.b64"
+  ],
+  "sha256": "ff9c567333253a3d24ddcb4c31310eaf6b99e5f215dea0c1703e03c1420a80c6",
+  "direct": 15,
+  "branch_certificates": 2982,
+  "fully_excluded_keys": 467,
+  "remaining": {
+    "10": 1005,
+    "11": 3
+  },
+  "level_eleven": [
+    [
+      22,
+      4,
+      100,
+      11,
+      4,
+      4,
+      0,
+      []
+    ],
+    [
+      22,
+      4,
+      102,
+      11,
+      4,
+      4,
+      0,
+      []
+    ],
+    [
+      22,
+      4,
+      104,
+      11,
+      4,
+      4,
+      0,
+      []
+    ]
+  ]
+}
