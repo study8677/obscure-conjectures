@@ -1,0 +1,13 @@
+{
+  "input": 18747,
+  "excluded": 7872,
+  "remaining": 10875,
+  "exclusions_by_smaller_side": {
+    "4": 3989,
+    "5": 3516,
+    "6": 362,
+    "7": 4,
+    "8": 1
+  },
+  "excluded_sha256": "88dde49940466abd2685943f344483fa4778aa8c12ba549b6b9fc5e4cdfad17b"
+}
