@@ -1,0 +1,2 @@
+max_positive_half_pair_multiplicity=4; charged_negative_max=5
+max_defect=8 global_coordinate_cap=158 minimum_required=175

@@ -1,0 +1,2 @@
+'RankTenGlobal.defect' depends on axioms: [propext, Quot.sound]
+'RankTenGlobal.noComponent' depends on axioms: [propext, Quot.sound]
