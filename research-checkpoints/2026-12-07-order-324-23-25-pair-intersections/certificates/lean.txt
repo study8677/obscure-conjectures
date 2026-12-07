@@ -1,0 +1,9 @@
+'PairIntersectionArithmetic.f' does not depend on any axioms
+'PairIntersectionArithmetic.allowed' does not depend on any axioms
+'PairIntersectionArithmetic.table' does not depend on any axioms
+'PairIntersectionArithmetic.tableExact' does not depend on any axioms
+'PairIntersectionArithmetic.degreeSum' does not depend on any axioms
+'PairIntersectionArithmetic.degreeCaps' does not depend on any axioms
+'PairIntersectionArithmetic.allowedFour' does not depend on any axioms
+'PairIntersectionArithmetic.fourTable' does not depend on any axioms
+'PairIntersectionArithmetic.fourExact' does not depend on any axioms
