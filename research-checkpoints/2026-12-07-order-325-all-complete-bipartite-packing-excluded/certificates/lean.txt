@@ -1,0 +1,3 @@
+'numberNonstar' depends on axioms: [propext, Quot.sound]
+'frameBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'catalogCount' does not depend on any axioms
