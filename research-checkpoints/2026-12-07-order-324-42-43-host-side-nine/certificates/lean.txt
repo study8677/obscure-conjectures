@@ -1,0 +1,8 @@
+'SideTenArithmetic.rows' does not depend on any axioms
+'SideTenArithmetic.possible' does not depend on any axioms
+'SideTenArithmetic.size_cases' does not depend on any axioms
+'SideTenArithmetic.odd_case_caps' does not depend on any axioms
+'SideTenArithmetic.schur_global' does not depend on any axioms
+'SideTenArithmetic.complete_hubs' does not depend on any axioms
+'SideTenArithmetic.hub_terms' does not depend on any axioms
+'SideTenArithmetic.one_deficient_total' does not depend on any axioms

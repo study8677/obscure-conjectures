@@ -1,0 +1,2 @@
+5 coarse size cases; all excluded
+both final Schur cost caps 1524/11 1556/11 < 144
