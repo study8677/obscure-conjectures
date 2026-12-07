@@ -1,0 +1,2 @@
+L=32 max_by_shape={'matching': 239, 'path_plus_edge': 240, 'star': 241} upper=241 required=253
+L=36 max_by_shape={'matching': 313, 'path_plus_edge': 313, 'star': 312} upper=313 required=351
