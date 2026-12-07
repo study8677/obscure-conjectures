@@ -1,0 +1,2 @@
+'maximumSources' depends on axioms: [propext, Quot.sound]
+'scalarChecks' does not depend on any axioms
