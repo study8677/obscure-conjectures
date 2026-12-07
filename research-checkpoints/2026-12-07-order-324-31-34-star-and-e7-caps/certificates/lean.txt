@@ -1,0 +1,4 @@
+'OddStarArithmetic.starCount' depends on axioms: [propext, Quot.sound]
+'OddStarArithmetic.centerQuota' depends on axioms: [propext, Quot.sound]
+'OddStarArithmetic.triangleGap' does not depend on any axioms
+'OddStarArithmetic.starLows' does not depend on any axioms

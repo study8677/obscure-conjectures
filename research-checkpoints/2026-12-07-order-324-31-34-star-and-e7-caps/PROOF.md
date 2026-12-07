@@ -1,0 +1,15 @@
+# Two improved high-component caps in the degree-31/34 row
+
+Use the [odd-component restrictions](../2026-12-07-order-324-31-34-odd-component-efficiency/PROOF.md) for the 324-vertex degree-31/34 rank-five row. There are 172 lows of squared Gram norm five and 152 highs of squared norm two. In Q=36I−L all nonzero eigenvalues are at least nine, and a high with h high-induced neighbors lies in (697+3h)/2 triangles. Each high component has even order and all its induced degrees are odd.
+
+## An ordinary star has at most 24 high vertices
+
+Suppose an ordinary star component produces a clique on s≥26 highs. Its Gram block is I+J. A low adjacent to b of these highs has projection squared norm b−b²/(s+1) by the inverse of I+J. The bound by five forces b≤6 or b≥s−5: between b=7 and b=s−6 the concave quadratic is at least 7−49/(s+1)>5. In the first case use center mark zero and positive leaf marks on the b neighbors. In the second use center mark one and negative leaf marks on the at most five nonneighbors. Let A count lows using center mark one, and let B be the total count of unsigned leaf marks. Each leaf high has 35−s low neighbors, so summing signed leaf marks and adding twice the negative count gives B≤s(35−s−A)+10A.
+
+The pair contrast Q²−9Q on two high clique vertices forces at least sixteen distinguishing low neighbors, since Q on the high coordinates maps their contrast to itself. Each low with b' leaf marks distinguishes b'(s−b')≤b'(s−1) pairs, so B≥8s. This excludes s≥28, and even order leaves only s=26 to consider. At s=26 the same bounds give A≤1.
+
+Any high not adjacent to a dense low would have nine low neighbors each adjacent to at most six of the clique vertices. Its triangles would be at most binom(25,2)+9·5+binom(9,2)=381, below its required (697+3·25)/2=386. Thus there is one dense low and it is adjacent to every high in the clique. Removing that low from consideration, each high has eight sparse low neighbors, and the contrast bound still requires sixteen distinguishing lows between any pair. Hence these eight-element sparse neighbor lists are pairwise disjoint. This needs at least 208 lows, contradiction.
+
+## A minimum-cost exceptional rank-seven component has at most 18 vertices
+
+The previous [unit-dot section calculation](../2026-12-07-order-324-31-34-odd-component-efficiency/PROOF.md) gives 27 allowable roots at every minimum E7 dual weight and describes the associated degree-sixteen graph. Regenerate all its adjacency bitsets. For an omitted subset O, any retained vertex has odd induced degree if and only if it has an odd number of neighbors in O, since its full degree is sixteen. The exact script verifies that the 56 minimum dual weights form one orbit under simple reflections (which preserve all inner products), so their sections are isomorphic. It then checks all choices omitting three, five or seven vertices in one representative section. There is no such subset meeting that condition for every retained vertex. The earlier bound of 24 and the even-order requirement then imply order at most 18 at cost 3/2. No claim is made here about improving the order cap at larger cost.

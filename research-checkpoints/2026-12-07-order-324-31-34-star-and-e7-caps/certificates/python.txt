@@ -1,0 +1,2 @@
+No minimum-cost E7 section has an odd-degree induced subset of order 20,22 or 24.
+Any ordinary star high component has order at most 24.
