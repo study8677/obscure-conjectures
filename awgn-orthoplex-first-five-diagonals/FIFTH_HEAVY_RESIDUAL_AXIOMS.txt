@@ -1,0 +1,12 @@
+'AwgnCompletion.extract_indexed_centroid_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.weighted_centroid_compact_dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.all_singular_weighted_residual_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.fifth_diagonal_reduce_to_heavy_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.moving_orthogonal_rows_from_independent_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AwgnCompletion.convex_block_frame_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.singular_block_moving_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.singular_pair_affine_frame_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.singular_block_moving_unit_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.all_centroid_unit_frames_common_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

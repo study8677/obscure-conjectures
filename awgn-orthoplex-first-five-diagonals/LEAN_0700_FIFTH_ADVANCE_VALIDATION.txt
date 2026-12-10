@@ -1,0 +1,27 @@
+=== bounded-normality ===
+audited 16 local declarations
+=== independent-frame ===
+audited 23 local declarations
+=== frame-centroid ===
+audited 5 local declarations
+=== singular-bounded-limit ===
+audited 10 local declarations
+=== AWGNFifthUnboundedReduction ===
+audited 10 local declarations
+=== AWGNWeightedBlockAxisSlack ===
+audited 18 local declarations
+=== AWGNNormedCentroidNormality ===
+audited 9 local declarations
+=== AWGNMixedWeightedEnergy ===
+audited 20 local declarations
+=== finite-sides ===
+audited 10 local declarations
+=== mixed-rebuild ===
+=== AWGNWeightedMixedProfiles ===
+audited 14 local declarations
+=== AWGNWeightedHeavyCount ===
+audited 13 local declarations
+=== heavy-count ===
+audited 13 local declarations
+=== one-heavy ===
+audited 12 local declarations

@@ -1,0 +1,5 @@
+'AwgnCompletion.fourth_diagonal_variational_squeeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.fourth_diagonal_soft_optimum_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.fourth_diagonal_error_limit_of_published_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

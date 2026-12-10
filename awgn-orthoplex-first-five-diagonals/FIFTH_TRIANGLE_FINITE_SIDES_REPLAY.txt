@@ -1,0 +1,2 @@
+PASS exact fifth-diagonal fixtures: bounded 180, independent-two-heavy 180, one-heavy 180
+PASS 127920 distinct selected ordered site terms across those configurations

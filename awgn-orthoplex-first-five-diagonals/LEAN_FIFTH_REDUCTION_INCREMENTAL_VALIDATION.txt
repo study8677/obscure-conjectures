@@ -1,0 +1,20 @@
+=== singleton-scalar ===
+audited 37 local declarations
+=== singleton-geometry ===
+audited 17 local declarations
+=== singleton-energy ===
+audited 41 local declarations
+=== fifth-structure ===
+audited 20 local declarations
+=== fifth-reduction ===
+audited 11 local declarations
+=== weighted-singular ===
+audited 16 local declarations
+=== triangle-weights ===
+audited 16 local declarations
+=== weighted-selected ===
+audited 9 local declarations
+=== weighted-planar ===
+audited 20 local declarations
+=== normality ===
+audited 19 local declarations

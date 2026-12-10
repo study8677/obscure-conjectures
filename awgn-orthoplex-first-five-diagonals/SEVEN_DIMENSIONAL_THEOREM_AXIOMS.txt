@@ -1,0 +1,6 @@
+'AwgnCompletion.nonnegative_real_is_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.seven_dimensional_variational_squeeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.seven_dimensional_soft_optimum_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.seven_dimensional_error_24_of_published_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

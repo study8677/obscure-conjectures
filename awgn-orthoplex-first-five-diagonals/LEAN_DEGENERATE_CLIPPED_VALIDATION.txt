@@ -1,0 +1,25 @@
+Incremental warnings-as-errors and recursive local declaration audits
+against the rebuilt Lean 4.36 workspace. Clean base: 193 modules and
+4,750 audited declarations. This is not an independent Codex review.
+=== AWGNDegenerateThreePhysicalRows ===
+audited 20 local declarations
+=== AWGNDegenerateThreeNegativeRows ===
+audited 11 local declarations
+=== AWGNDegeneratePhysicalNegativeBudget ===
+audited 33 local declarations
+=== AWGNDegenerateReceiverLimitBudgets ===
+audited 23 local declarations
+=== AWGNDegenerateNegativeAdditive ===
+audited 27 local declarations
+=== AWGNDegenerateNegativeReceivers ===
+audited 23 local declarations
+=== AWGNDegenerateCommonBudget ===
+audited 14 local declarations
+=== AWGNDegenerateSignReduction ===
+audited 18 local declarations
+=== AWGNDegenerateClippedMix ===
+audited 27 local declarations
+=== AWGNDegenerateClippedReceivers ===
+audited 24 local declarations
+=== AWGNDegenerateThreeEnergy ===
+audited 9 local declarations

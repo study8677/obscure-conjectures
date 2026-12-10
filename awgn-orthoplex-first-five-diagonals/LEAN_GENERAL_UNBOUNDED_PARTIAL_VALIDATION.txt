@@ -1,0 +1,6 @@
+=== one-ray ===
+audited 15 local declarations
+=== two-independent ===
+audited 10 local declarations
+=== general-opposite ===
+audited 13 local declarations

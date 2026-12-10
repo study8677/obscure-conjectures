@@ -1,0 +1,23 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Baseline strict audit: 352 modules, 7,430 local declarations.
+AWGNOwnedClippedTargetRows: audited 10 local declarations
+AWGNOwnedGramSingleTargetRows: audited 16 local declarations
+AWGNOwnedClippedThreeGram: audited 12 local declarations
+AWGNPhysicalOwnedClippedThree: audited 33 local declarations
+AWGNOwnedClippedCorrectionLimits: audited 12 local declarations
+AWGNOwnedDegenerateClippedFinish: audited 43 local declarations
+AWGNOwnedDegenerateThreeCanonicalGeometry: audited 33 local declarations
+AWGNOwnedDegenerateThreeOriginalGeometry: audited 8 local declarations
+AWGNOwnedDegenerateMacroEnergy: audited 12 local declarations
+AWGNOwnedDegenerateFrameClosure: audited 17 local declarations
+AWGNOwnedDegenerateActualClosure: audited 29 local declarations
+AWGNWeightedDegenerateThreeDispatch: audited 23 local declarations
+AWGNGeneralFifthSquareLower: audited 6 local declarations
+AWGNGeneralFifthUniformSquare: audited 16 local declarations
+AWGNGeneralFifthAllScales: audited 17 local declarations
+AWGNGeneralFifthPaperLimit: audited 18 local declarations
+Additional audited declarations: 305
+PASS 84 exact four-ray codes, 12764 selected ordered site terms
+PASS 48 exact rational owned-row Gram fixtures, 1776 nonzero off-diagonal entries, 48 nonzero projected dot corrections, 93 restricted-receiver corrections, 114 finite-receiver corrections
+PASS 840 signed clipping tests, 7516 exact heavy-owner rows
+PASS 360 exact configurations and 274230 pair bounds, gaps through 72

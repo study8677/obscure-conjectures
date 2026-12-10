@@ -1,0 +1,4 @@
+'AwgnCompletion.fifth_diagonal_reduce_to_degenerate_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.weighted_four_or_degenerate_three_dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.all_singular_four_centroids_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.owned_four_both_sides_from_balance' depends on axioms: [propext, Classical.choice, Quot.sound]

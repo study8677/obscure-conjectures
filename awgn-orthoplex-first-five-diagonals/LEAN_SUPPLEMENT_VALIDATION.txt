@@ -1,0 +1,19 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+=== AWGNPlanarOppositePair ===
+audited 46 local declarations
+=== AWGNAuxEnergyTrace ===
+audited 11 local declarations
+=== AWGNPlanarFiveGeometry ===
+audited 40 local declarations
+=== AWGNPlanarFiveGraph ===
+audited 31 local declarations
+=== AWGNPlanarFiveSelector ===
+audited 10 local declarations
+=== AWGNPlanarFiveOptimum ===
+audited 24 local declarations
+=== AWGNPlanarRelaxationFailure ===
+audited 32 local declarations
+=== AWGNCentroidBlockSlack ===
+audited 9 local declarations
+=== AWGNCrossDifferenceSlack ===
+audited 13 local declarations

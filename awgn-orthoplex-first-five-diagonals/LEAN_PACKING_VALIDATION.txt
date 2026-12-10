@@ -1,0 +1,4 @@
+=== AWGNOrthoplexPacking ===
+audited 19 local declarations
+=== AWGNPaperTransferInterface ===
+audited 31 local declarations

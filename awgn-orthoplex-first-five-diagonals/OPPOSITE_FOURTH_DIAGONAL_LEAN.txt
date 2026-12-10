@@ -1,0 +1,22 @@
+Lean source check, using v4.36.0 with -DwarningAsError=true and previously compiled dependencies.
+Each listed module recursively audited all of its local declarations.
+This is not an external review or a claim that the full conjecture is resolved.
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+=== AWGNPlanarOppositeClassification ===
+audited 23 local declarations
+=== AWGNOppositeScalarSelection ===
+audited 16 local declarations
+=== AWGNPhysicalOppositeScalar ===
+audited 17 local declarations
+=== AWGNOppositeBalance ===
+audited 17 local declarations
+=== AWGNScalarTrichotomy ===
+audited 23 local declarations
+=== AWGNPhysicalOppositeTransfer ===
+audited 30 local declarations
+=== AWGNOppositeNormalProjection ===
+audited 21 local declarations
+=== AWGNOppositeBranchClosed ===
+audited 48 local declarations
+=== AWGNTwoRayDispatch ===
+audited 12 local declarations

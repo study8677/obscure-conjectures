@@ -1,0 +1,22 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+PASS 337 Lean modules
+Baseline replay: 337 recompiled modules and 7,216 local declarations.
+AWGNOwnedGramFiniteCorrection: audited 15 local declarations
+AWGNOwnedGeometricFiniteProjection: audited 8 local declarations
+AWGNPhysicalOwnedFinite: audited 7 local declarations
+AWGNPhysicalFiniteEnvelope: audited 22 local declarations
+AWGNOwnedFourRayGeometry: audited 23 local declarations
+AWGNWeightedMacroEnergy: audited 5 local declarations
+AWGNWeightedFourMacroEnergy: audited 9 local declarations
+AWGNOwnedFourRaySideAssemble: audited 27 local declarations
+AWGNOwnedFourRayBothSides: audited 8 local declarations
+AWGNWeightedFourLimitShape: audited 4 local declarations
+AWGNFixedOrthogonalInverse: audited 9 local declarations
+AWGNOwnedFourRayFrameGeometry: audited 9 local declarations
+AWGNWeightedFourFrameClosure: audited 17 local declarations
+AWGNWeightedFourActualClosure: audited 28 local declarations
+AWGNWeightedFourResidualDispatch: audited 21 local declarations
+AWGNFifthDegenerateThreeResidual: audited 7 local declarations
+Additional replay: 15 distinct modules and 214 additional local declarations (AWGNWeightedMacroEnergy was in the baseline). Combined: 352 modules and 7,430 local declarations.
+PASS 84 exact four-ray codes, 12764 selected ordered site terms
+PASS 48 exact rational owned-row Gram fixtures, 1776 nonzero off-diagonal entries, 48 nonzero projected dot corrections, 93 restricted-receiver corrections, 114 finite-receiver corrections

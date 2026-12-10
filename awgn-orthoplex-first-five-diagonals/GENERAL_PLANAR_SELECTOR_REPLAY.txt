@@ -1,0 +1,2 @@
+PASS 5124 exact planar input tuples at sizes 3--16
+PASS recursive case counts: zero-supported 71, opposite-pair 591, triangle 15018, separated 2794

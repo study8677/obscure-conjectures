@@ -1,0 +1,24 @@
+=== verify_seven_dimensional_dispatch.py ===
+PASS 60 exact five-axis frames and all 300 canonicalization stages
+PASS all 32 heavy masks and induced paired-site label permutations
+=== verify_square_root_bridge.py ===
+PASS 596 exact rational radicands, 28608 bracket steps
+=== verify_degenerate_clipped_budget.py ===
+PASS 291 exact sign-independent clipped cross budgets
+PASS 27 exact physical pair-to-singleton budgets and 54 mixed finite-receiver bounds
+=== verify_degenerate_three_scalar_mix.py ===
+PASS 411 exact convex cancellations and deficit bounds, 11097 signed singleton-row transfers
+=== verify_four_ray_closure.py ===
+PASS 6 signed rational cross assemblies and 144 exact relabeled ordered energies
+=== verify_four_ray_cross.py ===
+PASS 10626 quadruples; all 34 nonacute crosses verified from every base ray
+PASS 729 exact cross pair maxima, each with all four residual anchor choices
+=== verify_rotated_frame_and_receivers.py ===
+PASS 3125 rational metric rotations with three reconstruction vectors each
+PASS 192 target row, 384 weighted heavy receiver, and 192 finite receiver bounds
+=== verify_opposite_fourth_diagonal.py ===
+PASS 1728 moving-normal cancellations with four exact projection scores each
+PASS 2401 scalar quadruples with all eight edge-lift choices each
+PASS 972 exact relative-error absorption fixtures
+=== verify_closed_three_spanning_site_branch.py ===
+PASS 144 exact three-heavy paired unit-code fixtures and 288 residual-edge budgets

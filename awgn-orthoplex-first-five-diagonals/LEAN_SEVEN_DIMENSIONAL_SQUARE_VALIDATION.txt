@@ -1,0 +1,32 @@
+Lean 4.36.0, warningAsError=true, per-module incremental validations and
+recursive local declaration audits against rebuilt dependencies. Latest
+fresh whole-base build was 193 modules/4,750 declarations; the expanded
+runner includes these subsequently validated additions.
+=== AWGNDegenerateTailGeometry ===
+audited 29 local declarations
+=== AWGNDegenerateThreeCanonical ===
+audited 44 local declarations
+=== AWGNDegenerateThreeReindex ===
+audited 10 local declarations
+=== AWGNThreeHeavyDispatch ===
+audited 14 local declarations
+=== AWGNHouseholderCanonicalization ===
+audited 48 local declarations
+=== AWGNCanonicalOrthonormalAxes ===
+audited 19 local declarations
+=== AWGNHeavyPrefixPermutation ===
+audited 4 local declarations
+=== AWGNAllPairedPrefixCases ===
+audited 12 local declarations
+=== AWGNAllPairedCanonicalLimit ===
+audited 11 local declarations
+=== AWGNAllPairedOrthonormalLimit ===
+audited 7 local declarations
+=== AWGNPairedOriginEnumeration ===
+audited 10 local declarations
+=== AWGNSevenDimensionalSquareLower ===
+audited 15 local declarations
+=== AWGNSevenDimensionalSquareDispatch ===
+audited 10 local declarations
+=== AWGNSevenDimensionalUniformSquare ===
+audited 14 local declarations

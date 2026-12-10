@@ -1,0 +1,23 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+=== AWGNGeneralUpperPairs ===
+audited 25 local declarations
+=== AWGNGeneralUpperCounting ===
+audited 13 local declarations
+=== AWGNGeneralUpperScale ===
+audited 51 local declarations
+=== AWGNGeneralUpperPaper ===
+audited 21 local declarations
+=== AWGNFourthDiagonalStructure ===
+audited 16 local declarations
+=== AWGNPackingPairLimits ===
+audited 16 local declarations
+=== AWGNAntipodalPairAlgebra ===
+audited 18 local declarations
+=== AWGNBoundedPlanarCentroids ===
+audited 23 local declarations
+=== AWGNPackedPairSiteMass ===
+audited 22 local declarations
+=== AWGNBoundedPhysicalFourthDiagonal ===
+audited 19 local declarations
+=== AWGNCentroidWeightedAbsorption ===
+audited 13 local declarations

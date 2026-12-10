@@ -1,0 +1,2 @@
+PASS 4335 singleton score comparisons (1920 opposite signs)
+PASS 2160 rational weighted block-edge tangent inequalities

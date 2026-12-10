@@ -1,0 +1,3 @@
+PASS 1728 moving-normal cancellations with four exact projection scores each
+PASS 2401 scalar quadruples with all eight edge-lift choices each
+PASS 972 exact relative-error absorption fixtures

@@ -8,13 +8,17 @@
 - **Zenodo 永久归档（全部版本总 DOI）**：[`10.5281/zenodo.24647793`](https://doi.org/10.5281/zenodo.24647793)
 - **v1.0.0 里程碑版（10 个猜想）DOI**：[`10.5281/zenodo.24647794`](https://doi.org/10.5281/zenodo.24647794)（[Zenodo 页面](https://zenodo.org/records/24647794)）
 
-每一个收录进本仓库的猜想均严格执行以下标准：
+下列正式收录的已审查结果遵循以下标准。单独列出的主分支预发布结果不计入已审查结果或现有 Release：
 1. **文献与开放性核验**：逐字核对原始文献（arXiv / 期刊 / OEIS），确认此前无已发表证明或反例。
 2. **完整证明或严格反证**：给出无跳步的数学证明或显式反例构造（含无穷反例族或精确边界刻画）。
 3. **机器形式化与独立计算验证**：在纯 **Lean 4**（零 `sorry`、零 `native_decide`、仅标准公理）中形式化核心定理，并配套 Python / C++ 独立复现脚本。
-4. **Codex CLI 独立对抗审阅**：每个猜想目录均经过 Codex CLI 严格对抗审查并获得 `VERDICT: APPROVED`（完整审阅记录留存于各子目录 `codex_review.md`）。
+4. **Codex CLI 独立对抗审阅**：正式归档成果经过 Codex CLI 严格对抗审查并获得 `VERDICT: APPROVED`（完整审阅记录留存于各子目录 `codex_review.md`）。
 
 ---
+
+## 主分支预发布 / Pre-review results
+
+- [AWGN 正交多面体区间：前五条对角线](awgn-orthoplex-first-five-diagonals/README.md)。针对 [Zlatanov 的猜想 1](https://arxiv.org/abs/2608.25805v1)，证明了 $k\ge 3$、$n-k\in\{1,2,3,4,5\}$ 的高信噪比系数。附 Lean、复现脚本和校验证书。**待独立审查**；其余参数未声称解决，未纳入 v1.3.0 或 Zenodo 归档。
 
 ## 已攻克并入库猜想总览 / Resolved Conjectures Index
 

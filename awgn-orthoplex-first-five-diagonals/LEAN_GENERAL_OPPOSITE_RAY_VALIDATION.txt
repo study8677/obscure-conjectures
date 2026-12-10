@@ -1,0 +1,6 @@
+=== physical-opposite ===
+audited 17 local declarations
+=== physical-transfer ===
+audited 18 local declarations
+=== physical-branch ===
+audited 49 local declarations

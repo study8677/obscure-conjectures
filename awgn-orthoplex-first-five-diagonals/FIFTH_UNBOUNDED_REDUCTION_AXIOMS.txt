@@ -1,0 +1,5 @@
+'AwgnCompletion.fifth_diagonal_reduce_to_unbounded_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.all_singular_uniformly_bounded_centroids_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AwgnCompletion.all_singular_one_heavy_weighted_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

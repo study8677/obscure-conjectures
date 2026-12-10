@@ -1,0 +1,20 @@
+Incremental Lean 4.36.0 warnings-as-errors source validation against the
+rebuilt project. The recursive audit runs at the end of each listed module.
+This is not an external review and not a clean rerun of the expanded runner.
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+=== AWGNFourRayLimitBudgets ===
+audited 12 local declarations
+=== AWGNPhysicalFourRayBothSides ===
+audited 13 local declarations
+=== AWGNFourRayCanonicalFrame ===
+audited 33 local declarations
+=== AWGNFourRaySignedOrientation ===
+audited 21 local declarations
+=== AWGNPhysicalFourRayCanonical ===
+audited 29 local declarations
+=== AWGNFourRayWithoutInvertibility ===
+audited 11 local declarations
+=== AWGNPhysicalCanonicalReindex ===
+audited 14 local declarations
+=== AWGNFourRayCrossReindex ===
+audited 21 local declarations

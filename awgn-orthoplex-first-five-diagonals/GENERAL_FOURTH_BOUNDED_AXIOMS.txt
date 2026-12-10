@@ -1,0 +1,4 @@
+'AwgnCompletion.PlanarAux.planar_finite_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.PlanarAux.planar_general_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.general_fourth_convergent_scaled_midpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.general_fourth_bounded_scaled_midpoints' depends on axioms: [propext, Classical.choice, Quot.sound]

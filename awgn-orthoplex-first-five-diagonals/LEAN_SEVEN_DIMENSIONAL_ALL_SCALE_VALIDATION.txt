@@ -1,0 +1,7 @@
+Lean 4.36.0 incremental verification; each module audited all local declarations.
+=== AWGNCompletionSquareRoot ===
+audited 24 local declarations
+=== AWGNSevenDimensionalPaperLimit ===
+audited 23 local declarations
+=== AWGNSevenDimensionalPublicTheorem ===
+audited 21 local declarations

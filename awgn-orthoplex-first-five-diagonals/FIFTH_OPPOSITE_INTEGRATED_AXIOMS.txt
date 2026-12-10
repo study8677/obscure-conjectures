@@ -1,0 +1,3 @@
+'AwgnCompletion.all_singular_opposite_heavy_centroids_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.weighted_opposite_or_three_four_dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.fifth_diagonal_reduce_to_three_four_heavy' depends on axioms: [propext, Classical.choice, Quot.sound]

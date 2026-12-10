@@ -1,0 +1,1 @@
+PASS exact macro lifts and energy: cross 144, degenerate 144, spanning 144

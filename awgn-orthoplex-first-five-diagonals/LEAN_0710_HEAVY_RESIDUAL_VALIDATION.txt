@@ -1,0 +1,27 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+=== AWGNAllSingularIndependentHeavy ===
+audited 12 local declarations
+=== AWGNIndexedCentroidProfiles ===
+audited 12 local declarations
+=== AWGNWeightedHeavyDispatch ===
+audited 28 local declarations
+=== AWGNWeightedCompactReduction ===
+audited 5 local declarations
+=== AWGNFifthHeavyResidual ===
+audited 7 local declarations
+=== AWGNMovingOrthogonalBlock ===
+audited 16 local declarations
+=== AWGNWeightedFrameAxisBudget ===
+audited 11 local declarations
+32 primitive integer directions and 81 finite polar sites
+201,376 five-ray subsets rejected; 28,592 finite-polar pair tests
+nonacute subsets: {'bounded': 1, 'one': 32, 'independent': 256, 'opposite': 16, 'three': 480, 'four': 8}
+PASS 720 rational unit-block configurations, 2700 exact frame-score inequalities
+=== AWGNWeightedFrameRealization ===
+audited 7 local declarations
+=== AWGNWeightedPhysicalFrameBudget ===
+audited 4 local declarations
+=== AWGNMovingFrameNormalization ===
+audited 24 local declarations
+=== AWGNFrameCoefficientBounds ===
+audited 8 local declarations

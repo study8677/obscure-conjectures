@@ -1,0 +1,7 @@
+'AwgnCompletion.weighted_edge_retraction_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.weighted_opposite_scalar_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.physical_owned_single_receiver_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.weighted_opposite_normal_scalar_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.opposite_canonical_projection_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.opposite_owned_after_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.weighted_opposite_rays_with_owner_frame' depends on axioms: [propext, Classical.choice, Quot.sound]

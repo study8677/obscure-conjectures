@@ -1,0 +1,14 @@
+PASS 96 exact residual and affine-lift fixtures, 100 grouped cross-tensor fixtures
+PASS 80 exact block-to-ordered-site energy fixtures
+PASS 400 exact weighted-deficit, transverse-error, and retained pair fixtures
+PASS 320 exact clipping, inverse-difference, and projection-correction fixtures
+PASS 81 exact exponential recurrence, tail-halving, and reciprocal-bound fixtures
+PASS 145249 exact scalar-selection cases, 340 exact limiting weight-cap cases, 192 exact upper Gram cases
+PASS 60 exact indexed affine-branch fixtures, 60 exact indexed moving-normal fixtures
+PASS 504 exact rational near-identity inverse/solve fixtures
+PASS 63 exact ordered-mass, tensor-cancellation, and tangent fixtures
+PASS 288 exact rational connected-block and SPD Z-matrix fixtures
+PASS 540 exact tie-safe signed selector fixtures
+PASS 7000 exact reciprocal pairs and 1368 rational nested-bracket steps
+PASS 432 exact rational unit upper-configuration fixtures
+PASS 100 exact centroid projection and absorption fixtures

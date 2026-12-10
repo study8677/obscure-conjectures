@@ -1,0 +1,5 @@
+'AwgnCompletion.general_physical_one_ray_halfplane_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.general_physical_two_independent_ray_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.general_physical_two_opposite_closed_from_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

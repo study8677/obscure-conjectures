@@ -1,0 +1,2 @@
+PASS 297 exact physical configurations at k=3--13 and T=2,20,200
+PASS 81576 selected ordered terms; unit norm, lower bound and explicit score error

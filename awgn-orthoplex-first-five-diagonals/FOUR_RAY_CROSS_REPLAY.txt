@@ -1,0 +1,2 @@
+PASS 10626 quadruples; all 34 nonacute crosses verified from every base ray
+PASS 729 exact cross pair maxima, each with all four residual anchor choices

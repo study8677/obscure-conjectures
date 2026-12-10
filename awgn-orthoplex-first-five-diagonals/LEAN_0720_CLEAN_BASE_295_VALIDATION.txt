@@ -1,0 +1,591 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+=== ScalarSelection ===
+audited 86 local declarations
+=== RationalProjectionAlgebra ===
+audited 39 local declarations
+=== RationalGramAlgebra ===
+audited 41 local declarations
+=== RationalConnectedGram ===
+audited 36 local declarations
+=== RationalTensorSum ===
+audited 39 local declarations
+=== RationalBisection ===
+audited 91 local declarations
+=== RationalCompletionScaffold ===
+audited 104 local declarations
+=== RationalProjectionError ===
+audited 16 local declarations
+=== RationalCompletionReciprocal ===
+audited 29 local declarations
+=== RationalCompletionField ===
+audited 54 local declarations
+=== RationalCompletionOrder ===
+audited 23 local declarations
+=== RationalCompletionDensity ===
+audited 22 local declarations
+=== RationalCompletionCompleteness ===
+audited 24 local declarations
+=== RationalCompletionCompactness ===
+audited 12 local declarations
+=== OrderedFieldToolkit ===
+audited 25 local declarations
+=== OrderedFieldProjection ===
+audited 49 local declarations
+=== OrderedFieldGram ===
+audited 48 local declarations
+=== OrderedFieldConnectedGram ===
+audited 43 local declarations
+=== OrderedFieldTensorSum ===
+audited 43 local declarations
+=== OrderedFieldDimension ===
+audited 41 local declarations
+=== AWGNSphereCompactness ===
+audited 14 local declarations
+=== AWGNLimitAlgebra ===
+audited 43 local declarations
+=== AWGNLimitCode ===
+audited 13 local declarations
+=== OrderedFieldCodeGram ===
+audited 24 local declarations
+=== OrderedFieldBlockWeights ===
+audited 16 local declarations
+=== OrderedFieldBlockJoin ===
+audited 39 local declarations
+=== OrderedFieldComponentCount ===
+audited 53 local declarations
+=== OrderedFieldCodeComponents ===
+audited 16 local declarations
+=== AWGNEnergyCertificate ===
+audited 42 local declarations
+=== OrderedFieldOuterTensor ===
+audited 23 local declarations
+=== AWGNNearIdentity ===
+audited 33 local declarations
+=== AWGNMatrixStability ===
+audited 17 local declarations
+=== AWGNLinearSolve ===
+audited 16 local declarations
+=== AWGNLinearSolveLimit ===
+audited 18 local declarations
+=== AWGNOrthogonalProjection ===
+audited 13 local declarations
+=== AWGNProjectionError ===
+audited 19 local declarations
+=== AWGNInversePerturbation ===
+audited 13 local declarations
+=== AWGNZMatrixPositive ===
+audited 19 local declarations
+=== AWGNClippedInverse ===
+audited 37 local declarations
+=== AWGNProjectionVanishing ===
+audited 28 local declarations
+=== AWGNMovingSpan ===
+audited 8 local declarations
+=== AWGNAffineCentroid ===
+audited 34 local declarations
+=== AWGNMovingComplement ===
+audited 14 local declarations
+=== AWGNRelationLift ===
+audited 11 local declarations
+=== AWGNAugmentedSpan ===
+audited 23 local declarations
+=== AWGNBlockSimplex ===
+audited 14 local declarations
+=== AWGNTensorPairExpansion ===
+audited 19 local declarations
+=== AWGNMovingNormal ===
+audited 21 local declarations
+=== AWGNRealPairSelection ===
+audited 37 local declarations
+=== AWGNCentroidDeviation ===
+audited 19 local declarations
+=== AWGNRawEnergyCertificate ===
+audited 19 local declarations
+=== OrderedFieldComponentOrigins ===
+audited 44 local declarations
+=== AWGNProjectionBound ===
+audited 7 local declarations
+=== OrderedFieldIndexedRank ===
+audited 85 local declarations
+=== OrderedFieldRankSplit ===
+audited 53 local declarations
+=== OrderedFieldMovingOrigins ===
+audited 19 local declarations
+=== OrderedFieldSingularSeed ===
+audited 37 local declarations
+=== AWGNActualAffineBranch ===
+audited 16 local declarations
+=== AWGNActualNormalBranch ===
+audited 16 local declarations
+=== AWGNIndexedSimplexWeights ===
+audited 35 local declarations
+=== AWGNSingularTags ===
+audited 18 local declarations
+=== AWGNTagMass ===
+audited 6 local declarations
+=== AWGNMaskedSums ===
+audited 26 local declarations
+=== AWGNMaskedTensor ===
+audited 20 local declarations
+=== AWGNFiniteEnergyEmbedding ===
+audited 15 local declarations
+=== AWGNMaskedEnergy ===
+audited 27 local declarations
+=== AWGNRankKEnergy ===
+audited 22 local declarations
+=== AWGNPhysicalRankKEnergy ===
+audited 13 local declarations
+=== AWGNIndexedCentroids ===
+audited 38 local declarations
+=== AWGNActualCentroidDecomposition ===
+audited 12 local declarations
+=== AWGNTieSafeSelection ===
+audited 46 local declarations
+=== AWGNNormalAmplitude ===
+audited 20 local declarations
+=== AWGNCoordinateSize ===
+audited 19 local declarations
+=== AWGNCentroidInputBound ===
+audited 16 local declarations
+=== AWGNBlockUniformBounds ===
+audited 31 local declarations
+=== AWGNRankOneRelativeError ===
+audited 25 local declarations
+=== AWGNPhysicalTransverseBound ===
+audited 36 local declarations
+=== AWGNOrientedPairUniqueness ===
+audited 6 local declarations
+=== AWGNSelectedPairBounds ===
+audited 22 local declarations
+=== AWGNRankOneErrorLimits ===
+audited 20 local declarations
+=== AWGNPhysicalRankOneSelected ===
+audited 37 local declarations
+=== AWGNBlockSitePairs ===
+audited 19 local declarations
+=== AWGNWeightedBlockExpansion ===
+audited 30 local declarations
+=== AWGNExpandedEnergyCertificate ===
+audited 17 local declarations
+=== AWGNSecondBranchInputs ===
+audited 14 local declarations
+=== AWGNPhysicalRankOneEnergy ===
+audited 29 local declarations
+=== AWGNGlobalTangentLower ===
+audited 18 local declarations
+=== AWGNStereographicUpper ===
+audited 16 local declarations
+=== AWGNMonotoneConvergence ===
+audited 15 local declarations
+=== AWGNPositiveExp ===
+audited 42 local declarations
+=== AWGNExponentialLower ===
+audited 18 local declarations
+=== AWGNExponentialUpperBounds ===
+audited 29 local declarations
+=== AWGNUpperCodeGeometry ===
+audited 32 local declarations
+=== AWGNUpperCodeDots ===
+audited 24 local declarations
+=== AWGNUpperPairBounds ===
+audited 44 local declarations
+=== AWGNUpperEnergyCounting ===
+audited 24 local declarations
+=== AWGNUpperScale ===
+audited 60 local declarations
+=== AWGNOrderedEnergyOptimum ===
+audited 18 local declarations
+=== AWGNOrthoplexPacking ===
+audited 19 local declarations
+=== AWGNPaperTransferInterface ===
+audited 31 local declarations
+=== AWGNPlanarOppositePair ===
+audited 46 local declarations
+=== AWGNAuxEnergyTrace ===
+audited 11 local declarations
+=== AWGNPlanarFiveGeometry ===
+audited 40 local declarations
+=== AWGNPlanarFiveGraph ===
+audited 31 local declarations
+=== AWGNPlanarFiveSelector ===
+audited 10 local declarations
+=== AWGNPlanarFiveOptimum ===
+audited 24 local declarations
+=== AWGNPlanarRelaxationFailure ===
+audited 32 local declarations
+=== AWGNCentroidBlockSlack ===
+audited 9 local declarations
+=== AWGNCrossDifferenceSlack ===
+audited 13 local declarations
+=== AWGNGeneralUpperPairs ===
+audited 25 local declarations
+=== AWGNGeneralUpperCounting ===
+audited 13 local declarations
+=== AWGNGeneralUpperScale ===
+audited 51 local declarations
+=== AWGNGeneralUpperPaper ===
+audited 21 local declarations
+=== AWGNFourthDiagonalStructure ===
+audited 16 local declarations
+=== AWGNPackingPairLimits ===
+audited 16 local declarations
+=== AWGNAntipodalPairAlgebra ===
+audited 18 local declarations
+=== AWGNBoundedPlanarCentroids ===
+audited 23 local declarations
+=== AWGNPackedPairSiteMass ===
+audited 22 local declarations
+=== AWGNBoundedPhysicalFourthDiagonal ===
+audited 19 local declarations
+=== AWGNCentroidWeightedAbsorption ===
+audited 13 local declarations
+=== AWGNFourthDiagonalDispatch ===
+audited 4 local declarations
+=== AWGNNonacuteDirectionPacking ===
+audited 8 local declarations
+=== AWGNMultiscaleRowBudget ===
+audited 38 local declarations
+=== AWGNMultiscaleTargetGroup ===
+audited 10 local declarations
+=== AWGNPlanarPolarBranches ===
+audited 30 local declarations
+=== AWGNPairPhysicalMatrix ===
+audited 49 local declarations
+=== AWGNMultiscaleMixedEstimate ===
+audited 16 local declarations
+=== AWGNMultiscaleMixedAssembly ===
+audited 10 local declarations
+=== AWGNPairWeightedProjection ===
+audited 20 local declarations
+=== AWGNWeightedPairSiteSlack ===
+audited 24 local declarations
+=== AWGNPhysicalMixedGroupBudget ===
+audited 19 local declarations
+=== AWGNMultiscaleDeficitLimits ===
+audited 31 local declarations
+=== AWGNPhysicalMixedGroupLimit ===
+audited 11 local declarations
+=== AWGNMixedScaleNormalLimits ===
+audited 22 local declarations
+=== AWGNPhysicalTwoRayPolar ===
+audited 11 local declarations
+=== AWGNHalfPlaneFourSelector ===
+audited 17 local declarations
+=== AWGNListPairedEnergy ===
+audited 10 local declarations
+=== AWGNDirectionalHalfPlaneFour ===
+audited 12 local declarations
+=== AWGNPhysicalOneRayHalfplane ===
+audited 10 local declarations
+=== AWGNPhysicalSingleResidual ===
+audited 31 local declarations
+=== AWGNPhysicalThreeResidualEdges ===
+audited 29 local declarations
+=== AWGNPhysicalThreeSpanningRays ===
+audited 12 local declarations
+=== AWGNNormalPlaneGraph ===
+audited 20 local declarations
+=== AWGNNormalPlaneOrthogonalFrame ===
+audited 29 local declarations
+=== AWGNSpanningBarycentricAlgebra ===
+audited 41 local declarations
+=== AWGNNormalFrameLimits ===
+audited 23 local declarations
+=== AWGNBalancedScaleBudget ===
+audited 23 local declarations
+=== AWGNSpanningBarycentricLimits ===
+audited 8 local declarations
+=== AWGNRescaledProjectionLimits ===
+audited 10 local declarations
+=== AWGNWeightedSiteProfileLimits ===
+audited 37 local declarations
+=== AWGNNormalizedBalance ===
+audited 30 local declarations
+=== AWGNSpanningTailAssembly ===
+audited 14 local declarations
+=== AWGNSpanningConvexWeights ===
+audited 15 local declarations
+=== AWGNPhysicalThreeSpanningClosed ===
+audited 16 local declarations
+=== AWGNCompactMixedScaleProfiles ===
+audited 36 local declarations
+=== AWGNPlanarNonacuteUnnormalized ===
+audited 24 local declarations
+=== AWGNThreeSpanningWithoutInvertibility ===
+audited 10 local declarations
+=== AWGNPhysicalAtLeastOneFinite ===
+audited 10 local declarations
+=== AWGNPlanarOppositeClassification ===
+audited 23 local declarations
+=== AWGNOppositeScalarSelection ===
+audited 16 local declarations
+=== AWGNPhysicalOppositeScalar ===
+audited 17 local declarations
+=== AWGNOppositeBalance ===
+audited 17 local declarations
+=== AWGNScalarTrichotomy ===
+audited 23 local declarations
+=== AWGNPhysicalOppositeTransfer ===
+audited 30 local declarations
+=== AWGNOppositeNormalProjection ===
+audited 21 local declarations
+=== AWGNOppositeBranchClosed ===
+audited 48 local declarations
+=== AWGNTwoRayDispatch ===
+audited 12 local declarations
+=== AWGNFourRayCrossClassification ===
+audited 15 local declarations
+=== AWGNPhysicalFourRayEdges ===
+audited 27 local declarations
+=== AWGNRotatedNormalFrame ===
+audited 31 local declarations
+=== AWGNFourRayAmplitudeLimits ===
+audited 42 local declarations
+=== AWGNWeightedNormalLineLimit ===
+audited 9 local declarations
+=== AWGNRotatedFrameCrossAssembly ===
+audited 6 local declarations
+=== AWGNPhysicalWeightedTargetRows ===
+audited 18 local declarations
+=== AWGNPhysicalReceiverBudget ===
+audited 18 local declarations
+=== AWGNCrossReceiverNormalized ===
+audited 10 local declarations
+=== AWGNCrossReceiverLimits ===
+audited 19 local declarations
+=== AWGNPhysicalReceiverNormalized ===
+audited 23 local declarations
+=== AWGNFourRaySideLimit ===
+audited 4 local declarations
+=== AWGNPhysicalFourRaySide ===
+audited 10 local declarations
+=== AWGNProjectionReindex ===
+audited 11 local declarations
+=== AWGNFourRayPairSwap ===
+audited 15 local declarations
+=== AWGNFourRayLimitBudgets ===
+audited 12 local declarations
+=== AWGNPhysicalFourRayBothSides ===
+audited 13 local declarations
+=== AWGNFourRayCanonicalFrame ===
+audited 33 local declarations
+=== AWGNFourRaySignedOrientation ===
+audited 21 local declarations
+=== AWGNPhysicalFourRayCanonical ===
+audited 29 local declarations
+=== AWGNFourRayWithoutInvertibility ===
+audited 11 local declarations
+=== AWGNPhysicalCanonicalReindex ===
+audited 14 local declarations
+=== AWGNFourRayCrossReindex ===
+audited 21 local declarations
+=== AWGNDegenerateThreeMixAlgebra ===
+audited 20 local declarations
+=== AWGNSingletonDiagonalProjection ===
+audited 13 local declarations
+=== AWGNDegenerateThreeSingletonRow ===
+audited 9 local declarations
+=== AWGNDegenerateThreePhysicalRows ===
+audited 20 local declarations
+=== AWGNDegenerateThreeNegativeRows ===
+audited 11 local declarations
+=== AWGNDegeneratePhysicalNegativeBudget ===
+audited 33 local declarations
+=== AWGNDegenerateReceiverLimitBudgets ===
+audited 23 local declarations
+=== AWGNDegenerateNegativeAdditive ===
+audited 27 local declarations
+=== AWGNDegenerateNegativeReceivers ===
+audited 23 local declarations
+=== AWGNDegenerateCommonBudget ===
+audited 14 local declarations
+=== AWGNDegenerateSignReduction ===
+audited 18 local declarations
+=== AWGNDegenerateClippedMix ===
+audited 27 local declarations
+=== AWGNDegenerateClippedReceivers ===
+audited 24 local declarations
+=== AWGNDegenerateThreeEnergy ===
+audited 9 local declarations
+=== AWGNDegenerateRatioBounds ===
+audited 24 local declarations
+=== AWGNDegenerateTailGeometry ===
+audited 29 local declarations
+=== AWGNDegenerateThreeCanonical ===
+audited 44 local declarations
+=== AWGNDegenerateThreeReindex ===
+audited 10 local declarations
+=== AWGNThreeHeavyDispatch ===
+audited 14 local declarations
+=== AWGNHouseholderCanonicalization ===
+audited 48 local declarations
+=== AWGNCanonicalOrthonormalAxes ===
+audited 19 local declarations
+=== AWGNHeavyPrefixPermutation ===
+audited 4 local declarations
+=== AWGNAllPairedPrefixCases ===
+audited 12 local declarations
+=== AWGNAllPairedCanonicalLimit ===
+audited 11 local declarations
+=== AWGNAllPairedOrthonormalLimit ===
+audited 7 local declarations
+=== AWGNPairedOriginEnumeration ===
+audited 10 local declarations
+=== AWGNSevenDimensionalSquareLower ===
+audited 15 local declarations
+=== AWGNSevenDimensionalSquareDispatch ===
+audited 10 local declarations
+=== AWGNSevenDimensionalUniformSquare ===
+audited 14 local declarations
+=== AWGNCompletionSquareRoot ===
+audited 24 local declarations
+=== AWGNSevenDimensionalPaperLimit ===
+audited 23 local declarations
+=== AWGNSevenDimensionalPublicTheorem ===
+audited 21 local declarations
+=== AWGNGeneralPlanarDeletion ===
+audited 20 local declarations
+=== AWGNPlanarAffineDependence ===
+audited 40 local declarations
+=== AWGNPlanarFiniteSeparation ===
+audited 70 local declarations
+=== AWGNPlanarHalfPlaneSelection ===
+audited 18 local declarations
+=== AWGNPlanarGeneralSelector ===
+audited 33 local declarations
+=== AWGNGeneralBoundedFourthDiagonal ===
+audited 20 local declarations
+=== AWGNGeneralPhysicalOneRay ===
+audited 15 local declarations
+=== AWGNGeneralPhysicalTwoIndependentRays ===
+audited 10 local declarations
+=== AWGNGeneralOppositeScalar ===
+audited 13 local declarations
+=== AWGNGeneralPhysicalOppositeScalar ===
+audited 17 local declarations
+=== AWGNGeneralPhysicalOppositeTransfer ===
+audited 18 local declarations
+=== AWGNGeneralPhysicalOppositeBranch ===
+audited 49 local declarations
+=== AWGNGeneralPhysicalOppositeDispatch ===
+audited 11 local declarations
+=== AWGNGeneralThreeResidualEdges ===
+audited 19 local declarations
+=== AWGNGeneralPhysicalThreeSpanning ===
+audited 10 local declarations
+=== AWGNGeneralThreeSpanningClosed ===
+audited 16 local declarations
+=== AWGNGeneralThreeSpanningDispatch ===
+audited 8 local declarations
+=== AWGNGeneralDegenerateRows ===
+audited 14 local declarations
+=== AWGNGeneralDegenerateCommonBudget ===
+audited 14 local declarations
+=== AWGNGeneralDegenerateNegativeBudget ===
+audited 26 local declarations
+=== AWGNGeneralDegenerateNegativeReceivers ===
+audited 23 local declarations
+=== AWGNGeneralDegenerateClippedReceivers ===
+audited 24 local declarations
+=== AWGNGeneralDegenerateCanonical ===
+audited 46 local declarations
+=== AWGNGeneralDegenerateReindex ===
+audited 12 local declarations
+=== AWGNGeneralThreeHeavyDispatch ===
+audited 6 local declarations
+=== AWGNGeneralMacroEdges ===
+audited 8 local declarations
+=== AWGNGeneralFourRayEdges ===
+audited 13 local declarations
+=== AWGNGeneralFourRaySide ===
+audited 9 local declarations
+=== AWGNGeneralFourRaySwap ===
+audited 21 local declarations
+=== AWGNGeneralFourRayBothSides ===
+audited 11 local declarations
+=== AWGNGeneralFourRayFrame ===
+audited 19 local declarations
+=== AWGNGeneralFourRayCanonical ===
+audited 35 local declarations
+=== AWGNGeneralFourRayNoInvert ===
+audited 12 local declarations
+=== AWGNGeneralFourRayDispatch ===
+audited 17 local declarations
+=== AWGNGeneralTwoAddLeft ===
+audited 14 local declarations
+=== AWGNGeneralTwoRayDispatch ===
+audited 4 local declarations
+=== AWGNGeneralAnyHeavyPrefix ===
+audited 23 local declarations
+=== AWGNGeneralPairedCanonicalLimit ===
+audited 13 local declarations
+=== AWGNGeneralPairedOrthonormalLimit ===
+audited 4 local declarations
+=== AWGNGeneralPairedOrigins ===
+audited 16 local declarations
+=== AWGNGeneralFourthSquareLower ===
+audited 9 local declarations
+=== AWGNGeneralFourthUniformSquare ===
+audited 16 local declarations
+=== AWGNGeneralFourthAllScales ===
+audited 17 local declarations
+=== AWGNGeneralFourthPaperLimit ===
+audited 29 local declarations
+=== AWGNSingletonDeletionScalar ===
+audited 37 local declarations
+=== AWGNSingletonDeletionGeometry ===
+audited 17 local declarations
+=== AWGNSingletonDeletionEnergy ===
+audited 41 local declarations
+=== AWGNFifthDiagonalStructure ===
+audited 20 local declarations
+=== AWGNFifthDiagonalReduction ===
+audited 11 local declarations
+=== AWGNWeightedSingularEdge ===
+audited 16 local declarations
+=== AWGNTriangleStrictWeights ===
+audited 16 local declarations
+=== AWGNWeightedSelectedEnergy ===
+audited 9 local declarations
+=== AWGNWeightedPlanarBounded ===
+audited 20 local declarations
+=== AWGNWeightedCentroidNormality ===
+audited 19 local declarations
+=== AWGNBoundedWeightedNormality ===
+audited 16 local declarations
+=== AWGNIndependentFrame ===
+audited 23 local declarations
+=== AWGNFixedFrameCentroid ===
+audited 5 local declarations
+=== AWGNAllSingularBoundedLimit ===
+audited 10 local declarations
+=== AWGNFifthUnboundedReduction ===
+audited 10 local declarations
+=== AWGNWeightedBlockAxisSlack ===
+audited 18 local declarations
+=== AWGNNormedCentroidNormality ===
+audited 9 local declarations
+=== AWGNMixedWeightedEnergy ===
+audited 20 local declarations
+=== AWGNWeightedFiniteSides ===
+audited 10 local declarations
+=== AWGNWeightedMixedProfiles ===
+audited 14 local declarations
+=== AWGNWeightedHeavyCount ===
+audited 13 local declarations
+=== AWGNAllSingularOneHeavy ===
+audited 12 local declarations
+=== AWGNAllSingularIndependentHeavy ===
+audited 12 local declarations
+=== AWGNIndexedCentroidProfiles ===
+audited 12 local declarations
+=== AWGNWeightedHeavyDispatch ===
+audited 28 local declarations
+=== AWGNWeightedCompactReduction ===
+audited 5 local declarations
+=== AWGNFifthHeavyResidual ===
+audited 7 local declarations
+=== AWGNMovingOrthogonalBlock ===
+audited 16 local declarations
+=== AWGNWeightedFrameAxisBudget ===
+audited 11 local declarations

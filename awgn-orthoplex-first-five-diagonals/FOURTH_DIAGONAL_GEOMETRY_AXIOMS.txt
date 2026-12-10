@@ -1,0 +1,7 @@
+'AwgnCompletion.general_physical_three_heavy_prefix_from_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AwgnCompletion.general_physical_four_heavy_prefix_from_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AwgnCompletion.fourth_diagonal_variational_squeeze' depends on axioms: [propext, Classical.choice, Quot.sound]

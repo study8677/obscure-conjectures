@@ -1,0 +1,19 @@
+# Fifth diagonal: four nonacute heavy limits
+
+This is a branch of the all-singular reduction, not the AWGN conjecture as a whole.
+
+Let (X_t(D)) be the scaled affine centroid of block (D), (N_t(D)=1+|X_t(D)|_1), and (s_t=T_t^{-1}). The limiting rank is (n) in dimension (n+2). The actual frame, its row owners (o(i)), and the coarse/sharp projection inequalities come from the original unit sites; one block may be the owner of more than one row. We use the frame's two-dimensional normal space, not an approximation that ignores corrections caused by tilting axes.
+
+Four distinct nonzero, pairwise nonacute normal limits form two positively antipodal pairs on orthogonal lines. This follows by classifying the corresponding four points in the normal plane. Any finite limit has nonpositive product with all four of them; it is orthogonal to both lines, and hence zero. Normalize the frame by a single fixed orthogonal map, use the nonsingular head of the actual frame on a common tail, then undo the fixed map on vectors. The L1 norms in the estimates are always those in the **original** coordinates.
+
+In the moving normal plane, use an orthogonal pair of directions with convergent coordinates. For pair A balance the two opposite projections against the first direction, for pair B balance against the second. Both nonnegative weights in each pair sum to one. The residual of the A centroid is on the second line, and the residual of the B centroid is on the first line, so their projection dot product is exactly zero. The weighted scalar score of one designated B receiver against the second direction diverges; the analogous designated A receiver diverges against the first direction. Each finite residual has coordinatewise limit zero. These facts use normalized profile limits, not bounds on raw heavy centroids.
+
+Write (U_t,V_t) for the balanced raw centroids, and (E_t=K-langle U_t,V_t\rangle). The owner-aware Gram equations estimate the difference between the raw and projected scores. The coefficient of (E_t) is a sum of quantities controlled by the vanishing scaled owner norms and the balanced size parameters. Finite-owner terms have a vanishing additive coefficient. This yields
+[
+|langle U_t,V_t\rangle| le a_t(K-langle U_t,V_t\rangle)+b_t,qquad a_t,b_tlongrightarrow0 .
+]
+The scalar absorption lemma gives (langle U_t,V_t\rangle	o0). The same group estimate bounds the **single** designated receiver's projected score times its B balancing weight. Since this standing receiver diverges along the second direction, the scalar coefficient of the A projected centroid in that direction tends to zero. Consequently its projected score against every finite receiver tends to zero. For the corresponding raw score one must use the local finite-receiver envelope: the contribution of B-owned rows is bounded against (E_t), not by a uniform raw norm for B. Since (E_t	o K), the only still-unknown deficit is multiplied by a vanishing coefficient and can be absorbed. Reverse A and B to get the other side. Finite-finite raw scores also tend to zero.
+
+Choose an attaining pair of original centroid blocks for each comparison by the convex averaging inequality. The two opposite pairs are two disjoint macro groups; each finite block is its own group. A macro edge therefore selects a distinct unordered pair of original blocks. Each selected block pair has at least four ordered site pairs per direction. The pointwise bounds on the nonnegative test function and on its comparison with (1+u) yield the same ordered lower bound (4k(k-1)) on the tail, up to arbitrary (\varepsilon>0).
+
+The exact rational fixture script checks the static four-ray specializations and selected-edge count. The rational Gram replay checks separate finite owner envelopes; neither substitutes for the recursive Lean audit.

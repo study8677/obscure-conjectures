@@ -1,0 +1,10 @@
+=== affine ===
+audited 40 local declarations
+=== separation ===
+audited 70 local declarations
+=== halfplane ===
+audited 18 local declarations
+=== selector ===
+audited 33 local declarations
+=== general-bounded ===
+audited 20 local declarations

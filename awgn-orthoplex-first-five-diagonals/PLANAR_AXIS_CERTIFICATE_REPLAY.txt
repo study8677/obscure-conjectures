@@ -1,0 +1,2 @@
+PASS 4609 exact rational lists at cardinalities 3--25
+PASS certificates by branch: axis 1204, crossing 23702, half-plane 1003, zero 347

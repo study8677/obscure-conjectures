@@ -1,0 +1,1 @@
+PASS 432 one-heavy and 432 two-independent-heavy rational unit codes, k=3--14

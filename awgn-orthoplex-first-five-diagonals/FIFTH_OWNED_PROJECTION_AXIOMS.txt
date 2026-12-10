@@ -1,0 +1,10 @@
+'AwgnCompletion.centroid_row_labels_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.assembled_centroid_frame_sharp_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.actual_centroid_frame_projection_setup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.owned_gram_mixed_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.owned_geometric_mixed_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.physical_owned_projection_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.owned_projection_limit_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.normalized_profile_limit_through_moving_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,3 @@
+# Packing and receiver error transfer interface
+Overlay these files on the variational optimum source package and rerun scripts/validate_lean.sh with Lean 4.36.0. The two files were also compiled separately with warnings as errors and recursively audited against the three standard axioms.
+AWGNOrthoplexPacking proves the packing optimum is zero in the verified range. AWGNPaperTransferInterface identifies the ordered Eq. (27) and optimized Eq. (30) limits and derives the normalized error coefficient given the quantitative receiver error transfer of Eq. (34) in arXiv:2608.25805v1. That probability statement is an explicit theorem hypothesis, not proved by this supplement. This result covers n-k = 1, 2, 3 only and is not a full resolution of Conjecture 1.

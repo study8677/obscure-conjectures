@@ -1,0 +1,30 @@
+The following incremental source modules passed warnings-as-errors and
+recursive axiom audits against rebuilt Lean 4.36.0 local dependencies.
+The separate clean-base log predates these added modules.
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+=== AWGNRotatedNormalFrame ===
+audited 31 local declarations
+=== AWGNFourRayAmplitudeLimits ===
+audited 42 local declarations
+=== AWGNWeightedNormalLineLimit ===
+audited 9 local declarations
+=== AWGNRotatedFrameCrossAssembly ===
+audited 6 local declarations
+=== AWGNPhysicalWeightedTargetRows ===
+audited 18 local declarations
+=== AWGNPhysicalReceiverBudget ===
+audited 18 local declarations
+=== AWGNCrossReceiverNormalized ===
+audited 10 local declarations
+=== AWGNCrossReceiverLimits ===
+audited 19 local declarations
+=== AWGNPhysicalReceiverNormalized ===
+audited 23 local declarations
+=== AWGNFourRaySideLimit ===
+audited 4 local declarations
+=== AWGNPhysicalFourRaySide ===
+audited 10 local declarations
+=== AWGNProjectionReindex ===
+audited 11 local declarations
+=== AWGNFourRayPairSwap ===
+audited 15 local declarations

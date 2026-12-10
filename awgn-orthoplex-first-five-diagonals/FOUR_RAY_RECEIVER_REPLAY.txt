@@ -1,0 +1,2 @@
+PASS 3125 rational metric rotations with three reconstruction vectors each
+PASS 192 target row, 384 weighted heavy receiver, and 192 finite receiver bounds

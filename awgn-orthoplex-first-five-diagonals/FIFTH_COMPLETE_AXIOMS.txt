@@ -1,0 +1,6 @@
+'AwgnCompletion.fifth_diagonal_square_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.fifth_diagonal_variational_squeeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.fifth_diagonal_soft_optimum_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AwgnCompletion.fifth_diagonal_error_limit_of_published_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

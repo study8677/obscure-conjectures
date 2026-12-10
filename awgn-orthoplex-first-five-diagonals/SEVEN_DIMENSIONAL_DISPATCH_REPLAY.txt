@@ -1,0 +1,2 @@
+PASS 60 exact five-axis frames and all 300 canonicalization stages
+PASS all 32 heavy masks and induced paired-site label permutations

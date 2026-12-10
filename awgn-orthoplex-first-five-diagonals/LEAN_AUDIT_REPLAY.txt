@@ -1,0 +1,197 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+=== ScalarSelection ===
+audited 86 local declarations
+=== RationalProjectionAlgebra ===
+audited 39 local declarations
+=== RationalGramAlgebra ===
+audited 41 local declarations
+=== RationalConnectedGram ===
+audited 36 local declarations
+=== RationalTensorSum ===
+audited 39 local declarations
+=== RationalBisection ===
+audited 91 local declarations
+=== RationalCompletionScaffold ===
+audited 104 local declarations
+=== RationalProjectionError ===
+audited 16 local declarations
+=== RationalCompletionReciprocal ===
+audited 29 local declarations
+=== RationalCompletionField ===
+audited 54 local declarations
+=== RationalCompletionOrder ===
+audited 23 local declarations
+=== RationalCompletionDensity ===
+audited 22 local declarations
+=== RationalCompletionCompleteness ===
+audited 24 local declarations
+=== RationalCompletionCompactness ===
+audited 12 local declarations
+=== OrderedFieldToolkit ===
+audited 25 local declarations
+=== OrderedFieldProjection ===
+audited 49 local declarations
+=== OrderedFieldGram ===
+audited 48 local declarations
+=== OrderedFieldConnectedGram ===
+audited 43 local declarations
+=== OrderedFieldTensorSum ===
+audited 43 local declarations
+=== OrderedFieldDimension ===
+audited 41 local declarations
+=== AWGNSphereCompactness ===
+audited 14 local declarations
+=== AWGNLimitAlgebra ===
+audited 43 local declarations
+=== AWGNLimitCode ===
+audited 13 local declarations
+=== OrderedFieldCodeGram ===
+audited 24 local declarations
+=== OrderedFieldBlockWeights ===
+audited 16 local declarations
+=== OrderedFieldBlockJoin ===
+audited 39 local declarations
+=== OrderedFieldComponentCount ===
+audited 53 local declarations
+=== OrderedFieldCodeComponents ===
+audited 16 local declarations
+=== AWGNEnergyCertificate ===
+audited 42 local declarations
+=== OrderedFieldOuterTensor ===
+audited 23 local declarations
+=== AWGNNearIdentity ===
+audited 33 local declarations
+=== AWGNMatrixStability ===
+audited 17 local declarations
+=== AWGNLinearSolve ===
+audited 16 local declarations
+=== AWGNLinearSolveLimit ===
+audited 18 local declarations
+=== AWGNOrthogonalProjection ===
+audited 13 local declarations
+=== AWGNProjectionError ===
+audited 19 local declarations
+=== AWGNInversePerturbation ===
+audited 13 local declarations
+=== AWGNZMatrixPositive ===
+audited 19 local declarations
+=== AWGNClippedInverse ===
+audited 37 local declarations
+=== AWGNProjectionVanishing ===
+audited 28 local declarations
+=== AWGNMovingSpan ===
+audited 8 local declarations
+=== AWGNAffineCentroid ===
+audited 34 local declarations
+=== AWGNMovingComplement ===
+audited 14 local declarations
+=== AWGNRelationLift ===
+audited 11 local declarations
+=== AWGNAugmentedSpan ===
+audited 23 local declarations
+=== AWGNBlockSimplex ===
+audited 14 local declarations
+=== AWGNTensorPairExpansion ===
+audited 19 local declarations
+=== AWGNMovingNormal ===
+audited 21 local declarations
+=== AWGNRealPairSelection ===
+audited 37 local declarations
+=== AWGNCentroidDeviation ===
+audited 19 local declarations
+=== AWGNRawEnergyCertificate ===
+audited 19 local declarations
+=== OrderedFieldComponentOrigins ===
+audited 44 local declarations
+=== AWGNProjectionBound ===
+audited 7 local declarations
+=== OrderedFieldIndexedRank ===
+audited 85 local declarations
+=== OrderedFieldRankSplit ===
+audited 53 local declarations
+=== OrderedFieldMovingOrigins ===
+audited 19 local declarations
+=== OrderedFieldSingularSeed ===
+audited 37 local declarations
+=== AWGNActualAffineBranch ===
+audited 16 local declarations
+=== AWGNActualNormalBranch ===
+audited 16 local declarations
+=== AWGNIndexedSimplexWeights ===
+audited 35 local declarations
+=== AWGNSingularTags ===
+audited 18 local declarations
+=== AWGNTagMass ===
+audited 6 local declarations
+=== AWGNMaskedSums ===
+audited 26 local declarations
+=== AWGNMaskedTensor ===
+audited 20 local declarations
+=== AWGNFiniteEnergyEmbedding ===
+audited 15 local declarations
+=== AWGNMaskedEnergy ===
+audited 27 local declarations
+=== AWGNRankKEnergy ===
+audited 22 local declarations
+=== AWGNPhysicalRankKEnergy ===
+audited 13 local declarations
+=== AWGNIndexedCentroids ===
+audited 38 local declarations
+=== AWGNActualCentroidDecomposition ===
+audited 12 local declarations
+=== AWGNTieSafeSelection ===
+audited 46 local declarations
+=== AWGNNormalAmplitude ===
+audited 20 local declarations
+=== AWGNCoordinateSize ===
+audited 19 local declarations
+=== AWGNCentroidInputBound ===
+audited 16 local declarations
+=== AWGNBlockUniformBounds ===
+audited 31 local declarations
+=== AWGNRankOneRelativeError ===
+audited 25 local declarations
+=== AWGNPhysicalTransverseBound ===
+audited 36 local declarations
+=== AWGNOrientedPairUniqueness ===
+audited 6 local declarations
+=== AWGNSelectedPairBounds ===
+audited 22 local declarations
+=== AWGNRankOneErrorLimits ===
+audited 20 local declarations
+=== AWGNPhysicalRankOneSelected ===
+audited 37 local declarations
+=== AWGNBlockSitePairs ===
+audited 19 local declarations
+=== AWGNWeightedBlockExpansion ===
+audited 30 local declarations
+=== AWGNExpandedEnergyCertificate ===
+audited 17 local declarations
+=== AWGNSecondBranchInputs ===
+audited 14 local declarations
+=== AWGNPhysicalRankOneEnergy ===
+audited 29 local declarations
+=== AWGNGlobalTangentLower ===
+audited 18 local declarations
+=== AWGNStereographicUpper ===
+audited 16 local declarations
+=== AWGNMonotoneConvergence ===
+audited 15 local declarations
+=== AWGNPositiveExp ===
+audited 42 local declarations
+=== AWGNExponentialLower ===
+audited 18 local declarations
+=== AWGNExponentialUpperBounds ===
+audited 29 local declarations
+=== AWGNUpperCodeGeometry ===
+audited 32 local declarations
+=== AWGNUpperCodeDots ===
+audited 24 local declarations
+=== AWGNUpperPairBounds ===
+audited 44 local declarations
+=== AWGNUpperEnergyCounting ===
+audited 24 local declarations
+=== AWGNUpperScale ===
+audited 60 local declarations
+=== AWGNOrderedEnergyOptimum ===
+audited 18 local declarations

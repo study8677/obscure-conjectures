@@ -1,0 +1,24 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+=== AWGNWeightedFrameLabels ===
+audited 10 local declarations
+=== AWGNWeightedAssembledFrame ===
+audited 22 local declarations
+=== AWGNWeightedFrameProjectionModel ===
+audited 26 local declarations
+=== AWGNWeightedFrameProjectionSetup ===
+audited 15 local declarations
+=== AWGNOwnedTargetAbsorption ===
+audited 12 local declarations
+=== AWGNOwnedGramCorrection ===
+audited 15 local declarations
+=== AWGNOwnedGeometricProjection ===
+audited 9 local declarations
+=== AWGNOwnedFrameReindex ===
+audited 12 local declarations
+=== AWGNPhysicalOwnedProjection ===
+audited 6 local declarations
+=== AWGNOwnedProjectionLimitEnvelope ===
+audited 6 local declarations
+PASS 48 exact rational owned-row Gram fixtures, 1776 nonzero off-diagonal entries, 48 nonzero projected dot corrections
+=== AWGNFrameNormalizedProfileLimit ===
+audited 8 local declarations
