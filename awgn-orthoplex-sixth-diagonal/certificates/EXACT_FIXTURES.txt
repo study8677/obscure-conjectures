@@ -1,0 +1,7 @@
+((1, 1), (2, 1), (2, 1)) 1680
+((2, 1), (2, 1), (2, 1)) 476
+((2, 1), (3, 2)) 9408
+PASS 11564 finite five- and six-ray subsets
+PASS 36 exact configurations and 7587 pair bounds, gap 6
+PASS: 9000 exact rational score fixtures, SHA256 f0395215097016bde67eea1d556b70f88d0c4f89f78b9f14db0eca43cfed608d
+750 exact one-divergent merge fixtures: 2761409aa3eaf15836c7c655604bc1e64e5c459dda0b02400aa1e4f09c683716

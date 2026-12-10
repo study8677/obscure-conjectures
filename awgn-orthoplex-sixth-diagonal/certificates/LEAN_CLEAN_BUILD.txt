@@ -1,0 +1,16 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+compiled 50 / 675 modules
+compiled 100 / 675 modules
+compiled 150 / 675 modules
+compiled 200 / 675 modules
+compiled 250 / 675 modules
+compiled 300 / 675 modules
+compiled 350 / 675 modules
+compiled 400 / 675 modules
+compiled 450 / 675 modules
+compiled 500 / 675 modules
+compiled 550 / 675 modules
+compiled 600 / 675 modules
+compiled 650 / 675 modules
+audited 12562 declarations in 674 project modules
+PASS: 675 strict modules including AuditSixth
