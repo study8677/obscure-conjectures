@@ -15,7 +15,7 @@ abstract: >-
   mathematical proof or counterexample construction, standalone zero-sorry Lean 4
   formal verification, reproducible Python/C++ scripts, and an independent
   adversarial peer-review log. The main branch also includes an unreleased,
-  independently unreviewed result for the first six AWGN orthoplex diagonals.
+  independently unreviewed result for the first seven AWGN orthoplex diagonals.
   It does not resolve the full conjecture and is not part of version 1.3.0.
 keywords:
   - formal-verification
