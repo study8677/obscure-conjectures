@@ -22,6 +22,7 @@
 - [AWGN 正交多面体区间：第六条对角线](awgn-orthoplex-sixth-diagonal/README.md)。对所有 $k\ge3$、$n=k+6$，证明有序球面指数能量的极限为 $4k(k-1)$，并用原论文式 (34) 转移到归一化最优 ML 误差。附 Lean、复现脚本和证书。**待独立审查**；未纳入 v1.3.0 或 Zenodo 归档，不声称解决 $n-k\ge7$。
 - [AWGN 正交多面体区间：第七条对角线](awgn-orthoplex-seventh-diagonal/README.md)。对所有 $k\ge3$、$n=k+7$，证明有序球面指数能量极限为 $4k(k-1)$，再用原论文式 (34) 转移到归一化最优 ML 误差。附 Lean、复现脚本和证书。**待独立审查**；未纳入 v1.3.0 或 Zenodo 归档，不声称解决 $n-k\ge8$。
 - [AWGN 正交多面体区间：第八条对角线](awgn-orthoplex-eighth-diagonal/README.md)。对所有 $k\ge3$、$n=k+8$，证明有序球面指数能量极限为 $4k(k-1)$，再用原论文式 (34) 转移到归一化最优 ML 误差。附 Lean、复现脚本和证书。**待独立审查**；未纳入 v1.3.0 或 Zenodo 归档。
+- [AWGN 正交多面体区间：第九条对角线](awgn-orthoplex-ninth-diagonal/README.md)。对所有 $k\ge3$、$n=k+9$，证明有序球面指数能量极限为 $4k(k-1)$，再用原论文式 (34) 转移到归一化最优 ML 误差。附 Lean、复现脚本和证书。**待独立审查**；未纳入 v1.3.0 或 Zenodo 归档。
 
 ## 已攻克并入库猜想总览 / Resolved Conjectures Index
 

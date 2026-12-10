@@ -1,0 +1,1 @@
+{"certificate_sha256": "5685c37ddf537024224d7d2a643329a20f082b6fa5a56339b2742a9957adf97f", "fixtures": 30}
