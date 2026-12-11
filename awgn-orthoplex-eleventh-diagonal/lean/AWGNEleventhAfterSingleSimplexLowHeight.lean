@@ -1,0 +1,88 @@
+import AWGNTenthAfterSingleSimplexLowHeight
+import AWGNEleventhAfterAllSeven
+
+namespace AwgnCompletion
+local notation "R" => RatCompletion
+open AwgnFieldProjection (dot OriginData IndexedRank VectorBlock countSites ConnectedUnitBlock orthogBlocks CoordinateIndependent)
+
+
+
+set_option maxHeartbeats 8000000 in
+theorem eleventh_diagonal_reduce_after_single_simplex_low_height {r : Nat} (hr : 5≤r)
+    (X : Nat→Fin ((((((((r+r)+1)+1)+1)+1)+1)+1)+1)→Fin ((((((((r+2)+1)+1)+1)+1)+1)+1)+1)→R) (T : Nat→R) (K : R)
+    (hT : DivergesPositively T) (ht : ∀ t,0<T t) (hk : 0≤K)
+    (hu : ∀ t i,dot (X t i) (X t i)=1)
+    (cap : ∀ t i j,i≠j→(T t*T t)*dot (X t i) (X t j)≤K)
+    (φ : R→R) (hφ0 : ∀ a,0≤φ a) (hφ1 : ∀ a,1+a≤φ a)
+    (remaining : ∀ (V : Fin ((((((((r+r)+1)+1)+1)+1)+1)+1)+1)→Fin ((((((((r+2)+1)+1)+1)+1)+1)+1)+1)→R)
+      (Z : Nat→Fin ((((((((r+r)+1)+1)+1)+1)+1)+1)+1)→Fin ((((((((r+2)+1)+1)+1)+1)+1)+1)+1)→R)
+      (U : Nat→R), DivergesPositively U → (∀ t,0<U t) →
+      (∀ t i,dot (Z t i) (Z t i)=1) →
+      (∀ t i j,i≠j→(U t*U t)*dot (Z t i) (Z t j)≤K) →
+      (∀ i,dot (V i) (V i)=1) →
+      (∀ i j,i≠j→dot (V i) (V j)≤0) →
+      (∀ i j,RealConverges (fun t=>Z t i j) (V i j)) →
+      ∀ (L : List (VectorBlock R ((((((((r+2)+1)+1)+1)+1)+1)+1)+1))) (O : OriginData V L) (C : IndexedRank V O),
+      O.flatten.Perm (List.finRange ((((((((r+r)+1)+1)+1)+1)+1)+1)+1)) → L.Pairwise orthogBlocks →
+      (∀ b∈L,ConnectedUnitBlock b) →
+      C.singularCount=r+3 → C.regularBlocks=[] →
+      ∀ (w : Nat→CentroidBlock ((((((((r+r)+1)+1)+1)+1)+1)+1)+1)→R) (ω : CentroidBlock ((((((((r+r)+1)+1)+1)+1)+1)+1)+1)→R)
+        (v : CentroidBlock ((((((((r+r)+1)+1)+1)+1)+1)+1)+1)→Fin ((((((((r+2)+1)+1)+1)+1)+1)+1)+1)→R),
+        (∀ t D,0≤w t D)→(∀ D∈centroidBlocks C,RealConverges (fun t=>w t D) (ω D))→
+        (∀ D∈centroidBlocks C,∀ j,RealConverges (fun t=>w t D*U t*D.center Z t j) (v D j))→
+        (∀ D∈centroidBlocks C,ω D+coordSize (v D)=1)→
+        (∀ D∈centroidBlocks C,0<ω D→∀ j,RealConverges (fun t=>U t*D.center Z t j) (v D j/ω D))→
+        WeightedTenthAfterSingleSimplexLowHeight (centroidBlocks C) (r-2) ω v →
+      ∀ ε:R,0<ε→∃ N,∀ t,N≤t→
+        4*(((r-2:Nat):R)*((r-2:Nat):R)-((r-2:Nat):R))-ε≤
+          orderedTangentEnergy φ (U t*U t) (Z t)) :
+    ∀ ε:R,0<ε→∃ N,∀ t,N≤t→
+      4*(((r-2:Nat):R)*((r-2:Nat):R)-((r-2:Nat):R))-ε≤
+        orderedTangentEnergy φ (T t*T t) (X t) := by
+  apply eleventh_diagonal_reduce_after_all_seven hr X T K hT ht hk hu cap φ hφ0 hφ1
+  intro V Z U hU Up Uu Ucap vu vo hZ L O C full ho conn card reg w ω v w0 wl vl mass fin res
+  obtain ⟨H,F,Hn,Fn,HS,FS,hz,fp,lens,hl,hi,dep,c4,c5,y,gram,u,up,unit,nonac,LL,OO,CC,fo,Cnn,OOr,nsp⟩ := res
+  have scaled i j : dot (v (H.get i)) (v (H.get j)) =
+      (u i*u j)*dot (fun l=>y i l/u i) (fun l=>y j l/u j) := by
+    have eq i : (fun l=>u i*(y i l/u i))=y i := by
+      funext l
+      have E := AwgnFieldToolkit.div_mul_cancel (a:=y i l) (show u i≠0 by have P:=up i;grind only)
+      grind only
+    rw [gram,←eq i,←eq j,dot_scale_left_real,dot_scale_right_real]
+    grind only
+  have sing := dependent_gram_transfer_forces_singular_component CC fo OOr (fun i=>v (H.get i)) u up scaled dep
+  have len : countSites LL=H.length := by
+    have E := fo.length_eq
+    rw [AwgnFieldProjection.origin_flatten_length,List.length_finRange] at E
+    exact E
+  rcases codim_five_low_height_profile_classes CC OOr (fun B hb=>(Cnn B hb).nonempty) (by omega) sing with
+    ⟨_,B,Bsing,Bpos,count⟩|⟨cs,_⟩|⟨cs,_⟩
+  · have keep : countSites C.keptBlocks=r+4 := by
+      have M := full.length_eq
+      rw [AwgnFieldProjection.origin_flatten_length,List.length_finRange] at M
+      have V := C.kept_summary.1
+      omega
+    have key : F.length+H.length-5=r-2 := by omega
+    have lb := weighted_tenth_low_height_single_simplex_lower C full reg ho keep Z hZ U hU Up K hk Ucap
+      w ω v w0 wl vl mass fin φ hφ0 hφ1 H F Hn Fn HS FS hz fp rfl rfl y u up gram nonac CC fo Cnn OOr
+      B Bsing Bpos (count.trans len) hi
+    simpa only [key] using lb
+  · exact remaining V Z U hU Up Uu Ucap vu vo hZ L O C full ho conn card reg w ω v w0 wl vl mass fin
+      ⟨H,F,Hn,Fn,HS,FS,hz,fp,lens,hl,hi,dep,c4,c5,y,gram,u,up,unit,nonac,LL,OO,CC,fo,Cnn,OOr,nsp,by omega⟩
+  · exact remaining V Z U hU Up Uu Ucap vu vo hZ L O C full ho conn card reg w ω v w0 wl vl mass fin
+      ⟨H,F,Hn,Fn,HS,FS,hz,fp,lens,hl,hi,dep,c4,c5,y,gram,u,up,unit,nonac,LL,OO,CC,fo,Cnn,OOr,nsp,by omega⟩
+
+end AwgnCompletion
+
+open Lean in
+run_cmd do
+  let env := (← getEnv).setExporting false
+  let mut n : Nat := 0
+  for (name,info) in env.constants.toList do
+    if !env.isImportedConst name then
+      if let .axiomInfo _ := info then throwError "local axiom: {name}"
+      for a in ← Lean.collectAxioms name do
+        unless #[`propext,`Classical.choice,`Quot.sound].contains a do
+          throwError m!"unexpected axiom {a} in {name}"
+      n := n+1
+  logInfo m!"audited {n} local declarations"
