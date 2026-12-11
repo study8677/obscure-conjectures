@@ -2,7 +2,7 @@
 
 The proof is organized into finite-dimensional inequalities and limit lemmas. The linked Lean sources give the full statements and deductions of the case lemmas; no unproved case lemma is used. The finite certificates give reproducible examples; they are not used to infer the limit.
 
-Let $k\ge3$, $n=k+9$, $M=2k+9$. Write $E_s(X)=\sum_{i\ne j}\exp(s\langle X_i,X_j\rangle)$ for an ordered unit-vector code. The goal is to prove that the infimum of $E_s$ tends to $4k(k-1)$ as $s$ tends to positive infinity.
+Let $k\ge3$, $n=k+10$, $M=2k+10$. Write $E_s(X)=\sum_{i\ne j}\exp(s\langle X_i,X_j\rangle)$ for an ordered unit-vector code. The goal is to prove that the infimum of $E_s$ tends to $4k(k-1)$ as $s$ tends to positive infinity.
 
 ## 1. Reduction of the lower bound to limiting components
 
