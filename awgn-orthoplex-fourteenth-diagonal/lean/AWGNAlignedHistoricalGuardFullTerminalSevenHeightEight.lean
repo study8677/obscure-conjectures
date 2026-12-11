@@ -1,0 +1,194 @@
+import AWGNPhysicalDoubleHistoryGuardRetune
+import AWGNPreparedSingleMergeNoGuardsSevenResidual
+import AWGNPhysicalDoubleHistoryFromActualRates
+import AWGNThreeSimplexesSecondSingletonOnHeadClosed
+import AWGNNestedMacroCrossDeficitDominates
+import AWGNTwoHistoryCompactAlignment
+
+namespace AwgnCompletion
+local notation "R" => RatCompletion
+open AwgnFieldProjection (dot coordinates finSum joinVectors CoordinateIndependent)
+open AwgnFieldToolkit (le_of_lt)
+open AwgnBisection (StrictSteps)
+
+set_option maxHeartbeats 14000000 in
+theorem aligned_historical_heads_guard_full_terminal_seven_height_eight {m n a b h k f : Nat} {base : List (CentroidBlock m)}
+    {W : Nat→Fin n→Fin (n+7)→R} {W0 : Fin n→Fin (n+7)→R}
+    {Z : Nat→CentroidBlock m→Fin (n+7)→R} {o : Fin n→CentroidBlock m}
+    {s : Nat→R} {K H Q S G : R} {fr : PhysicalMixedFrameTail Z W o (fun D=>D∈base) s K H Q S G}
+    {A : Fin a→CentroidBlock m} {B : Fin b→CentroidBlock m}
+    {E : Fin h→Fin (n+7)→R} {F : Fin k→Fin (n+7)→R}
+    (L : ActivatedSimplexGuards W Z o (fun D=>D∈base) s K H Q S G fr A E)
+    (R0 : ActivatedSimplexGuards W Z o (fun D=>D∈base) s K H Q S G fr B F) (time : ∀ t,R0.σ t=L.σ t)
+    {ω : CentroidBlock m→R} {v : CentroidBlock m→Fin (n+7)→R}
+    (σ : Nat→Nat) (ss : StrictSteps σ)
+    (PA : HistoricalCompactOn L W0 ω v σ)
+    (PB : HistoricalCompactOn (R0.withExactScheduleSix L.σ time) W0 ω v σ)
+    (ag : ∀ i,A i∈base) (bg : ∀ i,B i∈base) (ai : Function.Injective A) (bi : Function.Injective B)
+    (sep : ∀ i j,A i≠B j)
+    (D : CentroidBlock m) (dg : D∈base) (dz : ω D=0) (da : ∀ i,D≠A i) (db : ∀ j,D≠B j)
+    (sp : ∀ t,0<s t) (WL : ∀ i j,RealConverges (fun t=>W t i j) (W0 i j))
+    (iw : ∀ D∈base,RealConverges (fun t=>compactSiteWeight (fun _ : Fin 1=>Z t D) 0) (ω D))
+    (iv : ∀ D∈base,∀ j,RealConverges (fun t=>compactSiteWeight (fun _ : Fin 1=>Z t D) 0*Z t D j) (v D j))
+    (r c : R) (rp : 0<r) (cp : 0<c)
+    (az : PA.weight=0) (bz : PB.weight=0)
+    (opp : PA.val=(fun j=> -(r*PB.val j+c*v D j)))
+    (an : ∃ j,PA.val j≠0) (bn : ∃ j,PB.val j≠0)
+    (ei : CoordinateIndependent (joinVectors (Fin.cases PB.val (joinVectors E F)) (fun _ : Fin 1=>v D)))
+    (ew : ∀ i j,dot (W0 i) (joinVectors (Fin.cases PB.val (joinVectors E F)) (fun _ : Fin 1=>v D) j)=0)
+    (dim : ((h+k)+1)+1+0=7)
+    (Y : Fin f→CentroidBlock m) (yg : ∀ i,Y i∈base)
+    (ya : ∀ i j,Y i≠A j) (yb : ∀ i j,Y i≠B j) (yd : ∀ i,Y i≠D)
+    (y : Fin f→Fin (n+7)→R)
+    (yL : ∀ i j,RealConverges (fun t=>Z t (Y i) j) (y i j))
+    (ey : ∀ i j,dot (joinVectors (Fin.cases PB.val (joinVectors E F)) (fun _ : Fin 1=>v D) i) (y j)=0) :
+    let L' := R0.withExactScheduleSix L.σ time
+    let τ := fun t=>L.σ (σ t)
+    let U := fun t=>coordinates (fun j=>Z (τ t) (A j)) (L.θ (σ t))
+    let V := fun t=>coordinates (fun j=>Z (τ t) (B j)) (L'.θ (σ t))
+    let RA := fun t=>orthogonalResidual (fun j=>W (τ t) (PA.block.p j)) (PA.block.hp t) (U t)
+    let RB := fun t=>orthogonalResidual (fun j=>W (τ t) (PB.block.p j)) (PB.block.hp t) (V t)
+    RelativeScoreTail (fun t=>dot (U t) (V t)) (fun t=>dot (RA t) (RB t)) K →
+    OneMacroTerminalSevenResidual base Z Y (f+1) := by
+  intro L' τ U V RA RB rel
+  let good := fun D=>D∈base
+  let κ := fun t=>compactSiteWeight (fun _ : Fin 1=>RA t) 0
+  let u := fun t=>compactSiteWeight (fun _ : Fin 1=>RB t) 0
+  let g := fun t=>L.g (σ t)
+  let w := fun t=>L'.g (σ t)
+  let hw := fr.2.2.2.2.2.2.2.1
+  have ts := strict_steps_compose_sequences L.σ σ L.ss ss
+  let frτ := physical_mixed_frame_along_strict_steps Z W o good s K H Q S G τ ts fr
+  let tail := fun (Y : Nat→R) (c : R) (h : RealConverges Y c)=>limit_along_strict_steps Y c h σ ss
+  obtain ⟨i,ni⟩ := an
+  obtain ⟨j,nj⟩ := bn
+  have gap := vanishing_to_nonzero_scale_ratio
+    (fun t=>orthogonalResidual (W (τ t)) (hw (τ t)) (U t) i) g κ (PA.val i) ni
+    (fun _=>compact_weight_positive _ _) (tail _ _ (L.small i)) (PA.global i)
+  have gapB := vanishing_to_nonzero_scale_ratio
+    (fun t=>orthogonalResidual (W (τ t)) (hw (τ t)) (V t) j) w u (PB.val j) nj
+    (fun _=>compact_weight_positive _ _) (tail _ _ (L'.small j)) (PB.global j)
+  have room (T : Nat→Nat) (r : Nat→R) (l : Nat→R)
+      (old : ∃ C:R,0≤C ∧ ∃ N,∀ t,N≤t→realAbs (r t/l t)≤C) (ts : StrictSteps T) :
+      ∃ C:R,0≤C ∧ ∃ N,∀ t,N≤t→realAbs (r (T t)/l (T t))≤C := by
+    obtain ⟨C,C0,N,f⟩ := old
+    exact ⟨C,C0,N,fun t ht=>f _ (Nat.le_trans ht (AwgnBisection.strict_steps_ge_id T ts t))⟩
+  have ga i j := room σ _ _ (L.cRoom i j) ss
+  have gb i j := room σ _ _ (L'.cRoom i j) ss
+  have neg := nested_fine_macro_deficit_limit U V RA RB κ u K PA.val PB.val
+    (fun _=>le_of_lt (compact_weight_positive _ _)) (fun _=>le_of_lt (compact_weight_positive _ _))
+    (az ▸ PA.limW) (bz ▸ PB.limW) PA.limV PB.limV rel
+  let Lτ := fun (Y : Nat→R) (d : R) (h : RealConverges Y d)=>limit_along_strict_steps Y d h τ ts
+  let gD := fun t=>compactSiteWeight (fun _ : Fin 1=>Z t D) 0
+  have gL : RealConverges gD 0 := dz ▸ iw _ dg
+  have gpos t : 0<gD t := compact_weight_positive _ _
+  have sLg : RealConverges (fun t=>s t/gD t) 0 := by
+    have eq t : s t/gD t=s t*centroidRawProfile (Z t D) := by
+      have h : gD t*centroidRawProfile (Z t D)=1 := compact_weight_profile_mass _ _
+      have a := AwgnFieldToolkit.div_mul_cancel (a:=s t) (show gD t≠0 by have p:=gpos t;grind only)
+      have b := AwgnFieldToolkit.div_mul_cancel (a:=(1:R)) (show gD t≠0 by have p:=gpos t;grind only)
+      grind only
+    simpa only [eq] using fr.1 _ dg
+  have defA := nested_fine_macro_deficit_limit U (fun t=>Z (τ t) D) RA (fun t=>Z (τ t) D)
+    κ (fun t=>gD (τ t)) K PA.val (v D) (fun _=>le_of_lt (compact_weight_positive _ _))
+    (fun _=>le_of_lt (gpos _)) (az ▸ PA.limW) (Lτ _ _ gL) PA.limV (fun j=>Lτ _ _ (iv _ dg j))
+    (PA.block.external_relative _ dg da)
+  have defB := nested_fine_macro_deficit_limit V (fun t=>Z (τ t) D) RB (fun t=>Z (τ t) D)
+    u (fun t=>gD (τ t)) K PB.val (v D) (fun _=>le_of_lt (compact_weight_positive _ _))
+    (fun _=>le_of_lt (gpos _)) (bz ▸ PB.limW) (Lτ _ _ gL) PB.limV (fun j=>Lτ _ _ (iv _ dg j))
+    (PB.block.external_relative _ dg db)
+  let AA := fun t i=>Z (τ t) (A i)
+  let BB := fun t i=>Z (τ t) (B i)
+  let CC := fun t (_ : Fin 1)=>Z (τ t) D
+  let ar := fun t i=>orthogonalResidual (W (τ t)) (hw (τ t)) (AA t i)
+  let br := fun t i=>orthogonalResidual (W (τ t)) (hw (τ t)) (BB t i)
+  let cr := fun t i=>orthogonalResidual (W (τ t)) (hw (τ t)) (CC t i)
+  have ae t : coordinates (ar t) (L.θ (σ t))=orthogonalResidual (W (τ t)) (hw (τ t)) (U t) := by
+    unfold U ar AA
+    rw [weighted_projection_residual_commute]
+  have be t : coordinates (br t) (L'.θ (σ t))=orthogonalResidual (W (τ t)) (hw (τ t)) (V t) := by
+    unfold V br BB
+    rw [weighted_projection_residual_commute]
+  let probes : Fin (((h+k)+1)+1)→Fin (n+7)→R := joinVectors (Fin.cases PB.val (joinVectors E F)) (fun _ : Fin 1=>v D)
+  have WD i : dot (W0 i) (v D)=0 := by
+    simpa only [probes,joinVectors,Fin.addCases_right] using ew i (Fin.natAdd ((h+k)+1) (0:Fin 1))
+  have geo := physical_mixed_frame_limit_geometry W W0 WL Z o good s K H Q S G fr
+  have rawD := raw_normal_compact_limit_preserved (fun t=>W (τ t)) W0 (fun t=>hw (τ t)) geo.1
+    (fun i j=>Lτ _ _ (WL i j)) (fun t=>CC t 0) (fun t=>gD (τ t)) (v D) WD (fun i=>Lτ _ _ (iv _ dg i))
+  let cap := fr.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2
+  obtain ⟨J,θ,θp,θm,rate,probe⟩ := multistage_double_history_guard_exact_retune_from_actual_rates E F PB.val (v D) ei
+    AA BB CC ar br cr (fun t=>s (τ t)) κ g u w (fun t=>gD (τ t)) K r c (-(dot PA.val PB.val))
+    (-(dot PA.val (v D))) (-(dot PB.val (v D))) rp cp
+    (fun t=>L.gp (σ t)) (fun _=>compact_weight_positive _ _) (fun _=>compact_weight_positive _ _)
+    (fun t=>L'.gp (σ t)) (fun _=>gpos _) gap gapB (fun t=>L.θ (σ t)) (fun t=>L'.θ (σ t))
+    (fun t=>L.Cal (σ t)) (fun t=>L'.Cal (σ t))
+    (fun t=>L.tp (σ t)) (fun t=>L.tm (σ t)) (fun t=>L'.tp (σ t)) (fun t=>L'.tm (σ t))
+    ga gb (fun i j=>tail _ _ (L.cL i j)) (fun j=>by simpa only [be] using (show RealConverges (fun t=>u t*orthogonalResidual (W (τ t)) (hw (τ t)) (V t) j) (PB.val j) from PB.global j))
+    (fun i j=>tail _ _ (L'.cL i j)) rawD
+    (fun j=>by rw [←congrFun opp j];simpa only [ae] using PA.global j)
+    (fun i=>tail _ _ (L.sr i)) (fun i=>tail _ _ (L'.sr i)) (Lτ _ _ sLg)
+    (fun t i j ne=>cap _ _ _ (ag i) (ag j) (fun h=>ne (ai h)))
+    (fun t i j ne=>cap _ _ _ (bg i) (bg j) (fun h=>ne (bi h)))
+    (fun t i j=>cap _ _ _ (ag i) (bg j) (sep i j))
+    (fun t i _=>cap _ _ _ (ag i) dg (Ne.symm (da i)))
+    (fun t j _=>cap _ _ _ (bg j) dg (Ne.symm (db j)))
+    (fun i j=>tail _ _ (L.rate i j)) (fun i j=>tail _ _ (L'.rate i j)) neg defA defB
+  let M := entryJoin3 A B (fun _ : Fin 1=>D)
+  let η := fun t=>τ (t+J)
+  have es : StrictSteps η := strict_steps_compose_sequences τ _ ts (fun t=>Nat.add_lt_add_right (Nat.lt_succ_self t) J)
+  let Le := fun (U : Nat→R) (r : R) (H : RealConverges U r)=>limit_along_strict_steps U r H η es
+  let frη := physical_mixed_frame_along_strict_steps Z W o good s K H Q S G η es fr
+  have lift {X Y : Type} (f : X→Y) (A : Fin a→X) (B : Fin b→X) (C : Fin 1→X) :
+      (fun i=>f (entryJoin3 A B C i))=entryJoin3 (fun i=>f (A i)) (fun i=>f (B i)) (fun i=>f (C i)) := by
+    funext i
+    refine Fin.addCases (motive:=fun i=>f (entryJoin3 A B C i)=entryJoin3 (fun i=>f (A i)) (fun i=>f (B i)) (fun i=>f (C i)) i) ?_ ?_ i
+    · intro i
+      refine Fin.addCases (motive:=fun i=>f (entryJoin3 A B C (Fin.castAdd 1 i))=
+        entryJoin3 (fun i=>f (A i)) (fun i=>f (B i)) (fun i=>f (C i)) (Fin.castAdd 1 i)) ?_ ?_ i
+      · intro i;simp only [entryJoin3_left]
+      · intro i;simp only [entryJoin3_middle]
+    · intro i;simp only [entryJoin3_right]
+  have eq t : (fun i=>Z (η t) (M i))=entryJoin3 (AA (t+J)) (BB (t+J)) (CC (t+J)) := lift _ _ _ _
+  have eqR t : (fun i=>orthogonalResidual (W (η t)) (hw (η t)) (Z (η t) (M i)))=entryJoin3 (ar (t+J)) (br (t+J)) (cr (t+J)) :=
+    lift (fun D=>orthogonalResidual (W (η t)) (hw (η t)) (Z (η t) D)) A B (fun _=>D)
+  have mi : Function.Injective M := fin_join_injective_disjoint _ _ (fin_join_injective_disjoint A B ai bi sep)
+    (fun _ _ _=>Subsingleton.elim _ _) (fun i _=>Fin.addCases (motive:=fun i=>Fin.addCases A B i≠D)
+      (fun j=>by simpa only [Fin.addCases_left] using Ne.symm (da j))
+      (fun j=>by simpa only [Fin.addCases_right] using Ne.symm (db j)) i)
+  have mg i : good (M i) := Fin.addCases (motive:=fun i=>good (M i))
+    (Fin.addCases (motive:=fun i=>good (M (Fin.castAdd 1 i)))
+      (fun j=>by simpa only [M,entryJoin3_left] using ag j)
+      (fun j=>by simpa only [M,entryJoin3_middle] using bg j))
+    (fun _=>by simpa only [M,entryJoin3_right] using dg) i
+  have yf k i : Y k≠M i := Fin.addCases (motive:=fun i=>Y k≠M i)
+    (Fin.addCases (motive:=fun i=>Y k≠M (Fin.castAdd 1 i))
+      (fun j=>by simpa only [M,entryJoin3_left] using ya k j)
+      (fun j=>by simpa only [M,entryJoin3_middle] using yb k j))
+    (fun _=>by simpa only [M,entryJoin3_right] using yd k) i
+  have θrate i j : RealConverges (fun t=>s (η t)*s (η t)*zeroSelfDeficit (fun i=>Z (η t) (M i)) K i j*θ t j/θ t i) 0 := by
+    simpa only [eq,η] using rate i j
+  have θprobe t i : dot (probes i) (orthogonalResidual (W (η t)) (hw (η t)) (coordinates (fun i=>Z (η t) (M i)) (θ t)))=0 := by
+    rw [weighted_projection_residual_commute,eqR]
+    exact probe t i
+  have done := prepared_single_merge_no_guards_terminalSevenResidual (d:=0) frη ω v Y y M
+    (by omega) mg mi yg yf (fun i j=>Le _ _ (yL i j)) probes ei ew ey
+    (by omega) (fun i j=>Le _ _ (WL i j)) (fun t=>sp (η t)) (fun D h=>Le _ _ (iw D h))
+    (fun D h i=>Le _ _ (iv D h i)) θ θp θm θrate θprobe
+  rcases done with ⟨⟨out⟩⟩|⟨δ,ds,score⟩
+  · exact Or.inl ⟨⟨fun t=>η (out.σ t),strict_steps_compose_sequences η out.σ es out.ss,out.a,out.A,out.apos,
+      out.ag,out.fa,out.θ,out.tp,out.tm,by simpa only [show 1+f-0=f+1 by omega] using out.score⟩⟩
+  · exact Or.inr ⟨fun t=>η (δ t),strict_steps_compose_sequences η δ es ds,by simpa only [show 1+f-0=f+1 by omega] using score⟩
+
+end AwgnCompletion
+open Lean in
+run_cmd do
+  let env := (←getEnv).setExporting false
+  let mut n : Nat := 0
+  for (name,info) in env.constants.toList do
+    if !env.isImportedConst name then
+      if let .axiomInfo _ := info then throwError "local axiom: {name}"
+      for a in ←Lean.collectAxioms name do
+        unless #[`propext,`Classical.choice,`Quot.sound].contains a do
+          throwError m!"unexpected axiom {a} in {name}"
+      n := n+1
+  logInfo m!"audited {n} local declarations"

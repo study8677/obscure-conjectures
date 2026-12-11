@@ -1,0 +1,103 @@
+import AWGNSimplexRegularFirstHistoryFive
+import AWGNPhysicalMixedFrameLimitGeometry
+
+namespace AwgnCompletion
+local notation "R" => RatCompletion
+open AwgnFieldProjection (dot dot_comm coordinates finSum CoordinateIndependent joinVectors)
+open AwgnFieldToolkit (le_of_lt)
+open AwgnBisection (StrictSteps)
+
+set_option maxHeartbeats 20000000 in
+/-- A repeated absorption keeps a new calibrated history and exposes the stage sequence. -/
+theorem activated_simplex_head_retune_preserves_history_six {m n a h b : Nat}
+    (W : Nat→Fin n→Fin (n+6)→R) (W0 : Fin n→Fin (n+6)→R)
+    (WL : ∀ i j,RealConverges (fun t=>W t i j) (W0 i j))
+    (Z : Nat→CentroidBlock m→Fin (n+6)→R) (o : Fin n→CentroidBlock m) (good : CentroidBlock m→Prop)
+    (s : Nat→R) (K H Q S G : R) (K0 : 0≤K) (sp : ∀ t,0<s t) (fr : PhysicalMixedFrameTail Z W o good s K H Q S G)
+    (A : Fin a→CentroidBlock m) (ag : ∀ i,good (A i)) (ai : Function.Injective A)
+    (E : Fin h→Fin (n+6)→R) (ei : CoordinateIndependent E) (ew : ∀ i j,dot (W0 i) (E j)=0)
+    (act : ActivatedSimplexGuards W Z o good s K H Q S G fr A E)
+    (σ : Nat→Nat) (ss : StrictSteps σ) (q : Nat→R) (qp : ∀ t,0<q t)
+    (v : CentroidBlock m→Fin (n+6)→R) (ω : CentroidBlock m→R)
+    (D : Fin b→CentroidBlock m) (dg : ∀ i,good (D i)) (da : ∀ i j,D i≠A j) (dz : ∀ i,ω (D i)=0)
+    (DI : CoordinateIndependent (fun i=>v (D i))) (di : Function.Injective D)
+    (de : ∀ i j,dot (E i) (v (D j))=0)
+    (x : Fin (n+6)→R) (xn : ∃ j,x j≠0) (c : Fin b→R) (cp : ∀ i,0<c i)
+    (anti : x=(fun j=> -(coordinates (fun i=>v (D i)) c j))) :
+    let τ := fun t=>act.σ (σ t)
+    let P := fun t=>coordinates (fun j=>Z (τ t) (A j)) (act.θ (σ t))
+    let Wf := fun t=>orthogonalResidual (W (τ t)) (fr.2.2.2.2.2.2.2.1 (τ t)) (P t)
+    let inv := fun t D=>compactSiteWeight (fun _ : Fin 1=>Z t D) 0
+    (∀ j,RealConverges (fun t=>q t*Wf t j) (x j)) →
+    (∀ i,RealConverges (fun t=>q t*inv (τ t) (D i)*(K-dot (P t) (Z (τ t) (D i)))) (-(dot x (v (D i))))) →
+    (∀ B,good B→RealConverges (fun t=>inv t B) (ω B)) →
+    (∀ B,good B→∀ j,RealConverges (fun t=>inv t B*Z t B j) (v B j)) →
+    ∃ J : Nat,∃ next : ActivatedSimplexGuards W Z o good s K H Q S G fr
+        (Fin.addCases A D) (joinVectors E (fun j=>v (D j))),
+      ∀ t,next.σ t=τ (t+J) := by
+  classical
+  intro τ P Wf inv xL defL iw iv
+  let V : Fin b→Fin (n+6)→R := fun i=>v (D i)
+  let E' := joinVectors E V
+  let A' : Fin (a+b)→CentroidBlock m := Fin.addCases A D
+  let γ := fun t=>act.θ (σ t)
+  let gg := fun t=>act.g (σ t)
+  let Zτ := fun t=>Z (τ t)
+  let Wτ := fun t=>W (τ t)
+  let sτ := fun t=>s (τ t)
+  have ts : StrictSteps τ := strict_steps_compose_sequences act.σ σ act.ss ss
+  let Lσ := fun (X : Nat→R) (d : R) (l : RealConverges X d)=>limit_along_strict_steps X d l σ ss
+  let Lτ := fun (X : Nat→R) (d : R) (l : RealConverges X d)=>limit_along_strict_steps X d l τ ts
+  let fτ := physical_mixed_frame_along_strict_steps Z W o good s K H Q S G τ ts fr
+  have geom := physical_mixed_frame_limit_geometry W W0 WL Z o good s K H Q S G fr
+  have dw i j : dot (W0 i) (v (D j))=0 := geom.2.1 _ (dg j) _ _ (fun t=>le_of_lt (compact_weight_positive _ _))
+    (fun _=>compact_weight_profile_mass _ _) (iv _ (dg j)) i
+  have EI : CoordinateIndependent E' :=
+    AwgnFieldProjection.independent_orthogonal_join E V ei DI de
+  have EW i j : dot (W0 i) (E' j)=0 := Fin.addCases (motive:=fun j=>dot (W0 i) (E' j)=0)
+    (fun j=>by simpa only [E',joinVectors,Fin.addCases_left] using ew i j)
+    (fun j=>by simpa only [E',joinVectors,Fin.addCases_right,V] using dw i j) j
+  have ag' j : good (A' j) := Fin.addCases (motive:=fun j=>good (A' j))
+    (fun j=>by simpa only [A',Fin.addCases_left] using ag j)
+    (fun j=>by simpa only [A',Fin.addCases_right] using dg j) j
+  have ai' : Function.Injective A' := fin_join_injective_disjoint A D ai di (fun j i=>Ne.symm (da i j))
+  have cross' Y (p : ∀ j,Y≠A j) (q : ∀ j,Y≠D j) j : Y≠A' j :=
+    Fin.addCases (motive:=fun j=>Y≠A' j)
+      (fun j=>by simpa only [A',Fin.addCases_left] using p j)
+      (fun j=>by simpa only [A',Fin.addCases_right] using q j) j
+  obtain ⟨j,xj⟩ := xn
+  have gap := vanishing_to_nonzero_scale_ratio (fun t=>Wf t j) gg q (x j) xj qp
+    (Lσ _ _ (act.small j)) (xL j)
+  have room i j : ∃ C:R,0≤C ∧ ∃ N,∀ t,N≤t→realAbs (act.Cal (σ t) i j/(gg t*γ t j))≤C := by
+    obtain ⟨C,C0,N,H⟩ := act.cRoom i j
+    exact ⟨C,C0,N,fun t ht=>H (σ t) (Nat.le_trans ht (AwgnBisection.strict_steps_ge_id σ ss t))⟩
+  obtain ⟨J,θ,θp,θm,rate,probe,g,gp,small,sr,hist,Cal,cL,cRoom⟩ :=
+    multistage_regular_fixed_probes_history Wτ W0 geom.1 (fun i j=>Lτ _ _ (WL i j))
+      E V EI EW Zτ o good A D ag' ai' sτ q gg K H Q S G fτ K0 (fun t=>sp (τ t)) (fun t=>act.gp (σ t)) qp gap
+      γ (fun t=>act.Cal (σ t)) (fun t=>act.tp (σ t)) (fun t=>act.tm (σ t)) room
+      x c (fun j=> -(dot x (v (D j)))) cp anti
+      (fun i j=>Lσ _ _ (act.cL i j)) (fun i j=>Lτ _ _ (iv _ (dg i) j))
+      (fun i=>by simpa only [dz] using Lτ _ _ (iw _ (dg i))) xL defL
+      (fun i=>Lσ _ _ (act.sr i)) (fun i j ne=>(act.hist i j ne).elim
+        (fun z=>Or.inl (nested_pair_coarse_along_steps _ _ _ _ _ σ ss z))
+        (fun z=>Or.inr (nested_directed_sharp_along_steps _ _ _ _ σ ss z)))
+  have ρs : StrictSteps (fun t=>τ (t+J)) := fun t=>by
+    have H:=ts (t+J)
+    change τ (t+J)<τ (t+1+J)
+    rwa [show t+1+J=t+J+1 by omega]
+  exact ⟨J,⟨(fun t=>τ (t+J)),ρs,θ,θp,θm,rate,probe,g,gp,small,sr,hist,Cal,cL,cRoom⟩,fun _=>rfl⟩
+
+end AwgnCompletion
+
+open Lean in
+run_cmd do
+  let env := (← getEnv).setExporting false
+  let mut n : Nat := 0
+  for (name,info) in env.constants.toList do
+    if !env.isImportedConst name then
+      if let .axiomInfo _ := info then throwError "local axiom: {name}"
+      for a in ← Lean.collectAxioms name do
+        unless #[`propext,`Classical.choice,`Quot.sound].contains a do
+          throwError m!"unexpected axiom {a} in {name}"
+      n := n+1
+  logInfo m!"audited {n} local declarations"

@@ -1,0 +1,253 @@
+{
+  "census": {
+    "macro2-guard3": {
+      "0": {
+        "candidate_supports": 1,
+        "excluded": 1,
+        "single_macro_by_guards_used": {}
+      },
+      "1": {
+        "candidate_supports": 4,
+        "excluded": 2,
+        "single_macro_by_guards_used": {
+          "1": 2
+        }
+      },
+      "2": {
+        "candidate_supports": 11,
+        "excluded": 5,
+        "single_macro_by_guards_used": {
+          "1": 4,
+          "2": 2
+        }
+      },
+      "3": {
+        "candidate_supports": 26,
+        "excluded": 12,
+        "single_macro_by_guards_used": {
+          "1": 6,
+          "2": 6,
+          "3": 2
+        }
+      }
+    },
+    "macro2-guard4": {
+      "0": {
+        "candidate_supports": 1,
+        "excluded": 1,
+        "single_macro_by_guards_used": {}
+      },
+      "1": {
+        "candidate_supports": 4,
+        "excluded": 2,
+        "single_macro_by_guards_used": {
+          "1": 2
+        }
+      },
+      "2": {
+        "candidate_supports": 11,
+        "excluded": 5,
+        "single_macro_by_guards_used": {
+          "1": 4,
+          "2": 2
+        }
+      },
+      "3": {
+        "candidate_supports": 26,
+        "excluded": 12,
+        "single_macro_by_guards_used": {
+          "1": 6,
+          "2": 6,
+          "3": 2
+        }
+      },
+      "4": {
+        "candidate_supports": 57,
+        "excluded": 27,
+        "single_macro_by_guards_used": {
+          "1": 8,
+          "2": 12,
+          "3": 8,
+          "4": 2
+        }
+      }
+    },
+    "macro2-guard5": {
+      "0": {
+        "candidate_supports": 1,
+        "excluded": 1,
+        "single_macro_by_guards_used": {}
+      },
+      "1": {
+        "candidate_supports": 4,
+        "excluded": 2,
+        "single_macro_by_guards_used": {
+          "1": 2
+        }
+      },
+      "2": {
+        "candidate_supports": 11,
+        "excluded": 5,
+        "single_macro_by_guards_used": {
+          "1": 4,
+          "2": 2
+        }
+      },
+      "3": {
+        "candidate_supports": 26,
+        "excluded": 12,
+        "single_macro_by_guards_used": {
+          "1": 6,
+          "2": 6,
+          "3": 2
+        }
+      },
+      "4": {
+        "candidate_supports": 57,
+        "excluded": 27,
+        "single_macro_by_guards_used": {
+          "1": 8,
+          "2": 12,
+          "3": 8,
+          "4": 2
+        }
+      },
+      "5": {
+        "candidate_supports": 120,
+        "excluded": 58,
+        "single_macro_by_guards_used": {
+          "1": 10,
+          "2": 20,
+          "3": 20,
+          "4": 10,
+          "5": 2
+        }
+      }
+    },
+    "macro3-guard3": {
+      "0": {
+        "candidate_supports": 4,
+        "excluded": 4,
+        "single_macro_by_guards_used": {}
+      },
+      "1": {
+        "candidate_supports": 11,
+        "excluded": 8,
+        "single_macro_by_guards_used": {
+          "1": 3
+        }
+      },
+      "2": {
+        "candidate_supports": 26,
+        "excluded": 17,
+        "single_macro_by_guards_used": {
+          "1": 6,
+          "2": 3
+        }
+      },
+      "3": {
+        "candidate_supports": 57,
+        "excluded": 36,
+        "single_macro_by_guards_used": {
+          "1": 9,
+          "2": 9,
+          "3": 3
+        }
+      }
+    },
+    "macro3-guard4": {
+      "0": {
+        "candidate_supports": 4,
+        "excluded": 4,
+        "single_macro_by_guards_used": {}
+      },
+      "1": {
+        "candidate_supports": 11,
+        "excluded": 8,
+        "single_macro_by_guards_used": {
+          "1": 3
+        }
+      },
+      "2": {
+        "candidate_supports": 26,
+        "excluded": 17,
+        "single_macro_by_guards_used": {
+          "1": 6,
+          "2": 3
+        }
+      },
+      "3": {
+        "candidate_supports": 57,
+        "excluded": 36,
+        "single_macro_by_guards_used": {
+          "1": 9,
+          "2": 9,
+          "3": 3
+        }
+      },
+      "4": {
+        "candidate_supports": 120,
+        "excluded": 75,
+        "single_macro_by_guards_used": {
+          "1": 12,
+          "2": 18,
+          "3": 12,
+          "4": 3
+        }
+      }
+    }
+  },
+  "profiles": [
+    [
+      9,
+      [
+        2,
+        2
+      ],
+      5
+    ],
+    [
+      9,
+      [
+        2,
+        3
+      ],
+      4
+    ],
+    [
+      9,
+      [
+        2,
+        4
+      ],
+      3
+    ],
+    [
+      9,
+      [
+        3,
+        3
+      ],
+      3
+    ],
+    [
+      10,
+      [
+        2,
+        2,
+        2
+      ],
+      4
+    ],
+    [
+      10,
+      [
+        2,
+        2,
+        3
+      ],
+      3
+    ]
+  ],
+  "scope": "Finite support labeling and dimension arithmetic only; not a proof of the six profiles."
+}

@@ -27,6 +27,7 @@
 - [AWGN 正交多面体区间：第十一条对角线](awgn-orthoplex-eleventh-diagonal/README.md)。对所有 $k\ge3$、$n=k+11$，证明有序球面指数能量极限为 $4k(k-1)$，再用原论文式 (34) 转移到归一化最优 ML 误差。附 Lean、复现脚本和证书。**待独立审查**；未纳入 v1.3.0 或 Zenodo 归档。
 - [AWGN 正交多面体区间：第十二条对角线](awgn-orthoplex-twelfth-diagonal/README.md)。对所有 $k\ge3$、$n=k+12$，证明有序球面指数能量极限为 $4k(k-1)$，再用原论文式 (34) 转移到归一化最优 ML 误差。附 Lean、复现脚本和证书。**待独立审查**；未纳入 v1.3.0 或 Zenodo 归档。
 - [AWGN 正交多面体区间：第十三条对角线](awgn-orthoplex-thirteenth-diagonal/README.md)。对所有 $k\ge3$、$n=k+13$，证明有序球面指数能量极限为 $4k(k-1)$，再用原论文式 (34) 转移到归一化最优 ML 误差。附 Lean、复现脚本和证书。**待独立审查**；未纳入 v1.3.0 或 Zenodo 归档。
+- [AWGN 正交多面体区间：第十四条对角线](awgn-orthoplex-fourteenth-diagonal/README.md)。对所有 $k\ge3$、$n=k+14$，证明有序球面指数能量极限为 $4k(k-1)$，再用原论文式 (34) 转移到归一化最优 ML 误差。附 Lean、复现脚本和证书。**待独立审查**；未纳入 v1.3.0 或 Zenodo 归档。
 
 ## 已攻克并入库猜想总览 / Resolved Conjectures Index
 

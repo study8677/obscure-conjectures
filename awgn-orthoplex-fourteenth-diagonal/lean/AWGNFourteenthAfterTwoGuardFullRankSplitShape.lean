@@ -1,0 +1,72 @@
+import AWGNFourteenthFullRankInnerCallbackShape
+import AWGNFourteenthAfterThreeGuardFullSupportShape
+import AWGNTwelfthTwoGuardFullRankEnergy
+import AWGNTwelfthLowTwoGuardsTerminal
+import AWGNFourteenthAfterSixLineAndOneGuardShape
+import AWGNTwelfthThreeGuardFullSupportEnergy
+
+namespace AwgnCompletion
+local notation "R" => RatCompletion
+open AwgnFieldProjection (finSum dot OriginData IndexedRank VectorBlock countSites ConnectedUnitBlock orthogBlocks CoordinateIndependent)
+open AwgnBisection (StrictSteps)
+
+set_option maxHeartbeats 10000000 in
+theorem fourteenth_diagonal_reduce_after_two_guard_full_rank_split_shape {r : Nat} (hr : 5≤r)
+    (X : Nat→Fin (r+r+10)→Fin (r+12)→R) (T : Nat→R) (K : R)
+    (hT : DivergesPositively T) (ht : ∀ t,0<T t) (hk : 0≤K)
+    (hu : ∀ t i,dot (X t i) (X t i)=1)
+    (cap : ∀ t i j,i≠j→(T t*T t)*dot (X t i) (X t j)≤K)
+    (φ : R→R) (hφ0 : ∀ a,0≤φ a) (hφ1 : ∀ a,1+a≤φ a)
+    (remaining7 : FourteenthRemainingSeven r K φ)
+    (remaining : ∀ (V : Fin (r+r+10)→Fin (r+12)→R)
+      (Z : Nat→Fin (r+r+10)→Fin (r+12)→R)
+      (U : Nat→R), DivergesPositively U → (∀ t,0<U t) →
+      (∀ t i,dot (Z t i) (Z t i)=1) →
+      (∀ t i j,i≠j→(U t*U t)*dot (Z t i) (Z t j)≤K) →
+      (∀ i,dot (V i) (V i)=1) →
+      (∀ i j,i≠j→dot (V i) (V j)≤0) →
+      (∀ i j,RealConverges (fun t=>Z t i j) (V i j)) →
+      ∀ (L : List (VectorBlock R (r+12))) (O : OriginData V L) (C : IndexedRank V O),
+      O.flatten.Perm (List.finRange (r+r+10)) → L.Pairwise orthogBlocks →
+      (∀ b∈L,ConnectedUnitBlock b) →
+      C.singularCount=r+4 → C.regularBlocks=[] →
+      ∀ {h f : Nat}, (7≤h) → (h≤9) → (f+h-6=r-2) →
+      ∀ (ω : CentroidBlock (r+r+10)→R) (v : CentroidBlock (r+r+10)→Fin (r+12)→R)
+        (σ : Nat→Nat), AwgnBisection.StrictSteps σ →
+        ∀ (B : TenthLowFamilyLabelsSixResidual (n:=r+6) (f:=f) (centroidBlocks C) ω v h)
+          (P : TenthVariableSimplexFrameSixResidual (fun D=>D∈centroidBlocks C) (fun t=>centroidCodeScaled Z U (σ t))
+            (fun t=>(1:R)/U (σ t)) K B.A ω v B.l), B.dependent P → TwelfthResidualShape h B.q B.b →
+        (¬(h≤7 ∧ B.q=2 ∧ B.b=0)) →
+        (¬(h≤7 ∧ B.q=2 ∧ B.opposed_two_macros P)) →
+        (¬(h≤7 ∧ B.q=2 ∧ B.one_guard_full_positive P)) →
+        (¬(h≤7 ∧ B.q=2 ∧ B.b=1)) →
+        (¬(h=6 ∧ B.q=3)) →
+        (¬(h=9 ∧ B.q=4 ∧ B.b=1)) →
+        (¬(h=7 ∧ B.q=3 ∧ B.b=0)) →
+        (¬(h=8 ∧ B.q=4 ∧ B.b=0)) →
+        (¬(h=8 ∧ B.q=3 ∧ B.b=1)) →
+        (¬(h=9 ∧ B.q=3 ∧ B.b=3)) →
+        (¬(h=B.q+6 ∧ B.b=2)) →
+        (∀ i j,RealConverges (fun t=>centroidCodeScaled Z U (σ t) (B.F i) j) (v (B.F i) j/ω (B.F i))) →
+        ∃ τ : Nat→Nat,∀ ε:R,0<ε→∃ N,∀ t,N≤t→
+          4*(((r-2:Nat):R)*((r-2:Nat):R)-((r-2:Nat):R))-ε≤
+            orderedTangentEnergy φ (U (σ (τ t))*U (σ (τ t))) (Z (σ (τ t)))) :
+    ∀ ε:R,0<ε→∃ N,∀ t,N≤t→
+      4*(((r-2:Nat):R)*((r-2:Nat):R)-((r-2:Nat):R))-ε≤orderedTangentEnergy φ (T t*T t) (X t) := by
+  exact fourteenth_diagonal_reduce_after_three_guard_full_support_shape hr X T K hT ht hk hu cap φ hφ0 hφ1 (remaining7:=remaining7)
+    (fourteenth_full_rank_inner_callback_shape (r:=r) K hk φ hφ0 hφ1 remaining)
+
+end AwgnCompletion
+
+open Lean in
+run_cmd do
+  let env := (← getEnv).setExporting false
+  let mut n : Nat := 0
+  for (name,info) in env.constants.toList do
+    if !env.isImportedConst name then
+      if let .axiomInfo _ := info then throwError "local axiom: {name}"
+      for a in ← Lean.collectAxioms name do
+        unless #[`propext,`Classical.choice,`Quot.sound].contains a do
+          throwError m!"unexpected axiom {a} in {name}"
+      n := n+1
+  logInfo m!"audited {n} local declarations"

@@ -1,0 +1,84 @@
+import AWGNTenthLastFourPositiveTerminal
+
+namespace AwgnCompletion
+local notation "R" => RatCompletion
+open AwgnFieldProjection (finSum dot OriginData IndexedRank VectorBlock countSites ConnectedUnitBlock orthogBlocks CoordinateIndependent coordinates)
+
+private theorem last_guarded_target {f h r : Nat} (hh : h=6) (key : f+h-5=r-2) : f+1=r-2 := by omega
+
+def TenthLowFamilyLabels.last_four_positive {m n f h : Nat} {base : List (CentroidBlock m)}
+    {ω : CentroidBlock m→R} {v : CentroidBlock m→Fin (n+5)→R}
+    (B : TenthLowFamilyLabels (f:=f) base ω v h) {Z : Nat→CentroidBlock m→Fin (n+5)→R}
+    {s : Nat→R} {K : R} (P : TenthVariableSimplexFrame (fun D=>D∈base) Z s K B.A ω v B.l) : Prop :=
+    ∃ (i j : Fin B.q) (d e : Fin B.b) (r u w : R),i≠j ∧ d≠e ∧ (P.cov i).pk.weight=0 ∧ (P.cov j).pk.weight=0 ∧
+      0<r ∧ 0<u ∧ 0<w ∧
+      (∀ a,(P.cov i).pk.val a+r*(P.cov j).pk.val a+u*v (B.D d) a+w*v (B.D e) a=0) ∧
+      CoordinateIndependent (Fin.cases (P.cov j).pk.val (Fin.cases (v (B.D d)) (fun _ : Fin 1=>v (B.D e))))
+
+set_option maxHeartbeats 13500000 in
+theorem tenth_diagonal_reduce_after_last_four_positive {r : Nat} (hr : 5≤r)
+    (X : Nat→Fin (((((((r+r)+1)+1)+1)+1)+1)+1)→Fin (((((((r+2)+1)+1)+1)+1)+1)+1)→R) (T : Nat→R) (K : R)
+    (hT : DivergesPositively T) (ht : ∀ t,0<T t) (hk : 0≤K)
+    (hu : ∀ t i,dot (X t i) (X t i)=1)
+    (cap : ∀ t i j,i≠j→(T t*T t)*dot (X t i) (X t j)≤K)
+    (φ : R→R) (hφ0 : ∀ a,0≤φ a) (hφ1 : ∀ a,1+a≤φ a)
+    (remaining : ∀ (V : Fin (((((((r+r)+1)+1)+1)+1)+1)+1)→Fin (((((((r+2)+1)+1)+1)+1)+1)+1)→R)
+      (Z : Nat→Fin (((((((r+r)+1)+1)+1)+1)+1)+1)→Fin (((((((r+2)+1)+1)+1)+1)+1)+1)→R)
+      (U : Nat→R), DivergesPositively U → (∀ t,0<U t) →
+      (∀ t i,dot (Z t i) (Z t i)=1) →
+      (∀ t i j,i≠j→(U t*U t)*dot (Z t i) (Z t j)≤K) →
+      (∀ i,dot (V i) (V i)=1) →
+      (∀ i j,i≠j→dot (V i) (V j)≤0) →
+      (∀ i j,RealConverges (fun t=>Z t i j) (V i j)) →
+      ∀ (L : List (VectorBlock R (((((((r+2)+1)+1)+1)+1)+1)+1))) (O : OriginData V L) (C : IndexedRank V O),
+      O.flatten.Perm (List.finRange (((((((r+r)+1)+1)+1)+1)+1)+1)) → L.Pairwise orthogBlocks →
+      (∀ b∈L,ConnectedUnitBlock b) →
+      C.singularCount=r+3 → C.regularBlocks=[] →
+      (∀ B∈C.singularBlocks,B.count=2) →
+      ∀ {h f : Nat}, (4≤h) → (h≤6) → (f+h-5=r-2) →
+      ∀ (ω : CentroidBlock (r+r+6)→R) (v : CentroidBlock (r+r+6)→Fin (r+8)→R)
+        (σ : Nat→Nat), AwgnBisection.StrictSteps σ →
+        ∀ (B : TenthLowFamilyLabels (n:=r+3) (f:=f) (centroidBlocks C) ω v h)
+          (P : TenthVariableSimplexFrame (fun D=>D∈centroidBlocks C) (fun t=>centroidCodeScaled Z U (σ t))
+            (fun t=>(1:R)/U (σ t)) K B.A ω v B.l), B.dependent P →
+        B.q=2 → B.b=2 → ¬B.full_guards_single_macro P → ¬B.opposed_two_macros P → ¬B.last_four_positive P →
+        (∀ i j,RealConverges (fun t=>centroidCodeScaled Z U (σ t) (B.F i) j) (v (B.F i) j/ω (B.F i))) →
+        ∃ τ : Nat→Nat,∀ ε:R,0<ε→∃ N,∀ t,N≤t→
+          4*(((r-2:Nat):R)*((r-2:Nat):R)-((r-2:Nat):R))-ε≤
+            orderedTangentEnergy φ (U (σ (τ t))*U (σ (τ t))) (Z (σ (τ t)))) :
+    ∀ ε:R,0<ε→∃ N,∀ t,N≤t→
+      4*(((r-2:Nat):R)*((r-2:Nat):R)-((r-2:Nat):R))-ε≤
+        orderedTangentEnergy φ (T t*T t) (X t) := by
+  classical
+  apply tenth_diagonal_reduce_after_low_opposed_macros_closed hr X T K hT ht hk hu cap φ hφ0 hφ1
+  intro V Z U hU Up Uu Ucap vu vo hZ L O C full ho conn card reg pairs h f hl hi key ω v σ ss B P dep q2 b2 prev old yl
+  by_cases ev : B.last_four_positive P
+  · have key' := last_guarded_target (B.last_two_guard_census q2 b2 hi).1 key
+    obtain ⟨i,j,d,e,c,a,b,ij,de,iz,jz,cp,ap,bp,re,VI⟩ := ev
+    have sp t : 0<(1:R)/U (σ t) := inverse_positive_of_positive _ (Up (σ t))
+    let y := fun i j=>v (B.F i) j/ω (B.F i)
+    have result := B.last_four_positive_terminal q2 b2 hi P i j ij d e de iz jz c a b cp ap bp re VI hk sp y yl
+    let α : Fin (B.k i+1)→R := fun j=>if j=0 then 1 else 0
+    have α0 j : 0≤α j := by dsimp [α];split <;> grind only
+    have α1 : finSum α=1 := by unfold α;rw [AwgnFieldProjection.finSum_single (fun _=>1)]
+    obtain ⟨τ,_,lower⟩ := one_macro_terminal_tangent_energy C full reg ho
+      (fun t=>Z (σ t)) (fun i j=>limit_along_strict_steps _ _ (hZ i j) σ ss) (fun t=>U (σ t))
+      (B.A i) B.F (B.am i) B.fm (fun i j=>Ne.symm (B.fa j _ i)) B.fi (fun _=>α) (fun _=>α0) (fun _=>α1)
+      φ hφ0 hφ1 result
+    exact ⟨τ,by simpa only [key'] using lower⟩
+  · exact remaining V Z U hU Up Uu Ucap vu vo hZ L O C full ho conn card reg pairs hl hi key ω v σ ss B P dep q2 b2 prev old ev yl
+
+end AwgnCompletion
+
+open Lean in
+run_cmd do
+  let env := (← getEnv).setExporting false
+  let mut n : Nat := 0
+  for (name,info) in env.constants.toList do
+    if !env.isImportedConst name then
+      if let .axiomInfo _ := info then throwError "local axiom: {name}"
+      for a in ← Lean.collectAxioms name do
+        unless #[`propext,`Classical.choice,`Quot.sound].contains a do
+          throwError m!"unexpected axiom {a} in {name}"
+      n := n+1
+  logInfo m!"audited {n} local declarations"

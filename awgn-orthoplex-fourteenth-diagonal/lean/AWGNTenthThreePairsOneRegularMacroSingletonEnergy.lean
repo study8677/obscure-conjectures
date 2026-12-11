@@ -1,0 +1,86 @@
+import AWGNThreePairsOneRegularMacroSingletonClosed
+import AWGNMixedDependentFamilyEnergy
+
+namespace AwgnCompletion
+local notation "R" => RatCompletion
+open AwgnFieldProjection (dot coordinates finSum CoordinateIndependent IndexedRank OriginData orthogBlocks)
+open AwgnFieldToolkit (le_of_lt)
+open AwgnBisection (StrictSteps)
+
+set_option maxHeartbeats 12000000 in
+theorem actual_three_pairs_one_regular_macro_singleton_opposed_energy {m n f : Nat}
+    {V : Fin m→Fin (n+5)→R} {L} {O : OriginData V L} (C : IndexedRank V O)
+    (full : O.flatten.Perm (List.finRange m)) (reg : C.regularBlocks=[])
+    (ho : L.Pairwise orthogBlocks) (X : Nat→Fin m→Fin (n+5)→R)
+    (hX : ∀ i j,RealConverges (fun t=>X t i j) (V i j)) (T : Nat→R)
+    (s : Nat→R) (K : R) (K0 : 0≤K) (sp : ∀ t,0<s t)
+    (ω : CentroidBlock m→R) (v : CentroidBlock m→Fin (n+5)→R)
+    (A : Fin 3→Fin 2→CentroidBlock m) (D : CentroidBlock m)
+    (F : Fin f→CentroidBlock m) (y : Fin f→Fin (n+5)→R)
+    (ag : ∀ i j,A i j∈centroidBlocks C) (ai : ∀ i,Function.Injective (A i))
+    (dg : D∈centroidBlocks C) (da : ∀ i j,D≠A i j)
+    (dis : ∀ i j,i≠j→∀ a b,A i a≠A j b)
+    (fg : ∀ i,F i∈centroidBlocks C) (fi : Function.Injective F)
+    (fd : ∀ i j k,F i≠A j k) (df : ∀ i,D≠F i)
+    (az : ∀ i j,ω (A i j)=0) (dz : ω D=0)
+    (ep : ∀ i,0<dot (v (A i 0)) (v (A i 0))) (dp : 0<dot (v D) (v D))
+    (l : Fin 3→Fin 2→R) (lp : ∀ i j,0<l i j)
+    (lz : ∀ i,coordinates (fun j=>v (A i j)) (l i)=(fun _=>0))
+    (EI : CoordinateIndependent (fun i=>v (A i 1))) (DE : ∀ i,dot (v (A i 1)) (v D)=0)
+    (DE0 : ∀ i,dot (v (A i 0)) (v D)=0)
+    (pairOr : ∀ i j,i≠j→dot (v (A i 1)) (v (A j 1))=0)
+    (P : ThreePairsOneRegularMultiMacroPacket (centroidBlocks C) ω v A F y (centroidCodeScaled X T) s K)
+    (r t k : Fin 3) (rt : r≠t) (kr : k≠r) (kt : k≠t)
+    (rz : (P.pk r).weight=0) (tz : (P.pk t).weight=0) (kp : 0<(P.pk k).weight)
+    (ab : OpposedNormalRays (v D) (P.pk r).val)
+    (φ : R→R) (φ0 : ∀ x,0≤φ x) (φ1 : ∀ x,1+x≤φ x) :
+    ∃ σ : Nat→Nat,StrictSteps σ ∧
+      ∀ ε:R,0<ε→∃ N,∀ t,N≤t→4*((((2+f:Nat):R))*(((2+f:Nat):R))-((2+f:Nat):R))-ε≤
+        orderedTangentEnergy φ (T (σ t)*T (σ t)) (X (σ t)) := by
+    obtain ⟨σ,ss,γ,γ0,γm,edges⟩ := P.opposed_macro_with_singleton_closed K0 sp ag ai dis fi fg fd az ep l lp lz
+      D dg dz dp da df EI DE pairOr DE0 r t k rt kr kt rz tz kp ab
+    let U := appendReservedOwner (A r) D
+    let M : Fin 5→CentroidBlock m := Fin.addCases (m:=3) (n:=2) (motive:=fun _=>CentroidBlock m) U (A t)
+    have um i : U i∈centroidBlocks C := Fin.addCases (m:=2) (n:=1) (motive:=fun i=>U i∈centroidBlocks C)
+      (fun i=>by simpa only [U,append_reserved_owner_left] using ag r i)
+      (fun _=>by simpa only [U,append_reserved_owner_right] using dg) i
+    have mm i : M i∈centroidBlocks C := Fin.addCases (m:=3) (n:=2) (motive:=fun i=>M i∈centroidBlocks C)
+      (fun i=>by simpa only [M,Fin.addCases_left] using um i)
+      (fun i=>by simpa only [M,Fin.addCases_right] using ag t i) i
+    have dm E (ea : ∀ i,E≠A r i) (eb : ∀ i,E≠A t i) (ed : E≠D) i : E≠M i := by
+      refine Fin.addCases (m:=3) (n:=2) (motive:=fun i=>E≠M i) ?_ ?_ i
+      · intro j
+        rw [show M (Fin.castAdd 2 j)=U j by simp only [M,Fin.addCases_left]]
+        exact Fin.addCases (m:=2) (n:=1) (motive:=fun i=>E≠U i)
+          (fun i=>by simpa only [U,append_reserved_owner_left] using ea i)
+          (fun _=>by simpa only [U,append_reserved_owner_right] using ed) j
+      · intro j;simpa only [M,Fin.addCases_right] using eb j
+    have size : (1+f)+1=2+f := by omega
+    have ed : HasTargetDotEdges ((1+f)+1) (fun t=>Fin.cases
+        (coordinates (fun i=>centroidCodeScaled X T (σ t) (M i)) (γ t))
+        (Fin.addCases (m:=1) (fun _=>coordinates (fun j=>centroidCodeScaled X T (σ t) (A k j)) ((P.pk k).α (σ t)))
+          (fun i=>centroidCodeScaled X T (σ t) (F i)))) := by
+      simpa only [size,M,U] using edges
+    have lower := mixed_first_dependent_simplex_family_energy (fun _ : Fin 1=>1) C full reg ho
+      (fun t=>X (σ t)) (fun i j=>limit_along_strict_steps _ _ (hX i j) σ ss) (fun t=>T (σ t))
+      M (fun _=>A k) F mm (fun _=>ag k) fg
+      (fun i _ j=>Ne.symm (dm _ (dis k r kr j) (dis k t kt j) (Ne.symm (da k j)) i))
+      (fun i j=>Ne.symm (dm _ (fd j r) (fd j t) (Ne.symm (df j)) i))
+      (fun _ j i=>Ne.symm (fd i k j)) (fun i j no=>False.elim (no (Subsingleton.elim i j))) fi
+      γ (fun t _=>(P.pk k).α (σ t)) γ0 γm
+      (fun t _ j=>le_of_lt ((P.pk k).ap (σ t) j)) (fun t _=>(P.pk k).am (σ t)) φ φ0 φ1 ed
+    exact ⟨σ,ss,by simpa only [size] using lower⟩
+
+end AwgnCompletion
+open Lean in
+run_cmd do
+  let env := (← getEnv).setExporting false
+  let mut n : Nat := 0
+  for (name,info) in env.constants.toList do
+    if !env.isImportedConst name then
+      if let .axiomInfo _ := info then throwError "local axiom: {name}"
+      for a in ← Lean.collectAxioms name do
+        unless #[`propext,`Classical.choice,`Quot.sound].contains a do
+          throwError m!"unexpected axiom {a} in {name}"
+      n := n+1
+  logInfo m!"audited {n} local declarations"

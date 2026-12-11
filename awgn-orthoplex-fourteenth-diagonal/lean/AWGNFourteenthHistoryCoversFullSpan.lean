@@ -1,0 +1,93 @@
+import AWGNFourteenthHistoryTwoCoversRankSixLine
+import AWGNPreparedFamilyPrependFullSpan
+
+namespace AwgnCompletion
+local notation "R" => RatCompletion
+open AwgnFieldProjection (dot joinVectors CoordinateIndependent)
+open AwgnBisection (StrictSteps)
+open AwgnFieldToolkit (le_of_lt)
+
+set_option maxHeartbeats 20000000 in
+theorem FourteenthLowFamilyLabelsSevenResidual.history_covers_full_span {m n f h a e b q : Nat}
+    {base : List (CentroidBlock m)} {ω : CentroidBlock m→R} {v : CentroidBlock m→Fin (n+7)→R}
+    (B : FourteenthLowFamilyLabelsSevenResidual (f:=f) base ω v h)
+    (I : Fin q→Fin B.q) (Ii : Function.Injective I)
+    (pick : Fin b→Sigma (fun i : Fin q=>Fin (B.k (I i)+1)))
+    {Z : Nat→CentroidBlock m→Fin (n+7)→R} {s : Nat→R} {K : R}
+    (P : FourteenthVariableSimplexFrameSevenResidual (fun D=>D∈base) Z s K B.A ω v B.l)
+    (sp : ∀ t,0<s t) (y : Fin f→Fin (n+7)→R)
+    (yl : ∀ i j,RealConverges (fun t=>Z t (B.F i) j) (y i j))
+    (sz : e+b=7)
+    {A : Fin (a+1)→CentroidBlock m} {E : Fin e→Fin (n+7)→R}
+    (L : ActivatedSimplexGuards P.W Z P.o (fun D=>D∈base) s K P.H P.Q P.S P.G P.frame A E)
+    (ag : ∀ a,A a∈base) (ai : Function.Injective A)
+    (cd : ∀ i u l,B.A (I i) u≠A l)
+    (fd : ∀ u l,B.F u≠A l) :
+    let T := fun u=>v (B.A (I (pick u).1) (pick u).2)
+    let Q := joinVectors E T
+    CoordinateIndependent Q →
+    (∀ a b,dot (P.W0 a) (Q b)=0) → (∀ u a,dot (Q u) (y a)=0) →
+    (∀ i u,dot (Q u) (P.cov (I i)).pk.val=0) →
+    Nonempty (DependentSizedSubtargetWitness (q+1) (fun D=>D∈base) Z B.F ((q+1)+f)) := by
+  intro T Q qi qw qy qc
+  obtain ⟨σ,ss,⟨X⟩⟩ := L.compactOn_some P.WL ag ai sp ω v P.iw P.iv
+  let τ := fun t=>L.σ (σ t)
+  have ts : StrictSteps τ := strict_steps_compose_sequences L.σ σ L.ss ss
+  let pc := fun i=>(P.cov (I i)).pk.rebase τ ts
+  let Kp := fun i=>(pc i).asPrepared (fun t=>sp (τ t))
+  let M := joinVectors P.W0 Q
+  have geom := physical_mixed_frame_limit_geometry P.W P.W0 P.WL Z P.o (fun D=>D∈base) s K P.H P.Q P.S P.G P.frame
+  have Mi : CoordinateIndependent M := AwgnFieldProjection.independent_orthogonal_join _ _ geom.1 qi qw
+  have len : n+7=n+(e+b) := by omega
+  let N := fun a : Fin (n+7)=>M (Fin.cast len a)
+  have Ni : CoordinateIndependent N := independent_rows_cast len M Mi
+  have norm x (wx : ∀ a,dot (P.W0 a) x=0) (qx : ∀ a,dot (Q a) x=0) a : dot (N a) x=0 :=
+    Fin.addCases (motive:=fun a=>dot (M a) x=0)
+      (fun a=>by simpa only [M,joinVectors,Fin.addCases_left] using wx a)
+      (fun a=>by simpa only [M,joinVectors,Fin.addCases_right] using qx a) (Fin.cast len a)
+  have ct u : dot (T u) X.val=0 :=
+    X.orthogonalPositiveCore (B.A (I (pick u).1)) (B.am _) (B.az _) (cd (pick u).1)
+      (B.l _) (B.lp _) (B.lz _) (pick u).2
+  have xq u : dot (Q u) X.val=0 :=
+    Fin.addCases (motive:=fun a=>dot (Q a) X.val=0)
+      (fun a=>by simpa only [Q,joinVectors,Fin.addCases_left] using X.orthE a)
+      (fun a=>by simpa only [Q,joinVectors,Fin.addCases_right] using ct a) u
+  have cap t i j (ne : i≠j) : dot (Z (τ t) (B.F i)) (Z (τ t) (B.F j))≤K :=
+    P.frame.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2 _ _ _ (B.fm i) (B.fm j) (fun eq=>ne (B.fi eq))
+  have xn (wz : X.weight=0) : ∃ j,X.val j≠0 := by
+    classical
+    by_cases nz : ∃ j,X.val j≠0
+    · exact nz
+    have h j : X.val j=0 := Classical.byContradiction (fun hj=>nz ⟨j,hj⟩)
+    have eq : X.val=(fun _=>0) := funext h
+    have ma := X.mass
+    rw [wz,eq] at ma
+    simp [coordSize,realAbs,AwgnFieldProjection.finSum_zero] at ma
+    grind only
+  exact prepared_family_prepend_full_span (fun i=>B.k (I i)) P.W Z P.o (fun D=>D∈base) s K P.S τ ts
+    (fun t=>sp (τ t)) A ag (fun i=>B.A (I i)) (fun i=>B.am (I i))
+    (fun i u j=>Ne.symm (cd i j u)) (fun i j ne=>B.dis (I i) (I j) (fun h=>ne (Ii h)))
+    (fun t=>L.θ (σ t)) (fun t i=>(pc i).α t)
+    (fun t u=>le_of_lt (L.tp _ u)) (fun t=>L.tm (σ t))
+    (fun t i u=>le_of_lt ((pc i).ap t u)) (fun t i=>(pc i).am t) X.block Kp
+    B.F B.fm fd (fun a j=>B.fa a (I j)) cap X.val X.weight xn
+    (fun i=>(pc i).val) (fun i=>(pc i).weight)
+    (fun i=>physical_covering_val_nonzero_of_weight_zero (pc i))
+    y (fun i j=>limit_along_strict_steps _ _ (yl i j) τ ts) N Ni (norm _ X.orthW xq)
+    (fun i=>norm _ (pc i).Wval (qc i))
+    (fun i=>norm _ (fun t=>geom.2.2 _ (B.fm i) _ (yl i) t) (fun u=>qy u i))
+    X.limW X.limV (fun i=>(pc i).weightL) (fun i=>(pc i).valL)
+
+end AwgnCompletion
+open Lean in
+run_cmd do
+  let env := (←getEnv).setExporting false
+  let mut n : Nat := 0
+  for (name,info) in env.constants.toList do
+    if !env.isImportedConst name then
+      if let .axiomInfo _ := info then throwError "local axiom: {name}"
+      for ax in ←Lean.collectAxioms name do
+        unless #[`propext,`Classical.choice,`Quot.sound].contains ax do
+          throwError m!"unexpected axiom {ax} in {name}"
+      n := n+1
+  logInfo m!"audited {n} local declarations"

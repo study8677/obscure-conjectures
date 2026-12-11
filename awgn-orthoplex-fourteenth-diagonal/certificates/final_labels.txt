@@ -1,0 +1,1 @@
+PASS: 11 closing height/group/guard triples; all satisfy h=q+7
