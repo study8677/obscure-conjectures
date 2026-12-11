@@ -1,0 +1,1 @@
+PASS: 56 site budgets, 2 at rank 6, 4 ordered positive excess allocations at rank 5

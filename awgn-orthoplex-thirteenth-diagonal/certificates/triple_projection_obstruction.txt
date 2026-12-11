@@ -1,0 +1,1 @@
+PASS: 8 exact triples; the scale-adjusted score increases by at least 1/5

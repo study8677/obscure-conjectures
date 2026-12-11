@@ -1,0 +1,69 @@
+import AWGNTenthAfterLastSecondarySupportRoutes
+import AWGNThirteenthAfterLastSecondaryTriple
+
+namespace AwgnCompletion
+local notation "R" => RatCompletion
+open AwgnFieldProjection (finSum dot OriginData IndexedRank VectorBlock countSites ConnectedUnitBlock orthogBlocks CoordinateIndependent coordinates)
+
+
+
+set_option maxHeartbeats 13500000 in
+theorem thirteenth_diagonal_reduce_after_last_secondary_support_routes {r : Nat} (hr : 5≤r)
+    (X : Nat→Fin (r+r+9)→Fin (r+11)→R) (T : Nat→R) (K : R)
+    (hT : DivergesPositively T) (ht : ∀ t,0<T t) (hk : 0≤K)
+    (hu : ∀ t i,dot (X t i) (X t i)=1)
+    (cap : ∀ t i j,i≠j→(T t*T t)*dot (X t i) (X t j)≤K)
+    (φ : R→R) (hφ0 : ∀ a,0≤φ a) (hφ1 : ∀ a,1+a≤φ a)
+    (remaining6 : ThirteenthRemainingSix r K φ)
+    (remaining : ∀ (V : Fin (r+r+9)→Fin (r+11)→R)
+      (Z : Nat→Fin (r+r+9)→Fin (r+11)→R)
+      (U : Nat→R), DivergesPositively U → (∀ t,0<U t) →
+      (∀ t i,dot (Z t i) (Z t i)=1) →
+      (∀ t i j,i≠j→(U t*U t)*dot (Z t i) (Z t j)≤K) →
+      (∀ i,dot (V i) (V i)=1) →
+      (∀ i j,i≠j→dot (V i) (V j)≤0) →
+      (∀ i j,RealConverges (fun t=>Z t i j) (V i j)) →
+      ∀ (L : List (VectorBlock R (r+11))) (O : OriginData V L) (C : IndexedRank V O),
+      O.flatten.Perm (List.finRange (r+r+9)) → L.Pairwise orthogBlocks →
+      (∀ b∈L,ConnectedUnitBlock b) →
+      C.singularCount=r+3 → C.regularBlocks=[] →
+      ∀ {h f : Nat}, (4≤h) → (h≤6) → (f+h-5=r-2) →
+      ∀ (ω : CentroidBlock (r+r+9)→R) (v : CentroidBlock (r+r+9)→Fin (r+11)→R)
+        (σ : Nat→Nat), AwgnBisection.StrictSteps σ →
+        ∀ (B : TenthLowFamilyLabels (n:=r+6) (f:=f) (centroidBlocks C) ω v h)
+          (P : TenthVariableSimplexFrame (fun D=>D∈centroidBlocks C) (fun t=>centroidCodeScaled Z U (σ t))
+            (fun t=>(1:R)/U (σ t)) K B.A ω v B.l), B.dependent P →
+        B.q=2 → B.b=2 →
+        (∀ i j,RealConverges (fun t=>centroidCodeScaled Z U (σ t) (B.F i) j) (v (B.F i) j/ω (B.F i))) →
+        ∀ (i j : Fin B.q) (d e : Fin B.b),i≠j → d≠e →
+          (P.cov i).pk.weight=0 → ∀ c : R,0<c →
+          (∀ u,(P.cov i).pk.val u+c*v (B.D d) u=0) →
+          ∀ H : LowOneGuardInitialActivation B i j d P (fun i j=>v (B.F i) j/ω (B.F i)),
+          H.secondOpposedSupport e →
+        ∃ τ : Nat→Nat,∀ ε:R,0<ε→∃ N,∀ t,N≤t→
+          4*(((r-2:Nat):R)*((r-2:Nat):R)-((r-2:Nat):R))-ε≤
+            orderedTangentEnergy φ (U (σ (τ t))*U (σ (τ t))) (Z (σ (τ t)))) :
+    ∀ ε:R,0<ε→∃ N,∀ t,N≤t→
+      4*(((r-2:Nat):R)*((r-2:Nat):R)-((r-2:Nat):R))-ε≤
+        orderedTangentEnergy φ (T t*T t) (X t) := by
+  classical
+  apply thirteenth_diagonal_reduce_after_last_secondary_triple hr X T K hT ht hk hu cap φ hφ0 hφ1 (remaining6:=remaining6)
+  intro V Z U hU Up Uu Ucap vu vo hZ L O C full ho conn card reg h f hl hi key ω v σ ss B P dep q2 b2 yl
+    i j d e ij de iz c cp re H dep'
+  exact remaining V Z U hU Up Uu Ucap vu vo hZ L O C full ho conn card reg hl hi key ω v σ ss B P dep q2 b2 yl
+    i j d e ij de iz c cp re H (H.secondary_boundary_routes e dep')
+
+end AwgnCompletion
+
+open Lean in
+run_cmd do
+  let env := (← getEnv).setExporting false
+  let mut n : Nat := 0
+  for (name,info) in env.constants.toList do
+    if !env.isImportedConst name then
+      if let .axiomInfo _ := info then throwError "local axiom: {name}"
+      for a in ← Lean.collectAxioms name do
+        unless #[`propext,`Classical.choice,`Quot.sound].contains a do
+          throwError m!"unexpected axiom {a} in {name}"
+      n := n+1
+  logInfo m!"audited {n} local declarations"

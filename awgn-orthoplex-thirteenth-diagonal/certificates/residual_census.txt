@@ -1,0 +1,4 @@
+h=7: 6 raw; shapes [(2, 1), (2, 2), (2, 3), (3, 0), (3, 1)]; 0 uncovered
+h=8: 9 raw; shapes [(2, 0), (2, 2), (2, 3), (2, 4), (3, 1), (3, 2), (4, 0)]; 0 uncovered
+h=9: 6 raw; shapes [(3, 2), (3, 3), (4, 1)]; 0 uncovered
+PASS: 21 raw triples, 15 after shape, 0 uncovered
