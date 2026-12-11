@@ -1,4 +1,4 @@
-# Proof of the tenth AWGN orthoplex diagonal
+# Proof of the eleventh AWGN orthoplex diagonal
 
 The proof is organized into finite-dimensional inequalities and limit lemmas. The linked Lean sources give the full statements and deductions of the case lemmas; no unproved case lemma is used. The finite certificates give reproducible examples; they are not used to infer the limit.
 
