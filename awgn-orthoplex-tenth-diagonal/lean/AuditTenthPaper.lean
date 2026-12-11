@@ -1,0 +1,111 @@
+import AWGNTenthAfterMixedHeightEight
+import AWGNTenthTwoPairsThreeRegularBothDivergentResidual
+import AWGNTenthTwoPairsThreeRegularInitialReblend
+import AWGNThreeGuardDisjointSupportRoutes
+import AWGNPreparedTwoBlockRelativeScore
+import AWGNTenthTwoPairsThreeRegularResidual
+import AWGNTenthTwoPairsThreeRegularFullSupportEnergy
+import AWGNTenthTwoPairsThreeRegularLastUnusedEnergy
+import AWGNTenthSevenOnlyTwoSingularInventory
+import AWGNBoundedFamilyFullPolarCone
+import AWGNThreePairsOneRegularMacroSingletonHalfplane
+import AWGNTenthThreePairsOneRegularOnlyOpposedWithSingleton
+import AWGNDualCenteredPhysicalSimplexOpposedRecycledFive
+import AWGNThreePairsOneRegularOpposedMacrosFirst
+import AWGNTenthThreePairsOneRegularExactlyTwoResidual
+import AWGNOpposedMergeNegativeRayTerminal
+import AWGNTenthThreePairsOneRegularPositiveSpanEnergy
+import AWGNThreePairsOneRegularMultiRoutes
+import AWGNTenthActualThreePairsOneRegularBegin
+import AWGNTenthAfterSevenSingular
+import AWGNDualSimplexSingletonConvexBalance
+import AWGNThreeSimplexRankOneDoubleClosedFive
+import AWGNCompactPlanePhysicalTerminalRoutes
+import AWGNDualSimplexSingletonCenterSolve
+import AWGNIndependentOrthogonalCons
+import AWGNCodimFiveSevenInventory
+import AWGNSimplexFamilyCompactLineRoutesFive
+import AWGNDualCenteredPhysicalSimplexMergeFive
+import AWGNTenthAfterTallHeights
+import AWGNTenthDoubleDisjointClosed
+import AWGNSimplexFamilyCompactLineFive
+import AWGNDependentFamilyCompactLineShortEnergy
+import AWGNDependentFamilyEnergyFive
+import AWGNTenthSingleSupportClosed
+import AWGNTenthSingleActiveRegularFirstStep
+import AWGNTwoPolarActiveLabels
+import AWGNTenthThreePairsTwoRegularLabels
+import AWGNThreePairsTwoRegularRoutesFive
+import AWGNThreePairsBoundedEnergy
+import AWGNNormalMergeFiniteTwoPolarCompletion
+import AWGNTwoPolarSupportsFive
+import AWGNTwoPairsTriangleCoveringSyncFive
+import AWGNSimplexFamilyNegativeRayDichotomyFive
+import AWGNMixedDependentFamilyEnergy
+import AWGNPairSingletonWithSimplexFamilyFive
+import AWGNTriangleSingletonWithSimplexFamilyFive
+import AWGNTwoPairsTriangleRegularRayFive
+import AWGNTenthBothDivergentOneFreeResidual
+import AWGNTenthOneFreeCompactLane
+import AWGNPreparedSameRayDivergence
+import AWGNTenthOneFreeTerminalPreparation
+import AWGNTenthAfterSevenTwoPairsThreeRegular
+import AWGNPairTriangleTwoRegularLabels
+import AWGNTenthSevenRemainingMixedInventory
+import AWGNInitialSimplexProbeCalibration
+import AWGNTwoSimplexesOneRegularRoutes
+import AWGNTenthActualPairTriangleTwoRegularBegin
+import AWGNPairTriangleTwoRegularCentered
+import AWGNPairTriangleTwoRegularDisjoint
+import AWGNTenthSevenOneGuardInventory
+import AWGNPhysicalGeneralSimplexCovering
+import AWGNTenthLowHeightInventory
+import AWGNOneDivergentMacroGuardCensus
+import AWGNSimplexFamilyCompactPairGeometry
+import AWGNIndependentDivergentTargetCast
+import AWGNFinitePositiveSupportSelection
+import AWGNOneSimplexBoundedGuardDrop
+import AWGNOneSimplexIndependentDivergenceDrop
+import AWGNTenthAfterSingleSimplexLowHeight
+import AWGNSimplexFamilyBoundedGuardDrop
+import AWGNNonacutePositiveDependenceSupport
+import AWGNTenthAfterLowIndependentCompactProfiles
+import AWGNTenthLowDependentPositiveSupport
+import AWGNTwoIndependentMacrosJointSupport
+import AWGNTenthThreeLowPairsActiveSupport
+import AWGNTenthAfterLowThreePrepared
+import AWGNTenthAfterLowOneGuardFullPositive
+import AWGNTenthLowLastTwoGuardCensus
+import AWGNTenthAfterLastFourPositive
+import AWGNTenthAfterLastSupportClassification
+import AWGNDualSimplexSingletonConvexBalanceWithScale
+import AWGNTenthAfterLastThreePositive
+import AWGNTenthAfterLastInitialGuard
+import AWGNTenthAfterLastSecondaryTriple
+import AWGNTenthAfterLastSecondarySupportRoutes
+import AWGNTenthAlignedDisjointGuardActivation
+import AWGNTenthAfterLastSecondaryMacrosSpare
+import AWGNTenthAfterLastOldAbsorbsSpare
+import AWGNPhysicalDoubleHistoryFromActualRates
+import AWGNTwoHistoryCompactAlignment
+import AWGNTenthDiagonalClosed
+import AWGNGeneralTenthPaperLimit
+import Lean
+
+open Lean in
+run_cmd do
+  let env := (← getEnv).setExporting false
+  let mut n : Nat := 0
+  let mut mods : NameSet := {}
+  for (name, info) in env.constants.toList do
+    let some idx := env.getModuleIdxFor? name | continue
+    let mod := env.header.moduleNames[idx.toNat]!
+    let root := mod.getRoot
+    unless #[`Init, `Lean, `Std].contains root do
+      if let .axiomInfo _ := info then throwError "project axiom: {name}"
+      for ax in ← Lean.collectAxioms name do
+        unless #[`propext, `Classical.choice, `Quot.sound].contains ax do
+          throwError "unapproved axiom {ax} in {name}"
+      n := n + 1
+      mods := mods.insert mod
+  logInfo m!"audited {n} declarations in {mods.toList.length} project modules"
