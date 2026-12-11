@@ -1,0 +1,117 @@
+import AWGNHistoricalAlignedReindexSix
+import AWGNPreparedGuardSponsorRay
+
+namespace AwgnCompletion
+local notation "R" => RatCompletion
+open AwgnFieldProjection (dot dot_comm coordinates finSum joinVectors CoordinateIndependent)
+open AwgnFieldToolkit (le_of_lt)
+open AwgnBisection (StrictSteps)
+
+set_option maxHeartbeats 32000000 in
+theorem aligned_historical_absorb_guard_terminal_six {m n a b e h f : Nat} {base : List (CentroidBlock m)}
+    {W : Nat→Fin n→Fin (n+6)→R} {W0 : Fin n→Fin (n+6)→R}
+    {Z : Nat→CentroidBlock m→Fin (n+6)→R} {o : Fin n→CentroidBlock m}
+    {s : Nat→R} {K H Q S G : R} {fr : PhysicalMixedFrameTail Z W o (fun D=>D∈base) s K H Q S G}
+    {A : Fin a→CentroidBlock m} {B : Fin b→CentroidBlock m}
+    {E : Fin e→Fin (n+6)→R} {T : Fin h→Fin (n+6)→R}
+    (L : ActivatedSimplexGuards W Z o (fun D=>D∈base) s K H Q S G fr A E)
+    (L' : ActivatedSimplexGuards W Z o (fun D=>D∈base) s K H Q S G fr B T)
+    (time : ∀ t,L'.σ t=L.σ t)
+    {ω : CentroidBlock m→R} {v : CentroidBlock m→Fin (n+6)→R}
+    (σ : Nat→Nat) (ss : StrictSteps σ)
+    (PA : HistoricalCompactOn L W0 ω v σ)
+    (PB : HistoricalCompactOn L' W0 ω v σ)
+    (bpos : 0<b)
+    (ag : ∀ i,A i∈base) (bg : ∀ i,B i∈base) (ai : Function.Injective A) (bi : Function.Injective B)
+    (ba : ∀ i j,B i≠A j)
+    (D : CentroidBlock m) (dg : D∈base) (dz : ω D=0)
+    (da : ∀ i,D≠A i) (db : ∀ i,D≠B i)
+    (dp : 0<dot (v D) (v D))
+    (F : Fin f→CentroidBlock m) (fg : ∀ i,F i∈base) (fi : Function.Injective F)
+    (fa : ∀ i j,F i≠A j) (fb : ∀ i j,F i≠B j) (df : ∀ i,D≠F i)
+    (y : Fin f→Fin (n+6)→R) (yl : ∀ i j,RealConverges (fun t=>Z t (F i) j) (y i j))
+    (dim : e+h=4) (EI : CoordinateIndependent E) (TI : CoordinateIndependent T)
+    (ET : ∀ i j,dot (E i) (T j)=0)
+    (EW : ∀ i j,dot (W0 i) (E j)=0) (TW : ∀ i j,dot (W0 i) (T j)=0)
+    (ED : ∀ i,dot (E i) (v D)=0) (TD : ∀ i,dot (T i) (v D)=0)
+    (EY : ∀ i j,dot (E i) (y j)=0) (TY : ∀ i j,dot (T i) (y j)=0)
+    (DY : ∀ j,dot (v D) (y j)=0)
+    (EB : ∀ i,dot (E i) PB.val=0) (DB : dot (v D) PB.val=0)
+    (WL : ∀ i j,RealConverges (fun t=>W t i j) (W0 i j)) (K0 : 0≤K) (sp : ∀ t,0<s t)
+    (iw : ∀ D∈base,RealConverges (fun t=>compactSiteWeight (fun _ : Fin 1=>Z t D) 0) (ω D))
+    (iv : ∀ D∈base,∀ j,RealConverges (fun t=>compactSiteWeight (fun _ : Fin 1=>Z t D) 0*Z t D j) (v D j))
+    (β : R) (βp : 0<β) (wz : PA.weight=0) (opp : PA.val=(fun j=> -(β*v D j)))
+    (cross : ∀ {δ : Nat→Nat} (_ : StrictSteps δ) {α : Nat→Fin (a+1)→R}
+      (_ : ∀ t i,0≤α t i) (_ : ∀ t,finSum (α t)=1) {u : R} {x : Fin (n+6)→R},
+      PhysicalCompactTrace fr (appendReservedOwner A D) (joinVectors E (fun _ : Fin 1=>v D)) W0 ω v
+        (fun t=>L.σ (σ (δ t))) α u x → ∀ j,dot (T j) x=0) :
+    Nonempty (TwoMacroSubtargetWitness base Z F (f+1)) ∨ OneMacroTerminalSixResidual base Z F (f+1) := by
+  let τ := fun t=>L.σ (σ t)
+  have ts : StrictSteps τ := strict_steps_compose_sequences L.σ σ L.ss ss
+  let M := appendReservedOwner A D
+  let V : Fin 1→Fin (n+6)→R := fun _=>v D
+  let E' := joinVectors E V
+  obtain ⟨J,stage,sJ⟩ := PA.activateRemainingGuardOnSampledBaseSix ss WL K0 sp ag ai EI EW D dg da dz dp ED β βp wz opp iw iv
+  let L₁ := stage.unbaseSixResidual (fr:=fr) τ ts
+  let L₂ := L'.alongSixResidual (fun t=>σ (stage.σ t)) (strict_steps_compose_sequences σ stage.σ ss stage.ss)
+  have lt t : L₂.σ t=L₁.σ t := time (σ (stage.σ t))
+  let L₂' := L₂.withExactScheduleSix L₁.σ lt
+  have mg j : M j∈base :=
+    Fin.addCases (motive:=fun j=>M j∈base) (fun j=>by simpa only [M,append_reserved_owner_left] using ag j)
+      (fun _=>by simpa only [M,append_reserved_owner_right] using dg) j
+  have mi : Function.Injective M := append_reserved_owner_injective _ _ ai (fun j=>Ne.symm (da j))
+  have sep X (Xa : ∀ j,X≠A j) (Xd : X≠D) j : X≠M j :=
+    Fin.addCases (motive:=fun j=>X≠M j) (fun j=>by simpa only [M,append_reserved_owner_left] using Xa j)
+      (fun _=>by simpa only [M,append_reserved_owner_right] using Xd) j
+  obtain ⟨η,es,⟨P⟩⟩ := L₁.compactOn_some WL mg mi sp ω v iw iv
+  let δη := fun t=>stage.σ (η t)
+  have des : StrictSteps δη := strict_steps_compose_sequences stage.σ η stage.ss es
+  let QB : HistoricalCompactOn L₂' W0 ω v η := PB.reindexAlignedStageSix δη des
+    (funext (fun t=>(time (σ (δη t))).symm)) rfl
+  have HX : PhysicalCompactTrace fr M E' W0 ω v (fun t=>τ (δη t)) (fun t=>L₁.θ (η t)) P.weight P.val :=
+    ⟨P.block,P.limW,P.limV,P.global,P.mass,P.orthW,P.orthE,P.polar⟩
+  have HX_T := cross des (fun t j=>le_of_lt (L₁.tp (η t) j)) (fun t=>L₁.tm (η t)) HX
+  have dpT j : dot (v D) (T j)=0 := (dot_comm _ _).trans (TD j)
+  have geo := physical_mixed_frame_limit_geometry W W0 WL Z o (fun D=>D∈base) s K H Q S G fr
+  have WD i : dot (W0 i) (v D)=0 := geo.2.1 D dg _ _
+    (fun _=>le_of_lt (compact_weight_positive _ _)) (fun _=>compact_weight_profile_mass _ _) (iv D dg) i
+  have E'I : CoordinateIndependent E' := AwgnFieldProjection.independent_orthogonal_join _ _ EI
+    (one_row_independent_of_positive _ dp) (fun j _=>ED j)
+  have E'T i j : dot (E' i) (T j)=0 := Fin.addCases (motive:=fun i=>dot (E' i) (T j)=0)
+    (fun i=>by simpa only [E',joinVectors,Fin.addCases_left] using ET i j)
+    (fun _=>by simpa only [E',V,joinVectors,Fin.addCases_right] using dpT j) i
+  have E'W i j : dot (W0 i) (E' j)=0 := Fin.addCases (motive:=fun j=>dot (W0 i) (E' j)=0)
+    (fun j=>by simpa only [E',joinVectors,Fin.addCases_left] using EW i j)
+    (fun _=>by simpa only [E',V,joinVectors,Fin.addCases_right] using WD i) j
+  have E'Y i j : dot (E' i) (y j)=0 := Fin.addCases (motive:=fun i=>dot (E' i) (y j)=0)
+    (fun i=>by simpa only [E',joinVectors,Fin.addCases_left] using EY i j)
+    (fun _=>by simpa only [E',V,joinVectors,Fin.addCases_right] using DY j) i
+  have E'B i : dot (E' i) QB.val=0 := Fin.addCases (motive:=fun i=>dot (E' i) QB.val=0)
+    (fun i=>by simp only [E',joinVectors,Fin.addCases_left];change dot (E i) PB.val=0;exact EB i)
+    (fun _=>by simp only [E',V,joinVectors,Fin.addCases_right];change dot (v D) PB.val=0;exact DB) i
+  let J0 := joinVectors E' T
+  have join {x : Fin (n+6)→R} (p : ∀ i,dot (E' i) x=0) (q : ∀ i,dot (T i) x=0) i : dot (J0 i) x=0 :=
+    Fin.addCases (motive:=fun i=>dot (J0 i) x=0)
+      (fun i=>by simpa only [J0,joinVectors,Fin.addCases_left] using p i)
+      (fun i=>by simpa only [J0,joinVectors,Fin.addCases_right] using q i) i
+  have JW i j : dot (W0 i) (J0 j)=0 := (dot_comm _ _).trans
+    (join (fun k=>(dot_comm _ _).trans (E'W i k)) (fun k=>(dot_comm _ _).trans (TW i k)) j)
+  exact aligned_two_history_arbitrary_arity_no_spare_terminal_six L₁ L₂ lt η es P QB (by omega) bpos mg bg mi bi
+    (fun j=>sep _ (ba j) (Ne.symm (db j))) F fg fi (fun j=>sep _ (fa j) (Ne.symm (df j))) fb y yl
+    (by omega) (AwgnFieldProjection.independent_orthogonal_join _ _ E'I TI E'T) JW
+    (join P.orthE HX_T) (join E'B QB.orthE) (fun i j=>join (fun k=>E'Y k j) (fun k=>TY k j) i) WL sp iw iv
+
+end AwgnCompletion
+
+open Lean in
+run_cmd do
+  let env := (←getEnv).setExporting false
+  let mut n : Nat := 0
+  for (name,info) in env.constants.toList do
+    if !env.isImportedConst name then
+      if let .axiomInfo _ := info then throwError "local axiom: {name}"
+      for a in ←Lean.collectAxioms name do
+        unless #[`propext,`Classical.choice,`Quot.sound].contains a do
+          throwError m!"unexpected axiom {a} in {name}"
+      n := n+1
+  logInfo m!"audited {n} local declarations"

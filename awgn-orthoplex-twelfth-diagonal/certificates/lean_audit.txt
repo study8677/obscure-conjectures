@@ -1,0 +1,5 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mode: incremental build with full recursive audit of the imported project declarations.
+Compiler flags: --threads=1 -DwarningAsError=true
+Allowed standard axioms: propext, Classical.choice, Quot.sound
+audited 35209 declarations in 2174 project modules
