@@ -26,6 +26,8 @@ abstract: >-
   Main also contains verified 12- and 57-vertex disproofs of Lau's local
   antimagic total chromatic conjecture for unicyclic tripartite graphs (arXiv:2612.16288v1,
   Conjecture 3.1), pending independent review.
+  Main also contains a 16-vertex counterexample to the finite-order diameter-five
+  tree extremizer prediction in arXiv:2611.41641v1, Section 1, pending independent review.
 keywords:
   - formal-verification
   - lean4

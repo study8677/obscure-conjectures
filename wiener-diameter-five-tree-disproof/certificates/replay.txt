@@ -1,0 +1,5 @@
+edges [(0, 1), (0, 6), (0, 11), (1, 2), (2, 3), (3, 4), (4, 5), (6, 7), (7, 8), (8, 9), (9, 10), (11, 12), (12, 13), (13, 14), (14, 15), (5, 10), (5, 15), (10, 15)]
+diameter 5 Wiener 390 distance histogram [(1, 18), (2, 21), (3, 24), (4, 27), (5, 30)]
+witness distance formula checked on all 256 ordered pairs
+tree maximum 388 branch sizes ((3, 4), (3, 4)) complete ordered side partitions 1664
+Independent graph and tree replays match the witness certificate.

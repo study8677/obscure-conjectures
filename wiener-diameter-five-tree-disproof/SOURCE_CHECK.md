@@ -1,0 +1,6 @@
+# Source and scope
+
+- Primary: Stijn Cambie, Jorik Jooken, and Mohammad Javad Nadjafi-Arani, *Maximum total distance under radius and diameter constraints: algorithms, asymptotics, and structure*, [arXiv:2611.41641v1](https://arxiv.org/abs/2611.41641v1), submitted 2026-11-30.
+- Exact portion checked: [Section 1 after Conjecture 1](https://arxiv.org/html/2611.41641v1#S1); it predicts a tree extremizer for diameter 5 and orders 6 through 20 with order 11 excluded. In §1.1, (W) is the sum of distances over unordered pairs (with all weights 1 for ordinary graphs).
+- The present comparison uses exactly (d=5) and (n=16). It refutes that finite-range prediction, not the main conjecture for sufficiently large order or the separate (n>20) claim. It does not determine the exact maximum for all diameter-five graphs of order 16.
+- As rechecked 2026-12-12 UTC, arXiv lists v1 only. Targeted searches for the precise statement, arXiv identifier, and order-16 value 390 did not locate a prior resolution of the finite-range conjecture. The older tree-only sharp-bound literature does not settle the all-graph comparison in this new finite-range prediction. No priority claim or external communication has been made.
