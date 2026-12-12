@@ -19,3 +19,5 @@ Put labels 1, 2, 3 on the corresponding triangle vertices in order, and put labe
 The sums of the pendant edge labels at successive triangle vertices differ by t², since each block of t labels is shifted by t. The contributions from the triangle vertices and their two incident triangle edges are 10, 12 and 14, respectively. Thus consecutive triangle weights differ by t²+2>0. They differ from their incident leaf weights by the established lower bound. The labeling is admissible and its weights form exactly four classes.
 
 At t=18 the graph has 57 vertices and 57 edges, with weight multiset consisting of 54 copies of 121 and one each of 1261, 1587 and 1913. This gives a connected counterexample, which is also a finite disjoint union with one component. Neither Conjecture 3.2 nor 3.3 is addressed.
+
+[SHARP.md](SHARP.md) strengthens the result to the exact threshold in this family and gives a 12-vertex counterexample.

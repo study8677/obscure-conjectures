@@ -1,0 +1,12 @@
+# The exact threshold for triangles with equal leaf clusters
+For G(t), the graph from the published counterexample, the exact local antimagic total chromatic number is 3 for t=0,1,2 and 4 for all t≥3.
+
+The triangle makes fewer than three weights impossible even if the graph has leaves. For t=0 use hub labels (1,2,3) and triangle edge labels (4,5,6) in edge order (01,02,12); the respective weights are (10,12,14). For t=1 and t=2 the explicit labelings in pairs_replay.py give exactly three weights, and their complete weight vectors are in CHECK.log.
+
+For three weights all must be on the triangle; arrange its weights A<B<C. All t leaves at the A hub have weight at least B, and all t leaves at the B hub have weight at least A. Those 2t leaf totals use 4t distinct items, hence t(A+B) is at most the sum of the largest 4t labels in 1..6t+6. That sum equals t(16t+26). The two hub weights collectively use 2t+5 distinct labels, plus a second copy of the shared triangle edge label; therefore A+B≥(2t+5)(2t+6)/2+1=2t²+11t+16. For t≥4, the difference between this lower bound and 16t+26 is 2t²−5t−10=2(t−4)²+11(t−4)+2>0, a contradiction.
+
+For t=3 the total over all nine leaves is at least 3(2A+B), and at most the sum of labels 7..24, which is 279. The two-hub lower bound gives A+B≥67. Thus A≤26 and B≥41. Each pendant edge at the A hub contributes at least B−24≥17, since the corresponding leaf's own label is at most 24. The three pendant edges alone contribute at least 51>A, another contradiction. The three-leaf case is separately checked by the standalone Lean module ThreeLeaves.lean. The C++ search is an independent experiment, not needed by the proof.
+
+For an upper bound of four for any t≥3, keep labels 1..6 on the three hub vertices and three triangle edges as above (1..3 and 4..6 respectively). Use labels 3t+7 through 6t+6 for pendant edges in hub-major order, and assign the corresponding leaf vertices the complementary labels 6t+13 minus their edge labels. This is a bijection using intervals that partition the range. The leaf weight is 6t+13. Hub weights strictly increase by t²+2 across the three hubs, and the first is at least t(3t+7)+10, which exceeds 6t+13 since their difference is 3t²+t−3, positive for t≥1. Thus all neighbors differ in weight, and the four weights are attained.
+
+In particular t=3 gives a 12-vertex counterexample. This is the smallest counterexample within this equal-cluster family, not a claim of smallest order among all graphs in the conjecture.

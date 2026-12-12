@@ -1,5 +1,13 @@
 Lower: audited 16 constants
 Witness: audited 83 constants
 Disproof: audited 17 constants
+Bounds: audited 10 constants
+ThreeLeaves: audited 81 constants
+SmallGraph: audited 53 constants
 t=18 vertices=57 edges=57 lower_gap=4 weights={121: 54, 1261: 1, 1587: 1, 1913: 1}
 Independent replay matches the fixed certificate.
+0 [10, 12, 14] [] 3
+1 [13, 17, 25] [17, 13, 17] 3
+2 [21, 25, 42] [25, 25, 21, 21, 21, 25] 3
+3 [61, 72, 83] [31, 31, 31, 31, 31, 31, 31, 31, 31] 4
+All four small-family certificates reproduced independently.

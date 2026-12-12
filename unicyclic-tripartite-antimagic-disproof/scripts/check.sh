@@ -10,8 +10,9 @@ lean_version=$("$lean_bin" --version)
 build="$(mktemp -d)"
 trap 'rm -rf -- "$build"' EXIT
 export LEAN_PATH="$build"
-for module in Lower Witness Disproof; do
+for module in Lower Witness Disproof Bounds ThreeLeaves SmallGraph; do
     "$lean_bin" -DwarningAsError=true -o "$build/$module.olean" "$module.lean"
 done
 "$lean_bin" -DwarningAsError=true Audit.lean
 python3 scripts/replay.py
+python3 scripts/replay_threshold.py

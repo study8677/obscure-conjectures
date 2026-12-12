@@ -23,8 +23,8 @@ abstract: >-
   parameters of OEIS A238822, pending independent review.
   Main also includes the complete rowwise equality OEIS A280940 = A384225,
   with standalone Lean verification and independent review pending.
-  Main also contains a 57-vertex disproof of Lau's local antimagic total
-  chromatic conjecture for unicyclic tripartite graphs (arXiv:2612.16288v1,
+  Main also contains verified 12- and 57-vertex disproofs of Lau's local
+  antimagic total chromatic conjecture for unicyclic tripartite graphs (arXiv:2612.16288v1,
   Conjecture 3.1), pending independent review.
 keywords:
   - formal-verification

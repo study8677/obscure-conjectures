@@ -1,7 +1,8 @@
 import Lean
 import Disproof
+import SmallGraph
 
-private def projectModules : Array Lean.Name := #[`Lower,`Witness,`Disproof]
+private def projectModules : Array Lean.Name := #[`Lower,`Witness,`Disproof,`Bounds,`ThreeLeaves,`SmallGraph]
 open Lean in
 run_cmd do
   let env := (← getEnv).setExporting false
