@@ -1,0 +1,5 @@
+Lower: audited 16 constants
+Witness: audited 83 constants
+Disproof: audited 17 constants
+t=18 vertices=57 edges=57 lower_gap=4 weights={121: 54, 1261: 1, 1587: 1, 1913: 1}
+Independent replay matches the fixed certificate.
