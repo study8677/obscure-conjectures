@@ -1,0 +1,13 @@
+n=1 permutation_count=1 inversion_count=1 classes=1 refined_equal=1
+n=2 permutation_count=2 inversion_count=2 classes=2 refined_equal=1
+n=3 permutation_count=6 inversion_count=6 classes=6 refined_equal=1
+n=4 permutation_count=23 inversion_count=23 classes=23 refined_equal=1
+n=5 permutation_count=105 inversion_count=105 classes=96 refined_equal=1
+n=6 permutation_count=549 inversion_count=549 classes=407 refined_equal=1
+n=7 permutation_count=3207 inversion_count=3207 classes=1696 refined_equal=1
+n=8 permutation_count=20577 inversion_count=20577 classes=6876 refined_equal=1
+n=9 permutation_count=143239 inversion_count=143239 classes=27093 refined_equal=1
+n=10 permutation_count=1071704 inversion_count=1071704 classes=103995 refined_equal=1
+n=11 permutation_count=8555388 inversion_count=8555388 classes=390119 refined_equal=1
+n=12 permutation_count=72442465 inversion_count=72442465 classes=1434748 refined_equal=1
+n=13 permutation_count=647479819 inversion_count=647479819 classes=5187420 refined_equal=1

@@ -31,6 +31,9 @@ abstract: >-
   Main also verifies an early decrease in the signed rooted-tree ratios in
   arXiv:2612.15972v1, Question 1.1, using the previously tabulated counts;
   independent review is pending.
+  Main also contains the all-size four-statistic equidistribution for 23-1-4
+  and 110 avoidance (arXiv:2612.16039v1, Conjecture 1.4; originally Lin–Fu
+  Conjecture 4.2), pending independent review.
 keywords:
   - formal-verification
   - lean4
