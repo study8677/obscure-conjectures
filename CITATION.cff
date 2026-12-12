@@ -19,6 +19,8 @@ abstract: >-
   It does not resolve the full conjecture and is not part of version 1.3.0.
   Main also contains a verified proof of OEIS A401089 pending independent
   review; it is not included in version 1.3.0.
+  Main also contains an unreleased closed formula for the positive even
+  parameters of OEIS A238822, pending independent review.
 keywords:
   - formal-verification
   - lean4

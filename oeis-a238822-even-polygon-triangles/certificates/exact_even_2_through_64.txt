@@ -1,0 +1,32 @@
+2 14 8:{} 13:{'both': 6, 'pairs': 1}
+4 188 57:{'both': 6, 'pairs': 7} 62:{'triangles': 12}
+6 882 166:{'triangles': 12} 171:{'triangles': 12, 'both': 6, 'pairs': 13}
+8 2648 359:{'triangles': 12, 'both': 6, 'pairs': 19} 364:{'triangles': 24}
+10 6170 660:{'triangles': 24, 'exceptional': 12} 665:{'triangles': 24, 'both': 6, 'pairs': 25}
+12 12564 1093:{'triangles': 24, 'both': 6, 'pairs': 31} 1098:{'triangles': 36}
+14 22778 1682:{'triangles': 36} 1687:{'triangles': 36, 'both': 6, 'pairs': 37}
+16 38192 2451:{'triangles': 36, 'both': 6, 'pairs': 43} 2456:{'triangles': 48}
+18 60318 3424:{'triangles': 48} 3429:{'triangles': 48, 'both': 6, 'pairs': 49}
+20 90740 4625:{'triangles': 48, 'both': 6, 'pairs': 55, 'exceptional': 12} 4630:{'triangles': 60}
+22 131714 6078:{'triangles': 60} 6083:{'triangles': 60, 'both': 6, 'pairs': 61}
+24 184968 7807:{'triangles': 60, 'both': 6, 'pairs': 67} 7812:{'triangles': 72}
+26 252902 9836:{'triangles': 72} 9841:{'triangles': 72, 'both': 6, 'pairs': 73}
+28 337988 12189:{'triangles': 72, 'both': 6, 'pairs': 79} 12194:{'triangles': 84}
+30 442710 14890:{'triangles': 84, 'exceptional': 12} 14895:{'triangles': 84, 'both': 6, 'pairs': 85}
+32 570464 17963:{'triangles': 84, 'both': 6, 'pairs': 91} 17968:{'triangles': 96}
+34 723758 21432:{'triangles': 96} 21437:{'triangles': 96, 'both': 6, 'pairs': 97}
+36 906012 25321:{'triangles': 96, 'both': 6, 'pairs': 103} 25326:{'triangles': 108}
+38 1120658 29654:{'triangles': 108} 29659:{'triangles': 108, 'both': 6, 'pairs': 109}
+40 1371080 34455:{'triangles': 108, 'both': 6, 'pairs': 115, 'exceptional': 12} 34460:{'triangles': 120}
+42 1661814 39748:{'triangles': 120} 39753:{'triangles': 120, 'both': 6, 'pairs': 121}
+44 1996148 45557:{'triangles': 120, 'both': 6, 'pairs': 127} 45562:{'triangles': 132}
+46 2378522 51906:{'triangles': 132} 51911:{'triangles': 132, 'both': 6, 'pairs': 133}
+48 2813328 58819:{'triangles': 132, 'both': 6, 'pairs': 139} 58824:{'triangles': 144}
+50 3304850 66320:{'triangles': 144, 'exceptional': 12} 66325:{'triangles': 144, 'both': 6, 'pairs': 145}
+52 3858764 74433:{'triangles': 144, 'both': 6, 'pairs': 151} 74438:{'triangles': 156}
+54 4479138 83182:{'triangles': 156} 83187:{'triangles': 156, 'both': 6, 'pairs': 157}
+56 5171432 92591:{'triangles': 156, 'both': 6, 'pairs': 163} 92596:{'triangles': 168}
+58 5940998 102684:{'triangles': 168} 102689:{'triangles': 168, 'both': 6, 'pairs': 169}
+60 6793020 113485:{'triangles': 168, 'both': 6, 'pairs': 175, 'exceptional': 12} 113490:{'triangles': 180}
+62 7734314 125018:{'triangles': 180} 125023:{'triangles': 180, 'both': 6, 'pairs': 181}
+64 8769728 137307:{'triangles': 180, 'both': 6, 'pairs': 187} 137312:{'triangles': 192}
