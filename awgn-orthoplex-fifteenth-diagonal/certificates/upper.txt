@@ -1,0 +1,1 @@
+PASS 36 exact configurations and 15201 pair bounds, gap 15

@@ -1,0 +1,186 @@
+import AWGNThirteenthAfterTwoPairsThreeGuardsShape
+import AWGNTwelfthHeightEightDuoEnergy
+
+namespace AwgnCompletion
+local notation "R" => RatCompletion
+open AwgnFieldProjection (finSum dot OriginData IndexedRank VectorBlock countSites ConnectedUnitBlock orthogBlocks CoordinateIndependent)
+open AwgnBisection (StrictSteps)
+
+
+set_option maxHeartbeats 5500000 in
+theorem thirteenth_after_height_eight_duo_inner_shape {r : Nat} (K : R) (hk : 0≤K)
+    (φ : R→R) (hφ0 : ∀ a,0≤φ a) (hφ1 : ∀ a,1+a≤φ a)
+    (remaining : ∀ (V : Fin (r+r+9)→Fin (r+11)→R)
+      (Z : Nat→Fin (r+r+9)→Fin (r+11)→R)
+      (U : Nat→R), DivergesPositively U → (∀ t,0<U t) →
+      (∀ t i,dot (Z t i) (Z t i)=1) →
+      (∀ t i j,i≠j→(U t*U t)*dot (Z t i) (Z t j)≤K) →
+      (∀ i,dot (V i) (V i)=1) →
+      (∀ i j,i≠j→dot (V i) (V j)≤0) →
+      (∀ i j,RealConverges (fun t=>Z t i j) (V i j)) →
+      ∀ (L : List (VectorBlock R (r+11))) (O : OriginData V L) (C : IndexedRank V O),
+      O.flatten.Perm (List.finRange (r+r+9)) → L.Pairwise orthogBlocks →
+      (∀ b∈L,ConnectedUnitBlock b) →
+      C.singularCount=r+4 → C.regularBlocks=[] →
+      (∃ B∈C.singularBlocks,B.count=3 ∧ ∀ D∈C.singularBlocks,D≠B→D.count=2) →
+      ∀ {h f : Nat}, (7≤h) → (h≤9) → (f+h-6=r-2) →
+      ∀ (ω : CentroidBlock (r+r+9)→R) (v : CentroidBlock (r+r+9)→Fin (r+11)→R)
+        (σ : Nat→Nat), AwgnBisection.StrictSteps σ →
+        ∀ (B : TenthLowFamilyLabelsSixResidual (n:=r+5) (f:=f) (centroidBlocks C) ω v h)
+          (P : TenthVariableSimplexFrameSixResidual (fun D=>D∈centroidBlocks C) (fun t=>centroidCodeScaled Z U (σ t))
+            (fun t=>(1:R)/U (σ t)) K B.A ω v B.l), B.dependent P → TwelfthResidualShape h B.q B.b →
+        (¬(h≤7 ∧ B.q=2 ∧ B.b=0)) →
+        (¬(h≤7 ∧ B.q=2 ∧ B.opposed_two_macros P)) →
+        (¬(h≤7 ∧ B.q=2 ∧ B.one_guard_full_positive P)) →
+        (¬(h≤7 ∧ B.q=2 ∧ B.b=1)) →
+        (¬(h=6 ∧ B.q=3)) →
+        (¬(h=9 ∧ B.q=4 ∧ B.b=1)) →
+        (¬(h=7 ∧ B.q=3 ∧ B.b=0)) →
+        (¬(h=8 ∧ B.q=4 ∧ B.b=0)) →
+        (¬(h=8 ∧ B.q=3 ∧ B.b=1)) →
+        (¬(h=9 ∧ B.q=3 ∧ B.b=3)) →
+        (¬(h=B.q+6 ∧ B.b=2)) →
+        (¬(h=8 ∧ B.q=3 ∧ B.b=2 ∧ B.opposed_two_macros P)) →
+        (¬(h=8 ∧ B.q=3 ∧ B.b=2 ∧ B.hasOneOriginalGuardTriple P)) →
+        (¬(h=8 ∧ B.q=3 ∧ B.b=2 ∧ B.hasRepeatedOriginalGuardOnHead P (fun i j=>v (B.F i) j/ω (B.F i)))) →
+        (¬(h=8 ∧ B.q=3 ∧ B.b=2 ∧ B.hasDisjointOriginalGuardOppositions P)) →
+        (¬(h=8 ∧ B.q=3 ∧ B.b=2)) →
+        (¬(h=7 ∧ B.q=3 ∧ B.b=1)) →
+        (¬(h=7 ∧ B.q=2 ∧ B.b=2)) →
+        (¬(h=7 ∧ B.q=2 ∧ B.b=3)) →
+        (¬(h=8 ∧ B.q=2)) →
+        (∀ i j,RealConverges (fun t=>centroidCodeScaled Z U (σ t) (B.F i) j) (v (B.F i) j/ω (B.F i))) →
+        ∃ τ : Nat→Nat,∀ ε:R,0<ε→∃ N,∀ t,N≤t→
+          4*(((r-2:Nat):R)*((r-2:Nat):R)-((r-2:Nat):R))-ε≤
+            orderedTangentEnergy φ (U (σ (τ t))*U (σ (τ t))) (Z (σ (τ t)))) :
+    ∀ (V : Fin (r+r+9)→Fin (r+11)→R)
+      (Z : Nat→Fin (r+r+9)→Fin (r+11)→R)
+      (U : Nat→R), DivergesPositively U → (∀ t,0<U t) →
+      (∀ t i,dot (Z t i) (Z t i)=1) →
+      (∀ t i j,i≠j→(U t*U t)*dot (Z t i) (Z t j)≤K) →
+      (∀ i,dot (V i) (V i)=1) →
+      (∀ i j,i≠j→dot (V i) (V j)≤0) →
+      (∀ i j,RealConverges (fun t=>Z t i j) (V i j)) →
+      ∀ (L : List (VectorBlock R (r+11))) (O : OriginData V L) (C : IndexedRank V O),
+      O.flatten.Perm (List.finRange (r+r+9)) → L.Pairwise orthogBlocks →
+      (∀ b∈L,ConnectedUnitBlock b) →
+      C.singularCount=r+4 → C.regularBlocks=[] →
+      (∃ B∈C.singularBlocks,B.count=3 ∧ ∀ D∈C.singularBlocks,D≠B→D.count=2) →
+      ∀ {h f : Nat}, (7≤h) → (h≤9) → (f+h-6=r-2) →
+      ∀ (ω : CentroidBlock (r+r+9)→R) (v : CentroidBlock (r+r+9)→Fin (r+11)→R)
+        (σ : Nat→Nat), AwgnBisection.StrictSteps σ →
+        ∀ (B : TenthLowFamilyLabelsSixResidual (n:=r+5) (f:=f) (centroidBlocks C) ω v h)
+          (P : TenthVariableSimplexFrameSixResidual (fun D=>D∈centroidBlocks C) (fun t=>centroidCodeScaled Z U (σ t))
+            (fun t=>(1:R)/U (σ t)) K B.A ω v B.l), B.dependent P → TwelfthResidualShape h B.q B.b →
+        (¬(h≤7 ∧ B.q=2 ∧ B.b=0)) →
+        (¬(h≤7 ∧ B.q=2 ∧ B.opposed_two_macros P)) →
+        (¬(h≤7 ∧ B.q=2 ∧ B.one_guard_full_positive P)) →
+        (¬(h≤7 ∧ B.q=2 ∧ B.b=1)) →
+        (¬(h=6 ∧ B.q=3)) →
+        (¬(h=9 ∧ B.q=4 ∧ B.b=1)) →
+        (¬(h=7 ∧ B.q=3 ∧ B.b=0)) →
+        (¬(h=8 ∧ B.q=4 ∧ B.b=0)) →
+        (¬(h=8 ∧ B.q=3 ∧ B.b=1)) →
+        (¬(h=9 ∧ B.q=3 ∧ B.b=3)) →
+        (¬(h=B.q+6 ∧ B.b=2)) →
+        (¬(h=8 ∧ B.q=3 ∧ B.b=2 ∧ B.opposed_two_macros P)) →
+        (¬(h=8 ∧ B.q=3 ∧ B.b=2 ∧ B.hasOneOriginalGuardTriple P)) →
+        (¬(h=8 ∧ B.q=3 ∧ B.b=2 ∧ B.hasRepeatedOriginalGuardOnHead P (fun i j=>v (B.F i) j/ω (B.F i)))) →
+        (¬(h=8 ∧ B.q=3 ∧ B.b=2 ∧ B.hasDisjointOriginalGuardOppositions P)) →
+        (¬(h=8 ∧ B.q=3 ∧ B.b=2)) →
+        (¬(h=7 ∧ B.q=3 ∧ B.b=1)) →
+        (¬(h=7 ∧ B.q=2 ∧ B.b=2)) →
+        (¬(h=7 ∧ B.q=2 ∧ B.b=3)) →
+        (∀ i j,RealConverges (fun t=>centroidCodeScaled Z U (σ t) (B.F i) j) (v (B.F i) j/ω (B.F i))) →
+        ∃ τ : Nat→Nat,∀ ε:R,0<ε→∃ N,∀ t,N≤t→
+          4*(((r-2:Nat):R)*((r-2:Nat):R)-((r-2:Nat):R))-ε≤
+            orderedTangentEnergy φ (U (σ (τ t))*U (σ (τ t))) (Z (σ (τ t))) := by
+  classical
+  intro V Z U hU Up Uu Ucap vu vo hZ L O C full ho conn card reg origTriple h f hl hi key ω v σ ss B P dep shape
+    free op ev guard pure four seven eight guarded h9 fullRank opposed triple repeated disjoint twoGuard loneGuard pairTriangle twoPair yl
+  by_cases hit : h=8 ∧ B.q=2
+  · obtain ⟨hh,hq⟩ := hit
+    let y := fun i j=>v (B.F i) j/ω (B.F i)
+    have key' : f+2=r-2 := calc
+      f+2 = f+8-6 := by rw [Nat.add_sub_assoc (by decide : 6≤8)]
+      _ = f+h-6 := (congrArg (fun z : Nat=>f+z-6) hh).symm
+      _ = r-2 := key
+    obtain ⟨τ,_ts,E⟩ :=
+      TenthLowFamilyLabelsSixResidual.height_eight_two_macro_energy
+        (m:=r+r+9) (n:=r+5) (f:=f) (h:=h)
+        C full reg ho (fun t=>Z (σ t))
+        (fun i j=>limit_along_strict_steps _ _ (hZ i j) σ ss) (fun t=>U (σ t))
+        (fun t=>Up (σ t)) K hk B hq hh P y yl φ hφ0 hφ1
+    exact ⟨τ,by simpa only [key'] using E⟩
+  · exact remaining V Z U hU Up Uu Ucap vu vo hZ L O C full ho conn card reg origTriple hl hi key ω v σ ss B P dep shape
+      free op ev guard pure four seven eight guarded h9 fullRank opposed triple repeated disjoint twoGuard loneGuard pairTriangle twoPair hit yl
+
+set_option maxHeartbeats 900000 in
+theorem thirteenth_diagonal_reduce_after_height_eight_duo_shape {r : Nat} (hr : 5≤r)
+    (X : Nat→Fin (r+r+9)→Fin (r+11)→R) (T : Nat→R) (K : R)
+    (hT : DivergesPositively T) (ht : ∀ t,0<T t) (hk : 0≤K)
+    (hu : ∀ t i,dot (X t i) (X t i)=1)
+    (cap : ∀ t i j,i≠j→(T t*T t)*dot (X t i) (X t j)≤K)
+    (φ : R→R) (hφ0 : ∀ a,0≤φ a) (hφ1 : ∀ a,1+a≤φ a)
+    (remaining : ∀ (V : Fin (r+r+9)→Fin (r+11)→R)
+      (Z : Nat→Fin (r+r+9)→Fin (r+11)→R)
+      (U : Nat→R), DivergesPositively U → (∀ t,0<U t) →
+      (∀ t i,dot (Z t i) (Z t i)=1) →
+      (∀ t i j,i≠j→(U t*U t)*dot (Z t i) (Z t j)≤K) →
+      (∀ i,dot (V i) (V i)=1) →
+      (∀ i j,i≠j→dot (V i) (V j)≤0) →
+      (∀ i j,RealConverges (fun t=>Z t i j) (V i j)) →
+      ∀ (L : List (VectorBlock R (r+11))) (O : OriginData V L) (C : IndexedRank V O),
+      O.flatten.Perm (List.finRange (r+r+9)) → L.Pairwise orthogBlocks →
+      (∀ b∈L,ConnectedUnitBlock b) →
+      C.singularCount=r+4 → C.regularBlocks=[] →
+      (∃ B∈C.singularBlocks,B.count=3 ∧ ∀ D∈C.singularBlocks,D≠B→D.count=2) →
+      ∀ {h f : Nat}, (7≤h) → (h≤9) → (f+h-6=r-2) →
+      ∀ (ω : CentroidBlock (r+r+9)→R) (v : CentroidBlock (r+r+9)→Fin (r+11)→R)
+        (σ : Nat→Nat), AwgnBisection.StrictSteps σ →
+        ∀ (B : TenthLowFamilyLabelsSixResidual (n:=r+5) (f:=f) (centroidBlocks C) ω v h)
+          (P : TenthVariableSimplexFrameSixResidual (fun D=>D∈centroidBlocks C) (fun t=>centroidCodeScaled Z U (σ t))
+            (fun t=>(1:R)/U (σ t)) K B.A ω v B.l), B.dependent P → TwelfthResidualShape h B.q B.b →
+        (¬(h≤7 ∧ B.q=2 ∧ B.b=0)) →
+        (¬(h≤7 ∧ B.q=2 ∧ B.opposed_two_macros P)) →
+        (¬(h≤7 ∧ B.q=2 ∧ B.one_guard_full_positive P)) →
+        (¬(h≤7 ∧ B.q=2 ∧ B.b=1)) →
+        (¬(h=6 ∧ B.q=3)) →
+        (¬(h=9 ∧ B.q=4 ∧ B.b=1)) →
+        (¬(h=7 ∧ B.q=3 ∧ B.b=0)) →
+        (¬(h=8 ∧ B.q=4 ∧ B.b=0)) →
+        (¬(h=8 ∧ B.q=3 ∧ B.b=1)) →
+        (¬(h=9 ∧ B.q=3 ∧ B.b=3)) →
+        (¬(h=B.q+6 ∧ B.b=2)) →
+        (¬(h=8 ∧ B.q=3 ∧ B.b=2 ∧ B.opposed_two_macros P)) →
+        (¬(h=8 ∧ B.q=3 ∧ B.b=2 ∧ B.hasOneOriginalGuardTriple P)) →
+        (¬(h=8 ∧ B.q=3 ∧ B.b=2 ∧ B.hasRepeatedOriginalGuardOnHead P (fun i j=>v (B.F i) j/ω (B.F i)))) →
+        (¬(h=8 ∧ B.q=3 ∧ B.b=2 ∧ B.hasDisjointOriginalGuardOppositions P)) →
+        (¬(h=8 ∧ B.q=3 ∧ B.b=2)) →
+        (¬(h=7 ∧ B.q=3 ∧ B.b=1)) →
+        (¬(h=7 ∧ B.q=2 ∧ B.b=2)) →
+        (¬(h=7 ∧ B.q=2 ∧ B.b=3)) →
+        (¬(h=8 ∧ B.q=2)) →
+        (∀ i j,RealConverges (fun t=>centroidCodeScaled Z U (σ t) (B.F i) j) (v (B.F i) j/ω (B.F i))) →
+        ∃ τ : Nat→Nat,∀ ε:R,0<ε→∃ N,∀ t,N≤t→
+          4*(((r-2:Nat):R)*((r-2:Nat):R)-((r-2:Nat):R))-ε≤
+            orderedTangentEnergy φ (U (σ (τ t))*U (σ (τ t))) (Z (σ (τ t)))) :
+    ∀ ε:R,0<ε→∃ N,∀ t,N≤t→
+      4*(((r-2:Nat):R)*((r-2:Nat):R)-((r-2:Nat):R))-ε≤orderedTangentEnergy φ (T t*T t) (X t) := by
+  exact thirteenth_diagonal_reduce_after_two_pairs_three_guards_shape hr X T K hT ht hk hu cap φ hφ0 hφ1
+    (thirteenth_after_height_eight_duo_inner_shape (r:=r) K hk φ hφ0 hφ1 remaining)
+
+end AwgnCompletion
+
+open Lean in
+run_cmd do
+  let env := (← getEnv).setExporting false
+  let mut n : Nat := 0
+  for (name,info) in env.constants.toList do
+    if !env.isImportedConst name then
+      if let .axiomInfo _ := info then throwError "local axiom: {name}"
+      for a in ← Lean.collectAxioms name do
+        unless #[`propext,`Classical.choice,`Quot.sound].contains a do
+          throwError m!"unexpected axiom {a} in {name}"
+      n := n+1
+  logInfo m!"audited {n} local declarations"

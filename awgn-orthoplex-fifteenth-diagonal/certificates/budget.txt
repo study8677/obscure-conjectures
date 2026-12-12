@@ -1,0 +1,4 @@
+rank 5: all-singular excess 5, 7 partitions, 16 compositions
+rank 6: all-singular excess 3, 3 partitions, 4 compositions
+rank 7: all-singular excess 1, 1 partitions, 1 compositions
+PASS: 72 arithmetic budgets; regular-site deletion for d>=2 leaves a gap in 4..14

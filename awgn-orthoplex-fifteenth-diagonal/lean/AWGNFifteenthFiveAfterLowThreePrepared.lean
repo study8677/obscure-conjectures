@@ -1,0 +1,74 @@
+import AWGNFifteenthCodimReduction
+import AWGNTenthAfterLowThreePrepared
+import AWGNFifteenthFiveAfterLowTwoFree
+
+namespace AwgnCompletion
+local notation "R" => RatCompletion
+open AwgnFieldProjection (finSum dot OriginData IndexedRank VectorBlock countSites ConnectedUnitBlock orthogBlocks CoordinateIndependent coordinates)
+
+
+
+set_option maxHeartbeats 13500000 in
+theorem fifteenth_rank_five_reduce_after_low_three_prepared {r : Nat} (hr : 5≤r)
+    (K : R) (hk : 0≤K)
+    (φ : R→R) (hφ0 : ∀ a,0≤φ a) (hφ1 : ∀ a,1+a≤φ a)
+    (remaining : ∀ (V : Fin (r+r+11)→Fin (r+13)→R)
+      (Z : Nat→Fin (r+r+11)→Fin (r+13)→R)
+      (U : Nat→R), DivergesPositively U → (∀ t,0<U t) →
+      (∀ t i,dot (Z t i) (Z t i)=1) →
+      (∀ t i j,i≠j→(U t*U t)*dot (Z t i) (Z t j)≤K) →
+      (∀ i,dot (V i) (V i)=1) →
+      (∀ i j,i≠j→dot (V i) (V j)≤0) →
+      (∀ i j,RealConverges (fun t=>Z t i j) (V i j)) →
+      ∀ (L : List (VectorBlock R (r+13))) (O : OriginData V L) (C : IndexedRank V O),
+      O.flatten.Perm (List.finRange (r+r+11)) → L.Pairwise orthogBlocks →
+      (∀ b∈L,ConnectedUnitBlock b) →
+      C.singularCount=r+3 → C.regularBlocks=[] →
+      ∀ {h f : Nat}, (4≤h) → (h≤6) → (f+h-5=r-2) →
+      ∀ (ω : CentroidBlock (r+r+11)→R) (v : CentroidBlock (r+r+11)→Fin (r+13)→R)
+        (σ : Nat→Nat), AwgnBisection.StrictSteps σ →
+        ∀ (B : TenthLowFamilyLabels (n:=r+8) (f:=f) (centroidBlocks C) ω v h)
+          (P : TenthVariableSimplexFrame (fun D=>D∈centroidBlocks C) (fun t=>centroidCodeScaled Z U (σ t))
+            (fun t=>(1:R)/U (σ t)) K B.A ω v B.l), B.dependent P →
+        (¬(B.q=2 ∧ B.b=0)) →
+        (∀ i j,RealConverges (fun t=>centroidCodeScaled Z U (σ t) (B.F i) j) (v (B.F i) j/ω (B.F i))) →
+        (B.q=3→
+          (∃ i j k,i≠j ∧ k≠i ∧ k≠j ∧
+            ∃ H : TenthOpposedInitialBlend B i j P (fun i j=>v (B.F i) j/ω (B.F i)),H.secondDivergent k) ∨
+          (∃ (I : Fin 3→Fin B.q) (c : Fin 3→R),Function.Injective I ∧
+            (∀ i,(P.cov (I i)).pk.weight=0) ∧ (∀ i,0<c i) ∧
+            coordinates (fun i=>(P.cov (I i)).pk.val) c=(fun _=>0))) →
+        ∃ τ : Nat→Nat,∀ ε:R,0<ε→∃ N,∀ t,N≤t→
+          4*(((r-2:Nat):R)*((r-2:Nat):R)-((r-2:Nat):R))-ε≤
+            orderedTangentEnergy φ (U (σ (τ t))*U (σ (τ t))) (Z (σ (τ t)))) :
+    FifteenthRemainingFive r K φ := by
+  apply fifteenth_rank_five_reduce_after_low_two_free hr K hk φ hφ0 hφ1
+  intro V Z U hU Up Uu Ucap vu vo hZ L O C full ho conn card reg h f hl hi key ω v σ ss B P dep exclude yl
+  let y := fun i j=>v (B.F i) j/ω (B.F i)
+  by_cases hq : B.q=3
+  · have sp t : 0<(1:R)/U (σ t) := inverse_positive_of_positive _ (Up (σ t))
+    rcases B.three_low_pure_routes hq hi P dep hk sp y yl with ⟨⟨done⟩⟩|cases
+    · obtain ⟨τ,_,E⟩ := TwoMacroSubtargetWitness.tangent_energy C full reg ho (fun t=>Z (σ t))
+        (fun i j=>limit_along_strict_steps _ _ (hZ i j) σ ss) (fun t=>U (σ t)) B.F B.fm B.fi done φ hφ0 hφ1
+      have low := B.min_count
+      have eq : f+1=r-2 := by omega
+      exact ⟨τ,by simpa only [eq] using E⟩
+    · exact remaining V Z U hU Up Uu Ucap vu vo hZ L O C full ho conn card reg hl hi key ω v σ ss B P dep exclude yl
+        (fun _=>cases)
+  · exact remaining V Z U hU Up Uu Ucap vu vo hZ L O C full ho conn card reg hl hi key ω v σ ss B P dep exclude yl
+      (fun ev=>False.elim (hq ev))
+
+end AwgnCompletion
+
+open Lean in
+run_cmd do
+  let env := (← getEnv).setExporting false
+  let mut n : Nat := 0
+  for (name,info) in env.constants.toList do
+    if !env.isImportedConst name then
+      if let .axiomInfo _ := info then throwError "local axiom: {name}"
+      for a in ← Lean.collectAxioms name do
+        unless #[`propext,`Classical.choice,`Quot.sound].contains a do
+          throwError m!"unexpected axiom {a} in {name}"
+      n := n+1
+  logInfo m!"audited {n} local declarations"
