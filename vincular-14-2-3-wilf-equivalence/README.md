@@ -1,0 +1,16 @@
+# Vincular Wilf-equivalence: 2-14-3 and 14-2-3
+
+The crossing equality in [Beaton–Britt, Conjecture 6.1(1), §6.2](https://arxiv.org/html/2612.16039v1#S6.SS2) holds in every permutation size. With their two cited within-pair equivalences, it yields all four ordinary avoidance equalities. [PROOF.md](PROOF.md) gives a self-contained proof of the new crossing equality, including the passage between the literal permutations and the weighted generating trees.
+
+The construction uses an exact operation on the last block of a composition, then compares the two coordinates of its cuts. Neither a direct generating-tree isomorphism preserving all active sites, nor an equality of nonzero occurrence distributions, is asserted.
+
+**Main-branch research pre-release.** The proof and Lean verification are complete for the new crossing equality; independent adversarial review is pending. This folder is not part of a Release or Zenodo version.
+
+## Formal scope and reproduction
+
+- [OriginalWilf.lean](OriginalWilf.lean), theorem **LiteralVincular.original_crossing_wilf**, verifies the original crossing equality for exact, duplicate-free lists of avoiding permutations, with the two occurrences given as explicit four-letter positional decompositions. The known within-pair equivalences are credited to the literature rather than claimed as newly formalized.
+- [LiteralVincular.lean](LiteralVincular.lean) establishes exact permutation enumerators and their active-word trees; [ActiveLabelA.lean](ActiveLabelA.lean) and [ActiveLabelB.lean](ActiveLabelB.lean) transport those trees to the recursive label and composition models. [FinalSymmetry.lean](FinalSymmetry.lean) proves cut symmetry at every depth of every decreasing seed and equality of the two model counts.
+- [Audit.lean](Audit.lean) checks that all local declarations in every project module use only the allowed kernel axioms. [verify.sh](verify.sh) runs the audit and fails on any compiler warning.
+- [scripts/deflate_terminal.py](scripts/deflate_terminal.py) checks the local deflation identities on all 8,191 nonempty compositions of mass at most 13, then the transformed weighted cut symmetry through depth 8 on its seed families. [scripts/cut_symmetry.py](scripts/cut_symmetry.py) tests the full cut tables through depth 14 by default (the delivered certificate uses 17); the bound is set via CUT_DEPTH. [scripts/terminal_scan.py](scripts/terminal_scan.py) compares exact weighted terminal histograms through depth 10 for both seed families, seed sizes at most 8. [scripts/crosscheck_counts.py](scripts/crosscheck_counts.py) compares direct permutation enumeration through size 8, two independent C++ counters through sizes 12 and 14, respectively, an additional normalized count of 2-14-3 through size 15, and normalized fixed-size counting for 14-2-3 versus the two-parameter rule through size 22. These are finite independent checks, not substitutes for the all-size proof. [The certificate folder](certificates/) contains the actual clean-run log.
+
+Run ./verify.sh from this directory. Lean 4.36.0 is pinned; no Mathlib or external Lean package is required. Python checks use the standard library. The cross-check also requires a C++20 compiler.

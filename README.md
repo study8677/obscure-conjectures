@@ -18,6 +18,7 @@
 
 ## 主分支预发布 / Pre-review results
 
+- [2-14-3 与 14-2-3 的 Wilf 等价](vincular-14-2-3-wilf-equivalence/README.md)。证明 [Beaton–Britt 猜想 6.1(1)](https://arxiv.org/html/2612.16039v1#S6.SS2) 的关键等价（亦为 Baxter–Shattuck 猜想 22(2)）：两类避免排列在任意阶计数相等。附原题端到端 Lean 证明、复现脚本与证书。**待独立审查**；未纳入 v1.3.0 或 Zenodo 归档。
 - [23-1-4 避免排列的四统计量联合分布](pattern-23-1-4-four-statistic-equidistribution/README.md)。证明 [Beaton–Britt 猜想 1.4](https://arxiv.org/html/2612.16039v1#S1.SS1)，即 Lin–Fu 猜想 4.2；适用于所有阶，并保留左极小值与上升顶点的精确集合。附 Lean 证明、复现脚本和证书。**待独立审查**；未纳入 v1.3.0 或 Zenodo 归档。
 - [带符号根树计数的相邻比值不是全程递增](signed-rooted-tree-ratio-disproof/README.md)。[arXiv:2612.15972v1 问题 1.1](https://arxiv.org/html/2612.15972v1#S1) 的联合单调性问题答案为否：根树比值已有 $3>7/3$ 的下降。原始计数已见旧文献；本条不否定比值上界、最终单调性或森林比值的单独问题。附 Lean、复现脚本和证书，**待独立审查**。
 - [直径 5 图的 Wiener 指数：16 顶点反例](wiener-diameter-five-tree-disproof/README.md)。反例总距离为 390，而同阶同直径的树至多 388；证伪 [arXiv:2611.41641v1 §1](https://arxiv.org/html/2611.41641v1#S1) 的有限阶数预测，不涉及其渐近猜想。附 Lean、复现脚本和证书。**待独立审查**。

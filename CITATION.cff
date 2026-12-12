@@ -34,6 +34,9 @@ abstract: >-
   Main also contains the all-size four-statistic equidistribution for 23-1-4
   and 110 avoidance (arXiv:2612.16039v1, Conjecture 1.4; originally Lin–Fu
   Conjecture 4.2), pending independent review.
+  Main also contains an all-size Lean proof of the Wilf-equivalence of
+  2-14-3 and 14-2-3 (Beaton–Britt Conjecture 6.1(1); Baxter–Shattuck
+  Conjecture 22(2)), pending independent review.
 keywords:
   - formal-verification
   - lean4

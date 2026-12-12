@@ -1,0 +1,103 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Frontier: audited 19 constants
+ActiveCompositions: audited 19 constants
+CutSymmetry: audited 37 constants
+ProjectedGrowth: audited 72 constants
+TruncationDynamics: audited 70 constants
+SeedBoundary: audited 54 constants
+NoLossParents: audited 77 constants
+NoLossWeights: audited 101 constants
+CutCoordinates: audited 71 constants
+TwoCutTransfer: audited 33 constants
+DefectOneTransfer: audited 45 constants
+DefectOneWeights: audited 80 constants
+DefectOne: audited 41 constants
+CutConservation: audited 46 constants
+ConservationRows: audited 58 constants
+SuffixGrowth: audited 73 constants
+SuffixConservation: audited 72 constants
+DeflateGrowth: audited 26 constants
+TerminalThird: audited 29 constants
+DeflateResidual: audited 36 constants
+BoundedSuffix: audited 12 constants
+FinalSymmetry: audited 26 constants
+LiteralVincular: audited 244 constants
+ActiveLabelA: audited 36 constants
+ActiveLabelB: audited 47 constants
+OriginalWilf: audited 9 constants
+8191 nonempty compositions: ordered commutator and exact joint marker identity
+seed=() through=8 17734 histories; deflated joint cut symmetry
+seed=(1,) through=8 112657 histories; deflated joint cut symmetry
+seed=(1, 1) through=8 434809 histories; deflated joint cut symmetry
+seed=(1, 1, 1) through=8 1303465 histories; deflated joint cut symmetry
+seed=(1, 1, 1, 1) through=8 3326254 histories; deflated joint cut symmetry
+seed=(1, 1, 1, 1, 1) through=8 7570330 histories; deflated joint cut symmetry
+seed=(1, 1, 1, 1, 1, 1) through=8 15798608 histories; deflated joint cut symmetry
+seed=(1, 1, 1, 1, 1, 1, 1) through=8 30785508 histories; deflated joint cut symmetry
+seed=(2,) through=8 315917 histories; deflated joint cut symmetry
+seed=(3,) through=8 867409 histories; deflated joint cut symmetry
+seed=(4,) through=8 2185063 histories; deflated joint cut symmetry
+seed=(5,) through=8 5030570 histories; deflated joint cut symmetry
+seed=(6,) through=8 10700902 histories; deflated joint cut symmetry
+seed=(7,) through=8 21289308 histories; deflated joint cut symmetry
+seed=(8,) through=8 40030658 histories; deflated joint cut symmetry
+1 1 1 all joint cuts symmetric
+2 2 2 all joint cuts symmetric
+3 5 6 all joint cuts symmetric
+4 12 23 all joint cuts symmetric
+5 27 104 all joint cuts symmetric
+6 58 530 all joint cuts symmetric
+7 121 2958 all joint cuts symmetric
+8 248 17734 all joint cuts symmetric
+9 503 112657 all joint cuts symmetric
+10 1014 750726 all joint cuts symmetric
+11 2037 5207910 all joint cuts symmetric
+12 4084 37387881 all joint cuts symmetric
+13 8179 276467208 all joint cuts symmetric
+14 16370 2097763554 all joint cuts symmetric
+15 32753 16282567502 all joint cuts symmetric
+16 65520 128951419810 all joint cuts symmetric
+17 131055 1039752642231 all joint cuts symmetric
+obstruction: all six slices symmetric, but one-step (2,3) minus (3,2) = 1
+() depth 10: 750726 histories; 1649488 marked excess positions
+(1,) depth 10: 5207910 histories; 12280842 marked excess positions
+(1, 1) depth 10: 21945936 histories; 55489434 marked excess positions
+(1, 1, 1) depth 10: 71744784 histories; 194160235 marked excess positions
+(1, 1, 1, 1) depth 10: 199305734 histories; 576012860 marked excess positions
+(1, 1, 1, 1, 1) depth 10: 492781422 histories; 1517222679 marked excess positions
+(1, 1, 1, 1, 1, 1) depth 10: 1114721664 histories; 3647189518 marked excess positions
+(1, 1, 1, 1, 1, 1, 1) depth 10: 2349137044 histories; 8147465646 marked excess positions
+(1, 1, 1, 1, 1, 1, 1, 1) depth 10: 4670684394 histories; 17130693416 marked excess positions
+(2,) depth 10: 15441945 histories; 38075742 marked excess positions
+(3,) depth 10: 45694122 histories; 119743589 marked excess positions
+(4,) depth 10: 124779073 histories; 349092624 marked excess positions
+(5,) depth 10: 311642958 histories; 930623142 marked excess positions
+(6,) depth 10: 718405353 histories; 2285660108 marked excess positions
+(7,) depth 10: 1546231742 histories; 5228969681 marked excess positions
+(8,) depth 10: 3139124189 histories; 11255427348 marked excess positions
+First independent C++ frontier through n=12 complete
+n  avoiders of each pattern
+0 1
+1 1
+2 2
+3 6
+4 23
+5 104
+6 530
+7 2958
+8 17734
+9 112657
+10 750726
+11 5207910
+12 37387881
+13 276467208
+14 2097763554
+15 16282567502
+16 128951419810
+17 1039752642231
+18 8520041699078
+19 70840843420234
+20 596860116487097
+21 5089815866230374
+22 43886435477701502
+PASS: literal Python 1..8; two C++ frontiers 1..12 and 1..14; alternate normalized A through n=15; two-parameter vs normalized B through n=22
