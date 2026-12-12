@@ -1,0 +1,6 @@
+Ratios: audited 18 constants
+Signatures: audited 30 constants
+trees [0, 1, 1, 3, 7, 21, 60, 189, 595, 1948, 6455]
+forests [1, 1, 2, 5, 13, 37, 111, 345, 1105, 3624, 12099]
+tree drop indices [3, 5, 7]
+Exact orbit counts match the certificate.

@@ -18,6 +18,7 @@
 
 ## 主分支预发布 / Pre-review results
 
+- [带符号根树计数的相邻比值不是全程递增](signed-rooted-tree-ratio-disproof/README.md)。[arXiv:2612.15972v1 问题 1.1](https://arxiv.org/html/2612.15972v1#S1) 的联合单调性问题答案为否：根树比值已有 $3>7/3$ 的下降。原始计数已见旧文献；本条不否定比值上界、最终单调性或森林比值的单独问题。附 Lean、复现脚本和证书，**待独立审查**。
 - [直径 5 图的 Wiener 指数：16 顶点反例](wiener-diameter-five-tree-disproof/README.md)。反例总距离为 390，而同阶同直径的树至多 388；证伪 [arXiv:2611.41641v1 §1](https://arxiv.org/html/2611.41641v1#S1) 的有限阶数预测，不涉及其渐近猜想。附 Lean、复现脚本和证书。**待独立审查**。
 - [局部反魔术全染色：单圈三部图反例](unicyclic-tripartite-antimagic-disproof/README.md)。证伪 [Lau 的猜想 3.1](https://arxiv.org/html/2612.16288v1#S3)；12 顶点与 57 顶点反例的全染色数均恰为 4；并确定等量挂叶三角形族的精确阈值，附 Lean 证明、复现脚本和证书。**待独立审查**；未纳入 v1.3.0 或 Zenodo 归档。
 - [OEIS A238822：正 $3n$ 边形内的等边三角形（正偶数 $n$）](oeis-a238822-even-polygon-triangles/README.md)。证明全部正偶数参数的闭式计数，附闭弦几何的端到端 Lean 证明、复现脚本和证书。**待独立审查**；不是 OEIS 所列奇数猜想的证明，未纳入 v1.3.0 或 Zenodo 归档。
