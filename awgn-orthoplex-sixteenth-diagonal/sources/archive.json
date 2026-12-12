@@ -1,0 +1,85 @@
+{
+  "sha256": "5f5a4cca600c3dfb391b36ae5ebb2cf8c77ec2f51b585f59c6565547e1f53eff",
+  "parts": [
+    {
+      "name": "lean-sources.tar.gz.000",
+      "size": 360000,
+      "sha256": "d0d8e2a657257fec45e1ce59e4bc067fa5cad93f86ef55bc8fb6dc1e3cb6e381"
+    },
+    {
+      "name": "lean-sources.tar.gz.001",
+      "size": 360000,
+      "sha256": "368ac556abbf2c9ca9205250842c6d8756188771c0adb792c2ef3142afb4302f"
+    },
+    {
+      "name": "lean-sources.tar.gz.002",
+      "size": 360000,
+      "sha256": "a788d2d5ec547ced46078c2307c51fbcdf9a886605bf3f7b0ca65d2b7cfa666f"
+    },
+    {
+      "name": "lean-sources.tar.gz.003",
+      "size": 360000,
+      "sha256": "30e6d77d328f16c4c29e0fe5247d582233bba54fd7f3753419d3879f81c23f34"
+    },
+    {
+      "name": "lean-sources.tar.gz.004",
+      "size": 360000,
+      "sha256": "cd029f11545699271eaff93d9315fea4cf281beb0aaf5e47a23d205209ca458a"
+    },
+    {
+      "name": "lean-sources.tar.gz.005",
+      "size": 360000,
+      "sha256": "42aa8bbf596ac6f1afaeee635217ac1a0348280296c3069365b006e18febd821"
+    },
+    {
+      "name": "lean-sources.tar.gz.006",
+      "size": 360000,
+      "sha256": "9ffa858540bb86d603cbfe343664bbd8a7aa6530f1740b0bb62235e4af169685"
+    },
+    {
+      "name": "lean-sources.tar.gz.007",
+      "size": 360000,
+      "sha256": "e46e01dc29d7e3cb1ea92f54220c59ff7d4ab07057716e44fa49313a30442ccf"
+    },
+    {
+      "name": "lean-sources.tar.gz.008",
+      "size": 360000,
+      "sha256": "800a5e2268f1faf8bef0475477dc7bcd0a84c08921938fd8f08e13b1c01b1d49"
+    },
+    {
+      "name": "lean-sources.tar.gz.009",
+      "size": 360000,
+      "sha256": "e82a35f09a259c766c43ab972dd1b25f572331b7cba92436180c1f071b1bb17b"
+    },
+    {
+      "name": "lean-sources.tar.gz.010",
+      "size": 360000,
+      "sha256": "78544e5dc4cd2d3ae6febc7cb56d17515ad01802622c5652cdedd2ad14a15a1e"
+    },
+    {
+      "name": "lean-sources.tar.gz.011",
+      "size": 360000,
+      "sha256": "a33b5130bfb2b08c8b72bdaa4cdcfa114db22d6c469f5c5d760d4c584153e64c"
+    },
+    {
+      "name": "lean-sources.tar.gz.012",
+      "size": 360000,
+      "sha256": "e3a93012128c7faa6544f863b191373ae58e162afa47d550af02e4df1084b4b4"
+    },
+    {
+      "name": "lean-sources.tar.gz.013",
+      "size": 360000,
+      "sha256": "5bf1e81c09ac3caadf9a6455c66e3fc53381ec1b6fe9cd23389848cb462e5550"
+    },
+    {
+      "name": "lean-sources.tar.gz.014",
+      "size": 360000,
+      "sha256": "3c9eb2ddfab76ee913583f05399ea440998131545a82a5e6775d4303e81491b7"
+    },
+    {
+      "name": "lean-sources.tar.gz.015",
+      "size": 356783,
+      "sha256": "f58b20f7487b8541427528afea142369eae2cbbd3cf41dd6d7fe14898105fee6"
+    }
+  ]
+}

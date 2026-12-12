@@ -1,0 +1,5 @@
+rank 5: excess 6; 11 partitions; 32 compositions
+rank 6: excess 4; 5 partitions; 8 compositions
+rank 7: excess 2; 2 partitions; 2 compositions
+rank 8: excess 0; 1 partitions; 1 compositions
+PASS: 81 integer budgets; exact rank-eight all-pairs budget

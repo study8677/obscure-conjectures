@@ -1,0 +1,1034 @@
+{
+  "scope": "finite label complements and cardinalities only",
+  "records": [
+    {
+      "histories": 1,
+      "raw_count": 0,
+      "pair": [
+        "H0",
+        "C0"
+      ],
+      "role": "HC",
+      "covers_left": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "raw_left": [],
+      "histories_left": []
+    },
+    {
+      "histories": 1,
+      "raw_count": 0,
+      "pair": [
+        "H0",
+        "C1"
+      ],
+      "role": "HC",
+      "covers_left": [
+        "C0",
+        "C2",
+        "C3"
+      ],
+      "raw_left": [],
+      "histories_left": []
+    },
+    {
+      "histories": 1,
+      "raw_count": 0,
+      "pair": [
+        "H0",
+        "C2"
+      ],
+      "role": "HC",
+      "covers_left": [
+        "C0",
+        "C1",
+        "C3"
+      ],
+      "raw_left": [],
+      "histories_left": []
+    },
+    {
+      "histories": 1,
+      "raw_count": 0,
+      "pair": [
+        "H0",
+        "C3"
+      ],
+      "role": "HC",
+      "covers_left": [
+        "C0",
+        "C1",
+        "C2"
+      ],
+      "raw_left": [],
+      "histories_left": []
+    },
+    {
+      "histories": 1,
+      "raw_count": 0,
+      "pair": [
+        "C0",
+        "C1"
+      ],
+      "role": "CC",
+      "covers_left": [
+        "C2",
+        "C3"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 1,
+      "raw_count": 0,
+      "pair": [
+        "C0",
+        "C2"
+      ],
+      "role": "CC",
+      "covers_left": [
+        "C1",
+        "C3"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 1,
+      "raw_count": 0,
+      "pair": [
+        "C0",
+        "C3"
+      ],
+      "role": "CC",
+      "covers_left": [
+        "C1",
+        "C2"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 1,
+      "raw_count": 0,
+      "pair": [
+        "C1",
+        "C2"
+      ],
+      "role": "CC",
+      "covers_left": [
+        "C0",
+        "C3"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 1,
+      "raw_count": 0,
+      "pair": [
+        "C1",
+        "C3"
+      ],
+      "role": "CC",
+      "covers_left": [
+        "C0",
+        "C2"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 1,
+      "raw_count": 0,
+      "pair": [
+        "C2",
+        "C3"
+      ],
+      "role": "CC",
+      "covers_left": [
+        "C0",
+        "C1"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 1,
+      "raw_count": 1,
+      "pair": [
+        "H0",
+        "C0"
+      ],
+      "role": "HC",
+      "covers_left": [
+        "C1",
+        "C2"
+      ],
+      "raw_left": [
+        "R0"
+      ],
+      "histories_left": []
+    },
+    {
+      "histories": 1,
+      "raw_count": 1,
+      "pair": [
+        "H0",
+        "C1"
+      ],
+      "role": "HC",
+      "covers_left": [
+        "C0",
+        "C2"
+      ],
+      "raw_left": [
+        "R0"
+      ],
+      "histories_left": []
+    },
+    {
+      "histories": 1,
+      "raw_count": 1,
+      "pair": [
+        "H0",
+        "C2"
+      ],
+      "role": "HC",
+      "covers_left": [
+        "C0",
+        "C1"
+      ],
+      "raw_left": [
+        "R0"
+      ],
+      "histories_left": []
+    },
+    {
+      "histories": 1,
+      "raw_count": 1,
+      "pair": [
+        "H0",
+        "R0"
+      ],
+      "role": "HR",
+      "covers_left": [
+        "C0",
+        "C1",
+        "C2"
+      ],
+      "raw_left": [],
+      "histories_left": []
+    },
+    {
+      "histories": 1,
+      "raw_count": 1,
+      "pair": [
+        "C0",
+        "C1"
+      ],
+      "role": "CC",
+      "covers_left": [
+        "C2"
+      ],
+      "raw_left": [
+        "R0"
+      ],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 1,
+      "raw_count": 1,
+      "pair": [
+        "C0",
+        "C2"
+      ],
+      "role": "CC",
+      "covers_left": [
+        "C1"
+      ],
+      "raw_left": [
+        "R0"
+      ],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 1,
+      "raw_count": 1,
+      "pair": [
+        "C0",
+        "R0"
+      ],
+      "role": "CR",
+      "covers_left": [
+        "C1",
+        "C2"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 1,
+      "raw_count": 1,
+      "pair": [
+        "C1",
+        "C2"
+      ],
+      "role": "CC",
+      "covers_left": [
+        "C0"
+      ],
+      "raw_left": [
+        "R0"
+      ],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 1,
+      "raw_count": 1,
+      "pair": [
+        "C1",
+        "R0"
+      ],
+      "role": "CR",
+      "covers_left": [
+        "C0",
+        "C2"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 1,
+      "raw_count": 1,
+      "pair": [
+        "C2",
+        "R0"
+      ],
+      "role": "CR",
+      "covers_left": [
+        "C0",
+        "C1"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 1,
+      "raw_count": 2,
+      "pair": [
+        "H0",
+        "C0"
+      ],
+      "role": "HC",
+      "covers_left": [
+        "C1"
+      ],
+      "raw_left": [
+        "R0",
+        "R1"
+      ],
+      "histories_left": []
+    },
+    {
+      "histories": 1,
+      "raw_count": 2,
+      "pair": [
+        "H0",
+        "C1"
+      ],
+      "role": "HC",
+      "covers_left": [
+        "C0"
+      ],
+      "raw_left": [
+        "R0",
+        "R1"
+      ],
+      "histories_left": []
+    },
+    {
+      "histories": 1,
+      "raw_count": 2,
+      "pair": [
+        "H0",
+        "R0"
+      ],
+      "role": "HR",
+      "covers_left": [
+        "C0",
+        "C1"
+      ],
+      "raw_left": [
+        "R1"
+      ],
+      "histories_left": []
+    },
+    {
+      "histories": 1,
+      "raw_count": 2,
+      "pair": [
+        "H0",
+        "R1"
+      ],
+      "role": "HR",
+      "covers_left": [
+        "C0",
+        "C1"
+      ],
+      "raw_left": [
+        "R0"
+      ],
+      "histories_left": []
+    },
+    {
+      "histories": 1,
+      "raw_count": 2,
+      "pair": [
+        "C0",
+        "C1"
+      ],
+      "role": "CC",
+      "covers_left": [],
+      "raw_left": [
+        "R0",
+        "R1"
+      ],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 1,
+      "raw_count": 2,
+      "pair": [
+        "C0",
+        "R0"
+      ],
+      "role": "CR",
+      "covers_left": [
+        "C1"
+      ],
+      "raw_left": [
+        "R1"
+      ],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 1,
+      "raw_count": 2,
+      "pair": [
+        "C0",
+        "R1"
+      ],
+      "role": "CR",
+      "covers_left": [
+        "C1"
+      ],
+      "raw_left": [
+        "R0"
+      ],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 1,
+      "raw_count": 2,
+      "pair": [
+        "C1",
+        "R0"
+      ],
+      "role": "CR",
+      "covers_left": [
+        "C0"
+      ],
+      "raw_left": [
+        "R1"
+      ],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 1,
+      "raw_count": 2,
+      "pair": [
+        "C1",
+        "R1"
+      ],
+      "role": "CR",
+      "covers_left": [
+        "C0"
+      ],
+      "raw_left": [
+        "R0"
+      ],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 1,
+      "raw_count": 2,
+      "pair": [
+        "R0",
+        "R1"
+      ],
+      "role": "RR",
+      "covers_left": [
+        "C0",
+        "C1"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 0,
+      "pair": [
+        "H0",
+        "H1"
+      ],
+      "role": "HH",
+      "covers_left": [
+        "C0",
+        "C1",
+        "C2"
+      ],
+      "raw_left": [],
+      "histories_left": []
+    },
+    {
+      "histories": 2,
+      "raw_count": 0,
+      "pair": [
+        "H0",
+        "C0"
+      ],
+      "role": "HC",
+      "covers_left": [
+        "C1",
+        "C2"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H1"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 0,
+      "pair": [
+        "H0",
+        "C1"
+      ],
+      "role": "HC",
+      "covers_left": [
+        "C0",
+        "C2"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H1"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 0,
+      "pair": [
+        "H0",
+        "C2"
+      ],
+      "role": "HC",
+      "covers_left": [
+        "C0",
+        "C1"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H1"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 0,
+      "pair": [
+        "H1",
+        "C0"
+      ],
+      "role": "HC",
+      "covers_left": [
+        "C1",
+        "C2"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 0,
+      "pair": [
+        "H1",
+        "C1"
+      ],
+      "role": "HC",
+      "covers_left": [
+        "C0",
+        "C2"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 0,
+      "pair": [
+        "H1",
+        "C2"
+      ],
+      "role": "HC",
+      "covers_left": [
+        "C0",
+        "C1"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 0,
+      "pair": [
+        "C0",
+        "C1"
+      ],
+      "role": "CC",
+      "covers_left": [
+        "C2"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H0",
+        "H1"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 0,
+      "pair": [
+        "C0",
+        "C2"
+      ],
+      "role": "CC",
+      "covers_left": [
+        "C1"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H0",
+        "H1"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 0,
+      "pair": [
+        "C1",
+        "C2"
+      ],
+      "role": "CC",
+      "covers_left": [
+        "C0"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H0",
+        "H1"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 1,
+      "pair": [
+        "H0",
+        "H1"
+      ],
+      "role": "HH",
+      "covers_left": [
+        "C0",
+        "C1"
+      ],
+      "raw_left": [
+        "R0"
+      ],
+      "histories_left": []
+    },
+    {
+      "histories": 2,
+      "raw_count": 1,
+      "pair": [
+        "H0",
+        "C0"
+      ],
+      "role": "HC",
+      "covers_left": [
+        "C1"
+      ],
+      "raw_left": [
+        "R0"
+      ],
+      "histories_left": [
+        "H1"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 1,
+      "pair": [
+        "H0",
+        "C1"
+      ],
+      "role": "HC",
+      "covers_left": [
+        "C0"
+      ],
+      "raw_left": [
+        "R0"
+      ],
+      "histories_left": [
+        "H1"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 1,
+      "pair": [
+        "H0",
+        "R0"
+      ],
+      "role": "HR",
+      "covers_left": [
+        "C0",
+        "C1"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H1"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 1,
+      "pair": [
+        "H1",
+        "C0"
+      ],
+      "role": "HC",
+      "covers_left": [
+        "C1"
+      ],
+      "raw_left": [
+        "R0"
+      ],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 1,
+      "pair": [
+        "H1",
+        "C1"
+      ],
+      "role": "HC",
+      "covers_left": [
+        "C0"
+      ],
+      "raw_left": [
+        "R0"
+      ],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 1,
+      "pair": [
+        "H1",
+        "R0"
+      ],
+      "role": "HR",
+      "covers_left": [
+        "C0",
+        "C1"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 1,
+      "pair": [
+        "C0",
+        "C1"
+      ],
+      "role": "CC",
+      "covers_left": [],
+      "raw_left": [
+        "R0"
+      ],
+      "histories_left": [
+        "H0",
+        "H1"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 1,
+      "pair": [
+        "C0",
+        "R0"
+      ],
+      "role": "CR",
+      "covers_left": [
+        "C1"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H0",
+        "H1"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 1,
+      "pair": [
+        "C1",
+        "R0"
+      ],
+      "role": "CR",
+      "covers_left": [
+        "C0"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H0",
+        "H1"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 2,
+      "pair": [
+        "H0",
+        "H1"
+      ],
+      "role": "HH",
+      "covers_left": [
+        "C0"
+      ],
+      "raw_left": [
+        "R0",
+        "R1"
+      ],
+      "histories_left": []
+    },
+    {
+      "histories": 2,
+      "raw_count": 2,
+      "pair": [
+        "H0",
+        "C0"
+      ],
+      "role": "HC",
+      "covers_left": [],
+      "raw_left": [
+        "R0",
+        "R1"
+      ],
+      "histories_left": [
+        "H1"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 2,
+      "pair": [
+        "H0",
+        "R0"
+      ],
+      "role": "HR",
+      "covers_left": [
+        "C0"
+      ],
+      "raw_left": [
+        "R1"
+      ],
+      "histories_left": [
+        "H1"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 2,
+      "pair": [
+        "H0",
+        "R1"
+      ],
+      "role": "HR",
+      "covers_left": [
+        "C0"
+      ],
+      "raw_left": [
+        "R0"
+      ],
+      "histories_left": [
+        "H1"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 2,
+      "pair": [
+        "H1",
+        "C0"
+      ],
+      "role": "HC",
+      "covers_left": [],
+      "raw_left": [
+        "R0",
+        "R1"
+      ],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 2,
+      "pair": [
+        "H1",
+        "R0"
+      ],
+      "role": "HR",
+      "covers_left": [
+        "C0"
+      ],
+      "raw_left": [
+        "R1"
+      ],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 2,
+      "pair": [
+        "H1",
+        "R1"
+      ],
+      "role": "HR",
+      "covers_left": [
+        "C0"
+      ],
+      "raw_left": [
+        "R0"
+      ],
+      "histories_left": [
+        "H0"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 2,
+      "pair": [
+        "C0",
+        "R0"
+      ],
+      "role": "CR",
+      "covers_left": [],
+      "raw_left": [
+        "R1"
+      ],
+      "histories_left": [
+        "H0",
+        "H1"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 2,
+      "pair": [
+        "C0",
+        "R1"
+      ],
+      "role": "CR",
+      "covers_left": [],
+      "raw_left": [
+        "R0"
+      ],
+      "histories_left": [
+        "H0",
+        "H1"
+      ]
+    },
+    {
+      "histories": 2,
+      "raw_count": 2,
+      "pair": [
+        "R0",
+        "R1"
+      ],
+      "role": "RR",
+      "covers_left": [
+        "C0"
+      ],
+      "raw_left": [],
+      "histories_left": [
+        "H0",
+        "H1"
+      ]
+    }
+  ]
+}
