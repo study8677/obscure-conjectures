@@ -1,0 +1,1 @@
+200000 divisor/event rows; 15000 raw periodic A237048 rows; 178990 multipart rows; 52656 odd-length rows

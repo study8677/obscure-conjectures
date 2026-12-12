@@ -21,6 +21,8 @@ abstract: >-
   review; it is not included in version 1.3.0.
   Main also contains an unreleased closed formula for the positive even
   parameters of OEIS A238822, pending independent review.
+  Main also includes the complete rowwise equality OEIS A280940 = A384225,
+  with standalone Lean verification and independent review pending.
 keywords:
   - formal-verification
   - lean4

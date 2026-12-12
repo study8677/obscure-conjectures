@@ -1,0 +1,1 @@
+Codex CLI launch exit 1; failed to initialize the in-process app-server client: read-only file system (os error 30). No review was run.
