@@ -1,0 +1,1 @@
+433770 bijective integer codes; 20 independent whole counts; last (49, 3626)

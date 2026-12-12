@@ -1,0 +1,1 @@
+28000 independent four-exponent tests; 20 independent full even counts; last (60, 17100)

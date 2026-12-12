@@ -1,0 +1,12 @@
+n=1: 2 pentagons, 16 chord triples, 2 positive support matches
+n=2: 16 pentagons, 189 chord triples, 11 positive support matches
+n=3: 15 pentagons, 686 chord triples, 5 positive support matches
+n=4: 64 pentagons, 1729 chord triples, 19 positive support matches
+n=5: 40 pentagons, 3456 chord triples, 8 positive support matches
+n=6: 294 pentagons, 6119 chord triples, 79 positive support matches
+n=7: 77 pentagons, 9826 chord triples, 11 positive support matches
+n=8: 256 pentagons, 14859 chord triples, 55 positive support matches
+n=9: 126 pentagons, 21296 chord triples, 14 positive support matches
+n=10: 400 pentagons, 29449 chord triples, 83 positive support matches
+n=11: 187 pentagons, 39366 chord triples, 17 positive support matches
+n=12: 1116 pentagons, 51389 chord triples, 143 positive support matches

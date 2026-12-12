@@ -18,6 +18,8 @@
 
 ## 主分支预发布 / Pre-review results
 
+- [OEIS A401089：正 $5n$ 边形弦段中的正五边形计数](oeis-a401089-pentagons-in-5n-gon/README.md)。证明全部四个同余分支，附 Lean 4、精确 Python 复现脚本与证书。**待独立审查**；未纳入 v1.3.0 或 Zenodo 归档。
+
 - [AWGN 正交多面体区间：前五条对角线](awgn-orthoplex-first-five-diagonals/README.md)。针对 [Zlatanov 的猜想 1](https://arxiv.org/abs/2608.25805v1)，证明了 $k\ge 3$、$n-k\in\{1,2,3,4,5\}$ 的高信噪比系数。附 Lean、复现脚本和校验证书。**待独立审查**；其余参数未声称解决，未纳入 v1.3.0 或 Zenodo 归档。
 - [AWGN 正交多面体区间：第六条对角线](awgn-orthoplex-sixth-diagonal/README.md)。对所有 $k\ge3$、$n=k+6$，证明有序球面指数能量的极限为 $4k(k-1)$，并用原论文式 (34) 转移到归一化最优 ML 误差。附 Lean、复现脚本和证书。**待独立审查**；未纳入 v1.3.0 或 Zenodo 归档，不声称解决 $n-k\ge7$。
 - [AWGN 正交多面体区间：第七条对角线](awgn-orthoplex-seventh-diagonal/README.md)。对所有 $k\ge3$、$n=k+7$，证明有序球面指数能量极限为 $4k(k-1)$，再用原论文式 (34) 转移到归一化最优 ML 误差。附 Lean、复现脚本和证书。**待独立审查**；未纳入 v1.3.0 或 Zenodo 归档，不声称解决 $n-k\ge8$。

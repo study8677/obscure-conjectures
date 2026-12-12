@@ -1,0 +1,1 @@
+56625 distinct tuple codes checked for 150 even-size parameters
