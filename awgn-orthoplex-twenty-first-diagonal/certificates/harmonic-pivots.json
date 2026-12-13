@@ -1,0 +1,7 @@
+{
+  "exact_centered_pivots": 6552,
+  "exact_mass_normalizations": 1440,
+  "negative_control": "step bound dropped",
+  "positive_perturbation_checks": 19656,
+  "scope": "finite rational rate-free identities only; no moving register or AWGN convergence verified"
+}

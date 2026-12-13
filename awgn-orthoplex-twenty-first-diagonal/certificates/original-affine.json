@@ -1,0 +1,9 @@
+{
+  "affine_positive_weight_fixtures": 133,
+  "guard_free_sign_checks": 133,
+  "initial_balanced_simplexes": 133,
+  "initial_owner_budget_checks": 399,
+  "orthogonal_exterior_checks": 133,
+  "range": "exact rational finite-time examples; no proof of limit or full stage construction",
+  "signed_axis_certificates": 266
+}

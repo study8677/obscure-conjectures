@@ -1,0 +1,7 @@
+{
+  "cap_cases": 240,
+  "half_error_cases": 180,
+  "negative_control": "recomputing the second deficit from the intermediate score fails simple addition",
+  "scope": "finite rational scalar comparison only, not geometric projection or convergence",
+  "shared_deficit_composition_cases": 2160
+}

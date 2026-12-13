@@ -1,0 +1,30 @@
+{
+  "sha256": "72acc102e6731fb26f7c5d3e7aa2139daec1b31bf11a82d013d0e075935b5f7c",
+  "parts": [
+    {
+      "name": "lean-sources.tar.gz.000",
+      "size": 131072,
+      "sha256": "d3fe54977f3aa529d2b99657e7c9e7da7c3f95e447ae20066cf562e8a70359e7"
+    },
+    {
+      "name": "lean-sources.tar.gz.001",
+      "size": 131072,
+      "sha256": "777dcdf0840fe9c9e185895e9fb9a65aaddbb1226761a77a7c5544508fedf197"
+    },
+    {
+      "name": "lean-sources.tar.gz.002",
+      "size": 131072,
+      "sha256": "2e464af1bd22609b9d8b1572454b8ff167a0ff84874c310e136c8d7ce7d0768b"
+    },
+    {
+      "name": "lean-sources.tar.gz.003",
+      "size": 131072,
+      "sha256": "08e728ff7d6a7e8094d55f541b16319e02157ded815f9e6743f7d29c0176ec83"
+    },
+    {
+      "name": "lean-sources.tar.gz.004",
+      "size": 93400,
+      "sha256": "5c3483c0a3c3d1ca6ac6e564b9ff72125cec6baaf8f44671b06a7dbb66eb4a2a"
+    }
+  ]
+}

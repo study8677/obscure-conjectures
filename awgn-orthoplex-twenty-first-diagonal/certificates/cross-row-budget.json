@@ -1,0 +1,12 @@
+{
+  "exact_cases": 3456,
+  "largest_to_smallest_length_ratio": "38685626227672531637108736",
+  "saturated_cases": 432,
+  "scope": "finite rational scalar inequalities only; no geometric deficits established",
+  "unit_saturation_violation_factors": {
+    "cross macro deficit bound removed": 2,
+    "harmonic mass bound removed": 2,
+    "individual deficit bound removed": 2,
+    "owner comparison removed": 4
+  }
+}

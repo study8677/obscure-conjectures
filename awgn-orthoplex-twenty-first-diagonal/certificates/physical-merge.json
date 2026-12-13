@@ -1,0 +1,10 @@
+{
+  "bounded_cube_normalizations": 460,
+  "exact_centered_normalizations": 217,
+  "exact_inherited_normalizations": 434,
+  "physical_merge_fixtures": 217,
+  "range": "exact rational finite time; points are fixture vectors, not unit-sphere assertions",
+  "retuned_row_checks": 1302,
+  "strict_threshold_witness_prefixes": 665,
+  "whole_child_row_checks": 1302
+}

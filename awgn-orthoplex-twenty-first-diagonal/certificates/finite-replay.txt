@@ -1,0 +1,2 @@
+PASS: 132 site-count profiles, two extremal codimension-ten profiles, deletion diagonals 4 through 20
+PASS: twenty-five finite D21 replay scripts; no geometric move existence or asymptotic theorem is checked.

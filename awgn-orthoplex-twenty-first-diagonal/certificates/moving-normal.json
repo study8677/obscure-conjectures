@@ -1,0 +1,10 @@
+{
+  "exact_norm_checks": 980,
+  "heavy_cross_cap_checks": 980,
+  "heterogeneous_axis_packings": 187,
+  "midpoint_bracket_checks": 6045,
+  "normal_chart_checks": 980,
+  "range": "finite exact rational examples; no assertion of limit or full stage progress",
+  "residual_scale_conversions": 980,
+  "strict_subsequence_width_checks": 465
+}
