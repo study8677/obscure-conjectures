@@ -1,0 +1,3404 @@
+{
+  "scope": "finite support and exact budget identities only",
+  "rows": [
+    {
+      "b": 2,
+      "left": 1,
+      "right": 1,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 4,
+      "budget_after": 3
+    },
+    {
+      "b": 2,
+      "left": 1,
+      "right": 1,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 4,
+      "budget_after": 3
+    },
+    {
+      "b": 2,
+      "left": 1,
+      "right": 1,
+      "raw": 0,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 4,
+      "budget_after": 3
+    },
+    {
+      "b": 2,
+      "left": 1,
+      "right": 1,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 4,
+      "budget_after": 2
+    },
+    {
+      "b": 3,
+      "left": 1,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "absorbs_one_history",
+      "budget_before": 3,
+      "budget_after": 3
+    },
+    {
+      "b": 3,
+      "left": 1,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "absorbs_one_history",
+      "budget_before": 3,
+      "budget_after": 3
+    },
+    {
+      "b": 3,
+      "left": 1,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 3,
+      "budget_after": 3
+    },
+    {
+      "b": 3,
+      "left": 1,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 3,
+      "budget_after": 2
+    },
+    {
+      "b": 3,
+      "left": 1,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 3,
+      "budget_after": 2
+    },
+    {
+      "b": 3,
+      "left": 1,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 3,
+      "budget_after": 2
+    },
+    {
+      "b": 3,
+      "left": 1,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 3,
+      "budget_after": 2
+    },
+    {
+      "b": 3,
+      "left": 1,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 3,
+      "budget_after": 2
+    },
+    {
+      "b": 3,
+      "left": 1,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 3,
+      "budget_after": 2
+    },
+    {
+      "b": 3,
+      "left": 1,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 3,
+      "budget_after": 1
+    },
+    {
+      "b": 3,
+      "left": 1,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 3,
+      "budget_after": 1
+    },
+    {
+      "b": 3,
+      "left": 1,
+      "right": 2,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 3,
+      "budget_after": 2
+    },
+    {
+      "b": 3,
+      "left": 1,
+      "right": 2,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 3,
+      "budget_after": 2
+    },
+    {
+      "b": 3,
+      "left": 1,
+      "right": 2,
+      "raw": 0,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 3,
+      "budget_after": 2
+    },
+    {
+      "b": 3,
+      "left": 1,
+      "right": 2,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 3,
+      "budget_after": 1
+    },
+    {
+      "b": 3,
+      "left": 2,
+      "right": 1,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 3,
+      "budget_after": 2
+    },
+    {
+      "b": 3,
+      "left": 2,
+      "right": 1,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 3,
+      "budget_after": 2
+    },
+    {
+      "b": 3,
+      "left": 2,
+      "right": 1,
+      "raw": 0,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 3,
+      "budget_after": 2
+    },
+    {
+      "b": 3,
+      "left": 2,
+      "right": 1,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 3,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 1,
+      "route": "absorbs_one_history",
+      "budget_before": 2,
+      "budget_after": 2
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 1,
+      "route": "absorbs_one_history",
+      "budget_before": 2,
+      "budget_after": 2
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 0,
+      "route": "absorbs_one_history",
+      "budget_before": 2,
+      "budget_after": 2
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 1,
+      "route": "absorbs_one_history",
+      "budget_before": 2,
+      "budget_after": 2
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 1,
+      "route": "absorbs_one_history",
+      "budget_before": 2,
+      "budget_after": 2
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 0,
+      "route": "absorbs_one_history",
+      "budget_before": 2,
+      "budget_after": 2
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 2
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 2
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 2
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 0
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 0
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 0
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 0
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 2,
+      "raw": 1,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "absorbs_one_history",
+      "budget_before": 2,
+      "budget_after": 2
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 2,
+      "raw": 1,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "absorbs_one_history",
+      "budget_before": 2,
+      "budget_after": 2
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 2,
+      "raw": 1,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 2
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 2,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 2,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 2,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 2,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 2,
+      "raw": 1,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 2,
+      "raw": 1,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 2,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 0
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 2,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 0
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 3,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 3,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 3,
+      "raw": 0,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 1,
+      "right": 3,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 0
+    },
+    {
+      "b": 4,
+      "left": 2,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "absorbs_one_history",
+      "budget_before": 2,
+      "budget_after": 2
+    },
+    {
+      "b": 4,
+      "left": 2,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "absorbs_one_history",
+      "budget_before": 2,
+      "budget_after": 2
+    },
+    {
+      "b": 4,
+      "left": 2,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 2
+    },
+    {
+      "b": 4,
+      "left": 2,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 2,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 2,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 2,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 2,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 2,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 2,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 0
+    },
+    {
+      "b": 4,
+      "left": 2,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 0
+    },
+    {
+      "b": 4,
+      "left": 2,
+      "right": 2,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 2,
+      "right": 2,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 2,
+      "right": 2,
+      "raw": 0,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 2,
+      "right": 2,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 0
+    },
+    {
+      "b": 4,
+      "left": 3,
+      "right": 1,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 3,
+      "right": 1,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 3,
+      "right": 1,
+      "raw": 0,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 1
+    },
+    {
+      "b": 4,
+      "left": 3,
+      "right": 1,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 2,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 2,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 2,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        2
+      ],
+      "remaining": 2,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 1,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        0,
+        2
+      ],
+      "remaining": 1,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        1,
+        2
+      ],
+      "remaining": 1,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        0,
+        1,
+        2
+      ],
+      "remaining": 0,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 2,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 2,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        2
+      ],
+      "remaining": 2,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 1,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        0,
+        2
+      ],
+      "remaining": 1,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        1,
+        2
+      ],
+      "remaining": 1,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        0,
+        1,
+        2
+      ],
+      "remaining": 0,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        2
+      ],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        0,
+        2
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        1,
+        2
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        0,
+        1,
+        2
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [],
+      "remaining": 3,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        2
+      ],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        0,
+        2
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        1,
+        2
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        0,
+        1,
+        2
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 3,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        2
+      ],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        0,
+        2
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        1,
+        2
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        0,
+        1,
+        2
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 3,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        2
+      ],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        0,
+        2
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        1,
+        2
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 1,
+      "raw": 3,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        0,
+        1,
+        2
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 2,
+      "raw": 2,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 1,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 2,
+      "raw": 2,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 1,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 2,
+      "raw": 2,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 0,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 2,
+      "raw": 2,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 1,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 2,
+      "raw": 2,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 1,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 2,
+      "raw": 2,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 0,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 2,
+      "raw": 2,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 2,
+      "raw": 2,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 2,
+      "raw": 2,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 2,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 2,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 2,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 2,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 2,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 2,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 2,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 2,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 2,
+      "raw": 2,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 2,
+      "raw": 2,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 2,
+      "raw": 2,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 2,
+      "raw": 2,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 3,
+      "raw": 1,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 3,
+      "raw": 1,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 3,
+      "raw": 1,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 3,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 3,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 3,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 3,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 3,
+      "raw": 1,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 3,
+      "raw": 1,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 4,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 4,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 1,
+      "right": 4,
+      "raw": 0,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 1,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 1,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 0,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 1,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 1,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 0,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 2,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        1
+      ],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 1,
+      "raw": 2,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 2,
+      "raw": 1,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 2,
+      "raw": 1,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 2,
+      "raw": 1,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 2,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 2,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 2,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 2,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 2,
+      "raw": 1,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 2,
+      "raw": 1,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 3,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 3,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 2,
+      "right": 3,
+      "raw": 0,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 3,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "left_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 3,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "right_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "absorbs_one_history",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 3,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 1
+    },
+    {
+      "b": 5,
+      "left": 3,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 3,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 3,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 3,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 3,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 1,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 3,
+      "right": 1,
+      "raw": 1,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [
+        0
+      ],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 3,
+      "right": 2,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 3,
+      "right": 2,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 3,
+      "right": 2,
+      "raw": 0,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 4,
+      "right": 1,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "right_history"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 4,
+      "right": 1,
+      "raw": 0,
+      "heads": [
+        "left_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    },
+    {
+      "b": 5,
+      "left": 4,
+      "right": 1,
+      "raw": 0,
+      "heads": [
+        "right_history",
+        "ordinary"
+      ],
+      "selected": [],
+      "remaining": 0,
+      "route": "retained_fusion",
+      "budget_before": 1,
+      "budget_after": 0
+    }
+  ],
+  "counts": {
+    "absorbs_one_history": 44,
+    "retained_fusion": 164
+  }
+}

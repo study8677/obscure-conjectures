@@ -1,0 +1,1 @@
+PASS: 16 geometries, 9160 direct unordered dot-product checks, 48 scale/configuration fixtures, and 27480 pair-scale incidences.

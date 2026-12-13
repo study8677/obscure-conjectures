@@ -1,0 +1,7 @@
+Lean 4.36.0 (611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9)
+Pinned closure: 6597 modules (1106 overlay modules).
+All project modules built under warnings-as-errors; reused baseline modules were SHA/fingerprint-checked from the earlier strict build.
+Global recursive audit: 92085 declarations in 6596 project modules.
+Permitted inherited axioms: propext, Classical.choice, Quot.sound.
+Audit root: AuditEighteenthPaper
+Source archive SHA-256: 79d679d0daa505ea97d0c541e8364ff71b9c2c3126bd495a48cbdad74754e84f

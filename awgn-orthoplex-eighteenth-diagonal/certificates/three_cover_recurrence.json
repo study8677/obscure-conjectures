@@ -1,0 +1,188 @@
+{
+  "scope": "finite support masks, normal budget conservation and descent",
+  "rows": [
+    {
+      "b": 2,
+      "first_raw": 1,
+      "remaining_raw": 1,
+      "normal_budget": 4,
+      "supports": {
+        "absorb_raw": 1,
+        "merge_three": 2,
+        "merge_history_and_bare": 4,
+        "disjoint_one_bare": 2,
+        "disjoint_two_bare": 2
+      }
+    },
+    {
+      "b": 2,
+      "first_raw": 2,
+      "remaining_raw": 0,
+      "normal_budget": 4,
+      "supports": {
+        "absorb_raw": 0,
+        "merge_three": 1,
+        "merge_history_and_bare": 2,
+        "disjoint_one_bare": 0,
+        "disjoint_two_bare": 1
+      }
+    },
+    {
+      "b": 3,
+      "first_raw": 1,
+      "remaining_raw": 2,
+      "normal_budget": 3,
+      "supports": {
+        "absorb_raw": 3,
+        "merge_three": 4,
+        "merge_history_and_bare": 8,
+        "disjoint_one_bare": 6,
+        "disjoint_two_bare": 4
+      }
+    },
+    {
+      "b": 3,
+      "first_raw": 2,
+      "remaining_raw": 1,
+      "normal_budget": 3,
+      "supports": {
+        "absorb_raw": 1,
+        "merge_three": 2,
+        "merge_history_and_bare": 4,
+        "disjoint_one_bare": 2,
+        "disjoint_two_bare": 2
+      }
+    },
+    {
+      "b": 3,
+      "first_raw": 3,
+      "remaining_raw": 0,
+      "normal_budget": 3,
+      "supports": {
+        "absorb_raw": 0,
+        "merge_three": 1,
+        "merge_history_and_bare": 2,
+        "disjoint_one_bare": 0,
+        "disjoint_two_bare": 1
+      }
+    },
+    {
+      "b": 4,
+      "first_raw": 1,
+      "remaining_raw": 3,
+      "normal_budget": 2,
+      "supports": {
+        "absorb_raw": 7,
+        "merge_three": 8,
+        "merge_history_and_bare": 16,
+        "disjoint_one_bare": 14,
+        "disjoint_two_bare": 8
+      }
+    },
+    {
+      "b": 4,
+      "first_raw": 2,
+      "remaining_raw": 2,
+      "normal_budget": 2,
+      "supports": {
+        "absorb_raw": 3,
+        "merge_three": 4,
+        "merge_history_and_bare": 8,
+        "disjoint_one_bare": 6,
+        "disjoint_two_bare": 4
+      }
+    },
+    {
+      "b": 4,
+      "first_raw": 3,
+      "remaining_raw": 1,
+      "normal_budget": 2,
+      "supports": {
+        "absorb_raw": 1,
+        "merge_three": 2,
+        "merge_history_and_bare": 4,
+        "disjoint_one_bare": 2,
+        "disjoint_two_bare": 2
+      }
+    },
+    {
+      "b": 4,
+      "first_raw": 4,
+      "remaining_raw": 0,
+      "normal_budget": 2,
+      "supports": {
+        "absorb_raw": 0,
+        "merge_three": 1,
+        "merge_history_and_bare": 2,
+        "disjoint_one_bare": 0,
+        "disjoint_two_bare": 1
+      }
+    },
+    {
+      "b": 5,
+      "first_raw": 1,
+      "remaining_raw": 4,
+      "normal_budget": 1,
+      "supports": {
+        "absorb_raw": 15,
+        "merge_three": 0,
+        "merge_history_and_bare": 32,
+        "disjoint_one_bare": 30,
+        "disjoint_two_bare": 16
+      }
+    },
+    {
+      "b": 5,
+      "first_raw": 2,
+      "remaining_raw": 3,
+      "normal_budget": 1,
+      "supports": {
+        "absorb_raw": 7,
+        "merge_three": 0,
+        "merge_history_and_bare": 16,
+        "disjoint_one_bare": 14,
+        "disjoint_two_bare": 8
+      }
+    },
+    {
+      "b": 5,
+      "first_raw": 3,
+      "remaining_raw": 2,
+      "normal_budget": 1,
+      "supports": {
+        "absorb_raw": 3,
+        "merge_three": 0,
+        "merge_history_and_bare": 8,
+        "disjoint_one_bare": 6,
+        "disjoint_two_bare": 4
+      }
+    },
+    {
+      "b": 5,
+      "first_raw": 4,
+      "remaining_raw": 1,
+      "normal_budget": 1,
+      "supports": {
+        "absorb_raw": 1,
+        "merge_three": 0,
+        "merge_history_and_bare": 4,
+        "disjoint_one_bare": 2,
+        "disjoint_two_bare": 2
+      }
+    },
+    {
+      "b": 5,
+      "first_raw": 5,
+      "remaining_raw": 0,
+      "normal_budget": 1,
+      "supports": {
+        "absorb_raw": 0,
+        "merge_three": 0,
+        "merge_history_and_bare": 2,
+        "disjoint_one_bare": 0,
+        "disjoint_two_bare": 1
+      }
+    }
+  ],
+  "checked_supports": 319
+}

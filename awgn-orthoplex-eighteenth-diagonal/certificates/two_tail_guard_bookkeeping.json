@@ -1,0 +1,29 @@
+{
+  "by_guard_count": {
+    "4": {
+      "all_raw_supports": 22,
+      "continuation_routes": 164,
+      "first_routes": 18,
+      "mixed_terminal_geometries": 64,
+      "retained_activates": 50,
+      "single_head_descents": 50
+    },
+    "5": {
+      "all_raw_supports": 105,
+      "continuation_routes": 570,
+      "first_routes": 34,
+      "mixed_terminal_geometries": 210,
+      "retained_activates": 180,
+      "single_head_descents": 180
+    },
+    "6": {
+      "all_raw_supports": 416,
+      "continuation_routes": 1868,
+      "first_routes": 66,
+      "mixed_terminal_geometries": 664,
+      "retained_activates": 602,
+      "single_head_descents": 602
+    }
+  },
+  "scope": "finite label partitions and budget identities only"
+}
