@@ -1,0 +1,434 @@
+{
+  "fixtures": [
+    {
+      "active_raw": [],
+      "balanced_axes_coeff": [
+        "1",
+        "1"
+      ],
+      "d": 1,
+      "orders": 6,
+      "rank": 2,
+      "scales": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "active_raw": [],
+      "balanced_axes_coeff": [
+        "2/3",
+        "2"
+      ],
+      "d": 1,
+      "orders": 6,
+      "rank": 2,
+      "scales": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "active_raw": [],
+      "balanced_axes_coeff": [
+        "3",
+        "3/2"
+      ],
+      "d": 1,
+      "orders": 6,
+      "rank": 2,
+      "scales": [
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "active_raw": [
+        3
+      ],
+      "balanced_axes_coeff": [
+        "1",
+        "1",
+        "1"
+      ],
+      "d": 1,
+      "orders": 24,
+      "rank": 3,
+      "scales": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "active_raw": [
+        3
+      ],
+      "balanced_axes_coeff": [
+        "1/2",
+        "1/3",
+        "1/4"
+      ],
+      "d": 1,
+      "orders": 24,
+      "rank": 3,
+      "scales": [
+        2,
+        3,
+        4,
+        1
+      ]
+    },
+    {
+      "active_raw": [
+        3
+      ],
+      "balanced_axes_coeff": [
+        "2/3",
+        "1/2",
+        "2"
+      ],
+      "d": 1,
+      "orders": 24,
+      "rank": 3,
+      "scales": [
+        3,
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "active_raw": [
+        3
+      ],
+      "balanced_axes_coeff": [
+        "3/4",
+        "3",
+        "3/2"
+      ],
+      "d": 1,
+      "orders": 24,
+      "rank": 3,
+      "scales": [
+        4,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "active_raw": [],
+      "balanced_axes_coeff": [
+        "1",
+        "1"
+      ],
+      "d": 2,
+      "orders": 6,
+      "rank": 2,
+      "scales": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "active_raw": [],
+      "balanced_axes_coeff": [
+        "2/3",
+        "2"
+      ],
+      "d": 2,
+      "orders": 6,
+      "rank": 2,
+      "scales": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "active_raw": [],
+      "balanced_axes_coeff": [
+        "3",
+        "3/2"
+      ],
+      "d": 2,
+      "orders": 6,
+      "rank": 2,
+      "scales": [
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "active_raw": [
+        3
+      ],
+      "balanced_axes_coeff": [
+        "1",
+        "1",
+        "1"
+      ],
+      "d": 2,
+      "orders": 24,
+      "rank": 3,
+      "scales": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "active_raw": [
+        3
+      ],
+      "balanced_axes_coeff": [
+        "1/2",
+        "1/3",
+        "1/4"
+      ],
+      "d": 2,
+      "orders": 24,
+      "rank": 3,
+      "scales": [
+        2,
+        3,
+        4,
+        1
+      ]
+    },
+    {
+      "active_raw": [
+        3
+      ],
+      "balanced_axes_coeff": [
+        "2/3",
+        "1/2",
+        "2"
+      ],
+      "d": 2,
+      "orders": 24,
+      "rank": 3,
+      "scales": [
+        3,
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "active_raw": [
+        3
+      ],
+      "balanced_axes_coeff": [
+        "3/4",
+        "3",
+        "3/2"
+      ],
+      "d": 2,
+      "orders": 24,
+      "rank": 3,
+      "scales": [
+        4,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "active_raw": [
+        4
+      ],
+      "balanced_axes_coeff": [
+        "1",
+        "1",
+        "1"
+      ],
+      "d": 2,
+      "orders": 24,
+      "rank": 3,
+      "scales": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "active_raw": [
+        4
+      ],
+      "balanced_axes_coeff": [
+        "1/2",
+        "1/3",
+        "1/4"
+      ],
+      "d": 2,
+      "orders": 24,
+      "rank": 3,
+      "scales": [
+        2,
+        3,
+        4,
+        1
+      ]
+    },
+    {
+      "active_raw": [
+        4
+      ],
+      "balanced_axes_coeff": [
+        "2/3",
+        "1/2",
+        "2"
+      ],
+      "d": 2,
+      "orders": 24,
+      "rank": 3,
+      "scales": [
+        3,
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "active_raw": [
+        4
+      ],
+      "balanced_axes_coeff": [
+        "3/4",
+        "3",
+        "3/2"
+      ],
+      "d": 2,
+      "orders": 24,
+      "rank": 3,
+      "scales": [
+        4,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "active_raw": [
+        3,
+        4
+      ],
+      "balanced_axes_coeff": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "d": 2,
+      "orders": 120,
+      "rank": 4,
+      "scales": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "active_raw": [
+        3,
+        4
+      ],
+      "balanced_axes_coeff": [
+        "5",
+        "5/2",
+        "5/3",
+        "5/4"
+      ],
+      "d": 2,
+      "orders": 120,
+      "rank": 4,
+      "scales": [
+        2,
+        3,
+        4,
+        5,
+        1
+      ]
+    },
+    {
+      "active_raw": [
+        3,
+        4
+      ],
+      "balanced_axes_coeff": [
+        "1/2",
+        "1/3",
+        "1/4",
+        "1/5"
+      ],
+      "d": 2,
+      "orders": 120,
+      "rank": 4,
+      "scales": [
+        3,
+        4,
+        5,
+        1,
+        2
+      ]
+    },
+    {
+      "active_raw": [
+        3,
+        4
+      ],
+      "balanced_axes_coeff": [
+        "2/3",
+        "1/2",
+        "2/5",
+        "2"
+      ],
+      "d": 2,
+      "orders": 120,
+      "rank": 4,
+      "scales": [
+        4,
+        5,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "active_raw": [
+        3,
+        4
+      ],
+      "balanced_axes_coeff": [
+        "3/4",
+        "3/5",
+        "3",
+        "3/2"
+      ],
+      "d": 2,
+      "orders": 120,
+      "rank": 4,
+      "scales": [
+        5,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "order_checks": 924,
+  "scope": "finite rational rank/label/normalization fixtures only"
+}

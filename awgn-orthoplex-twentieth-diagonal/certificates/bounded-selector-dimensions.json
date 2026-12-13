@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "negative_controls": 10,
+    "random_fixtures": 1760,
+    "structured_fixtures": 330
+  },
+  "dimensions": [
+    0,
+    10
+  ],
+  "n_minus_dimension": [
+    2,
+    3,
+    4,
+    8,
+    12
+  ],
+  "negative_control": "d+1_pairwise_negative_vectors_rule_out_d_minus_one_loss",
+  "random_integer_coordinates": [
+    -4,
+    4
+  ],
+  "scope": "Finite arithmetic only; vector labels may coincide."
+}

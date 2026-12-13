@@ -50,6 +50,8 @@ abstract: >-
   pending independent review and not included in version 1.3.0.
   The nineteenth diagonal n=k+19 is also Lean-verified for all k≥3,
   pending independent review and not included in version 1.3.0.
+  The twentieth diagonal n=k+20 is also Lean-verified for all k≥3,
+  pending independent review and not included in version 1.3.0.
 keywords:
   - formal-verification
   - lean4

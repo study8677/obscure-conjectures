@@ -1,0 +1,38 @@
+{
+  "harmonic_merged_cross_row_rates": 73440,
+  "mixed_historical_regular_plus_unused_caps": 576,
+  "nonacute_sampled_planar_direction_sets": {
+    "independent_pair": 256,
+    "opposite_pair": 16,
+    "pair_singleton": 32,
+    "perpendicular_pairs": 8,
+    "positive_triangle": 448,
+    "single": 32
+  },
+  "rank_profiles_by_codimension": {
+    "0": 1,
+    "1": 3,
+    "2": 7,
+    "3": 14,
+    "4": 26,
+    "5": 45,
+    "6": 75
+  },
+  "rank_routes": {
+    "independent": 28,
+    "mixed_unused_1": 11,
+    "mixed_unused_2": 4,
+    "mixed_unused_3": 1,
+    "one_singular": 56,
+    "pure_unused_0": 23,
+    "pure_unused_1": 13,
+    "pure_unused_2": 7,
+    "pure_unused_3": 3,
+    "pure_unused_4": 1,
+    "spanning_regular_1": 13,
+    "spanning_regular_2": 7,
+    "spanning_regular_3": 3,
+    "spanning_regular_4": 1
+  },
+  "scope": "Finite sampled direction checks, finite rational rate identities, and exact rank census; not a continuum or sphere-code proof."
+}

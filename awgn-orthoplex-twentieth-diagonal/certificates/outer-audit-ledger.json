@@ -1,0 +1,23 @@
+{
+  "branches": [
+    {
+      "file": "d20-outer-five-minimal.log",
+      "local_modules_in_transcript": 31,
+      "new_declarations_of_this_stratum": 246,
+      "new_modules_of_this_stratum": 29,
+      "root": "AWGNTwentiethOuterFiveCodimFiveClosed",
+      "root_declarations": 7,
+      "sha256": "0f5a64ce6698a6134c850d7e8ed1f2ae3d1b9e8443daf99bf816cf7bdac4333b"
+    },
+    {
+      "file": "d20-outer-six-minimal.log",
+      "local_modules_in_transcript": 324,
+      "new_declarations_of_this_stratum": 208,
+      "new_modules_of_this_stratum": 24,
+      "root": "AWGNTwentiethOuterSixLowerGivenRankSeven",
+      "root_declarations": 9,
+      "sha256": "469bdd45a902f5c09bf52c34cabe32cb96bc64cc13b8391a7f9fbbc6c7d0b0d1"
+    }
+  ],
+  "scope": "Pinned completed overlay transcripts only; not a fresh Lean build or an audit of the full D20 statement."
+}

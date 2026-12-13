@@ -1,0 +1,12 @@
+{
+  "states": 179,
+  "edges": 1777,
+  "fully_covered": {
+    "history=3,raw=0,probe=6": 6,
+    "history=3,raw=1,probe=5": 6,
+    "history=3,raw=2,probe=4": 6,
+    "history=3,raw=3,probe=3": 6,
+    "history=4,raw=0,probe=5": 1,
+    "history=4,raw=1,probe=4": 1
+  }
+}

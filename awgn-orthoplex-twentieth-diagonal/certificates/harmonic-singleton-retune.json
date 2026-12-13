@@ -1,0 +1,9 @@
+{
+  "counts": {
+    "exact_projection_cancellations": 50,
+    "paired_positive_weights": 25,
+    "retune_cases": 25
+  },
+  "negative_control": "same_ray_cancellation_demands_a_negative_weight",
+  "scope": "Finite rational three-coordinate retunings, not sphere-code sequences."
+}

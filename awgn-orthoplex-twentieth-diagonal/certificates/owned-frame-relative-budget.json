@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "matrices": 48,
+    "relative_budget_cases": 768,
+    "spanning_triple_balance_checks": 12
+  },
+  "finite_scales": [
+    3,
+    6,
+    12,
+    24
+  ],
+  "negative_control": "dropping_smallness_can_break_weighted_inverse_factor_two",
+  "profile_shapes": 4,
+  "scope": "Abstract rational Gram matrices and score vectors, not sphere-code realization."
+}

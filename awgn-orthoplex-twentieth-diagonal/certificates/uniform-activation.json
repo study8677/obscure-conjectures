@@ -1,0 +1,5 @@
+{
+  "guard_support_block_separations": 3132,
+  "joint_positive_convex_pivot_merges": 30,
+  "scope": "Finite rational support, pivot, and exact affine identities only; not a proof of asymptotic convergence."
+}

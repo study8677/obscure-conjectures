@@ -1,0 +1,54 @@
+{
+  "by_scale": [
+    {
+      "max_e": "178/455",
+      "max_scaled_inverse_change": "787264/723051",
+      "min_scaled_projection": "-178/455",
+      "t": 8
+    },
+    {
+      "max_e": "246/1285",
+      "max_scaled_inverse_change": "12602624/11559915",
+      "min_scaled_projection": "-246/1285",
+      "t": 16
+    },
+    {
+      "max_e": "941/9620",
+      "max_scaled_inverse_change": "7400661/6785920",
+      "min_scaled_projection": "-941/9620",
+      "t": 31
+    },
+    {
+      "max_e": "4054/86037",
+      "max_scaled_inverse_change": "3226783744/2958445035",
+      "min_scaled_projection": "-4054/86037",
+      "t": 64
+    },
+    {
+      "max_e": "3209/135492",
+      "max_scaled_inverse_change": "6254293943/5734052352",
+      "min_scaled_projection": "-3209/135492",
+      "t": 127
+    }
+  ],
+  "checked": 135,
+  "frame_count": 3,
+  "missing_upper_cap_negative_controls": [
+    {
+      "positive_scaled_cross": 8,
+      "scaled_projection": "-1",
+      "t": 8
+    },
+    {
+      "positive_scaled_cross": 31,
+      "scaled_projection": "-1",
+      "t": 31
+    },
+    {
+      "positive_scaled_cross": 127,
+      "scaled_projection": "-1",
+      "t": 127
+    }
+  ],
+  "scope": "135 finite rational Gram/normalization fixtures, not a general limiting argument"
+}

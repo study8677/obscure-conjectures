@@ -1,0 +1,51 @@
+{
+  "high_negative_control_habq": [
+    10,
+    4,
+    2,
+    4
+  ],
+  "high_profiles": 19,
+  "high_reason_hits": {
+    "high_five_tail": 3,
+    "high_six_tail": 4,
+    "pure_seven": 3,
+    "ten_five_compact": 2,
+    "ten_pure_five": 1,
+    "ten_pure_four": 1,
+    "ten_six_compact": 1,
+    "ten_three_cover_four_raw": 1,
+    "ten_three_cover_one_raw": 1,
+    "ten_three_cover_three_raw": 1
+  },
+  "high_survivors_habq": [
+    [
+      11,
+      4,
+      3,
+      4
+    ]
+  ],
+  "low_counts_by_height": [
+    [
+      7,
+      6
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      12
+    ]
+  ],
+  "low_explicit_exclusion_count": 22,
+  "low_negative_control_hqb": [
+    8,
+    3,
+    2
+  ],
+  "low_profiles": 27,
+  "scope": "conditional integer routing only; does not verify excluded geometries or the final witness"
+}

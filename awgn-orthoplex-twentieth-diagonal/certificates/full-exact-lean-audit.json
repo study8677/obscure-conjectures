@@ -1,0 +1,12 @@
+{
+  "fresh_strictly_compiled_modules": 2,
+  "lean_toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "project_modules_with_audited_declarations": 8459,
+  "recursively_audited_project_declarations": 120104,
+  "root": "AuditTwentiethPaper",
+  "scope": "Completed source-exact Lean audit transcript; this verifier does not run Lean.",
+  "source_exact_reused_outputs": 8458,
+  "source_manifest_sha256": "e039ea5fc2352c49681d4061f831c329c97c2a066b70787ad518dc1cb46b6a59",
+  "source_modules": 8460,
+  "transcript_sha256": "f0041c33e02b8c57a3cd9a67f1fdd98f123c1e28e3a5ce32cba5f4ab4a9cc282"
+}

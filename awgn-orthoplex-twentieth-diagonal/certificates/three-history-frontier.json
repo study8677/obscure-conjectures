@@ -1,0 +1,210 @@
+[
+  {
+    "covers": 0,
+    "raw": 3,
+    "rank": 1,
+    "selected": [
+      1,
+      0,
+      1
+    ],
+    "next": {
+      "histories": 3,
+      "covers": 0,
+      "raw": 2,
+      "dimension": 2
+    }
+  },
+  {
+    "covers": 0,
+    "raw": 3,
+    "rank": 2,
+    "selected": [
+      1,
+      0,
+      2
+    ],
+    "next": {
+      "histories": 3,
+      "covers": 0,
+      "raw": 1,
+      "dimension": 1
+    }
+  },
+  {
+    "covers": 0,
+    "raw": 3,
+    "rank": 3,
+    "selected": [
+      1,
+      0,
+      3
+    ],
+    "next": {
+      "histories": 3,
+      "covers": 0,
+      "raw": 0,
+      "dimension": 0
+    }
+  },
+  {
+    "covers": 1,
+    "raw": 2,
+    "rank": 1,
+    "selected": [
+      0,
+      1,
+      1
+    ],
+    "next": {
+      "histories": 4,
+      "covers": 0,
+      "raw": 1,
+      "dimension": 2
+    }
+  },
+  {
+    "covers": 1,
+    "raw": 2,
+    "rank": 1,
+    "selected": [
+      1,
+      0,
+      1
+    ],
+    "next": {
+      "histories": 3,
+      "covers": 1,
+      "raw": 1,
+      "dimension": 2
+    }
+  },
+  {
+    "covers": 1,
+    "raw": 2,
+    "rank": 1,
+    "selected": [
+      1,
+      1,
+      0
+    ],
+    "next": {
+      "histories": 3,
+      "covers": 0,
+      "raw": 2,
+      "dimension": 2
+    }
+  },
+  {
+    "covers": 1,
+    "raw": 2,
+    "rank": 1,
+    "selected": [
+      2,
+      0,
+      0
+    ],
+    "next": {
+      "histories": 2,
+      "covers": 1,
+      "raw": 2,
+      "dimension": 2
+    }
+  },
+  {
+    "covers": 1,
+    "raw": 2,
+    "rank": 2,
+    "selected": [
+      0,
+      1,
+      2
+    ],
+    "next": {
+      "histories": 4,
+      "covers": 0,
+      "raw": 0,
+      "dimension": 1
+    }
+  },
+  {
+    "covers": 1,
+    "raw": 2,
+    "rank": 2,
+    "selected": [
+      1,
+      0,
+      2
+    ],
+    "next": {
+      "histories": 3,
+      "covers": 1,
+      "raw": 0,
+      "dimension": 1
+    }
+  },
+  {
+    "covers": 1,
+    "raw": 2,
+    "rank": 2,
+    "selected": [
+      1,
+      1,
+      1
+    ],
+    "next": {
+      "histories": 3,
+      "covers": 0,
+      "raw": 1,
+      "dimension": 1
+    }
+  },
+  {
+    "covers": 1,
+    "raw": 2,
+    "rank": 2,
+    "selected": [
+      2,
+      0,
+      1
+    ],
+    "next": {
+      "histories": 2,
+      "covers": 1,
+      "raw": 1,
+      "dimension": 1
+    }
+  },
+  {
+    "covers": 1,
+    "raw": 2,
+    "rank": 3,
+    "selected": [
+      1,
+      1,
+      2
+    ],
+    "next": {
+      "histories": 3,
+      "covers": 0,
+      "raw": 0,
+      "dimension": 0
+    }
+  },
+  {
+    "covers": 1,
+    "raw": 2,
+    "rank": 3,
+    "selected": [
+      2,
+      0,
+      2
+    ],
+    "next": {
+      "histories": 2,
+      "covers": 1,
+      "raw": 0,
+      "dimension": 0
+    }
+  }
+]

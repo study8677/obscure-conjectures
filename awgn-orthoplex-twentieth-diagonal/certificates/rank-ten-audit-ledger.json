@@ -1,0 +1,48 @@
+{
+  "branches": [
+    {
+      "area": "two-tail mixed guards",
+      "file": "d20-two-tail-integrated-v1.log",
+      "root": "AWGNTwentiethRankTenAfterTwoTailMixed",
+      "root_local_declarations": 7,
+      "sha256": "8c1b5eeadc7b561f50363aa2e14c3aa8f2419d92b7bf0190883d636b5a9329ad"
+    },
+    {
+      "area": "four-tail six-budget",
+      "file": "restore-d20-six-v7.log",
+      "root": "AWGNTwentiethRankTenAfterFourTailAtSix",
+      "root_local_declarations": 4,
+      "sha256": "67c2a83e1e84bbd93f646daefc29886ccca54d56b624f66eab9c6db9587f4b5e"
+    },
+    {
+      "area": "four-tail seven-budget",
+      "file": "d20-direct-energy-AWGNTwentiethRankTenFourTailEnergyAtSeven.log",
+      "root": "AWGNTwentiethRankTenFourTailEnergyAtSeven",
+      "root_local_declarations": 9,
+      "sha256": "b9b986e7200edbbbbaf9a789fd3be24b59566f0a85a7511747a5e79cb4df70b4"
+    },
+    {
+      "area": "three-tail six-budget",
+      "file": "d20-direct-energy-AWGNTwentiethRankTenThreeTailEnergyAtSix-v4.log",
+      "root": "AWGNTwentiethRankTenThreeTailEnergyAtSix",
+      "root_local_declarations": 9,
+      "sha256": "3770d4f85fefba5c6b5b65e91349c76147c8817cd01547e1336c7a7a8e4ddd88"
+    },
+    {
+      "area": "three-tail seven-budget",
+      "file": "d20-direct-energy-AWGNTwentiethRankTenThreeTailEnergyAtSeven-v5.log",
+      "root": "AWGNTwentiethRankTenThreeTailEnergyAtSeven",
+      "root_local_declarations": 9,
+      "sha256": "255a0baf5092c9e3db62ec351f3930d448c4fed9dccd0473917ab5b8f1373766"
+    },
+    {
+      "area": "three-tail eight-budget",
+      "file": "d20-direct-energy-AWGNTwentiethRankTenThreeTailEnergyAtEight-v2.log",
+      "root": "AWGNTwentiethRankTenThreeTailEnergyAtEight",
+      "root_local_declarations": 9,
+      "sha256": "ede8225a872095ba8a3e32933b110b979193577c075c97579f2f0d8d37f5c456"
+    }
+  ],
+  "profile_census_sha256": "9d7849c007fba69a7358d858b22b3cc864e4832ee80374069362f8f27df68361",
+  "scope": "Transcript checks for the six last rank-ten branch milestones; not a cold build or a complete D20 certificate"
+}

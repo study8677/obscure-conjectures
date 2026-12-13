@@ -1,0 +1,9 @@
+{
+  "counts": {
+    "clipping": 648,
+    "frame_matrices": 96,
+    "joint_and_weighted_member_budgets": 288
+  },
+  "negative_control": "macro_orthogonality_does_not_control_finite_receiver",
+  "scope": "Rational algebra and abstract frames; no moving sphere-code claim."
+}

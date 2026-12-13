@@ -1,0 +1,10 @@
+{
+  "fresh_strict_modules": 209,
+  "log_sha256": "3c4b7c1d7975dd89d99c7e891a9fd1f40c58f3071e6b216e93fae9f2ffc7307b",
+  "reused_objects": 3717,
+  "root": "AWGNTwentiethOuterCompleteEnergy",
+  "root_local_declarations_audited": 44,
+  "scope": "source-exact fingerprint-accelerated Lean sub-build, not the cold full D20 build",
+  "source_exact": true,
+  "total_reachable_modules": 3926
+}

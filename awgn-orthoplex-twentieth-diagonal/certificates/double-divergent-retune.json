@@ -1,0 +1,8 @@
+{
+  "block_inverse_identities_and_supports": 48,
+  "boundary_two_stage_retunings": 48,
+  "four_source_full_regular_support_retunings": 45,
+  "polar_bilinear_cases": 100,
+  "scope": "Finite rational identities only; not mixed-inverse error bounds, an asymptotic proof, or a sphere-code verification.",
+  "two_positive_convex_retunings_to_perpendicular_planes": 20
+}

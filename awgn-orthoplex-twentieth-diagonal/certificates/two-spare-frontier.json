@@ -1,0 +1,182 @@
+[
+  {
+    "retained": [
+      0,
+      2
+    ],
+    "rank": 1,
+    "selected_HCR": [
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "retained": [
+      0,
+      2
+    ],
+    "rank": 1,
+    "selected_HCR": [
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "retained": [
+      0,
+      2
+    ],
+    "rank": 2,
+    "selected_HCR": [
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "retained": [
+      0,
+      2
+    ],
+    "rank": 2,
+    "selected_HCR": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "retained": [
+      0,
+      2
+    ],
+    "rank": 3,
+    "selected_HCR": [
+      2,
+      0,
+      2
+    ]
+  },
+  {
+    "retained": [
+      1,
+      1
+    ],
+    "rank": 1,
+    "selected_HCR": [
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "retained": [
+      1,
+      1
+    ],
+    "rank": 1,
+    "selected_HCR": [
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "retained": [
+      1,
+      1
+    ],
+    "rank": 1,
+    "selected_HCR": [
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "retained": [
+      1,
+      1
+    ],
+    "rank": 1,
+    "selected_HCR": [
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "retained": [
+      1,
+      1
+    ],
+    "rank": 2,
+    "selected_HCR": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "retained": [
+      1,
+      1
+    ],
+    "rank": 2,
+    "selected_HCR": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "retained": [
+      1,
+      1
+    ],
+    "rank": 2,
+    "selected_HCR": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "retained": [
+      1,
+      1
+    ],
+    "rank": 2,
+    "selected_HCR": [
+      3,
+      0,
+      0
+    ]
+  },
+  {
+    "retained": [
+      1,
+      1
+    ],
+    "rank": 3,
+    "selected_HCR": [
+      2,
+      1,
+      1
+    ]
+  },
+  {
+    "retained": [
+      1,
+      1
+    ],
+    "rank": 3,
+    "selected_HCR": [
+      3,
+      0,
+      1
+    ]
+  }
+]

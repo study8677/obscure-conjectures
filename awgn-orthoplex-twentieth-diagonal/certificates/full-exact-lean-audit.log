@@ -1,0 +1,8 @@
+AuditTwentiethPaper: 8460 total modules; 8458 archived or local reusable objects; 2 strict recompiles.
+Exact fingerprint on 8458 chosen archived objects before checking all transitive dependencies.
+Paper source manifest SHA256: e039ea5fc2352c49681d4061f831c329c97c2a066b70787ad518dc1cb46b6a59
+Compiler: Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+PASS AWGNGeneralTwentiethComplete audited 10 local declarations
+PASS AuditTwentiethPaper audited 120104 declarations in 8459 project modules
+Transitively exact loaded outputs: 8460; 2 new stamps; requested root exact: True.
+OVERLAY BUILD COMPLETE: AuditTwentiethPaper

@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "candidate_overdimension_sets": 63276,
+    "gram_matrices": 60,
+    "polar_pair_scores": 4452
+  },
+  "dimensions": [
+    1,
+    5
+  ],
+  "negative_control": "positive_normal_dot_can_make_polar_dot_negative",
+  "scope": "Exact rational Gram matrices and finite polar coordinates only."
+}

@@ -1,0 +1,9 @@
+{
+  "fresh_strict_modules": 57,
+  "log_sha256": "724e1f297765b1638b170d054cbc152a7f189459e3b45362b463cc994f61a18d",
+  "reused_objects": 3869,
+  "root": "AWGNTwentiethOuterCompleteEnergy",
+  "root_local_declarations_audited": 44,
+  "scope": "completed reconstructed Lean module root, conditional audit of this overlay only, not an empty-output D20 build",
+  "total_reachable_modules": 3926
+}

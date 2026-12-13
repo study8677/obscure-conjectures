@@ -1,0 +1,23 @@
+{
+  "cases_by_length": {
+    "3": 165,
+    "4": 495,
+    "5": 1287,
+    "6": 3003,
+    "7": 6435
+  },
+  "coordinate_box": [
+    -1,
+    1
+  ],
+  "negative_controls": [
+    "blindly_remove_first_two_vertices"
+  ],
+  "routes_including_recursive_calls": {
+    "base": 4057,
+    "half_plane": 7328,
+    "support_1": 1924,
+    "support_2": 6340,
+    "support_3": 6236
+  }
+}

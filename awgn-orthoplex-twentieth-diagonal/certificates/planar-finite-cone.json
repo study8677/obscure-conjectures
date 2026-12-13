@@ -1,0 +1,11 @@
+{
+  "admissible_normal_pairs": 256,
+  "finite_grid_bound": 4,
+  "negative_controls": [
+    "opposite_normals",
+    "positive_dot_normals"
+  ],
+  "normal_coordinate_bound": 3,
+  "polar_pair_checks_including_repetition": 32240,
+  "reconstruction_checks": 3648
+}

@@ -1,0 +1,4 @@
+AWGNTwentiethRankTenThreeTailEnergyAtSix: 2 reachable local modules
+PASS AWGNTwentiethRankTenThreeTailExactAtSix audited 4 local declarations
+PASS AWGNTwentiethRankTenThreeTailEnergyAtSix audited 9 local declarations
+OVERLAY BUILD COMPLETE: AWGNTwentiethRankTenThreeTailEnergyAtSix

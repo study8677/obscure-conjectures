@@ -1,0 +1,55 @@
+{
+  "base_profiles": 71,
+  "omitted_exclusion_negative_control": {
+    "a": 4,
+    "b": 3,
+    "q": 2,
+    "rule": "four_tail_budget5"
+  },
+  "rule_hits": {
+    "bare_two_covers": 3,
+    "eight_tail_pure": 7,
+    "five_tail_budget4plus": 13,
+    "four_tail_budget5": 3,
+    "four_tail_budget6": 3,
+    "four_tail_budget7": 2,
+    "four_tail_budget8": 1,
+    "height8_pure_four": 1,
+    "height8_pure_three": 1,
+    "height8_three_cover_guard": 1,
+    "height8_two_cover_two_guard": 1,
+    "height9_pure_four": 1,
+    "narrow_two_cover_one_guard": 1,
+    "seven_tail_small_raw": 11,
+    "six_tail_small_raw": 14,
+    "three_tail_two_covers": 3,
+    "two_tail_two_covers": 3
+  },
+  "scope": "finite implication conditional on 19 geometric exclusions, not a proof of the exclusions",
+  "survivors": [
+    {
+      "a": 3,
+      "b": 2,
+      "h": 8,
+      "q": 3
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "h": 9,
+      "q": 3
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "h": 10,
+      "q": 3
+    },
+    {
+      "a": 3,
+      "b": 5,
+      "h": 11,
+      "q": 3
+    }
+  ]
+}

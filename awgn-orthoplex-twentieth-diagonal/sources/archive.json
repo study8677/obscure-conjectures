@@ -1,0 +1,65 @@
+{
+  "parts": [
+    {
+      "name": "lean-sources.tar.gz.000",
+      "sha256": "5c49db3b3b43a06c594798c5228bb19621bceba5f5cf9a770a2e9510ffb43075",
+      "size": 750000
+    },
+    {
+      "name": "lean-sources.tar.gz.001",
+      "sha256": "5fdff989d3fe547641c341e6b78bedb129b2ea1d7778e3486a467983440e63d4",
+      "size": 750000
+    },
+    {
+      "name": "lean-sources.tar.gz.002",
+      "sha256": "34da3acbead74d2cc112082e1cdc8f2ee5b10698a2a1d856e1a08b9571f8307e",
+      "size": 750000
+    },
+    {
+      "name": "lean-sources.tar.gz.003",
+      "sha256": "7657b21f05794b0c7a378183c759a6e0e2ad7a726a4d38bbb897f659a5330bcb",
+      "size": 750000
+    },
+    {
+      "name": "lean-sources.tar.gz.004",
+      "sha256": "605b1f22a0c6420405614f9d07cf556cdc4db7a546ee956b5b7444825833bc99",
+      "size": 750000
+    },
+    {
+      "name": "lean-sources.tar.gz.005",
+      "sha256": "f6c698c512bcc4e0be90c8a581050280d9fc80140a31c5021ab3570130dc57d5",
+      "size": 750000
+    },
+    {
+      "name": "lean-sources.tar.gz.006",
+      "sha256": "6dc0ed1d29d77e23c4911f3bb77d69d9b51031d30d16dddb424af13d3dc0320a",
+      "size": 750000
+    },
+    {
+      "name": "lean-sources.tar.gz.007",
+      "sha256": "225bea5e01a2944175c5f48f246112e29c557e5483bcf570baedd6ffcfdb6e6e",
+      "size": 750000
+    },
+    {
+      "name": "lean-sources.tar.gz.008",
+      "sha256": "e8a83d4b540a7bb50c947710c5566bb263e550bc327edfaa42d79b97ac9f7673",
+      "size": 750000
+    },
+    {
+      "name": "lean-sources.tar.gz.009",
+      "sha256": "376d301539cb7daedcdd1cb45c5db6ec412139b13d33b399c38709a56500352b",
+      "size": 750000
+    },
+    {
+      "name": "lean-sources.tar.gz.010",
+      "sha256": "613a1ba046716247408a9ca2b31d8776b74ee316b080c215978aa3651e7fec60",
+      "size": 750000
+    },
+    {
+      "name": "lean-sources.tar.gz.011",
+      "sha256": "c80a317da5b258d5f4912322821539c8ddfa5a1e99ab9dcf944a3823c3929f57",
+      "size": 97785
+    }
+  ],
+  "sha256": "ad99f2e26a06d5e11efe0e036af1842871b492cfb2387dfdef068fa26d670eb1"
+}

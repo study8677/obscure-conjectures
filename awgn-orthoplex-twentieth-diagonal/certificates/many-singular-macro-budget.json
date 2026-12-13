@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "abstract_frames": 72,
+    "normalized_budget_cases": 1908,
+    "resolvent_identity_cases": 1908
+  },
+  "groups_cardinalities": [
+    [
+      2,
+      3,
+      2
+    ],
+    [
+      2,
+      2,
+      2,
+      1
+    ]
+  ],
+  "negative_control": "two_macros_can_share_the_third_component",
+  "scope": "Abstract rational frame coefficients and budgets only."
+}
