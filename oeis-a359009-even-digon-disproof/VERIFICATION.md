@@ -13,9 +13,9 @@ bash scripts/replay_finite.sh
 Set `LEAN_BIN` to the pinned executable if the default `lean` differs.
 The first command checks the archive parts and complete source digests,
 compares the two readable exemplars against the actual build inputs,
-and cold-compiles all 141 project modules (including the audit driver)
+and cold-compiles all 71 project modules (including the audit driver)
 with warnings treated as errors. The final audit traverses the actual
-Lean environment (3,731 declarations), including private names, rejecting project axioms
+Lean environment (1,980 declarations), including private names, rejecting project axioms
 and any recursive dependency outside `propext`, `Classical.choice`,
 and `Quot.sound`. The final theorem prints its axiom dependencies
 separately. See [cold-build log](certificates/LEAN_AUDIT.txt).

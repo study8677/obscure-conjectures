@@ -42,6 +42,6 @@ with tempfile.TemporaryDirectory() as tmp, cf.ThreadPoolExecutor(max_workers=8) 
                     raise RuntimeError("missing or different theorem axiom report")
                 print(expected, flush=True)
             if f=='AuditA359009Even':
-                assert 'A359009 even-disproof audit: 3731 declarations in 140 project modules' in s
+                assert 'A359009 even-disproof audit: 1980 declarations in 70 project modules' in s
                 print(s.strip(),flush=True)
     print(f'PASS: {len(done)} strict modules including audit root',flush=True)

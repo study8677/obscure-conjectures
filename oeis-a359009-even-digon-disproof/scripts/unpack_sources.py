@@ -29,7 +29,7 @@ with tempfile.TemporaryDirectory() as d, tarfile.open(fileobj=io.BytesIO(raw), m
                 and name not in seen and member.size <= 10_000_000, f"invalid member: {name}")
         seen.add(name)
         (dest / name).write_bytes(tar.extractfile(member).read())
-    require(len(seen) == 142 and "SHA256SUMS" in seen, "source inventory mismatch")
+    require(len(seen) == 72 and "SHA256SUMS" in seen, "source inventory mismatch")
     for name in ("N106Count212.lean", "AuditA359009Even.lean"):
         require((dest / name).read_bytes() == (root / "lean" / name).read_bytes(), f"bad exemplar: {name}")
     subprocess.run([sys.executable, str(root / "scripts/verify_lean.py"), d],

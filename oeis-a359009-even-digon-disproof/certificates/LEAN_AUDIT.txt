@@ -1,18 +1,9 @@
-Cold build and recursive audit
-
 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
 CLEAN START: empty object directory
-20/141 N106Chunk00
-40/141 N106Chunk03
-60/141 OrderedFieldRankSplit
-80/141 AWGNActualNormalBranch
-100/141 AWGNCentroidInputBound
-120/141 N106RotationIndex
-140/141 N106Count212
-141/141 AuditA359009Even
-A359009 even-disproof audit: 3731 declarations in 140 project modules
-PASS: 141 strict modules including audit root
-
-Standalone strict final-theorem report
-
+20/71 N106Chunk00
+40/71 N106StereographicBridge
+60/71 N106PathDigon
 'N106.at_least_212_distinct_bounded_digons_106' depends on axioms: [propext, Classical.choice, Quot.sound]
+71/71 AuditA359009Even
+A359009 even-disproof audit: 1980 declarations in 70 project modules
+PASS: 71 strict modules including audit root
