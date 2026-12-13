@@ -1,0 +1,2 @@
+PASS: 212 distinct ordered support pairs in the two rotation orbits.
+PASS: both 106-gon caps independently replayed; 5,563 competing chord labels cleared per cap.
