@@ -1,0 +1,1 @@
+PASS: 108 geometries, 49902 direct unordered inner products, 324 exact scale fixtures, 149706 pair-scale incidences.

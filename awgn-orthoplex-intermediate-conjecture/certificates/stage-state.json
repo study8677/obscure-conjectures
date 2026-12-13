@@ -1,0 +1,7 @@
+{
+  "actual_cross_deficit_fixtures": 138,
+  "coarsened_history_checks": 2133,
+  "complement_families": 486,
+  "exact_orthogonal_pair_checks": 5940,
+  "range": "exact rational finite-time fixtures; do not check spherical limit or stage progress"
+}

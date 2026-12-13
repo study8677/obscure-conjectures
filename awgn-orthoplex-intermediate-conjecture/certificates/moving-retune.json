@@ -1,0 +1,8 @@
+{
+  "ambient_basis_fixtures": 624,
+  "centered_pivot_identities": 2464,
+  "masked_child_pivots": 588,
+  "range": "sampled rational times only; no geometric frame instantiation or limits verified",
+  "retune_fixtures": 184,
+  "unequal_rate_harmonic_fixtures": 616
+}

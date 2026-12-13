@@ -1,0 +1,9 @@
+{
+  "absorption_kernel_fixtures": 114,
+  "absorption_slice_fixtures": 114,
+  "preserved_histories": 855,
+  "promotion_fixtures": 114,
+  "range": "exact finite stage fragments; no spherical state progress theorem asserted",
+  "retained_physical_pivot_encodings": 855,
+  "unchanged_owner_rows": 1806
+}

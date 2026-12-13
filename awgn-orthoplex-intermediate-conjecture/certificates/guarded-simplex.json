@@ -1,0 +1,10 @@
+{
+  "disjoint_pair_fixtures": 360,
+  "dropped_column_rank_checks": 1980,
+  "empty_or_single_guard_edge_families": 2,
+  "excluded_coefficient_checks": 5040,
+  "exterior_guard_checks": 5040,
+  "finite_mask_selections": 1023,
+  "guarded_kernel_fixtures": 360,
+  "range": "exact rational block fixtures; not spherical or limit verification"
+}

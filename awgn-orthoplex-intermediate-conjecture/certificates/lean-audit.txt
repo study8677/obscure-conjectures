@@ -1,0 +1,13 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+CLEAN START: empty Lean object directory
+compiled 50 / 496 modules
+compiled 100 / 496 modules
+compiled 150 / 496 modules
+compiled 200 / 496 modules
+compiled 250 / 496 modules
+compiled 300 / 496 modules
+compiled 350 / 496 modules
+compiled 400 / 496 modules
+compiled 450 / 496 modules
+Full intermediate paper closure audit: 10353 declarations in 495 project modules
+PASS: 496 strict modules including AuditIntermediatePaper

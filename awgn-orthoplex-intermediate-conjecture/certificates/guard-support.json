@@ -1,0 +1,12 @@
+{
+  "finite_weighted_lists": 22621,
+  "mixed_nonacute_cases": 15,
+  "negative_controls": [
+    "zero weight can hide a negative score",
+    "positive dot can cancel negative dot"
+  ],
+  "orthogonal_free_cases": 1,
+  "polar_premise_cases": 121,
+  "sampled_block_gram_support_cases": 297,
+  "scope": "rational finite tests only; geometric move existence and AWGN limit not checked"
+}

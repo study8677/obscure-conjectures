@@ -1,0 +1,7 @@
+{
+  "block_axis_cross_checks": 2088,
+  "nested_exact_residuals": 348,
+  "owned_gram_systems": 348,
+  "range": "exact finite rational fixtures; no convergence or spherical induction checked",
+  "two_projection_scores": 174
+}

@@ -1,0 +1,6 @@
+{
+  "bounded_relative_error_tail_samples": 648,
+  "negative_control": "vanishing relative coefficient with an unbounded-below local score can leave constant error",
+  "scope": "finite samples of explicit rational tails only; not a proof for arbitrary sequences",
+  "squared_row_envelope_samples": 144
+}

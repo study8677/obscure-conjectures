@@ -1,0 +1,53 @@
+{
+  "cases": [
+    {
+      "case": "regular_singleton",
+      "codimension": 10,
+      "k": 3,
+      "rank": 14,
+      "unordered_dot_checks": 351,
+      "vectors": 27
+    },
+    {
+      "case": "singular_triple",
+      "codimension": 10,
+      "k": 3,
+      "rank": 14,
+      "unordered_dot_checks": 351,
+      "vectors": 27
+    },
+    {
+      "case": "regular_singleton",
+      "codimension": 10,
+      "k": 4,
+      "rank": 15,
+      "unordered_dot_checks": 406,
+      "vectors": 29
+    },
+    {
+      "case": "singular_triple",
+      "codimension": 10,
+      "k": 4,
+      "rank": 15,
+      "unordered_dot_checks": 406,
+      "vectors": 29
+    },
+    {
+      "case": "regular_singleton",
+      "codimension": 10,
+      "k": 11,
+      "rank": 22,
+      "unordered_dot_checks": 903,
+      "vectors": 43
+    },
+    {
+      "case": "singular_triple",
+      "codimension": 10,
+      "k": 11,
+      "rank": 22,
+      "unordered_dot_checks": 903,
+      "vectors": 43
+    }
+  ],
+  "scope": "exact finite static configurations only; no high-SNR perturbation or limit"
+}

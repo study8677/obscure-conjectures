@@ -1,0 +1,13 @@
+{
+  "exact_local_projection_cases": 140,
+  "exact_signed_matrix_cases": 135,
+  "negative_controls": [
+    "nonzero affine masses",
+    "duplicate owner budget counted once",
+    "normalized row smallness omitted"
+  ],
+  "normalized_system_cases": 180,
+  "pythagorean_checks": 420,
+  "relative_centroid_and_axis_cases": 216,
+  "scope": "synthetic rational finite configurations; no unit-sphere realizability or limiting statement"
+}

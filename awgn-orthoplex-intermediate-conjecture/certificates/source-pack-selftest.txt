@@ -1,0 +1,3 @@
+PASS: rejected damaged-chunk
+PASS: rejected wrong-archive-digest
+PASS: rejected wrong-source-digest
