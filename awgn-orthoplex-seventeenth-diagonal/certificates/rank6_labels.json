@@ -1,0 +1,177 @@
+{
+  "scope": "finite rank-six integer checklist given geometric cuts; no geometric proof",
+  "covered": [
+    {
+      "h": 7,
+      "cover_count": 2,
+      "raw_count": 0,
+      "covering_integer_cuts": [
+        "raw-free-line",
+        "small-two-cover-zero-raw"
+      ]
+    },
+    {
+      "h": 7,
+      "cover_count": 2,
+      "raw_count": 1,
+      "covering_integer_cuts": [
+        "small-two-cover-one-raw"
+      ]
+    },
+    {
+      "h": 7,
+      "cover_count": 2,
+      "raw_count": 2,
+      "covering_integer_cuts": [
+        "height-seven-two-cover-two-raw"
+      ]
+    },
+    {
+      "h": 7,
+      "cover_count": 2,
+      "raw_count": 3,
+      "covering_integer_cuts": [
+        "height-seven-two-cover-three-raw"
+      ]
+    },
+    {
+      "h": 7,
+      "cover_count": 3,
+      "raw_count": 0,
+      "covering_integer_cuts": [
+        "height-seven-three-cover-zero-raw"
+      ]
+    },
+    {
+      "h": 7,
+      "cover_count": 3,
+      "raw_count": 1,
+      "covering_integer_cuts": [
+        "height-seven-three-cover-one-raw"
+      ]
+    },
+    {
+      "h": 8,
+      "cover_count": 2,
+      "raw_count": 0,
+      "covering_integer_cuts": [
+        "height-eight-two-cover"
+      ]
+    },
+    {
+      "h": 8,
+      "cover_count": 2,
+      "raw_count": 1,
+      "covering_integer_cuts": [
+        "one-raw-full-height",
+        "height-eight-two-cover"
+      ]
+    },
+    {
+      "h": 8,
+      "cover_count": 2,
+      "raw_count": 2,
+      "covering_integer_cuts": [
+        "full-height-two-raw",
+        "height-eight-two-cover"
+      ]
+    },
+    {
+      "h": 8,
+      "cover_count": 2,
+      "raw_count": 3,
+      "covering_integer_cuts": [
+        "height-eight-two-cover"
+      ]
+    },
+    {
+      "h": 8,
+      "cover_count": 2,
+      "raw_count": 4,
+      "covering_integer_cuts": [
+        "height-eight-two-cover"
+      ]
+    },
+    {
+      "h": 8,
+      "cover_count": 3,
+      "raw_count": 0,
+      "covering_integer_cuts": [
+        "raw-free-line"
+      ]
+    },
+    {
+      "h": 8,
+      "cover_count": 3,
+      "raw_count": 1,
+      "covering_integer_cuts": [
+        "height-eight-three-cover-one-raw"
+      ]
+    },
+    {
+      "h": 8,
+      "cover_count": 3,
+      "raw_count": 2,
+      "covering_integer_cuts": [
+        "height-eight-three-cover-two-raw"
+      ]
+    },
+    {
+      "h": 8,
+      "cover_count": 4,
+      "raw_count": 0,
+      "covering_integer_cuts": [
+        "height-eight-four-cover-zero-raw"
+      ]
+    },
+    {
+      "h": 9,
+      "cover_count": 3,
+      "raw_count": 0,
+      "covering_integer_cuts": [
+        "height-nine-no-raw"
+      ]
+    },
+    {
+      "h": 9,
+      "cover_count": 3,
+      "raw_count": 1,
+      "covering_integer_cuts": [
+        "one-raw-full-height"
+      ]
+    },
+    {
+      "h": 9,
+      "cover_count": 3,
+      "raw_count": 2,
+      "covering_integer_cuts": [
+        "full-height-two-raw"
+      ]
+    },
+    {
+      "h": 9,
+      "cover_count": 3,
+      "raw_count": 3,
+      "covering_integer_cuts": [
+        "height-nine-three-cover-three-raw"
+      ]
+    },
+    {
+      "h": 9,
+      "cover_count": 4,
+      "raw_count": 0,
+      "covering_integer_cuts": [
+        "height-nine-no-raw",
+        "raw-free-line"
+      ]
+    },
+    {
+      "h": 9,
+      "cover_count": 4,
+      "raw_count": 1,
+      "covering_integer_cuts": [
+        "height-nine-four-cover-one-raw"
+      ]
+    }
+  ]
+}

@@ -40,6 +40,7 @@
 - [AWGN 正交多面体区间：第十三条对角线](awgn-orthoplex-thirteenth-diagonal/README.md)。对所有 $k\ge3$、$n=k+13$，证明有序球面指数能量极限为 $4k(k-1)$，再用原论文式 (34) 转移到归一化最优 ML 误差。附 Lean、复现脚本和证书。**待独立审查**；未纳入 v1.3.0 或 Zenodo 归档。
 - [AWGN 正交多面体区间：第十四条对角线](awgn-orthoplex-fourteenth-diagonal/README.md)。对所有 $k\ge3$、$n=k+14$，证明有序球面指数能量极限为 $4k(k-1)$，再用原论文式 (34) 转移到归一化最优 ML 误差。附 Lean、复现脚本和证书。**待独立审查**；未纳入 v1.3.0 或 Zenodo 归档。
 - [AWGN 正交多面体区间：第十六条对角线](awgn-orthoplex-sixteenth-diagonal/README.md)。对所有 $k\ge3$、$n=k+16$，证明有序球面指数能量极限为 $4k(k-1)$；利用原论文式 (34) 转移到归一化最优 ML 误差。附 Lean、独立脚本和证书。**待独立审查**；未纳入 Release 或 Zenodo 归档。
+- [AWGN 正交多面体区间：第十七条对角线](awgn-orthoplex-seventeenth-diagonal/README.md)。对所有 $k\ge3$、$n=k+17$，证明有序球面指数能量极限为 $4k(k-1)$，用原论文式 (34) 转移到归一化最优 ML 误差。附 Lean、复现脚本和证书。**待独立审查**；未纳入 Release 或 Zenodo 归档。
 - [AWGN 正交多面体区间：第十五条对角线](awgn-orthoplex-fifteenth-diagonal/README.md)。对所有 $k\ge3$、$n=k+15$，证明有序球面指数能量极限为 $4k(k-1)$，再用原论文式 (34) 转移到归一化最优 ML 误差。附 Lean、复现脚本和证书。**待独立审查**；未纳入 v1.3.0 或 Zenodo 归档。
 
 - [OEIS A280940 = A384225：因子和对称图的子部件与 2-稠密因子块](oeis-a280940-sigma-subparts/README.md)。证明全部正整数的逐行等式，附端到端 Lean 证明、独立复现脚本及证书。**待独立审查**；未纳入 v1.3.0 或 Zenodo 归档。
