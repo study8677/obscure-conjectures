@@ -79,6 +79,7 @@ git worktree remove --force /tmp/obscure-v130
 - [AWGN 正交多面体区间：第二十条对角线](awgn-orthoplex-twentieth-diagonal/README.md)。对所有 $k\ge3$、$n=k+20$，证明有序球面指数能量极限为 $4k(k-1)$，再用原论文式 (34) 转移到归一化最优 ML 误差。附 Lean、复现脚本和证书。**待独立审查**；未纳入 Release 或 Zenodo 归档。
 - [AWGN 正交多面体区间：第二十一条对角线](awgn-orthoplex-twenty-first-diagonal/README.md)。对所有 $k\ge3$、$n=k+21$，证明有序球面指数能量极限为 $4k(k-1)$，再用原论文式 (34) 转移到归一化最优 ML 误差。附 Lean、复现脚本和证书。**待独立审查**；未纳入 Release 或 Zenodo 归档。
 - [AWGN 正交多面体区间：猜想 1 的完整参数范围](awgn-orthoplex-intermediate-conjecture/README.md)。对每个固定 $n\ge4$ 及全部 $3\le k\le n-1$，证明有序球面指数能量最小值的极限为 $4k(k-1)$；以论文已证明的式 (34) 转移到归一化最优 ML 误差。附 Lean、复现脚本和证书。**待独立审查**；未纳入 Release 或 Zenodo 归档。
+- [AWGN 正交多面体区间：有限信噪比的定量上界](awgn-orthoplex-dyadic-rate/README.md)。用二进尺度给出最优软能量从上方逼近 $4k(k-1)$ 的显式界 $O((\log s)^2/s)$，其中 $s=n\gamma/4$；不主张匹配的下界速率。附 101 个 Lean 模块的严格编译、公理审计和有理数复现。**待独立审查**；未纳入 Release 或 Zenodo。
 - [AWGN 正交多面体区间：第十五条对角线](awgn-orthoplex-fifteenth-diagonal/README.md)。对所有 $k\ge3$、$n=k+15$，证明有序球面指数能量极限为 $4k(k-1)$，再用原论文式 (34) 转移到归一化最优 ML 误差。附 Lean、复现脚本和证书。**待独立审查**；未纳入 v1.3.0 或 Zenodo 归档。
 
 - [OEIS A280940 = A384225：因子和对称图的子部件与 2-稠密因子块](oeis-a280940-sigma-subparts/README.md)。证明全部正整数的逐行等式，附端到端 Lean 证明、独立复现脚本及证书。**待独立审查**；未纳入 v1.3.0 或 Zenodo 归档。
