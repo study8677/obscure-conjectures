@@ -1,0 +1,10 @@
+import FastTree227
+import FastBoolChunks
+namespace A359009.FastLower227_24_95
+open Lean.Grind Std Vertices227 FastTree227
+set_option maxRecDepth 65536
+set_option maxHeartbeats 0
+noncomputable def dataRows : FastReducedBool.Rows := [[(157,0)],[(156,0)],[(155,0)],[(154,0)],[(153,0)],[(152,0)],[(151,0)],[(150,0)],[(149,0)],[(148,0)],[(147,0)],[(146,0)],[(145,0)],[(144,0)],[(143,0)],[(142,0)],[(141,0)],[(140,0)],[(139,0)]]
+theorem count : dataRows.length=19 := rfl
+theorem valid : FastBoolChunks.checkPrefix s 227 data special 24 95 dataRows=true := by decide +kernel
+end A359009.FastLower227_24_95

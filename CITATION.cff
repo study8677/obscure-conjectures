@@ -39,6 +39,10 @@ abstract: >-
   Conjecture 22(2)), pending independent review.
   Main also contains an end-to-end Lean proof of the even-order closed form
   for OEIS A238822, pending independent review.
+  Main also includes a proof that OEIS A359009 has no digons at odd orders
+  3 through 233 and exactly 470 at order 235, all bounded.
+  The result is verified and unreleased; independent review is pending.
+  This is not part of version 1.3.0.
 keywords:
   - formal-verification
   - lean4

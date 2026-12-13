@@ -1,0 +1,22 @@
+import FastTree85
+
+namespace A359009.FastProof85_39
+open Lean.Grind Std A401089 ComplexPair OrderedRing
+open FixedIntervalRecovery FixedPairReplay CanonicalRowReplay CanonicalRunReplay
+open Vertices85 FastTree85
+set_option maxRecDepth 65536
+set_option maxHeartbeats 0
+
+def rows : List FastReduced.Rows := [[[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[(80,164),(81,165),(82,166),(83,167),(84,125),(85,125)],[(81,165),(82,166),(83,167),(84,168)],[(82,166),(83,167)],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[]]]
+theorem checked : FastReduced.checkBlocks s 85 data special 39 rows=true := by decide +kernel
+
+variable {R : Type} [Field R] [LE R] [LT R] [LawfulOrderLT R] [IsLinearOrder R] [OrderedRing R]
+theorem certified (P : Nat→ComplexPair R) (M : ∀ i<85,Covers s (boxAt boxes i) (P i))
+    (a b c : Nat) (L : 39≤a) (B : a≤39) (ab : a<b) (bc : b<c) (cn : c<85)
+    (lc : firstLabel a b≤c) (uc : c<pastLabel 85 a b) :
+    special a b c=true∨CutOrSingle 85 P a b c := by
+  have T : rows.length=1 := rfl
+  exact FastReduced.blocks_sound (by decide) 85 data P (tree_support P M) data_size data_wf special rows 39 checked
+    a b c L (Nat.lt_of_le_of_lt B (by rw [T]; decide)) ab bc cn lc uc
+
+end A359009.FastProof85_39
