@@ -14,6 +14,39 @@
 3. **机器形式化与独立计算验证**：在纯 **Lean 4**（零 `sorry`、零 `native_decide`、仅标准公理）中形式化核心定理，并配套 Python / C++ 独立复现脚本。
 4. **Codex CLI 独立对抗审阅**：正式归档成果经过 Codex CLI 严格对抗审查并获得 `VERDICT: APPROVED`（完整审阅记录留存于各子目录 `codex_review.md`）。
 
+> **全量结构化索引与审阅/采纳核查**：请参阅 [`CONJECTURE_INDEX.md`](CONJECTURE_INDEX.md)（严格区分 `v1.3.0` 已归档 16 项与主分支 `Post-v1.3.0` 预发布 23 项——含第 17 条 AWGN 对角线，逐项列出命题范围、结论、Lean 入口、复现命令、Codex/独立审阅状态与外部采纳状态）。
+> **公开采纳与引用实况（2026-12-13 核查）**：[OEIS A393794](https://oeis.org/A393794)（rev. 34）已由原作者 Remco Havenaar 于 2026-11-29 正式更正条目并署名引用本仓库反例 `108910890` 与 Zenodo DOI；其余 11 条相关 OEIS 条目当前尚未引用本仓库。`10.5281/zenodo.24647793` 与 `10.5281/zenodo.24647794` 在 DataCite/OpenAlex 可检索（`citationCount: 0`）。Lean 机器验证与 Codex 对抗审查均**不等同于**期刊同行评审。
+
+---
+
+## 根目录归档校验与快速复现 / Root Release Verification & Reproduction
+
+使用 [`tools/verify_release.py`](tools/verify_release.py) 与不可变清单 [`tools/v1.3.0.json`](tools/v1.3.0.json)（锁定 `v1.3.0` 提交 `82d5c527d0175dc42acdf87b186da31673071e95`，共 16 个目录、136 个文件 SHA-256）在根目录一键复核归档完整性并重编全量 Lean 4 证明：
+
+```bash
+# 1. 校验 v1.3.0 全部 136 个文件 SHA-256，并列出 v1.3.0 (16) 与主分支未归档目录 (23)
+python3 tools/verify_release.py --list
+
+# 2. 在干净临时目录中从源码重编全部 16 个 v1.3.0 归档 Lean 4.36.0 包
+LEAN_NUM_THREADS=2 python3 tools/verify_release.py --lean all
+
+# 3. 负例与完整性回归测试（篡改哈希、缺失/撤回 Codex VERDICT、路径越界、空 Lean 目录、含 sorry 文件等）
+python3 -m unittest tools/test_verify_release.py -v
+
+# 4. 可选：在独立 git worktree 中直接针对固定 tag/commit 验证 v1.3.0（确保不受主分支后续提交影响）
+git worktree add --detach /tmp/obscure-v130 82d5c527d0175dc42acdf87b186da31673071e95
+cp -r tools /tmp/obscure-v130/tools && (cd /tmp/obscure-v130 && LEAN_NUM_THREADS=2 python3 tools/verify_release.py --lean all)
+git worktree remove --force /tmp/obscure-v130
+```
+
+最新预发布第 17 条 AWGN 正交多面体对角线（`awgn-orthoplex-seventeenth-diagonal`，未纳入 `v1.3.0`）的独立校验命令：
+
+```bash
+(cd awgn-orthoplex-seventeenth-diagonal && bash scripts/verify_fixtures.sh && JOBS=2 python3 scripts/verify_lean.py)
+```
+
+其余全部 23 项主分支预发布成果的 Lean 入口与复现命令见 [`CONJECTURE_INDEX.md`](CONJECTURE_INDEX.md#2-post-v130-pre-release-main-branch-packages-23-items-including-17th-awgn-diagonal)。
+
 ---
 
 ## 主分支预发布 / Pre-review results
