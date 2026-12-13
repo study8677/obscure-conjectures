@@ -1,0 +1,33 @@
+{
+  "by_guard_count": {
+    "2": {
+      "abstract_next_supports": 76,
+      "excluded_saturation": 0,
+      "one_initial": 9,
+      "three_initial": 4,
+      "two_initial": 12
+    },
+    "3": {
+      "abstract_next_supports": 231,
+      "excluded_saturation": 0,
+      "one_initial": 21,
+      "three_initial": 8,
+      "two_initial": 24
+    },
+    "4": {
+      "abstract_next_supports": 614,
+      "excluded_saturation": 0,
+      "one_initial": 45,
+      "three_initial": 16,
+      "two_initial": 48
+    },
+    "5": {
+      "abstract_next_supports": 783,
+      "excluded_saturation": 32,
+      "one_initial": 93,
+      "three_initial": 0,
+      "two_initial": 96
+    }
+  },
+  "scope": "finite rank and descent identities only"
+}
