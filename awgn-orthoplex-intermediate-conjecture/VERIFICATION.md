@@ -63,4 +63,13 @@ It does not compile Lean or check the theorem.
 
 ## Recorded source build and audit
 
-The [recorded build](certificates/lean-audit.txt) starts in an empty Lean object directory and reports the audit of 10,353 declarations in 495 declaring modules, plus its audit root. Continuation segments, if recorded, use only the same build’s hash-checked objects for this exact source manifest and toolchain. The standard reproduction command always uses an empty output directory. Verify recorded certificate bytes from this directory with `sha256sum -c certificates/SHA256SUMS`.
+The [recorded build](certificates/lean-audit.txt) starts in an empty Lean object directory and reports the audit of 9,157 declarations in 416 declaring modules, plus its audit root. Continuation segments, if recorded, use only the same build’s hash-checked objects for this exact source manifest and toolchain. The standard reproduction command always uses an empty output directory. Verify recorded certificate bytes from this directory with `sha256sum -c certificates/SHA256SUMS`.
+
+The current proof archive uses 417 rather than 496 modules.
+Two files change imports only: the convex-hull minimum uses its direct
+scalar-trichotomy dependency, and sparse support imports its indexed
+centroid-profile helper directly. The Lean statement and proof bodies,
+the 11 visible exemplars, and the finite replays are unchanged. The
+previous recorded build is preserved at
+[the proof commit](https://github.com/study8677/obscure-conjectures/blob/9dbf51779078c70137f0ac60740ca216d994a1c0/awgn-orthoplex-intermediate-conjecture/certificates/lean-audit.txt).
+Independent review is still pending.

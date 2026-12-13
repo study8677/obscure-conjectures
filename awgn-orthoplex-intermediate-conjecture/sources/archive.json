@@ -1,30 +1,25 @@
 {
-  "sha256": "6516386dc5457107c58144c292010f90e55ca0845b0cc53f470fb31c70bba3a2",
+  "sha256": "551d558b49c63e38033f1b310a9adb352f208e0bb2555b1d3eb9663fa7d72ee9",
   "parts": [
     {
       "name": "lean-sources.tar.gz.000",
       "size": 131072,
-      "sha256": "c8b31015cee7b56ed61a2394601e9033ac61c83559ff8a38859e0ecf626c197d"
+      "sha256": "a3418015dbd4067165114df88c2fb011f7831cf49b3fc58c84bae1fa7cc6be04"
     },
     {
       "name": "lean-sources.tar.gz.001",
       "size": 131072,
-      "sha256": "995c19cee688d70e4f39c33641a5ded3c422685412dbc83f398e8ef02249174a"
+      "sha256": "e44f920d3c50cc03dfb83f2f27ff7200382f1a9eb270768127a51fbe1767c65c"
     },
     {
       "name": "lean-sources.tar.gz.002",
       "size": 131072,
-      "sha256": "61d6b7f9b72bab745fef82e7973f5732a95c695adcd04c18099ab8c9b8dafa6b"
+      "sha256": "690691032cb5ef2128c500304185b525c13579751aa62f59c36b67b867ebc0b8"
     },
     {
       "name": "lean-sources.tar.gz.003",
-      "size": 131072,
-      "sha256": "26d01b2a2e648b70dc934ded44d3886151e516111aa53e962de2d2734126f7d0"
-    },
-    {
-      "name": "lean-sources.tar.gz.004",
-      "size": 93331,
-      "sha256": "f31e6efbcab33a9938e9bb1e0f185e5ebdd37c15c158a7c9fbe109185c880318"
+      "size": 117480,
+      "sha256": "880c54ce95bb1d34be421dcd55926b9dd7f25dc70f801bc4433eb8f44e533275"
     }
   ]
 }
