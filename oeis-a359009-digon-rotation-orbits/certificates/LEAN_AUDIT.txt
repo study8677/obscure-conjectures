@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+CLEAN START: empty object directory
+20/57 CompletionRoot
+40/57 AllOrderDigonCircleIntersection
+'A359AllOrder.Polygon.digon_count_divisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+57/57 AuditA359009Orbits
+A359009 rotation-orbit audit: 1906 declarations in 56 project modules
+PASS: 57 strict modules including audit root
