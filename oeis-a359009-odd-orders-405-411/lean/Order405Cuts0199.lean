@@ -1,0 +1,33 @@
+import QuarterGapClosure
+import Order405RowZip
+
+namespace GeneralOddShell.Order405
+open Recovery1155
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+def row199 : Array Cut := #[(0,1,203,203),(0,0,203,203),(0,0,203,203),(0,0,203,203)]
+theorem pass199 : (List.range' 199 4).all (fun e=>GeneralOddShell.QuarterGapPilot.quarterRootCutOK 405 S boxAt 199 e row199[e-199]!) = true := by
+  rw [←splitBoxSound]
+  apply rowZip_to_range row199 199 4 (fun e=>GeneralOddShell.QuarterGapPilot.quarterRootCutOK 405 S fastBox 199 e)
+  · rfl
+  · decide +kernel
+def row200 : Array Cut := #[(0,1,203,203),(0,0,203,203),(0,0,203,203)]
+theorem pass200 : (List.range' 200 3).all (fun e=>GeneralOddShell.QuarterGapPilot.quarterRootCutOK 405 S boxAt 200 e row200[e-200]!) = true := by
+  rw [←splitBoxSound]
+  apply rowZip_to_range row200 200 3 (fun e=>GeneralOddShell.QuarterGapPilot.quarterRootCutOK 405 S fastBox 200 e)
+  · rfl
+  · decide +kernel
+def row201 : Array Cut := #[(0,1,203,203),(0,0,203,203)]
+theorem pass201 : (List.range' 201 2).all (fun e=>GeneralOddShell.QuarterGapPilot.quarterRootCutOK 405 S boxAt 201 e row201[e-201]!) = true := by
+  rw [←splitBoxSound]
+  apply rowZip_to_range row201 201 2 (fun e=>GeneralOddShell.QuarterGapPilot.quarterRootCutOK 405 S fastBox 201 e)
+  · rfl
+  · decide +kernel
+def row202 : Array Cut := #[(0,1,203,203)]
+theorem pass202 : (List.range' 202 1).all (fun e=>GeneralOddShell.QuarterGapPilot.quarterRootCutOK 405 S boxAt 202 e row202[e-202]!) = true := by
+  rw [←splitBoxSound]
+  apply rowZip_to_range row202 202 1 (fun e=>GeneralOddShell.QuarterGapPilot.quarterRootCutOK 405 S fastBox 202 e)
+  · rfl
+  · decide +kernel
+
+end GeneralOddShell.Order405
