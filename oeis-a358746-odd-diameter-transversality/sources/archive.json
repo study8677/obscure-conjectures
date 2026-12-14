@@ -1,0 +1,10 @@
+{
+  "parts": [
+    {
+      "name": "lean-sources.tar.gz.000",
+      "size": 73571,
+      "sha256": "2df343de6fc981ccb9ea7e15196d76b1a9f1033e4a6bca05e6b920dafbf8980c"
+    }
+  ],
+  "sha256": "2df343de6fc981ccb9ea7e15196d76b1a9f1033e4a6bca05e6b920dafbf8980c"
+}

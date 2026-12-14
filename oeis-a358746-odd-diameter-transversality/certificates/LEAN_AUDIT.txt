@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+CLEAN START: empty object directory
+20/64 CompletionIVT
+40/64 AllOrderDigonFiniteArrangement
+60/64 OddTangencyConjugatePairs
+64/64 AuditOddRegularNoTangencies
+A359009 odd transversality audit: 2268 declarations in 63 project modules
+PASS: 64 strict modules including audit root

@@ -67,6 +67,9 @@ abstract: >-
   included in version 1.3.0.
   An unreleased dyadic supplement gives a one-sided finite-SNR upper
   rate for the optimized soft-packing energy; independent review is pending.
+  For OEIS A358746/A359009, the distinct diameter circles of any odd
+  regular polygon never meet tangentially. This verified theorem does not
+  resolve triple concurrence and is unreleased pending independent review.
 keywords:
   - formal-verification
   - lean4

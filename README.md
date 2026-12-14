@@ -55,6 +55,7 @@ git worktree remove --force /tmp/obscure-v130
 - [OEIS A359009：106 阶偶数反例](oeis-a359009-even-digon-disproof/README.md)。正 106 边形的直径圆排列至少有 212 个有界二边形，否定原条目的偶数阶等式。附 Lean 证明、复现脚本与证书。**待独立审查**；未纳入 Release 或 Zenodo 归档。
 - [OEIS A359009：所有阶二边形的旋转轨道](oeis-a359009-digon-rotation-orbits/README.md)。对任意正 $n$ 边形（$n \ge 3$），每个直径圆二边形有 $n$ 个不同的旋转像，所以 $n \mid T(n,2)$。附 Lean 证明、独立复现与证书。**待独立审查**；未纳入 Release 或 Zenodo 归档。
 - [OEIS A359009：每个 $4m$ 阶至少两个二边形旋转轨道](oeis-a359009-two-digon-orbits/README.md)。对每个 $m\ge1$，$T(4m,2)=k(4m)$ 且 $k\ge2$；一个轨道的二边形接触中心，另一个不接触。附 Lean 证明、独立复现与证书。**待独立审查**；未纳入 Release 或 Zenodo 归档。
+- [OEIS A358746：奇数阶直径圆不会相切](oeis-a358746-odd-diameter-transversality/README.md)。任意奇数阶正多边形中，两条不同直径圆若相交，则交点处的切线不平行。证明覆盖全部奇数阶，不排除三个圆在同一点相交。附 Lean、独立精确复现脚本和证书。**待独立审查**；未纳入 Release 或 Zenodo 归档。
 
 - [A238822：正 $3n$ 边形中等边三角形的偶数阶闭式](oeis-a238822-even-equilateral-triangles/README.md)。证明所有正偶数 $n$ 的计数公式，并解释 $10\mid n$ 时少 $6n$ 个的原因。按原题的有限弦段和顶点集计数，附端到端 Lean 证明、复现脚本和证书。**待独立审查**；不属于原条目的奇数猜想，也未纳入 Release 或 Zenodo 归档。
 - [2-14-3 与 14-2-3 的 Wilf 等价](vincular-14-2-3-wilf-equivalence/README.md)。证明 [Beaton–Britt 猜想 6.1(1)](https://arxiv.org/html/2612.16039v1#S6.SS2) 的关键等价（亦为 Baxter–Shattuck 猜想 22(2)）：两类避免排列在任意阶计数相等。附原题端到端 Lean 证明、复现脚本与证书。**待独立审查**；未纳入 v1.3.0 或 Zenodo 归档。
