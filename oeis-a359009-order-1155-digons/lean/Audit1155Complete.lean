@@ -1,4 +1,4 @@
-import N1155FaceList
+import PhysicalAllRows1155
 open Lean in
 run_cmd do
   let env := (← getEnv).setExporting false

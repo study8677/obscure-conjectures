@@ -1,15 +1,10 @@
-# OEIS A359009: an odd-order witness at 1,155
+# Exactly 2,310 digons at order 1,155 (OEIS A359009)
 
-The regular 1,155-gon has **at least 2,310 bounded digons** in the full diameter-circle arrangement. A single face has bounding diameter labels `(0,22)` and `(214,1153)`; its rotations and reflections are distinct. This is neither a first counterexample to the odd-order assertion nor an exact count at 1,155.
+This directory determines the exact count at one order of the regular-polygon diameter-circle arrangement. Every digon here is bounded. This does not determine the second-smallest odd order with a digon.
 
-- [Mathematical proof](PROOF.md)
-- [Independent integer replay](scripts/verify_certificate.py)
-- [Exact certificates](certificates/)
+- The proof is in [PROOF.md](PROOF.md).
+- The final standalone Lean theorem is [exactly_2310_physical_digons_1155](lean/PhysicalAllRows1155.lean). It enumerates every physical digon by a list of length 2,310 with no duplicates, without assuming the region is bounded. Its [chart-coordinate lemma](lean/ExactCountAllRows1155.lean) counts bounded digons, and the verified affine correspondence and [exterior-face argument](lean/NoUnbounded1155.lean) transfer that count to the full arrangement.
+- Run `python3 scripts/verify_lean.py` with Lean 4.36.0 available on the path, or set `LEAN_BIN` to its pinned binary. This rebuilds from an empty object directory, rejects forbidden proof constructs, compiles with warnings as errors, and recursively audits the project declarations.
+- Run `python3 scripts/verify_exact_count_certificate.py` to verify the directed rational interval cuts over all 96,383,234 normalized slots, all 170 residual keys (163 grid blockers, six third-circle blockers and one seed), the auxiliary integer-polynomial boundary check for 166,753 length pairs, and the surviving seed construction and clearance. The cut coordinates are the explicit integer literals in the 577 Lean row sources, and the residual witnesses are stored as readable JSON. The replay parses the row literals without executing Lean, reassembles the canonical numeric certificate in a temporary directory, and verifies its SHA-256 before checking it. The replay does not use a floating search. Geometry/topology are checked by Lean rather than by the Python arithmetic.
 
-From this directory, run `python3 scripts/verify_certificate.py`. It verifies the generator bracket and primitive order, all coordinate refinements, the closed cap, the absence of all 666,433 other carriers and all marked original vertices, and the 2,310 distinct ordered boundary-label pairs. The bounded-face and edge conclusions follow as detailed in the proof. It does not test orders other than 1,155.
-
-Independent Codex CLI review: **pending**.
-
-The end-to-end Lean result is `N1155.exists_list_of_2310_distinct_bounded_digons_1155` in [N1155FaceList.lean](lean/N1155FaceList.lean). Each listed face is defined by connected components in the complement of **all** chord carriers. Its edges are connected components of regular points on those carriers, with marked vertices and intersections excluded. The result is stated in a conjugation/rotation-compatible affine chart of the same arrangement, which does not change the face or edge count.
-
-Compile the standalone Lean 4.36.0 source closure and run the complete recursive axiom audit with `python3 scripts/verify_lean.py` (or set `LEAN_BIN` to the pinned binary). The verifier makes a fresh object directory, uses no Mathlib, passes `-DwarningAsError=true`, checks the source fingerprints, and rejects file-level custom axioms and any non-whitelisted transitive axiom. The only allowed standard axioms are `propext`, `Classical.choice`, and `Quot.sound`.
+Independent Codex CLI adversarial review: **pending**. This is not a Release or a Zenodo update.

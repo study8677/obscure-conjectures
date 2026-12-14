@@ -70,8 +70,9 @@ abstract: >-
   For OEIS A358746/A359009, the distinct diameter circles of any odd
   regular polygon never meet tangentially. This verified theorem does not
   resolve triple concurrence and is unreleased pending independent review.
-  At order 1155, OEIS A359009 has at least 2310 bounded digons. This
-  Lean-verified lower bound is unreleased and pending independent review.
+  At order 1155, the OEIS A359009 arrangement has exactly 2310 digons,
+  all bounded. This Lean-verified count is unreleased and pending independent
+  review; it does not determine the second-smallest odd order.
 keywords:
   - formal-verification
   - lean4
