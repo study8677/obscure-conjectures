@@ -82,6 +82,9 @@ abstract: >-
   The unreleased A359009 supplement proves there are no digons at all
   odd orders from 245 to 259 inclusive. Independent review is pending;
   this does not determine the second-smallest odd order with a digon.
+  The unreleased A359009 supplement proves there are no digons at all
+  odd orders from 245 to 259 inclusive. Independent review is pending;
+  this does not determine the second-smallest odd order with a digon.
 keywords:
   - formal-verification
   - lean4
