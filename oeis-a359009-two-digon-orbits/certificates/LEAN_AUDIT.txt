@@ -1,0 +1,9 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+CLEAN START: empty object directory
+20/92 CompletionRoot
+40/92 AllOrderDigonCircleIntersection
+60/92 AllOrderDigonOriginLens
+80/92 AllOrderDigonAdjacentFrame
+92/92 AuditA359009TwoOrbits
+A359009 two-orbit audit: 3241 declarations in 91 project modules
+PASS: 92 strict modules including audit root

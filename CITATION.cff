@@ -42,6 +42,8 @@ abstract: >-
   Main also includes a Lean-verified rotation-orbit theorem for OEIS A359009:
   every diameter-circle digon of a regular n-gon, n at least 3, has a full
   orbit of size n. The divisibility result is unreleased and pending review.
+  When 4 divides n there are at least two such orbits, giving T(n,2) >= 2n.
+  This Lean-verified lower bound is unreleased and pending independent review.
   Main also includes the even-order counterexample to OEIS A359009:
   a regular 106-gon has at least 212 bounded diameter-circle digons.
   This result is Lean-verified, pending independent review, and unreleased.
