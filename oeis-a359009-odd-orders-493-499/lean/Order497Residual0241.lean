@@ -1,0 +1,24 @@
+import Order497Join
+
+namespace GeneralOddShell.Order497
+open Recovery1155
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+def witnesses241 : List (Resid 241) := [⟨241,0,ResidualCertificate.identical (by decide +kernel)⟩]
+theorem cover241 : witnesses241.map Resid.key=admitted 241 := by decide +kernel
+def witnesses242 : List (Resid 242) := [⟨242,0,ResidualCertificate.identical (by decide +kernel)⟩]
+theorem cover242 : witnesses242.map Resid.key=admitted 242 := by decide +kernel
+def witnesses243 : List (Resid 243) := [⟨243,0,ResidualCertificate.identical (by decide +kernel)⟩]
+theorem cover243 : witnesses243.map Resid.key=admitted 243 := by decide +kernel
+def witnesses244 : List (Resid 244) := [⟨244,0,ResidualCertificate.identical (by decide +kernel)⟩]
+theorem cover244 : witnesses244.map Resid.key=admitted 244 := by decide +kernel
+def witnesses245 : List (Resid 245) := [⟨245,0,ResidualCertificate.identical (by decide +kernel)⟩]
+theorem cover245 : witnesses245.map Resid.key=admitted 245 := by decide +kernel
+def witnesses246 : List (Resid 246) := [⟨246,0,ResidualCertificate.identical (by decide +kernel)⟩]
+theorem cover246 : witnesses246.map Resid.key=admitted 246 := by decide +kernel
+def witnesses247 : List (Resid 247) := [⟨247,0,ResidualCertificate.identical (by decide +kernel)⟩]
+theorem cover247 : witnesses247.map Resid.key=admitted 247 := by decide +kernel
+def witnesses248 : List (Resid 248) := [⟨248,0,ResidualCertificate.identical (by decide +kernel)⟩]
+theorem cover248 : witnesses248.map Resid.key=admitted 248 := by decide +kernel
+
+end GeneralOddShell.Order497
