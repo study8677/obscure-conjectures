@@ -1,0 +1,133 @@
+#!/usr/bin/env python3
+"""Propose a rational root bracket and generate rigorously checked odd-order windows."""
+from decimal import Decimal as D, getcontext
+from pathlib import Path
+from itertools import product
+getcontext().prec=85
+import sys,json,hashlib
+n=int(sys.argv[1])
+scale=10**28
+K=10**43
+pi=D('3.141592653589793238462643383279502884197169399375105820974944592307816406286208998628')
+a=pi/n
+sin,cos,s,c=a,D(1),a,D(1)
+for k in range(1,100):
+    s*=-(a*a)/((2*k)*(2*k+1))
+    c*=-(a*a)/((2*k-1)*(2*k))
+    sin+=s
+    cos+=c
+lo=int(D(K)*sin/cos); hi=lo+1
+def require(x):
+    if not x: raise RuntimeError('integer certificate check failed')
+def zpow(z,n):
+    r=(1,0)
+    while n:
+        if n%2: r=(r[0]*z[0]-r[1]*z[1],r[0]*z[1]+r[1]*z[0])
+        z=(z[0]*z[0]-z[1]*z[1],2*z[0]*z[1])
+        n//=2
+    return r
+nx=lambda t: K*K-t*t
+ny=lambda t: 2*K*t
+dn=lambda t: K*K+t*t
+require(zpow((nx(lo),ny(lo)),n)[1]<0<zpow((nx(hi),ny(hi)),n)[1])
+def up(a,b):return -((-a)//b)
+def add(a,b):return (a[0]+b[0],a[1]+b[1])
+def neg(a):return (-a[1],-a[0])
+def sub(a,b):return add(a,neg(b))
+def mul(a,b):
+    w=[a[i]*b[j] for i,j in product(range(2),repeat=2)]
+    return min(w),max(w)
+def sq(a):
+    x,y=a[0]**2,a[1]**2
+    return (0 if a[0]<=0<=a[1] else min(x,y),max(x,y))
+def va(a,b):return add(a[0],b[0]),add(a[1],b[1])
+def vs(a,b):return sub(a[0],b[0]),sub(a[1],b[1])
+def vc(a):return a[0],neg(a[1])
+def vm(a,b):return sub(mul(a[0],b[0]),mul(a[1],b[1])),add(mul(a[0],b[1]),mul(a[1],b[0]))
+def sc(s,v):return (mul((s,s),v[0]),mul((s,s),v[1]))
+def nq(a):return add(sq(a[0]),sq(a[1]))
+def dt(a,b):return add(mul(a[0],b[0]),mul(a[1],b[1]))
+def cr(a,b):return sub(mul(a[0],b[1]),mul(a[1],b[0]))
+def cs(k,i):return (k,i)
+table=[((scale,scale),(0,0)),((scale*nx(hi)//dn(hi),up(scale*nx(lo),dn(lo))),
+                              (scale*ny(lo)//dn(lo),up(scale*ny(hi),dn(hi))))]
+for _ in range(1,n):
+    table.append(tuple((a//scale,up(b,scale)) for a,b in vm(table[-1],table[1])))
+require(all(r[0][1]<scale for r in table[1:n]) and table[n][0][0]>0)
+
+def phase(j):
+    v=table[(((n+1)//2)*j)%n]
+    return tuple(neg(x) for x in v) if j%2 else v
+require(all(phase(j+1)[0][1]<phase(j)[0][0] for j in range(n)))
+require(all(0<phase(j)[1][0] for j in range(1,n)) and 0<phase(3)[0][0])
+def disc(A,B):
+    a,b=(table[j] for j in A)
+    c,d=(table[j] for j in B)
+    r=nq(vs(a,b)); s=nq(vs(c,d)); D=nq(vs(va(a,b),va(c,d)))
+    return sub(mul((4,4),mul(r,s)),sq(sub(add(r,s),D)))
+def grid(A,B,rev,j):
+    a,b=(table[k] for k in (A[::-1] if rev else A))
+    c,d=(table[k] for k in B)
+    v=vs(sc(scale*scale,va(a,b)),vm(vc(vs(a,b)),vm(b,table[j])))
+    return sub(nq(vs(v,sc(scale*scale,va(c,d)))),nq(sc(scale*scale,vs(c,d))))
+def third(A,B,C):
+    a,b=(table[j] for j in A)
+    c,d=(table[j] for j in B)
+    x,y=(table[j] for j in C)
+    U=vs(va(c,d),va(a,b)); V=vs(va(x,y),va(a,b))
+    r=nq(vs(a,b)); s=nq(vs(c,d)); t=nq(vs(x,y))
+    D=nq(U); J=sub(add(D,r),s); K=sub(mul((4,4),mul(D,r)),sq(J))
+    g=sub(mul(D,sub(add(r,nq(V)),t)),mul(J,dt(U,V)))
+    return sub(sq(g),mul(K,sq(cr(U,V))))
+def window(d,e):
+    px,ry=phase(d); qx,sy=phase(e)
+    p,q,r,s=[mul((2,2),v) for v in (px,qx,ry,sy)]
+    require(p[0]>0 and q[0]>0 and r[0]>=0 and s[0]>=0)
+    ip=(d+e)%2; t=(n-ip)//2+1; S=(scale,scale)
+    dsum=mul(S,add(sq(p),sq(q))); dcoef=mul((2,2),mul(p,q))
+    L=mul(S,sq(sub(s,r))); U=mul(S,sq(add(s,r))); J=mul(S,sub(sq(r),sq(s)))
+    G=mul((2,2),mul(sq(r),add(S,phase(3)[0])))
+    def db(i): return sub(dsum,mul(dcoef,phase(ip+2*i)[0]))
+    l=0; h=t
+    while l<t and db(l)[1]<L[0]: l+=1
+    while h>l and U[1]<db(h-1)[0]: h-=1
+    positive=[]
+    for j in range(l,h):
+        b=db(j)
+        if sub(mul(b,G),sq(add(b,J)))[0]>0: positive.append(j)
+    if positive: m,k=positive[0],positive[-1]+1
+    else: m=k=l
+    return l,m,k,h
+def signs(A,B):
+    low=high=None
+    for rev in (False,True):
+        for j in range(n):
+            if j==A[int(not rev)]: continue
+            l,h=grid(A,B,rev,j)
+            if low is None and h<0: low=[rev,j]
+            if high is None and l>0: high=[rev,j]
+            if low is not None and high is not None: return [low,high]
+def residual(A,B):
+    if A==B:return ["identical",None]
+    if disc(A,B)[1]<0:return ["disjoint",None]
+    for name,X,Y in (("gridLeft",A,B),("gridRight",B,A)):
+        g=signs(X,Y)
+        if g is not None:return [name,g]
+    for x in range(n):
+        for y in range(x+1,n):
+            if third(A,B,(x,y))[1]<0:return ["third",[x,y]]
+    return ["unresolved",None]
+allrows=[]; cases=[]; total=0
+for d in range(1,n//2+1):
+    w=[]
+    for e in range(d,n//2+1):
+        l,m,k,h=window(d,e); w.append([l,m,k,h]); total+=(n-(d+e)%2)//2+1
+        for i in list(range(l,m))+list(range(k,h)):
+            j=(d+e)%2+2*i; b=((j+d+2*n-e)//2)%n
+            A=(0,d); B=tuple(sorted((b,(b+e)%n)))
+            cases.append([d,e,i,A,B,*residual(A,B)])
+    allrows.append(w)
+from collections import Counter
+raw=(json.dumps({"n":n,"scale":scale,"K":K,"lo":lo,"hi":hi,"table":table,"cuts":allrows,"cases":cases,"positions":total},separators=(',',':'))+"\n").encode()
+Path(f"odd{n}-windows.json").write_bytes(raw)
+print(n,total,len(cases),Counter(x[-2] for x in cases),hashlib.sha256(raw).hexdigest())

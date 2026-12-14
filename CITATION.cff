@@ -73,6 +73,9 @@ abstract: >-
   At order 1155, the OEIS A359009 arrangement has exactly 2310 digons,
   all bounded. This Lean-verified count is unreleased and pending independent
   review; it does not determine the second-smallest odd order.
+  At odd orders 237, 239, 241, and 243, OEIS A359009 has no digons.
+  These four cases are Lean-verified, pending independent review, and
+  not included in version 1.3.0. The second-smallest odd order is not determined.
 keywords:
   - formal-verification
   - lean4
