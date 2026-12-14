@@ -60,6 +60,7 @@ git worktree remove --force /tmp/obscure-v130
 - [OEIS A359009：293–299 的四个奇数阶均无二边形](oeis-a359009-odd-orders-293-299/README.md)。附 Lean 证明、整数证书和复现脚本；尚未确定第二小的奇数阶反例。**待独立审查**；未纳入 Release 或 Zenodo 归档。
 - [OEIS A359009：301–307 的四个奇数阶均无二边形](oeis-a359009-odd-orders-301-307/README.md)。附 Lean 证明、整数证书和复现脚本；尚未确定第二小的奇数阶反例。**待独立审查**；未纳入 Release 或 Zenodo 归档。
 - [OEIS A359009：309–315 的四个奇数阶均无二边形](oeis-a359009-odd-orders-309-315/README.md)。附 Lean 证明、整数证书和复现脚本；尚未确定第二小的奇数阶反例。**待独立审查**；未纳入 Release 或 Zenodo 归档。
+- [OEIS A359009：317–323 的四个奇数阶均无二边形](oeis-a359009-odd-orders-317-323/README.md)。附 Lean 证明、整数证书和复现脚本；尚未确定第二小的奇数阶反例。**待独立审查**；未纳入 Release 或 Zenodo 归档。
 - [OEIS A359009：1155 阶恰有 2,310 个二边形，且全部有界](oeis-a359009-order-1155-digons/README.md)。证明这 2,310 个旋转与反射像互不相同，并穷尽该阶的二边形；不主张第二小奇数阶。附 Lean、复现脚本和证书。**待独立审查**；未纳入 Release 或 Zenodo 归档。
 - [OEIS A359009：106 阶偶数反例](oeis-a359009-even-digon-disproof/README.md)。正 106 边形的直径圆排列至少有 212 个有界二边形，否定原条目的偶数阶等式。附 Lean 证明、复现脚本与证书。**待独立审查**；未纳入 Release 或 Zenodo 归档。
 - [OEIS A359009：所有阶二边形的旋转轨道](oeis-a359009-digon-rotation-orbits/README.md)。对任意正 $n$ 边形（$n \ge 3$），每个直径圆二边形有 $n$ 个不同的旋转像，所以 $n \mid T(n,2)$。附 Lean 证明、独立复现与证书。**待独立审查**；未纳入 Release 或 Zenodo 归档。
