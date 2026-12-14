@@ -1,0 +1,46 @@
+import Order267Residual0001
+import Order267Residual0013
+import Order267Residual0025
+import Order267Residual0037
+import Order267Residual0049
+import Order267Residual0061
+import Order267Residual0073
+import Order267Residual0085
+import Order267Residual0097
+import Order267Residual0109
+import Order267Residual0121
+import Order267Residual0133
+
+namespace GeneralOddShell.Order267
+open Recovery1155
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+def checkedResid : List CheckedResid := [⟨1,witnesses1,cover1⟩,⟨2,witnesses2,cover2⟩,⟨3,witnesses3,cover3⟩,⟨4,witnesses4,cover4⟩,⟨5,witnesses5,cover5⟩,⟨6,witnesses6,cover6⟩,⟨7,witnesses7,cover7⟩,⟨8,witnesses8,cover8⟩,⟨9,witnesses9,cover9⟩,⟨10,witnesses10,cover10⟩,⟨11,witnesses11,cover11⟩,⟨12,witnesses12,cover12⟩,⟨13,witnesses13,cover13⟩,⟨14,witnesses14,cover14⟩,⟨15,witnesses15,cover15⟩,⟨16,witnesses16,cover16⟩,⟨17,witnesses17,cover17⟩,⟨18,witnesses18,cover18⟩,⟨19,witnesses19,cover19⟩,⟨20,witnesses20,cover20⟩,⟨21,witnesses21,cover21⟩,⟨22,witnesses22,cover22⟩,⟨23,witnesses23,cover23⟩,⟨24,witnesses24,cover24⟩,⟨25,witnesses25,cover25⟩,⟨26,witnesses26,cover26⟩,⟨27,witnesses27,cover27⟩,⟨28,witnesses28,cover28⟩,⟨29,witnesses29,cover29⟩,⟨30,witnesses30,cover30⟩,⟨31,witnesses31,cover31⟩,⟨32,witnesses32,cover32⟩,⟨33,witnesses33,cover33⟩,⟨34,witnesses34,cover34⟩,⟨35,witnesses35,cover35⟩,⟨36,witnesses36,cover36⟩,⟨37,witnesses37,cover37⟩,⟨38,witnesses38,cover38⟩,⟨39,witnesses39,cover39⟩,⟨40,witnesses40,cover40⟩,⟨41,witnesses41,cover41⟩,⟨42,witnesses42,cover42⟩,⟨43,witnesses43,cover43⟩,⟨44,witnesses44,cover44⟩,⟨45,witnesses45,cover45⟩,⟨46,witnesses46,cover46⟩,⟨47,witnesses47,cover47⟩,⟨48,witnesses48,cover48⟩,⟨49,witnesses49,cover49⟩,⟨50,witnesses50,cover50⟩,⟨51,witnesses51,cover51⟩,⟨52,witnesses52,cover52⟩,⟨53,witnesses53,cover53⟩,⟨54,witnesses54,cover54⟩,⟨55,witnesses55,cover55⟩,⟨56,witnesses56,cover56⟩,⟨57,witnesses57,cover57⟩,⟨58,witnesses58,cover58⟩,⟨59,witnesses59,cover59⟩,⟨60,witnesses60,cover60⟩,⟨61,witnesses61,cover61⟩,⟨62,witnesses62,cover62⟩,⟨63,witnesses63,cover63⟩,⟨64,witnesses64,cover64⟩,⟨65,witnesses65,cover65⟩,⟨66,witnesses66,cover66⟩,⟨67,witnesses67,cover67⟩,⟨68,witnesses68,cover68⟩,⟨69,witnesses69,cover69⟩,⟨70,witnesses70,cover70⟩,⟨71,witnesses71,cover71⟩,⟨72,witnesses72,cover72⟩,⟨73,witnesses73,cover73⟩,⟨74,witnesses74,cover74⟩,⟨75,witnesses75,cover75⟩,⟨76,witnesses76,cover76⟩,⟨77,witnesses77,cover77⟩,⟨78,witnesses78,cover78⟩,⟨79,witnesses79,cover79⟩,⟨80,witnesses80,cover80⟩,⟨81,witnesses81,cover81⟩,⟨82,witnesses82,cover82⟩,⟨83,witnesses83,cover83⟩,⟨84,witnesses84,cover84⟩,⟨85,witnesses85,cover85⟩,⟨86,witnesses86,cover86⟩,⟨87,witnesses87,cover87⟩,⟨88,witnesses88,cover88⟩,⟨89,witnesses89,cover89⟩,⟨90,witnesses90,cover90⟩,⟨91,witnesses91,cover91⟩,⟨92,witnesses92,cover92⟩,⟨93,witnesses93,cover93⟩,⟨94,witnesses94,cover94⟩,⟨95,witnesses95,cover95⟩,⟨96,witnesses96,cover96⟩,⟨97,witnesses97,cover97⟩,⟨98,witnesses98,cover98⟩,⟨99,witnesses99,cover99⟩,⟨100,witnesses100,cover100⟩,⟨101,witnesses101,cover101⟩,⟨102,witnesses102,cover102⟩,⟨103,witnesses103,cover103⟩,⟨104,witnesses104,cover104⟩,⟨105,witnesses105,cover105⟩,⟨106,witnesses106,cover106⟩,⟨107,witnesses107,cover107⟩,⟨108,witnesses108,cover108⟩,⟨109,witnesses109,cover109⟩,⟨110,witnesses110,cover110⟩,⟨111,witnesses111,cover111⟩,⟨112,witnesses112,cover112⟩,⟨113,witnesses113,cover113⟩,⟨114,witnesses114,cover114⟩,⟨115,witnesses115,cover115⟩,⟨116,witnesses116,cover116⟩,⟨117,witnesses117,cover117⟩,⟨118,witnesses118,cover118⟩,⟨119,witnesses119,cover119⟩,⟨120,witnesses120,cover120⟩,⟨121,witnesses121,cover121⟩,⟨122,witnesses122,cover122⟩,⟨123,witnesses123,cover123⟩,⟨124,witnesses124,cover124⟩,⟨125,witnesses125,cover125⟩,⟨126,witnesses126,cover126⟩,⟨127,witnesses127,cover127⟩,⟨128,witnesses128,cover128⟩,⟨129,witnesses129,cover129⟩,⟨130,witnesses130,cover130⟩,⟨131,witnesses131,cover131⟩,⟨132,witnesses132,cover132⟩,⟨133,witnesses133,cover133⟩]
+theorem every_residual (d e i : Nat) (dp : 0<d) (de : d≤e) (en : e≤133)
+    (hit : CutHits (cuts d e) i) : ResidualCertificate S base.vertexBoxes (0,d) (normalizedOther 267 d e i) := by
+  have ix : d∈List.range' 1 133 := List.mem_range'.mpr ⟨d-1,by omega,by omega⟩
+  have all : checkedResid.map CheckedResid.d=List.range' 1 133 := rfl
+  rw [←all] at ix
+  obtain ⟨w,_,rfl⟩ := List.mem_map.mp ix
+  have mem := admitted_mem de en hit
+  rw [←w.covered] at mem
+  obtain ⟨r,_,eq⟩ := List.mem_map.mp mem
+  have E := congrArg Prod.fst eq
+  have I := congrArg Prod.snd eq
+  change r.e=e at E
+  change r.i=i at I
+  simpa only [E,I] using r.cert
+def checkedOrder : OddOrderCertificate 267 where
+  root := base
+  odd := by decide
+  large := by decide
+  ordered := fun j h=>of_decide_eq_true (List.all_eq_true.mp phaseOrderCheck j (List.mem_range.mpr h))
+  above := fun j h hn=>of_decide_eq_true (List.all_eq_true.mp phaseAboveCheck j (List.mem_range'.mpr ⟨j-1,by omega,by omega⟩))
+  c3 := c3Check
+  cuts := cuts
+  cutsOK := cutOK
+  residual := fun d e i dp de en _ => every_residual d e i dp de en
+theorem order267_no_digon : ∃ P : A359AllOrder.Polygon 267, ∀ w,A359AllOrder.away P.carriers w→¬A359AllOrder.twoBoundaryEdges (A359AllOrder.regularBoundary P.carriers P.marks w) := checkedOrder.no_digon
+#print axioms order267_no_digon
+
+end GeneralOddShell.Order267
