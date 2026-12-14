@@ -1,0 +1,82 @@
+import Order295Cuts0001
+import Order295Cuts0007
+import Order295Cuts0013
+import Order295Cuts0019
+import Order295Cuts0025
+import Order295Cuts0031
+import Order295Cuts0037
+import Order295Cuts0043
+import Order295Cuts0049
+import Order295Cuts0055
+import Order295Cuts0061
+import Order295Cuts0067
+import Order295Cuts0073
+import Order295Cuts0079
+import Order295Cuts0085
+import Order295Cuts0091
+import Order295Cuts0097
+import Order295Cuts0103
+import Order295Cuts0109
+import Order295Cuts0115
+import Order295Cuts0121
+import Order295Cuts0127
+import Order295Cuts0133
+import Order295Cuts0139
+import Order295Cuts0145
+
+namespace GeneralOddShell.Order295
+open Recovery1155
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+structure CheckedCut where
+  d : Nat
+  row : Array Cut
+  ok : (List.range' d (148-d)).all (fun e=>GeneralOddShell.FastIntervalPilot.quickRootCutOK 295 S boxAt d e row[e-d]!) = true
+def checkedCuts : List CheckedCut := [⟨1,row1,pass1⟩,⟨2,row2,pass2⟩,⟨3,row3,pass3⟩,⟨4,row4,pass4⟩,⟨5,row5,pass5⟩,⟨6,row6,pass6⟩,⟨7,row7,pass7⟩,⟨8,row8,pass8⟩,⟨9,row9,pass9⟩,⟨10,row10,pass10⟩,⟨11,row11,pass11⟩,⟨12,row12,pass12⟩,⟨13,row13,pass13⟩,⟨14,row14,pass14⟩,⟨15,row15,pass15⟩,⟨16,row16,pass16⟩,⟨17,row17,pass17⟩,⟨18,row18,pass18⟩,⟨19,row19,pass19⟩,⟨20,row20,pass20⟩,⟨21,row21,pass21⟩,⟨22,row22,pass22⟩,⟨23,row23,pass23⟩,⟨24,row24,pass24⟩,⟨25,row25,pass25⟩,⟨26,row26,pass26⟩,⟨27,row27,pass27⟩,⟨28,row28,pass28⟩,⟨29,row29,pass29⟩,⟨30,row30,pass30⟩,⟨31,row31,pass31⟩,⟨32,row32,pass32⟩,⟨33,row33,pass33⟩,⟨34,row34,pass34⟩,⟨35,row35,pass35⟩,⟨36,row36,pass36⟩,⟨37,row37,pass37⟩,⟨38,row38,pass38⟩,⟨39,row39,pass39⟩,⟨40,row40,pass40⟩,⟨41,row41,pass41⟩,⟨42,row42,pass42⟩,⟨43,row43,pass43⟩,⟨44,row44,pass44⟩,⟨45,row45,pass45⟩,⟨46,row46,pass46⟩,⟨47,row47,pass47⟩,⟨48,row48,pass48⟩,⟨49,row49,pass49⟩,⟨50,row50,pass50⟩,⟨51,row51,pass51⟩,⟨52,row52,pass52⟩,⟨53,row53,pass53⟩,⟨54,row54,pass54⟩,⟨55,row55,pass55⟩,⟨56,row56,pass56⟩,⟨57,row57,pass57⟩,⟨58,row58,pass58⟩,⟨59,row59,pass59⟩,⟨60,row60,pass60⟩,⟨61,row61,pass61⟩,⟨62,row62,pass62⟩,⟨63,row63,pass63⟩,⟨64,row64,pass64⟩,⟨65,row65,pass65⟩,⟨66,row66,pass66⟩,⟨67,row67,pass67⟩,⟨68,row68,pass68⟩,⟨69,row69,pass69⟩,⟨70,row70,pass70⟩,⟨71,row71,pass71⟩,⟨72,row72,pass72⟩,⟨73,row73,pass73⟩,⟨74,row74,pass74⟩,⟨75,row75,pass75⟩,⟨76,row76,pass76⟩,⟨77,row77,pass77⟩,⟨78,row78,pass78⟩,⟨79,row79,pass79⟩,⟨80,row80,pass80⟩,⟨81,row81,pass81⟩,⟨82,row82,pass82⟩,⟨83,row83,pass83⟩,⟨84,row84,pass84⟩,⟨85,row85,pass85⟩,⟨86,row86,pass86⟩,⟨87,row87,pass87⟩,⟨88,row88,pass88⟩,⟨89,row89,pass89⟩,⟨90,row90,pass90⟩,⟨91,row91,pass91⟩,⟨92,row92,pass92⟩,⟨93,row93,pass93⟩,⟨94,row94,pass94⟩,⟨95,row95,pass95⟩,⟨96,row96,pass96⟩,⟨97,row97,pass97⟩,⟨98,row98,pass98⟩,⟨99,row99,pass99⟩,⟨100,row100,pass100⟩,⟨101,row101,pass101⟩,⟨102,row102,pass102⟩,⟨103,row103,pass103⟩,⟨104,row104,pass104⟩,⟨105,row105,pass105⟩,⟨106,row106,pass106⟩,⟨107,row107,pass107⟩,⟨108,row108,pass108⟩,⟨109,row109,pass109⟩,⟨110,row110,pass110⟩,⟨111,row111,pass111⟩,⟨112,row112,pass112⟩,⟨113,row113,pass113⟩,⟨114,row114,pass114⟩,⟨115,row115,pass115⟩,⟨116,row116,pass116⟩,⟨117,row117,pass117⟩,⟨118,row118,pass118⟩,⟨119,row119,pass119⟩,⟨120,row120,pass120⟩,⟨121,row121,pass121⟩,⟨122,row122,pass122⟩,⟨123,row123,pass123⟩,⟨124,row124,pass124⟩,⟨125,row125,pass125⟩,⟨126,row126,pass126⟩,⟨127,row127,pass127⟩,⟨128,row128,pass128⟩,⟨129,row129,pass129⟩,⟨130,row130,pass130⟩,⟨131,row131,pass131⟩,⟨132,row132,pass132⟩,⟨133,row133,pass133⟩,⟨134,row134,pass134⟩,⟨135,row135,pass135⟩,⟨136,row136,pass136⟩,⟨137,row137,pass137⟩,⟨138,row138,pass138⟩,⟨139,row139,pass139⟩,⟨140,row140,pass140⟩,⟨141,row141,pass141⟩,⟨142,row142,pass142⟩,⟨143,row143,pass143⟩,⟨144,row144,pass144⟩,⟨145,row145,pass145⟩,⟨146,row146,pass146⟩,⟨147,row147,pass147⟩]
+theorem testedTags : checkedCuts.map CheckedCut.d=List.range' 1 147 := rfl
+def cuts (d e : Nat) : Cut :=
+  ((checkedCuts[d-1]?).map CheckedCut.row |>.getD #[])[e-d]!
+theorem cutOK (d e : Nat) (dp : 0<d) (de : d≤e) (en : e≤295/2) :
+    GeneralOddShell.FastIntervalPilot.quickRootCutOK 295 S boxAt d e (cuts d e)=true := by
+  have len : checkedCuts.length=147 := by
+    have H := congrArg List.length testedTags
+    simpa only [List.length_map,List.length_range'] using H
+  have n : d-1<checkedCuts.length := by omega
+  let w := checkedCuts[d-1]'n
+  have wD : w.d=d := by
+    have H := congrArg (fun L : List Nat => L[d-1]?) testedTags
+    rw [List.getElem?_map,List.getElem?_eq_getElem n] at H
+    have B : d-1<(List.range' 1 147).length := by simp;omega
+    rw [List.getElem?_eq_getElem B] at H
+    have Z : (List.range' 1 147)[d-1]'B=d := by rw [List.getElem_range'];omega
+    rw [Z] at H
+    exact Option.some.inj H
+  have me : e ∈ List.range' w.d (148-w.d) := by
+    rw [wD]
+    exact List.mem_range'.mpr ⟨e-d,by omega,by omega⟩
+  have q := List.all_eq_true.mp w.ok e me
+  rw [wD] at q
+  have eq : cuts d e=w.row[e-d]! := by simp only [cuts,List.getElem?_eq_getElem n];rfl
+  rwa [eq]
+def admitted (d : Nat) : List (Nat×Nat) :=
+  (List.range' d (148-d)).flatMap fun e =>
+    let u := cuts d e
+    (List.range' (cutL u) (cutM u-cutL u) ++ List.range' (cutK u) (cutH u-cutK u)).map fun i=>(e,i)
+theorem admitted_mem {d e i : Nat} (de : d≤e) (en : e≤147) (hit : CutHits (cuts d e) i) :
+    (e,i)∈admitted d := by
+  apply List.mem_flatMap.mpr
+  refine ⟨e,List.mem_range'.mpr ⟨e-d,by omega,by omega⟩,List.mem_map.mpr ⟨i,?_,rfl⟩⟩
+  rcases hit with h|h
+  · exact List.mem_append.mpr (Or.inl (List.mem_range'.mpr ⟨i-cutL (cuts d e),by omega,by omega⟩))
+  · exact List.mem_append.mpr (Or.inr (List.mem_range'.mpr ⟨i-cutK (cuts d e),by omega,by omega⟩))
+structure Resid (d : Nat) where
+  e : Nat
+  i : Nat
+  cert : ResidualCertificate S base.vertexBoxes (0,d) (normalizedOther 295 d e i)
+def Resid.key {d} (r : Resid d) : Nat×Nat := (r.e,r.i)
+structure CheckedResid where
+  d : Nat
+  entries : List (Resid d)
+  covered : entries.map Resid.key=admitted d
+
+end GeneralOddShell.Order295
