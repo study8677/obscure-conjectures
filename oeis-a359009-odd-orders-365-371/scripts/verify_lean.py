@@ -31,7 +31,15 @@ def run(f):
     return r.stdout
 jobs = int(os.environ.get('LEAN_JOBS','2'))
 assert jobs>=1
-orders = {289, 291, 281, 283, 285, 287}
+# All three inventories must agree before starting a clean build.
+def scope(items, pattern):
+    return {int(m[1]) for name in items if (m := re.fullmatch(pattern, name))}
+orders = scope(deps, r'Order(\d+)Audit')
+completed = scope(deps, r'Order(\d+)Complete')
+certified = scope(allpins, r'certificates/odd(\d+)-windows\.json')
+if not orders or orders != completed or orders != certified:
+    raise ValueError(f'audit ({sorted(orders)}), complete ({sorted(completed)}), '
+                     f'and certificate ({sorted(certified)}) scopes must match and be nonempty')
 audited = set()
 def heavy(f):
     return bool(re.fullmatch(r'N1155RootCheck\d+', f))
