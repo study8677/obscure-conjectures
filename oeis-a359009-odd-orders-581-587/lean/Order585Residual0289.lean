@@ -1,0 +1,16 @@
+import Order585Join
+
+namespace GeneralOddShell.Order585
+open Recovery1155
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+def witnesses289 : List (Resid 289) := [⟨289,0,ResidualCertificate.identical (by decide +kernel)⟩]
+theorem cover289 : witnesses289.map Resid.key=admitted 289 := by decide +kernel
+def witnesses290 : List (Resid 290) := [⟨290,0,ResidualCertificate.identical (by decide +kernel)⟩]
+theorem cover290 : witnesses290.map Resid.key=admitted 290 := by decide +kernel
+def witnesses291 : List (Resid 291) := [⟨291,0,ResidualCertificate.identical (by decide +kernel)⟩]
+theorem cover291 : witnesses291.map Resid.key=admitted 291 := by decide +kernel
+def witnesses292 : List (Resid 292) := [⟨292,0,ResidualCertificate.identical (by decide +kernel)⟩]
+theorem cover292 : witnesses292.map Resid.key=admitted 292 := by decide +kernel
+
+end GeneralOddShell.Order585
