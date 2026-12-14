@@ -79,7 +79,7 @@ abstract: >-
   The unreleased order-281 supplement disproves endpoint-only search for
   a third-circle blocker; it does not exhibit a digon. Review is pending.
   The unreleased A359009 supplement proves there are no digons at all
-  odd orders from 237 to 555 inclusive. Independent review is pending;
+  odd orders from 237 to 563 inclusive. Independent review is pending;
   this does not determine the second-smallest odd order with a digon.
 keywords:
   - formal-verification
