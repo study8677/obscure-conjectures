@@ -105,6 +105,7 @@ git worktree remove --force /tmp/obscure-v130
 - [OEIS A359009：653–659 的四个奇数阶均无二边形](oeis-a359009-odd-orders-653-659/README.md)。附 Lean 证明、整数证书和复现脚本；尚未确定第二小的奇数阶反例。**待独立审查**；未纳入 Release 或 Zenodo 归档。
 - [OEIS A359009：661–667 的四个奇数阶均无二边形](oeis-a359009-odd-orders-661-667/README.md)。附 Lean 证明、整数证书和复现脚本；尚未确定第二小的奇数阶反例。**待独立审查**；未纳入 Release 或 Zenodo 归档。
 - [OEIS A359009：669–675 的四个奇数阶均无二边形](oeis-a359009-odd-orders-669-675/README.md)。附 Lean 证明、整数证书和复现脚本；尚未确定第二小的奇数阶反例。**待独立审查**；未纳入 Release 或 Zenodo 归档。
+- [OEIS A359009：677–683 的四个奇数阶均无二边形](oeis-a359009-odd-orders-677-683/README.md)。附 Lean 证明、整数证书和复现脚本；尚未确定第二小的奇数阶反例。**待独立审查**；未纳入 Release 或 Zenodo 归档。
 - [OEIS A359009：281 阶的端点限制反例](oeis-a359009-endpoint-blockers-281/README.md)。证明只查与两条原直径共享端点的圆会漏掉符号相反的阻挡圆；这不是二边形反例。附 Lean 证明和整数复验，**待独立审查**。
 - [OEIS A359009：1155 阶恰有 2,310 个二边形，且全部有界](oeis-a359009-order-1155-digons/README.md)。证明这 2,310 个旋转与反射像互不相同，并穷尽该阶的二边形；不主张第二小奇数阶。附 Lean、复现脚本和证书。**待独立审查**；未纳入 Release 或 Zenodo 归档。
 - [OEIS A359009：106 阶偶数反例](oeis-a359009-even-digon-disproof/README.md)。正 106 边形的直径圆排列至少有 212 个有界二边形，否定原条目的偶数阶等式。附 Lean 证明、复现脚本与证书。**待独立审查**；未纳入 Release 或 Zenodo 归档。
