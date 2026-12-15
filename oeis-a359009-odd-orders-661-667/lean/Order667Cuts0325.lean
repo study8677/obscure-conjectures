@@ -1,0 +1,45 @@
+import QuarterGapClosure
+import Order667RowZip
+
+namespace GeneralOddShell.Order667
+open Recovery1155
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+def row325 : Array Cut := #[(0,1,334,334),(0,0,334,334),(0,0,334,334),(0,0,334,334),(0,0,334,334),(0,0,334,334),(0,0,334,334),(0,0,334,334),(0,0,334,334)]
+theorem pass325 : (List.range' 325 9).all (fun e=>GeneralOddShell.QuarterGapPilot.quarterRootCutOK 667 S boxAt 325 e row325[e-325]!) = true := by
+  rw [←splitBoxSound]
+  apply rowZip_to_range row325 325 9 (fun e=>GeneralOddShell.QuarterGapPilot.quarterRootCutOK 667 S fastBox 325 e)
+  · rfl
+  · decide +kernel
+def row326 : Array Cut := #[(0,1,334,334),(0,0,334,334),(0,0,334,334),(0,0,334,334),(0,0,334,334),(0,0,334,334),(0,0,334,334),(0,0,334,334)]
+theorem pass326 : (List.range' 326 8).all (fun e=>GeneralOddShell.QuarterGapPilot.quarterRootCutOK 667 S boxAt 326 e row326[e-326]!) = true := by
+  rw [←splitBoxSound]
+  apply rowZip_to_range row326 326 8 (fun e=>GeneralOddShell.QuarterGapPilot.quarterRootCutOK 667 S fastBox 326 e)
+  · rfl
+  · decide +kernel
+def row327 : Array Cut := #[(0,1,334,334),(0,0,334,334),(0,0,334,334),(0,0,334,334),(0,0,334,334),(0,0,334,334),(0,0,334,334)]
+theorem pass327 : (List.range' 327 7).all (fun e=>GeneralOddShell.QuarterGapPilot.quarterRootCutOK 667 S boxAt 327 e row327[e-327]!) = true := by
+  rw [←splitBoxSound]
+  apply rowZip_to_range row327 327 7 (fun e=>GeneralOddShell.QuarterGapPilot.quarterRootCutOK 667 S fastBox 327 e)
+  · rfl
+  · decide +kernel
+def row328 : Array Cut := #[(0,1,334,334),(0,0,334,334),(0,0,334,334),(0,0,334,334),(0,0,334,334),(0,0,334,334)]
+theorem pass328 : (List.range' 328 6).all (fun e=>GeneralOddShell.QuarterGapPilot.quarterRootCutOK 667 S boxAt 328 e row328[e-328]!) = true := by
+  rw [←splitBoxSound]
+  apply rowZip_to_range row328 328 6 (fun e=>GeneralOddShell.QuarterGapPilot.quarterRootCutOK 667 S fastBox 328 e)
+  · rfl
+  · decide +kernel
+def row329 : Array Cut := #[(0,1,334,334),(0,0,334,334),(0,0,334,334),(0,0,334,334),(0,0,334,334)]
+theorem pass329 : (List.range' 329 5).all (fun e=>GeneralOddShell.QuarterGapPilot.quarterRootCutOK 667 S boxAt 329 e row329[e-329]!) = true := by
+  rw [←splitBoxSound]
+  apply rowZip_to_range row329 329 5 (fun e=>GeneralOddShell.QuarterGapPilot.quarterRootCutOK 667 S fastBox 329 e)
+  · rfl
+  · decide +kernel
+def row330 : Array Cut := #[(0,1,334,334),(0,0,334,334),(0,0,334,334),(0,0,334,334)]
+theorem pass330 : (List.range' 330 4).all (fun e=>GeneralOddShell.QuarterGapPilot.quarterRootCutOK 667 S boxAt 330 e row330[e-330]!) = true := by
+  rw [←splitBoxSound]
+  apply rowZip_to_range row330 330 4 (fun e=>GeneralOddShell.QuarterGapPilot.quarterRootCutOK 667 S fastBox 330 e)
+  · rfl
+  · decide +kernel
+
+end GeneralOddShell.Order667
